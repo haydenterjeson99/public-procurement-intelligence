@@ -1,17 +1,18 @@
 """Build the warehouse from committed inputs.
 
-Inputs: schema/schema.sql, registry/*.csv, data/verified/*.yaml, data/snapshots/*.csv.
-Output: build/warehouse.duckdb and build/export/*.parquet.
+Inputs: schema/schema.sql, registry/*.csv, data/verified/*.yaml, data/snapshots/*.csv,
+data/boundaries/*.geojson (NYS civil boundaries).
+Output: build/warehouse.duckdb, build/export/*.parquet and site/data/*.json (the map's data).
 
 The database is rebuilt from scratch on every run, so running twice gives the same rows.
 Run: .venv/bin/python pipeline/build.py [--db PATH] [--no-export]
 """
-import argparse, csv, datetime as dt, glob, hashlib, json, os, re, sys
+import argparse, csv, datetime as dt, glob, hashlib, html as html_mod, json, os, re, sys
 
 import duckdb, yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 
 
 class BuildError(Exception):
@@ -127,6 +128,69 @@ STRUCTURED_LOCATORS = ("histories", "Open Book", "worksheet")
 
 # ---------- build ----------
 
+KIND_LABEL = {"city": "City of {}", "town": "Town of {}", "village": "Village of {}", "county": "{} County"}
+
+
+def load_boundaries():
+    """Jurisdictions from NYS civil boundaries, with stable IDs.
+
+    IDs are ny-<kind>-<name>. Ten town names repeat across counties; those get the county
+    appended (ny-town-franklin-delaware). Returns (rows, within, meta).
+    """
+    bdir = p("data", "boundaries")
+    meta = json.loads(read_text(os.path.join(bdir, "meta.json")))
+    vintage = f"{meta['publication_date']} (retrieved {meta['retrieved_on']})"
+    feats = {k: json.loads(read_text(os.path.join(bdir, k + ".geojson")))["features"]
+             for k in ("counties", "cities_towns", "villages")}
+    rows, within = [], []
+    county_id = {}
+    for f in feats["counties"]:
+        pr = f["properties"]
+        jid = f"ny-county-{slug(pr['NAME'])}"
+        county_id[pr["NAME"]] = jid
+        name = "St. Lawrence County" if pr["NAME"] == "St Lawrence" else f"{pr['NAME']} County"
+        rows.append({"id": jid, "name": name, "kind": "county", "county": None, "contained_in": None,
+                     "fips": pr["FIPS_CODE"], "layer": "Counties Shoreline", "swis": pr["SWIS"]})
+    town_names = [f["properties"]["NAME"] for f in feats["cities_towns"] if f["properties"]["MUNI_TYPE"] == "town"]
+    dup = {n for n in town_names if town_names.count(n) > 1}
+    town_id = {}  # (county name, town name) -> id
+    for f in feats["cities_towns"]:
+        pr = f["properties"]
+        kind = pr["MUNI_TYPE"]
+        counties = [c.strip() for c in pr["COUNTY"].split(",")]
+        jid = f"ny-{kind}-{slug(pr['NAME'])}"
+        if kind == "town" and pr["NAME"] in dup:
+            jid += "-" + slug(counties[0])
+        if kind == "town":
+            town_id[(counties[0], pr["NAME"])] = jid
+        name = "New York City" if jid == "ny-city-new-york" else KIND_LABEL[kind].format(pr["NAME"])
+        rows.append({"id": jid, "name": name, "kind": kind,
+                     "county": None if len(counties) > 1 and jid == "ny-city-new-york" else county_id[counties[0]],
+                     "contained_in": None, "fips": pr["FIPS_CODE"], "layer": "Cities Towns", "swis": pr["SWIS"]})
+        for c in counties:
+            within.append((jid, county_id[c]))
+    for f in feats["villages"]:
+        pr = f["properties"]
+        jid = f"ny-village-{slug(pr['NAME'])}"
+        counties = [c.strip() for c in pr["COUNTY"].split(",")]
+        towns = []
+        for t in [t.strip() for t in pr["TOWN"].split(",") if t.strip()]:
+            tid = next((town_id[(c, t)] for c in counties if (c, t) in town_id), None)
+            if tid is None:
+                raise BuildError(f"village {pr['NAME']}: town {t} not found in {counties}")
+            towns.append(tid)
+        rows.append({"id": jid, "name": KIND_LABEL["village"].format(pr["NAME"]), "kind": "village",
+                     "county": county_id[counties[0]], "contained_in": towns[0] if towns else None,
+                     "fips": pr["FIPS_CODE"], "layer": "Villages", "swis": pr["SWIS"]})
+        within += [(jid, t) for t in towns] + [(jid, county_id[c]) for c in counties]
+    ids = [r["id"] for r in rows]
+    if len(ids) != len(set(ids)):
+        raise BuildError("boundary IDs are not unique")
+    for r in rows:
+        r["vintage"] = vintage
+    return rows, within, meta
+
+
 def build(db_path, export=True, verbose=True, verified_dir=None):
     verified_dir = verified_dir or p("data", "verified")
     if os.path.exists(db_path):
@@ -158,10 +222,29 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
     # reference data
     ref = load_yaml(os.path.join(verified_dir, "reference.yaml"))
     jur_ids, org_ids = set(), set()
-    for j in ref["jurisdictions"]:
+    boundaries, within, bmeta = load_boundaries()
+    bound = {b["id"]: b for b in boundaries}
+    curated = {j["id"]: j for j in ref["jurisdictions"]}
+    for jid, j in curated.items():
+        if j["kind"] == "state":
+            continue
+        b = bound.get(jid)
+        if b is None:
+            raise BuildError(f"jurisdiction {jid} is not in NYS civil boundaries")
+        if b["kind"] != j["kind"] or (j.get("county") and b["county"] != j["county"]) \
+                or (j.get("contained_in") and b["contained_in"] != j["contained_in"]):
+            raise BuildError(f"jurisdiction {jid} disagrees with NYS civil boundaries")
+    con.execute("INSERT INTO jurisdictions VALUES (?,?,?,?,?,?,?,?,?)",
+                ["ny-state", "New York State", "state", None, None, "36", None, None, curated["ny-state"].get("notes")])
+    jur_ids.add("ny-state")
+    for b in boundaries:
+        j = curated.get(b["id"], {})
         con.execute("INSERT INTO jurisdictions VALUES (?,?,?,?,?,?,?,?,?)", [
-            j["id"], j["name"], j["kind"], j.get("county"), j.get("contained_in"), j.get("fips"), None, None, j.get("notes")])
-        jur_ids.add(j["id"])
+            b["id"], j.get("name", b["name"]), b["kind"], b["county"], b["contained_in"], b["fips"],
+            f"NYS Civil Boundaries, {b['layer']} layer, SWIS {b['swis']}", b["vintage"], j.get("notes")])
+        jur_ids.add(b["id"])
+    con.executemany("INSERT INTO jurisdiction_within VALUES (?,?,?)",
+                    [(a, w, "NYS Civil Boundaries") for a, w in within])
     for o in ref["organizations"]:
         con.execute("INSERT INTO organizations VALUES (?,?,?,?,?)", [o["id"], o["name"], o["kind"], o.get("jurisdiction"), o.get("notes")])
         org_ids.add(o["id"])
@@ -319,28 +402,57 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
             insert_event(project_id, ev, link, "verified", parse_date(imp["checked"])[0])
             imported_rows += 1
 
+    # Open Book "Spending to Date" on ITS vendor contracts: cumulative payments, one paid event each
+    for sp in imports.get("openbook_spending", []):
+        html_text = read_text(p(sp["snapshot"]))
+        flat = re.sub(r"\s+", " ", html_mod.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", "", html_text))))
+        m = re.search(r"(\S[^$]*? " + re.escape(sp["contract"]) + r") (\$[\d,.]+) (\$[\d,.]+) (\d\d/\d\d/\d{4}) (\d\d/\d\d/\d{4})", flat)
+        if not m:
+            raise BuildError(f"{sp['snapshot']}: no row for {sp['contract']}")
+        row = con.execute("SELECT DISTINCT project_id FROM events WHERE identifier = ? AND stage = 'contracted'", [sp["contract"]]).fetchall()
+        if len(row) != 1:
+            raise BuildError(f"spending for {sp['contract']}: expected one project with that contract, found {len(row)}")
+        spent = float(m.group(3).replace("$", "").replace(",", ""))
+        row_text = m.group(0)
+        start = row_text.rfind("Office of Information Technology Services")
+        passage = row_text[start:] if start >= 0 else " ".join(row_text.split()[-6:])
+        insert_event(row[0][0], {
+            "id": f"{row[0][0]}/spending-to-date-{sp['checked']}", "stage": "paid", "date": sp["checked"],
+            "amount": spent, "amount_type": "payment", "identifier": sp["contract"],
+            "parties": {"buyer": sp["payer"], "vendor": sp["payee"]},
+            "notes": f"Cumulative state payments on the contract as of {sp['checked']} (Open Book Spending to Date). A running total, not one payment.",
+            "evidence": [{"field": "amount", "source": sp["source"], "passage": passage,
+                          "locator": f"Open Book results page, saved as {os.path.basename(sp['snapshot'])}",
+                          "original_value": m.group(3)}]},
+            "documented", "verified", parse_date(sp["checked"])[0])
+
     # integrity checks
     orphans = con.execute("""SELECT count(*) FROM events e LEFT JOIN projects p USING (project_id) WHERE p.project_id IS NULL""").fetchone()[0]
     if orphans:
         raise BuildError(f"{orphans} events without a project")
     bad_village = con.execute("""SELECT count(*) FROM jurisdictions v JOIN jurisdictions t ON v.contained_in_id = t.jurisdiction_id
-                                 WHERE v.kind='village' AND (t.kind <> 'town' OR v.county_id <> t.county_id)""").fetchone()[0]
+                                 WHERE v.kind='village' AND (t.kind <> 'town' OR NOT EXISTS (
+                                     SELECT 1 FROM jurisdiction_within w WHERE w.jurisdiction_id = v.jurisdiction_id
+                                     AND w.within_id = t.county_id))""").fetchone()[0]
     if bad_village:
         raise BuildError("a village is contained in something other than a town in its county")
     if checks["not_found"]:
         raise BuildError("passages not found in their sources:\n  " + "\n  ".join(checks["not_found"]))
 
     counts = {t: con.execute(f"SELECT count(*) FROM {t}").fetchone()[0] for t in (
-        "source_documents", "jurisdictions", "organizations", "projects", "project_service_areas",
+        "source_documents", "jurisdictions", "jurisdiction_within", "organizations", "projects", "project_service_areas",
         "events", "event_parties", "evidence", "coverage", "searches", "leads", "contracts", "comparable_prices")}
 
     if export:
         out = p("build", "export")
         os.makedirs(out, exist_ok=True)
-        for t in ("jurisdictions", "organizations", "source_documents", "projects", "project_service_areas",
+        for t in ("jurisdictions", "jurisdiction_within", "organizations", "source_documents", "projects", "project_service_areas",
                   "events", "event_parties", "evidence", "coverage", "contracts"):
             con.execute(f"COPY (SELECT * FROM {t} ORDER BY ALL) TO '{os.path.join(out, t + '.parquet')}' (FORMAT parquet)")
     con.close()
+    if export:
+        import site_data
+        site_data.export(db_path)
 
     if verbose:
         print("built", os.path.relpath(db_path, ROOT))

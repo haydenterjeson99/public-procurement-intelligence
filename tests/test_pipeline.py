@@ -14,6 +14,23 @@ import build as B  # noqa: E402
 FIXTURE_SOURCE = "S-NYS-002"  # a registry source with no local text copy, so passage checks skip it
 
 
+_SHARED = {}
+
+
+def shared_db():
+    """One build of the real data, reused by read-only tests."""
+    if "db" not in _SHARED:
+        _SHARED["dir"] = tempfile.mkdtemp()
+        _SHARED["db"] = os.path.join(_SHARED["dir"], "shared.duckdb")
+        B.build(_SHARED["db"], export=False, verbose=False)
+    return _SHARED["db"]
+
+
+def tearDownModule():
+    if "dir" in _SHARED:
+        shutil.rmtree(_SHARED["dir"])
+
+
 class Base(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp()
@@ -41,14 +58,14 @@ class TestRealData(Base):
 
     def test_award_counted_once_across_documents(self):
         # X000827 is in the curated Albany record and in the Open Book snapshot.
-        db, _ = self.run_build()
+        db = shared_db()
         con = duckdb.connect(db, read_only=True)
         rows = con.execute("SELECT original_amount FROM contracts WHERE contract_number='X000827'").fetchall()
         self.assertEqual(len(rows), 1)
         self.assertEqual(float(rows[0][0]), 41000.0)
 
     def test_amendments_kept_apart_from_original(self):
-        db, _ = self.run_build()
+        db = shared_db()
         con = duckdb.connect(db, read_only=True)
         orig, amend = con.execute(
             "SELECT original_amount, amendment_amount FROM contracts WHERE contract_number='C000567'").fetchone()
@@ -56,19 +73,48 @@ class TestRealData(Base):
         self.assertEqual(float(amend), 580000.0)
 
     def test_no_payment_without_payment_record(self):
-        db, _ = self.run_build()
+        # The only paid events come from Open Book "Spending to Date" pages (the state paying its
+        # vendor). No award, approval or contract has been turned into a payment.
+        db = shared_db()
         con = duckdb.connect(db, read_only=True)
-        self.assertEqual(con.execute("SELECT count(*) FROM events WHERE stage='paid'").fetchone()[0], 0)
+        paid = con.execute("""SELECT e.event_id, e.amount_type, s.title FROM events e
+                              JOIN evidence v USING (event_id) JOIN source_documents s USING (source_id)
+                              WHERE e.stage = 'paid'""").fetchall()
+        self.assertEqual(len(paid), 2)
+        for event_id, amount_type, title in paid:
+            self.assertEqual(amount_type, "payment")
+            self.assertIn("Spending to Date", title, event_id)
+        county_paid = con.execute("""SELECT count(*) FROM events e JOIN projects p USING (project_id)
+                                     WHERE e.stage = 'paid' AND p.buyer_org_id <> 'org-nys-its'""").fetchone()[0]
+        self.assertEqual(county_paid, 0)
+        # spending does not change contract amounts
+        self.assertEqual(float(con.execute("SELECT original_amount + amendment_amount FROM contracts WHERE contract_number='C000567'").fetchone()[0]), 7580000.0)
+
+    def test_every_place_comes_from_civil_boundaries(self):
+        db = shared_db()
+        con = duckdb.connect(db, read_only=True)
+        counts = dict(con.execute("SELECT kind, count(*) FROM jurisdictions GROUP BY kind").fetchall())
+        self.assertEqual(counts, {"state": 1, "county": 62, "city": 62, "town": 933, "village": 532})
+        missing = con.execute("SELECT count(*) FROM jurisdictions WHERE kind <> 'state' AND boundary_source IS NULL").fetchone()[0]
+        self.assertEqual(missing, 0)
+
+    def test_village_spanning_two_towns(self):
+        # Ballston Spa lies in the towns of Ballston and Milton (overlapping geographies).
+        db = shared_db()
+        con = duckdb.connect(db, read_only=True)
+        towns = {r[0] for r in con.execute("""SELECT within_id FROM jurisdiction_within
+                                              WHERE jurisdiction_id = 'ny-village-ballston-spa' AND within_id LIKE 'ny-town-%'""").fetchall()}
+        self.assertEqual(towns, {"ny-town-ballston", "ny-town-milton"})
 
     def test_every_verified_event_has_evidence(self):
-        db, _ = self.run_build()
+        db = shared_db()
         con = duckdb.connect(db, read_only=True)
         n = con.execute("""SELECT count(*) FROM events e WHERE status='verified'
                            AND NOT EXISTS (SELECT 1 FROM evidence v WHERE v.event_id=e.event_id)""").fetchone()[0]
         self.assertEqual(n, 0)
 
     def test_village_inside_its_town(self):
-        db, _ = self.run_build()
+        db = shared_db()
         con = duckdb.connect(db, read_only=True)
         town = con.execute("SELECT contained_in_id FROM jurisdictions WHERE jurisdiction_id='ny-village-menands'").fetchone()[0]
         self.assertEqual(town, "ny-town-colonie")
@@ -78,7 +124,7 @@ class TestRealData(Base):
         self.assertEqual(n, 1)
 
     def test_buyer_and_service_area_are_separate(self):
-        db, _ = self.run_build()
+        db = shared_db()
         con = duckdb.connect(db, read_only=True)
         buyer = con.execute("SELECT buyer_org_id FROM projects WHERE project_id='alb-2024-ortho-upgrade'").fetchone()[0]
         self.assertEqual(buyer, "org-albany-county")
@@ -87,12 +133,12 @@ class TestRealData(Base):
         self.assertNotIn("ny-county-albany", areas)
 
     def test_no_unit_price_without_documented_area(self):
-        db, _ = self.run_build()
+        db = shared_db()
         con = duckdb.connect(db, read_only=True)
         self.assertEqual(con.execute("SELECT count(*) FROM comparable_prices").fetchone()[0], 0)
 
     def test_inferred_contract_link_is_labeled(self):
-        db, _ = self.run_build()
+        db = shared_db()
         con = duckdb.connect(db, read_only=True)
         link = con.execute("SELECT link FROM events WHERE identifier='X000738'").fetchone()[0]
         self.assertEqual(link, "inferred")
@@ -213,3 +259,71 @@ class TestFixtures(Base):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestBoundaryChecks(Base):
+    def test_curated_place_that_disagrees_with_boundaries_fails(self):
+        path = os.path.join(self.verified, "reference.yaml")
+        with open(path) as f:
+            text = f.read()
+        with open(path, "w") as f:
+            f.write(text.replace("contained_in: ny-town-colonie", "contained_in: ny-town-bethlehem"))
+        with self.assertRaises(B.BuildError):
+            self.run_build()
+
+
+class TestSiteData(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        import site_data
+        cls.out = tempfile.mkdtemp()
+        cls.records = site_data.export(shared_db(), out_dir=cls.out)
+        import json
+        with open(os.path.join(cls.out, "boundaries.json")) as f:
+            cls.boundaries = json.load(f)
+
+    @classmethod
+    def tearDownClass(cls):
+        shutil.rmtree(cls.out)
+
+    def test_county_to_municipality_drilldown(self):
+        places = self.records["places"]
+        in_albany = {pid for pid, p in places.items() if "ny-county-albany" in p["within"]}
+        self.assertIn("ny-town-bethlehem", in_albany)
+        self.assertIn("ny-city-albany", in_albany)
+        self.assertIn("ny-village-menands", in_albany)
+        self.assertIn("ny-town-colonie", places["ny-village-menands"]["within"])
+
+    def test_empty_state_for_unreviewed_county(self):
+        h = self.records["places"]["ny-county-hamilton"]
+        self.assertEqual(h["buyer_of"], [])
+        self.assertEqual(h["service_area_of"], [])
+        self.assertEqual(h["coverage_label"], "Not reviewed (statewide Open Book list only)")
+        self.assertTrue(h["next_source"])
+
+    def test_buyer_and_service_area_shown_apart(self):
+        places = self.records["places"]
+        self.assertIn("alb-2024-ortho-upgrade", places["ny-county-albany"]["buyer_of"])
+        self.assertNotIn("alb-2024-ortho-upgrade", places["ny-town-bethlehem"]["buyer_of"])
+        self.assertIn("alb-2024-ortho-upgrade", places["ny-town-bethlehem"]["service_area_of"])
+        self.assertIn("alb-2021-ortho-upgrade", places["ny-town-bethlehem"]["contributor_of"])
+
+    def test_contract_listed_once_on_the_site(self):
+        hits = [c for p in self.records["projects"].values() for c in p["contracts"] if c["number"] == "X000827"]
+        self.assertEqual(len(hits), 1)
+
+    def test_every_displayed_event_links_to_a_known_source(self):
+        for p in self.records["projects"].values():
+            for e in p["events"]:
+                self.assertTrue(e["evidence"], e["event_id"])
+                for v in e["evidence"]:
+                    self.assertTrue(self.records["sources"][v["source_id"]]["url"].startswith("https://"))
+
+    def test_no_open_bid_without_dated_source(self):
+        self.assertEqual(self.records["open_solicitations"], [])
+        self.assertEqual(self.records["summaries"]["upcoming_deadlines"]["rows"], [])
+
+    def test_boundaries_have_one_shape_per_place(self):
+        ids = [f["properties"]["id"] for f in self.boundaries["features"]]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertEqual(len(ids), 1589)

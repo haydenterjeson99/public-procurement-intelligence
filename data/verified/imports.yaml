@@ -21,3 +21,11 @@ openbook:
     vendor_from: vendor
     product_category_rules:
       - {match: ".*", category: imagery_and_lidar}
+
+# Cumulative state payments on ITS's own vendor contracts, read from saved Open Book result
+# pages ("Spending to Date"). Each becomes one paid event dated the day checked; it is a
+# running total, not a single payment. County revenue agreements are not listed here:
+# their Spending to Date is $0.00 because money flows to the state.
+openbook_spending:
+  - {snapshot: data/snapshots/openbook-results-C000567-2026-12-06.html, source: S-NYS-007, checked: 2026-12-06, contract: C000567, payer: org-nys-its, payee: org-sanborn}
+  - {snapshot: data/snapshots/openbook-results-C000835-2026-12-06.html, source: S-NYS-008, checked: 2026-12-06, contract: C000835, payer: org-nys-its, payee: org-sanborn}

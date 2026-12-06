@@ -1,0 +1,22 @@
+{
+ "service": "https://nysgeohub.ny.gov/arcgis/rest/services/Boundaries/NYS_Civil_Boundaries/FeatureServer",
+ "clearinghouse": "https://gis.ny.gov/civil-boundaries",
+ "publication_date": "March 2026",
+ "retrieved_on": "2026-12-06",
+ "max_allowable_offset_degrees": 0.0004,
+ "use_limitation": "Planning and general use only; not a substitute for legal boundary information kept by the NYS Department of State.",
+ "layers": {
+  "counties": {
+   "layer_id": 3,
+   "features": 62
+  },
+  "cities_towns": {
+   "layer_id": 6,
+   "features": 995
+  },
+  "villages": {
+   "layer_id": 7,
+   "features": 532
+  }
+ }
+}

@@ -1,6 +1,6 @@
 # Places, organizations and name aliases. Hand-maintained.
-# Municipal kinds (city/town/village) are general knowledge and are confirmed against
-# NYS civil boundaries in Session 3; boundary_source stays empty until then.
+# Every jurisdiction listed here must match NYS civil boundaries (kind, county, town);
+# the build checks this. The rest of the state's 1,589 places come from data/boundaries/.
 
 jurisdictions:
   - {id: ny-state, name: New York State, kind: state}
@@ -40,4 +40,5 @@ coverage:
   - {jurisdiction: ny-city-albany, source_type: council agendas (CivicPlus), date_from: 2016-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "Keyword search only; 'aerial' hits unread"}
   - {jurisdiction: ny-town-bethlehem, source_type: town board agendas (CivicPlus), date_from: 2016-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "Keyword search returned nothing"}
   - {jurisdiction: ny-county-warren, source_type: board resolutions, date_from: 2021-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "Three resolutions found by web search; index not browsed"}
+  - {jurisdiction: ny-county-ulster, source_type: county website, last_success: 2026-12-06, status: blocked, gaps: "ulstercountyny.gov robots.txt blocks AI agents (S-ULS-001); the Open Book agreement X000706 is shown from state records"}
   - {jurisdiction: ny-state, source_type: Open Book contracts, date_from: 2014-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "ITS revenue contracts and named vendors only; agreements at or under $25000 are not in Open Book"}

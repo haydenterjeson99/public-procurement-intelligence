@@ -16,6 +16,14 @@ CREATE TABLE jurisdictions (
     notes             VARCHAR
 );
 
+-- Every town and county a place lies in, from NYS civil boundaries. A village can span
+-- several towns and a city several counties; contained_in_id above keeps only the first.
+CREATE TABLE jurisdiction_within (
+    jurisdiction_id   VARCHAR NOT NULL,
+    within_id         VARCHAR NOT NULL,
+    source            VARCHAR NOT NULL
+);
+
 -- Governments, state agencies and companies.
 CREATE TABLE organizations (
     org_id            VARCHAR PRIMARY KEY,      -- e.g. org-albany-county, org-nys-its, org-sanborn
