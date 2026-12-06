@@ -8,7 +8,7 @@ The plan is in [docs/plan.md](docs/plan.md) (copied from the Google Doc "Public 
 
 - Session 1 (trace one procurement, build the source registry): done, waiting for review. Pilot: Albany County, City of Albany, Town of Bethlehem. First trace: [Albany County's 2024 orthoimagery upgrade](docs/trace-albany-county-2024-ortho-upgrade.md).
 - Session 2, pipeline half: schema, loader and tests done. The warehouse holds 31 verified events from Albany County, Warren County and Open Book.
-- Session 2, role comparison: waiting for Hayden's hand labels in [eval/](eval/README.md).
+- Session 2, role comparison: done, waiting for review. A single Sonnet pass and the four-role pipeline (Haiku extraction, Opus verification, Sonnet integration) both found all 33 reference amounts on 15 documents with no unsupported claims. Opus verification got every stage and buyer right; the single pass missed 4 stages for a third of the tokens. Results: [eval/results/2026-12-06.md](eval/results/2026-12-06.md).
 
 Details in [docs/run-log.md](docs/run-log.md).
 

@@ -1,0 +1,104 @@
+[
+ {
+  "run": "eval/runs/2026-12-06/baseline-sonnet.json",
+  "facts_output": 35,
+  "reference_found": "33/33",
+  "recall": 1.0,
+  "extras": 0,
+  "unsupported": 0,
+  "unsupported_detail": {
+   "passage_not_in_document": 0,
+   "amount_not_in_passage": 0,
+   "scans_not_text_checked": 6
+  },
+  "facts_from_no_fact_doc_D14": 0,
+  "paid_facts": 0,
+  "stage_correct": "31/35",
+  "amount_type_correct": "34/35",
+  "buyer_correct": "35/35",
+  "grouping_pairwise_f1": 1.0,
+  "missed": [],
+  "extra_list": [],
+  "unsupported_list": []
+ },
+ {
+  "run": "eval/runs/2026-12-06/extraction-haiku.json",
+  "facts_output": 39,
+  "reference_found": "33/33",
+  "recall": 1.0,
+  "extras": 3,
+  "unsupported": 0,
+  "unsupported_detail": {
+   "passage_not_in_document": 0,
+   "amount_not_in_passage": 0,
+   "scans_not_text_checked": 7
+  },
+  "facts_from_no_fact_doc_D14": 0,
+  "paid_facts": 0,
+  "stage_correct": "31/36",
+  "amount_type_correct": "35/36",
+  "buyer_correct": "30/36",
+  "grouping_pairwise_f1": null,
+  "missed": [],
+  "extra_list": [
+   "D06 15650 budget_amendment | Increase Appropriation Account A8020.4 by $15,650",
+   "D07 15650 appropriation | Appropriation Amount: $15,650",
+   "D15 9100 budget_amendment | Increase Appropriation Account A8020.4 by $9,100"
+  ],
+  "unsupported_list": []
+ },
+ {
+  "run": "eval/runs/2026-12-06/verified-opus.json",
+  "facts_output": 40,
+  "reference_found": "33/33",
+  "recall": 1.0,
+  "extras": 4,
+  "unsupported": 0,
+  "unsupported_detail": {
+   "passage_not_in_document": 0,
+   "amount_not_in_passage": 0,
+   "scans_not_text_checked": 8
+  },
+  "facts_from_no_fact_doc_D14": 0,
+  "paid_facts": 0,
+  "stage_correct": "36/36",
+  "amount_type_correct": "36/36",
+  "buyer_correct": "36/36",
+  "grouping_pairwise_f1": null,
+  "missed": [],
+  "extra_list": [
+   "D01 41000 contribution_ceiling | committing to provide funds to ITS up to the total amount of $41,000",
+   "D06 15650 budget_amendment | Increase Appropriation Account A8020.4 by $15,650",
+   "D07 15650 appropriation | Appropriation Amount: $15,650",
+   "D15 9100 budget_amendment | Increase Appropriation Account A8020.4 by $9,100"
+  ],
+  "unsupported_list": []
+ },
+ {
+  "run": "eval/runs/2026-12-06/integrated-sonnet.json",
+  "facts_output": 40,
+  "reference_found": "33/33",
+  "recall": 1.0,
+  "extras": 4,
+  "unsupported": 0,
+  "unsupported_detail": {
+   "passage_not_in_document": 0,
+   "amount_not_in_passage": 0,
+   "scans_not_text_checked": 8
+  },
+  "facts_from_no_fact_doc_D14": 0,
+  "paid_facts": 0,
+  "stage_correct": "36/36",
+  "amount_type_correct": "36/36",
+  "buyer_correct": "36/36",
+  "grouping_pairwise_f1": 1.0,
+  "missed": [],
+  "extra_list": [
+   "D01 41000 contribution_ceiling | committing to provide funds to ITS up to the total amount of $41,000",
+   "D06 15650 budget_amendment | Increase Appropriation Account A8020.4 by $15,650",
+   "D07 15650 appropriation | Appropriation Amount: $15,650",
+   "D15 9100 budget_amendment | Increase Appropriation Account A8020.4 by $9,100"
+  ],
+  "unsupported_list": []
+ }
+]

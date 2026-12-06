@@ -44,3 +44,18 @@ What failed
 
 Open questions
 - Should the map show authorization ceilings at all, or only contract amounts?
+
+## For 2026-12-06 (Session 2, role comparison)
+
+What was tried
+- Ran the same 15 documents through one Sonnet pass and through a chain: Haiku pulls facts, Opus rechecks them against the documents, Sonnet groups them into procurements.
+
+What the sources showed
+- Every run found every dollar amount. None made one up.
+- The hard part was what stage a number is at. Albany's 2021 resolution mentions $41,000 in a WHEREAS clause, but the RESOLVED clauses never authorize it. My own reference had that wrong; the Opus check caught it.
+
+What failed
+- Haiku split budget amendments into revenue and spending lines, so the same money showed up twice. It also left the buyer blank on Open Book rows.
+
+Open questions
+- The chain cost about three times the tokens of a single pass for 4 or 5 better stage calls. Is a cheaper targeted check on stage enough?

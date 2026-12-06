@@ -23,7 +23,7 @@ Records verified (each against the source document text):
 - Albany County commitment letter, 2024-02-29: $41,000 estimated option cost.
 - Draft ITS agreement X000827: 0.5 ft over 10 named municipalities and parts of 3 more.
 - Open Book: X000827, Albany County, $41,000, 2025-03-03 to 2025-12-31.
-- Albany County Resolution 80 of 2021: $41,000 ITS ceiling; Bethlehem up to $9,700, City of Albany up to $5,950; budget amendment $15,650.
+- Albany County Resolution 80 of 2021: Bethlehem up to $9,700, City of Albany up to $5,950; budget amendment $15,650. (Corrected in Session 2: the $41,000 ITS ceiling is only recited as a request, not authorized.)
 - Open Book: Sanborn C000567 $7,580,000 current amount, $7,576,195.10 spent.
 
 Not verified: any payment amount or date; which vendor contract produced the 2024 Albany upgrade; Resolution 56 of 2017 (scanned PDF, not OCR'd).
@@ -67,3 +67,23 @@ Checks:
 - Tests cover: identical repeat builds, X000827 counted once though it appears in two sources, amendments kept apart (C000567: $7,000,000 original plus $580,000 amendments), no payments without a payment record, a village inside its town, buyer kept apart from service area, no unit price without a documented area, an inferred link labeled as inferred, a missing amount staying NULL, a paid event with the wrong amount type failing, an event without evidence failing, a duplicate entry failing, a made-up passage failing, and a closed solicitation not counted as open. All 15 pass.
 
 Not done: the four research roles and the baseline comparison (waiting for labels); Parquet exports are built locally in `build/` and not committed.
+
+## 2026-12-06: Session 2, role comparison
+
+Models: Claude Opus 5.5 (main session, reference key, scoring); subagents on the `sonnet`, `haiku` and `opus` aliases.
+
+What changed first:
+- Hayden decided against hand labels. The blank label sheets (`eval/docs/`) were removed. Runs are scored by `eval/score.py` against the documents (quote in document, amount in quote) and against a reference key made by the main session (`eval/reference/key.json`, 36 facts, D14 has none).
+- Role prompts written in `prompts/`: a shared Fact contract, extraction, verification, integration, baseline single pass, and discovery (not run).
+
+Runs (each once, outputs in `eval/runs/2026-12-06/`):
+- Baseline, Sonnet: 33/33 reference amounts, 0 extras, 0 unsupported, stage 31/35, buyer 35/35, grouping F1 1.0. 86,713 tokens, 37 s.
+- Extraction, Haiku: 33/33, 3 extras (budget-amendment line pairs), stage 31/36, buyer 30/36 (blank on Open Book rows). 109,055 tokens, 103 s.
+- Verification, Opus: stage, amount type and buyer 36/36; 15 corrections, 1 addition, 4 extras. 98,292 tokens, 75 s.
+- Integration, Sonnet: grouping F1 1.0, 9 groups. 66,007 tokens, 15 s.
+
+Correction found by the run: Resolution 80 of 2021 recites the $41,000 ITS request only in a WHEREAS clause and does not authorize it. The key, `data/verified/albany-county.yaml` and the trace said it did. All three were corrected; the event is now `alb-2021-ortho-upgrade/requested`, stage planned.
+
+Limits: the key is Opus-made, the same family as the verifier; the D06 key change came from the verifier's reading; no dollar cost; 15 short documents; one run per configuration; discovery untested.
+
+Write-up: `eval/results/2026-12-06.md`.
