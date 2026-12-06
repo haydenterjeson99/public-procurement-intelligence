@@ -63,16 +63,16 @@ projects:
     product_category: orthoimagery_upgrade
     product_description: Upgrade portions of the County from 1 ft to 1/2 ft, spring 2021 state flight
     events:
-      - id: alb-2021-ortho-upgrade/approved
-        stage: approved
-        date: 2021-03-08
+      - id: alb-2021-ortho-upgrade/requested
+        stage: planned
+        date: 2021-01-27
         amount: 41000
         amount_type: authorization_ceiling
-        identifier: Albany County Resolution 80 of 2021
         parties: {buyer: org-albany-county, seller: org-nys-its}
+        notes: The department's request (RLA TMP-2272, 2021-01-27). Resolution 80 of 2021 recites it in a WHEREAS clause, but its RESOLVED clauses authorize only the municipal agreements and the budget amendment. Corrected 2026-12-06 from 'approved'.
         evidence:
           - {field: amount, source: S-ALB-007, passage: "enter into an agreement with the NYSOIT in an amount not to exceed $41,000 toward the cost of imaging upgrades for Albany County", locator: matter text}
-          - {field: event_date, source: S-ALB-007, passage: "2021-03-08 County Legislature | adopted", locator: "histories[]"}
+          - {field: event_date, source: S-ALB-008, passage: "Date: January 27, 2021"}
       - id: alb-2021-ortho-upgrade/bethlehem-share
         stage: approved
         date: 2021-03-08
@@ -83,6 +83,7 @@ projects:
         notes: Ceiling on the town's contribution to the county. Actual payment not found.
         evidence:
           - {field: amount, source: S-ALB-007, passage: "intermunicipal agreements up to the amount of $9,700 with the Town of Bethlehem", locator: matter text}
+          - {field: event_date, source: S-ALB-007, passage: "2021-03-08 County Legislature | adopted", locator: "histories[]"}
       - id: alb-2021-ortho-upgrade/city-share
         stage: approved
         date: 2021-03-08

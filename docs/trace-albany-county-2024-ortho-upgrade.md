@@ -29,7 +29,7 @@ Albany County paid New York State (ITS) up to $41,000 to upgrade the state's spr
 
 ## Earlier cycle (2021), for comparison
 
-Resolution 80 of 2021 (file 21-080, adopted 2021-03-08) authorized the same $41,000 ceiling to ITS and intermunicipal agreements for the Town of Bethlehem (up to $9,700) and the City of Albany (up to $5,950), with a $15,650 budget amendment (revenue A8020 0 1624 "Orthoimagery Update", appropriation A8020 4 4046 "Fees for Service"). The cover letter says the county budgeted $10,000 and "Albany County Sheriff will provide additional funding if needed", and "The cost will be finalized pending NYS final contract with the vendor." No 2021 Albany County ITS revenue contract appears in Open Book; one explanation is a final amount at or under $25,000, which does not need Comptroller approval. Unverified.
+The department asked for the same $41,000 ceiling to ITS (RLA TMP-2272, 2021-01-27). Resolution 80 of 2021 (file 21-080, adopted 2021-03-08) recites that request in a WHEREAS clause, but its RESOLVED clauses authorize only intermunicipal agreements with the Town of Bethlehem (up to $9,700) and the City of Albany (up to $5,950), a letter of commitment to ITS, and a $15,650 budget amendment (revenue A8020 0 1624 "Orthoimagery Update", appropriation A8020 4 4046 "Fees for Service"). The cover letter says the county budgeted $10,000 and "Albany County Sheriff will provide additional funding if needed", and "The cost will be finalized pending NYS final contract with the vendor." No 2021 Albany County ITS revenue contract appears in Open Book; one explanation is a final amount at or under $25,000, which does not need Comptroller approval. Unverified.
 
 ## Gaps
 
@@ -38,3 +38,6 @@ Resolution 80 of 2021 (file 21-080, adopted 2021-03-08) authorized the same $41,
 3. Final cost. The agreement says the final amount equals the actual cost to ITS. A cost below $41,000 would only show in payment records.
 4. Link from the upgrade to the vendor contract. Needs an ITS document naming C000567 for the 2024 lot.
 5. Unit price. Not computable: the agreement names municipalities but no acreage or square miles, and the cost is a ceiling.
+
+
+Correction, 2026-12-06: an earlier version of this trace said Resolution 80 of 2021 authorized the $41,000 ITS agreement. It does not; the Session 2 verification role caught this.
