@@ -4,31 +4,47 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>New York public imagery purchases</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="brand.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <h1>New York public imagery purchases</h1>
-  <p class="sub">What state and local governments buy in aerial imagery, from public records. <span id="last-checked"></span></p>
-  <nav aria-label="Views">
-    <div role="tablist" id="tabs">
-      <button role="tab" id="tab-awards" aria-controls="view-map" aria-selected="true" data-view="awards">Awards and approvals</button>
-      <button role="tab" id="tab-opps" aria-controls="view-map" aria-selected="false" data-view="opportunities">Upcoming opportunities</button>
-      <button role="tab" id="tab-summary" aria-controls="view-summary" aria-selected="false" data-view="summary">Summaries</button>
-      <button role="tab" id="tab-table" aria-controls="view-table" aria-selected="false" data-view="table">Table view</button>
+<header class="top">
+  <div class="hl">
+    <div class="logo" aria-hidden="true">PI</div>
+    <div>
+      <div class="htitle">Public imagery purchases</div>
+      <div class="hsub">What New York governments pay for aerial imagery, from public records</div>
     </div>
-  </nav>
+  </div>
+  <span class="stamp" id="last-checked"></span>
 </header>
+<nav class="nav" aria-label="Views" role="tablist" id="tabs">
+  <a href="#view=awards" role="tab" id="tab-awards" aria-controls="view-map" aria-selected="true" data-view="awards">Awards and approvals</a>
+  <a href="#view=opportunities" role="tab" id="tab-opps" aria-controls="view-map" aria-selected="false" data-view="opportunities">Opportunities <span class="pill" id="opp-pill">0 open</span></a>
+  <a href="#view=summary" role="tab" id="tab-summary" aria-controls="view-summary" aria-selected="false" data-view="summary">Summaries</a>
+  <a href="#view=table" role="tab" id="tab-table" aria-controls="view-table" aria-selected="false" data-view="table">Table</a>
+</nav>
 
 <main>
+  <div class="mast">
+    <p class="eyebrow">New York State · counties, cities, towns and villages</p>
+    <h1>Who buys aerial imagery in New York, and for how much.</h1>
+    <p class="headline" id="headline">Every amount links to the public record it came from. Estimates, approvals, contracts and payments are kept apart.</p>
+  </div>
+
+  <div class="tiles" id="band" aria-label="Key numbers"></div>
+
   <section id="view-map" class="view" aria-label="Map">
     <div class="map-col">
       <div class="controls">
-        <label for="county-select">County</label>
+        <label for="county-select" class="eyebrow">County</label>
         <select id="county-select"><option value="">All of New York</option></select>
-        <button id="back" type="button" hidden>Back to the state</button>
+        <button id="back" type="button" class="ghost" hidden>Back to the state</button>
         <fieldset id="color-mode">
-          <legend>Color by</legend>
+          <legend class="eyebrow">Color by</legend>
           <label><input type="radio" name="mode" value="records" checked> Records</label>
           <label><input type="radio" name="mode" value="coverage"> Coverage</label>
         </fieldset>
@@ -44,19 +60,19 @@
         <g id="layer-munis"></g>
         <g id="layer-villages"></g>
       </svg>
-      <div id="legend" aria-label="Legend"></div>
-      <p class="attrib" id="attrib"></p>
+      <div id="legend" class="legend" aria-label="Legend"></div>
     </div>
     <aside id="panel" aria-live="polite" tabindex="-1"></aside>
   </section>
 
   <section id="view-summary" class="view" hidden aria-label="Summaries"></section>
   <section id="view-table" class="view" hidden aria-label="Table view"></section>
-</main>
 
-<footer>
-  <p>Public records only. Amounts are labeled as estimates, appropriations, authorizations or contract amounts; none is a payment. A bid is shown as open only when a dated official source gives a deadline that has not passed.</p>
-</footer>
+  <div class="method" id="method">
+    <p><b>Method.</b> Public records only. Each amount is labeled as an estimate, appropriation, authorization, contract amount or payment, and a contract counts once however many documents mention it. A bid shows as open only when a dated official source gives a deadline that has not passed.</p>
+    <p id="attrib"></p>
+  </div>
+</main>
 <script src="app.js"></script>
 </body>
 </html>

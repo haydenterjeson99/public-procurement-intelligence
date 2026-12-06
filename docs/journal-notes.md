@@ -75,3 +75,19 @@ What failed
 
 Open questions
 - Should the map show the state's vendor payments next to each county's upgrade, even though no record ties a given county's upgrade to a given payment?
+
+## For 2026-12-06 (bids and new counties)
+
+What was tried
+- Searched the state's bid site for imagery. Nothing open today. Two Rockland County bids closed this fall.
+- Ran the extraction pipeline on a county I had never looked at (Erie).
+
+What the sources showed
+- Erie County buys straight from a vendor: up to $811,668 to EagleView for three flights over about 1,060 square miles. That is a different model from the counties that pay the state for upgrades.
+- The county's own resolution gives two RFP numbers and two amounts $20 apart.
+
+What failed
+- Rockland County's websites refuse scripted downloads, so its documents can only be read by hand in a browser.
+
+Open questions
+- Is it fair to compare Erie's ceiling per square mile with the state program, when Erie's price includes a viewer and three flights?

@@ -20,7 +20,7 @@ Schema version 2 (adds `jurisdiction_within` and civil boundaries). Full definit
 - `jurisdiction_within`: every town and county a place lies in. 76 villages span two or more towns, and a few villages and cities span counties, so use this table (not `contained_in_id`) for drilldown.
 - `organizations`: governments, state agencies, vendors. Open Book names map through `org_aliases`; unknown county names create a county and its government on import.
 - `source_documents`: every document or dataset checked, with URL, date checked, robots.txt finding and a 16-character SHA-256 prefix of the file.
-- `projects`: one purchase followed across documents. `buyer_org_id` is who pays. `origin` is `curated` (hand-checked YAML) or `import` (Open Book row).
+- `projects`: one purchase followed across documents. `product_category` adds `orthoimagery_and_oblique` (schema v2). `buyer_org_id` is who pays. `origin` is `curated` (hand-checked YAML) or `import` (Open Book row).
 - `project_service_areas`: where the work covers, kept apart from the buyer. `coverage` is full, partial or unknown.
 - `events`: one procurement step. `stage` is planned, budgeted, solicited, approved, awarded, contracted, amended, paid or delivered. `amount_type` says what the number is (estimate, appropriation, budget_amendment, authorization_ceiling, contract_amount, amendment, payment, contribution_ceiling, other). `link` is `documented` when a source ties the event to its project, `inferred` when only dates or context do.
 - `event_parties`: who did what in an event (buyer, seller, vendor, contributor, approver).
@@ -49,6 +49,6 @@ Schema version 2 (adds `jurisdiction_within` and civil boundaries). Full definit
 - Every curated jurisdiction must exist in the civil boundaries with the same kind, county and town.
 - A village's town must lie in one of the village's counties.
 - Paid events come only from payment records (today: Open Book Spending to Date on ITS vendor contracts). County revenue agreements show $0.00 spent because money flows to the state, so they get no paid event.
-- Quoted passages are checked against the local text of the source when one exists in `eval/sources/`. A passage that is not found stops the build.
+- Quoted passages are checked against the local text of the source when one exists in `eval/sources/` or `data/text/<source_id>.txt` (committed text excerpts of PDFs and pages kept in `data/raw/`, which is not committed). A passage that is not found stops the build.
 - Event, project and source IDs are unique; a duplicate entry stops the build.
 - A contract carried by a curated project is skipped on import, so it is counted once.

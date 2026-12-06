@@ -60,12 +60,23 @@ async function load() {
     for (const w of p.within) if (R.places[w]?.kind === "county") (byCounty[w] ||= []).push(id);
   }
   const m = R.meta;
-  $("#last-checked").textContent = `Records last checked ${m.last_checked}.`;
+  $("#last-checked").textContent = `Checked ${m.last_checked}`;
+  drawBand();
   $("#attrib").innerHTML = `Boundaries: <a href="${esc(m.boundaries.url)}">${esc(m.boundaries.publisher)}</a>, published ${esc(m.boundaries.publication_date)}, retrieved ${esc(m.boundaries.retrieved_on)}, simplified for display. ${esc(m.boundaries.use_limitation)}`;
   const sel = $("#county-select");
   counties().forEach((id) => sel.add(new Option(R.places[id].name, id)));
   wire();
   route();
+}
+
+function drawBand() {
+  const buyers = new Set(Object.values(R.projects).map((p) => p.buyer));
+  const paid = Object.values(R.projects).flatMap((p) => p.events).filter((e) => e.stage === "paid").length;
+  const open = allSolicitations().filter((x) => x.open).length;
+  const tile = (v, k, hi) => `<div class="tile"><div class="v${hi ? " hi" : ""}">${esc(v)}</div><div class="k">${esc(k)}</div></div>`;
+  $("#band").innerHTML = tile(Object.keys(R.projects).length, "Purchases tracked", true) + tile(buyers.size, "Governments buying")
+    + tile(R.meta.counts.contracts, "Contracts, each counted once") + tile(paid, "Payment records found") + tile(open, "Bids open now");
+  $("#opp-pill").textContent = `${open} open`;
 }
 
 const counties = () => Object.keys(R.places).filter((id) => R.places[id].kind === "county").sort((a, b) => R.places[a].name.localeCompare(R.places[b].name));
@@ -92,10 +103,14 @@ function countyCoverage(cid) {
 
 function fillFor(id) {
   const p = R.places[id];
-  if (state.view === "opportunities") return "var(--none)";
+  if (state.view === "opportunities") {
+    const sol = solicitationsFor(id);
+    if (sol.some((s) => s.open)) return "var(--buyer-3)";
+    return sol.length ? "var(--then)" : "var(--fill-none)";
+  }
   if (state.mode === "coverage") {
     const lbl = p.kind === "county" && !state.county ? countyCoverage(id) : p.coverage_label;
-    return { reviewed: "var(--reviewed)", partial: "var(--partial)", blocked: "var(--blocked)", none: "var(--none)" }[coverageClass(lbl)];
+    return { reviewed: "var(--cov-reviewed)", partial: "var(--cov-partial)", blocked: "var(--cov-blocked)", none: "var(--fill-none)" }[coverageClass(lbl)];
   }
   const buyer = p.kind === "county" && !state.county ? countyBuyerProjects(id) : p.buyer_of;
   if (buyer.length) {
@@ -103,7 +118,22 @@ function fillFor(id) {
     return n >= 3 ? "var(--buyer-3)" : n === 2 ? "var(--buyer-2)" : "var(--buyer-1)";
   }
   const area = p.kind === "county" && !state.county ? countyAreaProjects(id) : p.service_area_of;
-  return area.length ? "url(#hatch)" : (p.kind === "village" ? "var(--village)" : "var(--none)");
+  return area.length ? "url(#hatch)" : (p.kind === "village" ? "var(--village)" : "var(--fill-none)");
+}
+
+// ---------- solicitations ----------
+const TODAY = new Date().toISOString().slice(0, 10);
+function allSolicitations() {
+  const out = [];
+  for (const [pid, p] of Object.entries(R.projects)) for (const e of p.events) {
+    if (e.stage !== "solicited") continue;
+    out.push({ pid, title: p.title, buyer: p.buyer, buyer_jurisdiction: p.buyer_jurisdiction, e, open: !!e.deadline && e.deadline >= TODAY });
+  }
+  return out.sort((a, b) => (b.e.deadline || "").localeCompare(a.e.deadline || ""));
+}
+function solicitationsFor(id) {
+  const p = R.places[id];
+  return allSolicitations().filter((s) => s.buyer_jurisdiction === id || (p.kind === "county" && placesInCounty(id).includes(s.buyer_jurisdiction)));
 }
 
 // ---------- map ----------
@@ -144,7 +174,7 @@ function drawMap() {
     for (const id of counties()) {
       if (id === state.county) continue;
       const el = mkPath(id, "county dim");
-      el.style.fill = "var(--none)";
+      el.style.fill = "var(--fill-none)";
       gc.appendChild(el);
     }
     const ids = placesInCounty(state.county);
@@ -176,14 +206,14 @@ function drawMap() {
 }
 
 function drawLegend() {
-  const sw = (fill, text) => `<span><span class="sw" style="background:${fill}"></span>${esc(text)}</span>`;
+  const sw = (fill, text) => `<span><span class="swatch" style="background:${fill}"></span>${esc(text)}</span>`;
   let h = "";
-  if (state.view === "opportunities") h = "<span>No open solicitations to show (see panel).</span>";
-  else if (state.mode === "coverage") h = sw("var(--reviewed)", "Reviewed") + sw("var(--partial)", "Partly reviewed") + sw("var(--blocked)", "Blocked by site rules") + sw("var(--none)", "Not reviewed");
+  if (state.view === "opportunities") h = sw("var(--buyer-3)", "Open bid") + sw("var(--then)", "Bid closed") + sw("var(--fill-none)", "No bid found");
+  else if (state.mode === "coverage") h = sw("var(--cov-reviewed)", "Reviewed") + sw("var(--cov-partial)", "Partly reviewed") + sw("var(--cov-blocked)", "Blocked by site rules") + sw("var(--fill-none)", "Not reviewed");
   else h = sw("var(--buyer-1)", "Buyer: 1 contract or approval only") + sw("var(--buyer-2)", "Buyer: 2 contracts") + sw("var(--buyer-3)", "Buyer: 3 or more")
-    + `<span><svg width="14" height="14" style="vertical-align:-2px;margin-right:5px;border:1px solid #999"><rect width="14" height="14" fill="url(#hatch)"/></svg>Service area of a purchase made by another government</span>`
-    + sw("var(--none)", "No records found");
-  if (state.county) h += `<span><span class="sw" style="background:#fff;border:1px dashed #333"></span>Village (drawn over its town)</span>`;
+    + `<span><svg class="swatch" width="11" height="11"><rect width="11" height="11" fill="url(#hatch)"/></svg>Service area of another government's purchase</span>`
+    + sw("var(--fill-none)", "No records found");
+  if (state.county) h += `<span><span class="swatch" style="background:var(--surface);border:1px dashed var(--ink-2)"></span>Village, drawn over its town</span>`;
   $("#legend").innerHTML = h;
 }
 
@@ -212,11 +242,13 @@ function projectCard(pid, role) {
   const gaps = [];
   if (!p.paid_found) gaps.push("No payment record found.");
   if (!p.area) gaps.push("No documented area, so no unit price.");
+  else if (!p.contracts.length) gaps.push("Area is documented but no contract price yet, so no unit price.");
   return `<div class="card">
     <h4>${esc(p.title)}</h4>
     <p class="meta">Buyer: ${p.buyer_jurisdiction && R.places[p.buyer_jurisdiction] ? placeLink(p.buyer_jurisdiction) : esc(p.buyer)} · ${esc(label(p.product_category))}${p.origin === "import" ? " · from Open Book" : ""}</p>
     <p class="meta">Service area: ${areas}</p>
     ${contracts ? `<p class="meta">Contract: ${contracts}</p>` : ""}
+    ${p.area ? `<p class="meta">Area documented: <span class="num">${esc(p.area.value.toLocaleString())}</span> ${esc(p.area.unit)}</p>` : ""}
     ${p.product_description ? `<p class="meta">${esc(p.product_description)}</p>` : ""}
     <table><caption class="note">Events (each stage is a separate record)</caption>
       <thead><tr><th>Stage</th><th>Date</th><th class="num">Amount</th><th>Number</th><th>Source</th></tr></thead>
@@ -230,7 +262,7 @@ function coverageBlock(p) {
     ? `<table><thead><tr><th>Source type</th><th>Dates</th><th>Status</th><th>Gaps</th></tr></thead><tbody>${p.coverage.map((c) => `<tr><td>${esc(c.source_type)}</td><td>${esc(c.date_from || "")}${c.date_to ? " to " + esc(c.date_to) : ""}</td><td>${esc(c.status)}</td><td>${esc(c.gaps || "")}</td></tr>`).join("")}</tbody></table>`
     : "";
   return `<h3>Coverage</h3><p><span class="badge ${coverageClass(p.coverage_label)}">${esc(p.coverage_label)}</span></p>${cov}
-    <p class="meta"><strong>Next source to check:</strong> ${esc(p.next_source)}</p>
+    <p class="meta"><b>Next source to check:</b> ${esc(p.next_source)}</p>
     ${p.leads.length ? `<details><summary>Open leads (${p.leads.length})</summary><ul>${p.leads.map((l) => `<li>${esc(l.lead_id)}: ${esc(l.question)}</li>`).join("")}</ul></details>` : ""}`;
 }
 
@@ -260,7 +292,7 @@ function renderPanel() {
   const inside = p.within.filter((w) => w !== p.county || p.kind !== "village").map(placeLink);
   let h = `<h2>${esc(p.name)}</h2><p class="kind">${esc(p.kind)}${inside.length ? " in " + inside.join(", ") : ""}</p>`;
   if (p.notes) h += `<p class="note">${esc(p.notes)}</p>`;
-  const buyer = p.buyer_of, area = p.service_area_of;
+  const buyer = p.buyer_of, area = p.service_area_of.filter((pid) => !buyer.includes(pid));
   h += `<h3>As buyer</h3>` + (buyer.length ? buyer.map((pid) => projectCard(pid, "buyer")).join("") : `<p class="empty">No purchase by this government found in the sources checked.</p>`);
   const contrib = p.contributor_of || [];
   if (contrib.length) h += `<h3>As contributor</h3><p class="note">Agreed to pay part of the cost of a purchase another government made. Amounts are ceilings; no payment record found.</p>` + contrib.map((pid) => projectCard(pid, "contributor")).join("");
@@ -286,13 +318,19 @@ function statePanel() {
 }
 
 function opportunitiesPanel() {
-  const rows = R.open_solicitations;
-  if (rows.length) return `<h2>Upcoming opportunities</h2><table><thead><tr><th>Buyer</th><th>Deadline</th><th>Number</th></tr></thead><tbody>${rows.map((s) => `<tr><td>${esc(s.buyer_org_id)}</td><td>${esc(s.deadline)}</td><td>${esc(s.identifier || "")}</td></tr>`).join("")}</tbody></table>`;
-  return `<h2>Upcoming opportunities</h2>
-    <div class="empty"><p><strong>No open solicitations found.</strong></p>
-    <p>A bid is shown as open only when a dated official source gives a deadline that has not passed. None of the records collected so far is a solicitation.</p>
-    <p class="gap">This is a gap, not a finding that nothing is open: county purchasing and bid pages and the NYS Contract Reporter have not been searched yet.</p>
-    <p class="meta"><strong>Next source to check:</strong> NYS Contract Reporter; county purchasing pages (Albany County first, lead L-006).</p></div>`;
+  const all = allSolicitations();
+  const open = all.filter((x) => x.open), closed = all.filter((x) => !x.open);
+  const row = (x) => `<tr><td>${x.buyer_jurisdiction && R.places[x.buyer_jurisdiction] ? placeLink(x.buyer_jurisdiction) : esc(x.buyer)}</td>
+    <td>${esc(x.title)}<br><span class="note">${esc(x.e.identifier || "")}</span></td>
+    <td class="num">${esc(x.e.event_date || "")}</td><td class="num">${esc(x.e.deadline || "")}</td>
+    <td>${[...new Set(x.e.evidence.map((v) => v.source_id))].map(sourceLink).join(", ")}</td></tr>`;
+  const table = (rows) => `<table><thead><tr><th>Buyer</th><th>What</th><th class="num">Issued</th><th class="num">Due</th><th>Source</th></tr></thead><tbody>${rows.map(row).join("")}</tbody></table>`;
+  return `<h2>Opportunities</h2>
+    ${open.length ? `<h3>Open now</h3>${table(open)}` : `<div class="empty"><p><b>No open imagery bid found on ${esc(R.meta.last_checked)}.</b></p>
+      <p>The NYS Contract Reporter's open ads were searched for orthoimagery, imagery, aerial, LiDAR, planimetric, photogrammetry, Pictometry, oblique and change detection. None was an imagery bid.</p>
+      <p class="gap">County purchasing pages and BidNet Direct have not been searched, so a county bid posted only there would be missed.</p></div>`}
+    <h3>Closed</h3>
+    ${closed.length ? `<p class="note">A bid counts as open only while its dated deadline has not passed.</p>${table(closed)}` : `<p class="empty">None found.</p>`}`;
 }
 
 // ---------- summaries and table ----------
@@ -394,6 +432,7 @@ function route() {
 function wire() {
   $("#tabs").addEventListener("click", (e) => {
     const t = e.target.closest("[role=tab]"); if (!t) return;
+    e.preventDefault();
     setView(t.dataset.view); writeHash(); if (!$("#view-map").hidden) render();
   });
   $("#tabs").addEventListener("keydown", (e) => {

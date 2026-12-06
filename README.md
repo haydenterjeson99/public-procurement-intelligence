@@ -7,18 +7,20 @@ The plan is in [docs/plan.md](docs/plan.md) (copied from the Google Doc "Public 
 ## Status
 
 - Session 1 (trace one procurement, build the source registry): done, waiting for review. Pilot: Albany County, City of Albany, Town of Bethlehem. First trace: [Albany County's 2024 orthoimagery upgrade](docs/trace-albany-county-2024-ortho-upgrade.md).
-- Session 2, pipeline half: schema, loader and tests done. The warehouse holds 33 verified events from Albany County, Warren County and Open Book.
+- Session 2, pipeline half: schema, loader and tests done. The warehouse holds 37 verified events from Albany County, Warren County and Open Book.
 - Session 2, role comparison: done, waiting for review. A single Sonnet pass and the four-role pipeline (Haiku extraction, Opus verification, Sonnet integration) both found all 33 reference amounts on 15 documents with no unsupported claims. Opus verification got every stage and buyer right; the single pass missed 4 stages for a third of the tokens. Results: [eval/results/2026-12-06.md](eval/results/2026-12-06.md).
 
 - Session 3 (the map): done, waiting for review. A local map of all 62 counties, 995 cities and towns and 532 villages from NYS civil boundaries (March 2026). Pick a county to see its municipalities, with villages drawn inside their towns. Click a place for its records, kept apart by role: buyer, contributor and service area. Also separate views for awards and upcoming opportunities, summary tables, and a table alternative to the map.
 
-Completed: everything above. Proposed, not built: a deployed public site, more counties, a solicitation search, OCR for scans, the Discovery role.
+- After Session 3 (2026-12-06): the NYS Contract Reporter was searched for imagery bids (none open; two Rockland County bids closed in October and November 2026). Erie County added: its 2025 RFP and the $811,668 EagleView authorization (Resolution 26 of 2026). The Session 2 pipeline was tested on these new documents: [results](eval/results/2026-12-06-new-counties.md). The map now follows Hayden's brand guide (`site/brand.css`, copied from `~/Projects/brand-guide`).
+
+Completed: everything above. Proposed, not built: a public site (plan in [docs/publishing.md](docs/publishing.md), waiting on licenses and a free Cloudflare account), more counties, county bid pages, OCR for scans, the Discovery role as its own agent.
 
 Details in [docs/run-log.md](docs/run-log.md).
 
 ## Coverage
 
-Reviewed in part: Albany County (Legistar titles 2020 to 2026), City of Albany and Town of Bethlehem (agenda keyword search), Warren County (three resolutions), and statewide Open Book (ITS revenue agreements over $25,000 and the named vendors). Ulster County's site blocks automated access. Every other county and municipality is labeled "Not reviewed" on the map. No solicitations have been searched, so the opportunities view is empty by gap, not by finding. The only payment records are the state's payments to Sanborn on C000567 and C000835; no county or city payment has been found.
+Reviewed in part: Albany County (Legistar titles 2020 to 2026), City of Albany and Town of Bethlehem (agenda keyword search), Warren County (three resolutions), Erie County (RFP and 2026 Legislature minutes), Rockland County (Contract Reporter listings only; its sites refuse scripted downloads), statewide Open Book (ITS revenue agreements over $25,000 and the named vendors) and the NYS Contract Reporter (open ads and the closed ads it still lists). Ulster County's site blocks automated access. Every other county and municipality is labeled "Not reviewed" on the map. No imagery bid was open on the Contract Reporter on 2026-12-06; county bid pages and BidNet Direct are not searched yet. The only payment records are the state's payments to Sanborn on C000567 and C000835; no county or city payment has been found.
 
 ## Setup and refresh
 
