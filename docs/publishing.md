@@ -1,13 +1,17 @@
-# Publishing the map (prepared, not done)
+# Publishing the map
 
-The site is the `site/` folder: plain files, no build step, so any free static host works.
+Live at https://public-procurement-intelligence.pages.dev since 2026-12-06.
 
-Plan: Cloudflare Pages, free plan. It can publish from this private GitHub repo, so the code can stay private while the map is public. No card is needed for the free plan.
+The site is the `site/` folder: plain files, no build step. It is hosted on Cloudflare Pages (free plan, no card) from this private GitHub repo, so the code stays private and the map is public.
 
-Waiting on Hayden:
-1. Licenses. CLAUDE.md keeps the repo private until a code license and a data license are chosen. Suggested: MIT for the code, CC BY 4.0 for the compiled data (the underlying records are public).
-2. A Cloudflare account. Creating it needs Hayden's email and password, so he signs up (or signs in) in Chrome himself.
+Settings in Cloudflare (Workers & Pages, project `public-procurement-intelligence`):
+- Git repository: haydenterjeson99/public-procurement-intelligence, production branch `main`
+- Framework preset: None. Build command: empty. Build output directory: `site`
 
-Then Claude does the rest in Chrome: connect the GitHub repo, set the output folder to `site`, no build command, deploy from `main`. Each push to `main` updates the site.
+Every push to `main` republishes the site within a minute or two. Rebuild the data first (`.venv/bin/python pipeline/build.py`), which rewrites `site/data/`, then commit and push.
 
-Before going live: the Albany County Legistar links were down on 2026-12-06 (a Granicus outage); run `.venv/bin/python tools/check_links.py` first.
+GitHub access: Hayden approved the "Cloudflare Workers and Pages" GitHub app on 2026-12-06. To limit it to this one repo, go to GitHub Settings, Applications, Cloudflare Workers and Pages, Configure, and choose "Only select repositories".
+
+Licenses: MIT for code (`LICENSE`), CC BY 4.0 for compiled data (`LICENSE-DATA.md`).
+
+Known issue at launch: the Albany County Legistar links were down on 2026-12-06 (a Granicus outage). Run `.venv/bin/python tools/check_links.py` after it recovers.

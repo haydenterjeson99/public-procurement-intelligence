@@ -14,7 +14,7 @@ The plan is in [docs/plan.md](docs/plan.md) (copied from the Google Doc "Public 
 
 - After Session 3 (2026-12-06): the NYS Contract Reporter was searched for imagery bids (none open; two Rockland County bids closed in October and November 2026). Erie County added: its 2025 RFP and the $811,668 EagleView authorization (Resolution 26 of 2026). The Session 2 pipeline was tested on these new documents: [results](eval/results/2026-12-06-new-counties.md). The map now follows Hayden's brand guide (`site/brand.css`, copied from `~/Projects/brand-guide`).
 
-Completed: everything above. Proposed, not built: a public site (plan in [docs/publishing.md](docs/publishing.md), waiting on licenses and a free Cloudflare account), more counties, county bid pages, OCR for scans, the Discovery role as its own agent.
+Completed: everything above. Live map: https://public-procurement-intelligence.pages.dev (Cloudflare Pages, free plan; see [docs/publishing.md](docs/publishing.md)). Proposed, not built: more counties, county bid pages, OCR for scans, the Discovery role as its own agent.
 
 Details in [docs/run-log.md](docs/run-log.md).
 

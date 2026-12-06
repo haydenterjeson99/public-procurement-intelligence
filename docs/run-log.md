@@ -118,4 +118,4 @@ What was done:
 4. Build: quotes are now also checked against `data/text/<source_id>.txt`. All 27 local passages found. 27 tests pass.
 5. New-county pipeline test: see `eval/results/2026-12-06-new-counties.md`. Both models found all four reference facts plus the carry-forward the hand record missed; Opus added two duplicates.
 6. Site restyled with the brand guide (Newsreader, Inter, IBM Plex Mono from Google Fonts; Radar blue accent; PI mark; key-number tiles; method note). Opportunities view lists open and closed bids.
-7. Publishing prepared in `docs/publishing.md`; not done (needs licenses and a Cloudflare account).
+7. Licenses chosen by Hayden: MIT (code), CC BY 4.0 (data). Published on Cloudflare Pages at https://public-procurement-intelligence.pages.dev from `main`, output folder `site`. Checked live: map, key numbers and the Opportunities list (both Rockland bids, Erie RFP) load.
