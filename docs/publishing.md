@@ -10,7 +10,7 @@ Settings in Cloudflare (Workers & Pages, project `public-procurement-intelligenc
 
 Every push to `main` republishes the site within a minute or two. Rebuild the data first (`.venv/bin/python pipeline/build.py`), which rewrites `site/data/`, then commit and push.
 
-GitHub access: Hayden approved the "Cloudflare Workers and Pages" GitHub app on 2026-12-06. To limit it to this one repo, go to GitHub Settings, Applications, Cloudflare Workers and Pages, Configure, and choose "Only select repositories".
+GitHub access: Hayden approved the "Cloudflare Workers and Pages" GitHub app on 2026-12-06. Its repository access is set to this one repo only (GitHub Settings, Applications, Cloudflare Workers and Pages, Configure). A new Cloudflare Pages project in another repo needs that repo added there.
 
 Licenses: MIT for code (`LICENSE`), CC BY 4.0 for compiled data (`LICENSE-DATA.md`).
 
