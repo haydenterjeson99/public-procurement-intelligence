@@ -1,0 +1,11 @@
+jurisdiction_id,source_type,date_from,date_to,last_success,status,gaps
+ny-city-albany,council agendas (CivicPlus),2016-01-01,2026-12-06,2026-12-06,partial,Keyword search only; 'aerial' hits unread
+ny-county-albany,legislature (Legistar),2020-01-01,2026-12-06,2026-12-06,partial,Title search only; matters before 2020 not checked; purchasing and bid pages not checked
+ny-county-albany,payments,,,,not_started,No public check register found
+ny-county-erie,legislature minutes and purchasing,2025-12-01,2026-12-06,2026-12-06,partial,"Found by web search; 2026 minutes for meetings 4 to 8 checked; contract, payments and older imagery buys not checked"
+ny-county-rockland,NYS Contract Reporter listings,2026-10-01,2026-12-06,2026-12-06,partial,County and legislature sites refuse scripted downloads; awards for the two 2026 solicitations not found
+ny-county-ulster,county website,,,2026-12-06,blocked,ulstercountyny.gov robots.txt blocks AI agents (S-ULS-001); the Open Book agreement X000706 is shown from state records
+ny-county-warren,board resolutions,2021-01-01,2026-12-06,2026-12-06,partial,Three resolutions found by web search; index not browsed
+ny-state,NYS Contract Reporter,2026-10-01,2026-12-06,2026-12-06,partial,Title keyword search of open ads and of closed ads still listed (about two months); ad details need a free login
+ny-state,Open Book contracts,2014-01-01,2026-12-06,2026-12-06,partial,ITS revenue contracts and named vendors only; agreements at or under $25000 are not in Open Book
+ny-town-bethlehem,town board agendas (CivicPlus),2016-01-01,2026-12-06,2026-12-06,partial,Keyword search returned nothing

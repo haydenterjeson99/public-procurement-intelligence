@@ -52,3 +52,8 @@ Schema version 2 (adds `jurisdiction_within` and civil boundaries). Full definit
 - Quoted passages are checked against the local text of the source when one exists in `eval/sources/` or `data/text/<source_id>.txt` (committed text excerpts of PDFs and pages kept in `data/raw/`, which is not committed). A passage that is not found stops the build.
 - Event, project and source IDs are unique; a duplicate entry stops the build.
 - A contract carried by a curated project is skipped on import, so it is counted once.
+- The database only grows: every source, organization, project, event and lead ID ever loaded is listed in `data/ledger.csv`, and a build missing any of them stops. Hide records from the site in `data/verified/site.yaml` instead; hiding an ID that does not exist stops the export.
+
+## Exports
+
+Every build of the real data writes each table as CSV to `data/export/` (committed, readable on GitHub) and as Parquet to `build/export/` (not committed). See [DATABASE.md](../DATABASE.md).

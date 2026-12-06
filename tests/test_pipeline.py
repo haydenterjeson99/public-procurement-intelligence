@@ -288,6 +288,46 @@ class TestBoundaryChecks(Base):
             self.run_build()
 
 
+class TestDatabaseOnlyGrows(Base):
+    def test_removed_record_stops_the_build(self):
+        os.remove(os.path.join(self.verified, "rockland-county.yaml"))
+        with self.assertRaises(B.BuildError) as cm:
+            self.run_build()
+        self.assertIn("never shrinks", str(cm.exception))
+
+    def test_new_records_are_added_to_the_ledger(self):
+        db, _ = self.run_build()
+        con = duckdb.connect(db, read_only=True)
+        ledger = os.path.join(self.tmp, "ledger.csv")
+        with open(ledger, "w") as f:
+            f.write("record_type,record_id,first_seen\n")
+        self.assertGreater(B.check_ledger(con, True, ledger), 100)
+        self.assertEqual(B.check_ledger(con, True, ledger), 0)
+        con.close()
+
+    def test_hidden_project_stays_in_database_but_leaves_the_site(self):
+        import site_data
+        db, _ = self.run_build()
+        hide = os.path.join(self.tmp, "site.yaml")
+        with open(hide, "w") as f:
+            f.write("hide_projects:\n  - {id: ob-x000452, reason: test}\nhide_events: []\n")
+        rec = site_data.export(db, out_dir=self.tmp, site_yaml=hide)
+        self.assertNotIn("ob-x000452", rec["projects"])
+        self.assertEqual(rec["meta"]["database"]["hidden_projects"], 1)
+        con = duckdb.connect(db, read_only=True)
+        self.assertEqual(con.execute("SELECT count(*) FROM projects WHERE project_id='ob-x000452'").fetchone()[0], 1)
+        con.close()
+
+    def test_hiding_an_unknown_record_fails(self):
+        import site_data
+        db, _ = self.run_build()
+        hide = os.path.join(self.tmp, "site.yaml")
+        with open(hide, "w") as f:
+            f.write("hide_projects:\n  - {id: no-such-project, reason: test}\n")
+        with self.assertRaises(RuntimeError):
+            site_data.export(db, out_dir=self.tmp, site_yaml=hide)
+
+
 class TestSiteData(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

@@ -1,0 +1,11 @@
+# What the map leaves out. Nothing here is removed from the database: hidden records stay in
+# every table, in data/export/ and in the ledger, and the site says how many it is not showing.
+# Add an entry with the record's ID and a reason. Remove the entry to show the record again.
+#
+# hide_projects:
+#   - {id: ob-x000452, reason: "example: out of scope for the map"}
+# hide_events:
+#   - {id: alb-2021-ortho-upgrade/requested, reason: "example"}
+
+hide_projects: []
+hide_events: []

@@ -45,6 +45,14 @@ def read_openbook(path):
     return list(csv.DictReader(lines[start:]))
 
 
+def import_title(con, buyer, parties, dept, desc, cn):
+    """A readable title for an Open Book row: who bought what, and the contract number."""
+    name = lambda oid: con.execute("SELECT name FROM organizations WHERE org_id = ?", [oid]).fetchone()[0]
+    if parties.get("vendor"):
+        return f"{name(buyer)} contract with {name(parties['vendor'])}: {desc} ({cn})"
+    return f"{name(buyer)}: {desc} ({cn})"
+
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
@@ -193,6 +201,52 @@ def load_boundaries():
     return rows, within, meta
 
 
+LEDGER_TABLES = {  # record type -> (table, id column)
+    "source": ("source_documents", "source_id"),
+    "organization": ("organizations", "org_id"),
+    "project": ("projects", "project_id"),
+    "event": ("events", "event_id"),
+    "lead": ("leads", "lead_id"),
+}
+
+
+def check_ledger(con, write, path=None):
+    """The database only grows. data/ledger.csv lists every record ID the build has ever loaded.
+    A listed ID that is missing now stops the build: hide it from the site (data/verified/site.yaml)
+    or correct it in place, but never delete it. New IDs are appended with today's date."""
+    path = path or p("data", "ledger.csv")
+    ledger = read_csv(path) if os.path.exists(path) else []
+    known = {(r["record_type"], r["record_id"]) for r in ledger}
+    current = set()
+    for rtype, (table, col) in LEDGER_TABLES.items():
+        current |= {(rtype, r[0]) for r in con.execute(f"SELECT {col} FROM {table}").fetchall()}
+    missing = sorted(known - current)
+    if missing:
+        raise BuildError("records in data/ledger.csv are missing from the database (the database never shrinks; "
+                         "hide them in data/verified/site.yaml instead):\n  " + "\n  ".join(f"{t} {i}" for t, i in missing))
+    new = sorted(current - known)
+    if write and new:
+        today = dt.date.today().isoformat()
+        with open(path, "a" if ledger else "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f)
+            if not ledger:
+                w.writerow(["record_type", "record_id", "first_seen"])
+            w.writerows([t, i, today] for t, i in new)
+    return len(new) if write else 0
+
+
+EXPORT_TABLES = ("jurisdictions", "jurisdiction_within", "organizations", "source_documents", "projects",
+                 "project_service_areas", "events", "event_parties", "evidence", "coverage", "searches", "leads", "contracts")
+
+
+def export_csv(con):
+    """Write every table as CSV to data/export/, committed so the database can be read on GitHub."""
+    out = p("data", "export")
+    os.makedirs(out, exist_ok=True)
+    for t in EXPORT_TABLES:
+        con.execute(f"COPY (SELECT * FROM {t} ORDER BY ALL) TO '{os.path.join(out, t + '.csv')}' (HEADER, DELIMITER ',')")
+
+
 def build(db_path, export=True, verbose=True, verified_dir=None):
     verified_dir = verified_dir or p("data", "verified")
     if os.path.exists(db_path):
@@ -328,7 +382,7 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
     # curated projects
     for path in sorted(glob.glob(os.path.join(verified_dir, "*.yaml"))):
         name = os.path.basename(path)
-        if name in ("reference.yaml", "imports.yaml"):
+        if name in ("reference.yaml", "imports.yaml", "site.yaml"):
             continue
         doc = load_yaml(path)
         for pr in doc.get("projects", []):
@@ -381,7 +435,7 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
                 if project_id not in project_ids:
                     cat = next(r["category"] for r in imp["product_category_rules"] if re.search(r["match"], desc))
                     con.execute("INSERT INTO projects VALUES (?,?,?,?,?,?,?,?,?,?)", [
-                        project_id, f"{row['VENDOR NAME'].title()} / {dept}: {desc}", buyer, cat, desc,
+                        project_id, import_title(con, buyer, parties, dept, desc, cn), buyer, cat, desc,
                         None, None, None, "import", f"from {os.path.basename(imp['snapshot'])}"])
                     project_ids.add(project_id)
             seq[cn] = seq.get(cn, 0) + 1
@@ -445,12 +499,16 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
         "source_documents", "jurisdictions", "jurisdiction_within", "organizations", "projects", "project_service_areas",
         "events", "event_parties", "evidence", "coverage", "searches", "leads", "contracts", "comparable_prices")}
 
+    ledger_new = check_ledger(con, verified_dir == p("data", "verified") and export)
+
     if export:
         out = p("build", "export")
         os.makedirs(out, exist_ok=True)
         for t in ("jurisdictions", "jurisdiction_within", "organizations", "source_documents", "projects", "project_service_areas",
                   "events", "event_parties", "evidence", "coverage", "contracts"):
             con.execute(f"COPY (SELECT * FROM {t} ORDER BY ALL) TO '{os.path.join(out, t + '.parquet')}' (FORMAT parquet)")
+    if export and verified_dir == p("data", "verified"):
+        export_csv(con)
     con.close()
     if export:
         import site_data
@@ -461,6 +519,7 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
         for k, v in counts.items():
             print(f"  {k:24s} {v}")
         print(f"  imported Open Book rows  {imported_rows}")
+        print(f"  ledger: {ledger_new} new record IDs added to data/ledger.csv")
         print(f"  passage checks: {checks['verified']} found in local source text, "
               f"{checks['skipped_structured']} structured (API/CSV) skipped, "
               f"{checks['skipped_no_local_text']} without local text skipped")

@@ -225,45 +225,67 @@ function sourceLink(sid) {
   return `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(sid)}</a>`;
 }
 
+const STAGE = {
+  planned: "Requested or planned", budgeted: "Money set aside in a budget", solicited: "Bid issued",
+  approved: "Approved", awarded: "Awarded", contracted: "Contract", amended: "Contract amended",
+  paid: "Paid to date", delivered: "Delivered",
+};
+function sourceName(sid) {
+  const s = R.sources[sid];
+  if (!s) return esc(sid);
+  return `<a href="${esc(s.url)}" target="_blank" rel="noopener" title="${esc(s.title)} (${esc(sid)})">${esc(s.publisher)}</a>`;
+}
+function partyLine(p) {
+  const pts = p.events.flatMap((e) => e.parties || []);
+  const from = [...new Set(pts.filter((x) => x.role === "vendor" || x.role === "seller").map((x) => x.org))];
+  const buyer = p.buyer_jurisdiction && R.places[p.buyer_jurisdiction] ? placeLink(p.buyer_jurisdiction) : esc(p.buyer);
+  return `Bought by ${buyer}${from.length ? ` from ${esc(from.join(", "))}` : ""}`;
+}
+
+function eventItem(e) {
+  const srcs = [...new Set(e.evidence.map((v) => v.source_id))].map(sourceName).join(", ");
+  const ev = e.evidence.map((v) => `<blockquote>${esc(v.passage)}<br><span class="note">${esc(label(v.field))}, ${sourceLink(v.source_id)}${v.locator ? ", " + esc(v.locator) : ""}</span></blockquote>`).join("");
+  const num = e.openbook_url ? `<a href="${esc(e.openbook_url)}" target="_blank" rel="noopener">${esc(e.identifier)}</a>` : esc(e.identifier || "");
+  const kind = amountLabel(e);
+  return `<li class="ev">
+    <div class="ev-top"><span class="ev-stage">${esc(STAGE[e.stage] || e.stage)}</span><span class="ev-amt">${e.amount == null ? "" : money(e.amount)}</span></div>
+    <div class="ev-sub">${esc(fmtDate(e))}${kind && e.amount != null ? ` · ${esc(kind)}` : ""}${num ? ` · ${num}` : ""}</div>
+    <div class="ev-sub">Source: ${srcs || "none"} · checked ${esc(e.last_checked)}</div>
+    ${e.link === "inferred" ? '<div class="ev-sub gap">Tied to this purchase by dates or context only</div>' : ""}
+    ${ev ? `<details><summary>Show the quoted text</summary>${ev}</details>` : ""}
+  </li>`;
+}
+
 function projectCard(pid, role) {
   const p = R.projects[pid];
   const areas = p.service_areas.length
     ? p.service_areas.map((a) => `${placeLink(a.jurisdiction)}${a.coverage === "partial" ? " (part)" : ""}`).join(", ")
-    : '<span class="gap">Not stated in the sources found</span>';
+    : "not named in the records found";
   const contracts = p.contracts.map((c) => `${esc(c.number)}: ${money(c.original)}${c.amendments ? ` plus ${money(c.amendments)} in amendments` : ""}, ${esc(c.term_start || "?")} to ${esc(c.term_end || "?")}`).join("<br>");
-  const rows = p.events.map((e) => {
-    const srcs = [...new Set(e.evidence.map((v) => v.source_id))].map(sourceLink).join(", ");
-    const ev = e.evidence.map((v) => `<blockquote>${esc(v.passage)}<br><span class="note">${esc(v.field)}, ${sourceLink(v.source_id)}${v.locator ? ", " + esc(v.locator) : ""}</span></blockquote>`).join("");
-    return `<tr><td>${esc(e.stage)}</td><td>${esc(fmtDate(e))}</td>
-      <td class="num">${e.amount == null ? "" : money(e.amount)}<br><span class="note">${esc(amountLabel(e))}</span></td>
-      <td>${e.openbook_url ? `<a href="${esc(e.openbook_url)}" target="_blank" rel="noopener">${esc(e.identifier)}</a><br><span class="note">Open Book</span>` : esc(e.identifier || "")}${e.link === "inferred" ? '<br><span class="gap">link to this purchase is inferred</span>' : ""}</td>
-      <td>${srcs}<br><span class="note">checked ${esc(e.last_checked)}</span>${ev ? `<details><summary>Passages</summary>${ev}</details>` : ""}</td></tr>`;
-  }).join("");
   const gaps = [];
-  if (!p.paid_found) gaps.push("No payment record found.");
-  if (!p.area) gaps.push("No documented area, so no unit price.");
-  else if (!p.contracts.length) gaps.push("Area is documented but no contract price yet, so no unit price.");
+  if (!p.paid_found) gaps.push("no payment record found");
+  if (!p.area) gaps.push("no documented area, so no price per square mile");
+  else if (!p.contracts.length) gaps.push("area documented but no contract price yet");
+  const showDesc = p.product_description && !p.title.includes(p.product_description);
   return `<div class="card">
     <h4>${esc(p.title)}</h4>
-    <p class="meta">Buyer: ${p.buyer_jurisdiction && R.places[p.buyer_jurisdiction] ? placeLink(p.buyer_jurisdiction) : esc(p.buyer)} · ${esc(label(p.product_category))}${p.origin === "import" ? " · from Open Book" : ""}</p>
-    <p class="meta">Service area: ${areas}</p>
-    ${contracts ? `<p class="meta">Contract: ${contracts}</p>` : ""}
+    <p class="meta">${partyLine(p)}</p>
+    ${showDesc ? `<p class="meta">${esc(p.product_description)}</p>` : ""}
+    <p class="meta">Area covered: ${areas}</p>
+    ${contracts ? `<p class="meta">Contract ${contracts}</p>` : ""}
     ${p.area ? `<p class="meta">Area documented: <span class="num">${esc(p.area.value.toLocaleString())}</span> ${esc(p.area.unit)}</p>` : ""}
-    ${p.product_description ? `<p class="meta">${esc(p.product_description)}</p>` : ""}
-    <table><caption class="note">Events (each stage is a separate record)</caption>
-      <thead><tr><th>Stage</th><th>Date</th><th class="num">Amount</th><th>Number</th><th>Source</th></tr></thead>
-      <tbody>${rows}</tbody></table>
-    <p class="meta gap">${gaps.join(" ")}</p>
+    <ol class="events">${p.events.map(eventItem).join("")}</ol>
+    ${gaps.length ? `<p class="note">Missing: ${esc(gaps.join("; "))}.</p>` : ""}
   </div>`;
 }
 
+const COV_STATUS = { reviewed: "Reviewed", partial: "Partly reviewed", not_started: "Not started", blocked: "Blocked by site rules" };
 function coverageBlock(p) {
-  const cov = p.coverage.length
-    ? `<table><thead><tr><th>Source type</th><th>Dates</th><th>Status</th><th>Gaps</th></tr></thead><tbody>${p.coverage.map((c) => `<tr><td>${esc(c.source_type)}</td><td>${esc(c.date_from || "")}${c.date_to ? " to " + esc(c.date_to) : ""}</td><td>${esc(c.status)}</td><td>${esc(c.gaps || "")}</td></tr>`).join("")}</tbody></table>`
-    : "";
-  return `<h3>Coverage</h3><p><span class="badge ${coverageClass(p.coverage_label)}">${esc(p.coverage_label)}</span></p>${cov}
-    <p class="meta"><b>Next source to check:</b> ${esc(p.next_source)}</p>
-    ${p.leads.length ? `<details><summary>Open leads (${p.leads.length})</summary><ul>${p.leads.map((l) => `<li>${esc(l.lead_id)}: ${esc(l.question)}</li>`).join("")}</ul></details>` : ""}`;
+  const cov = p.coverage.map((c) => `<li><b>${esc(c.source_type)}</b>: ${esc((COV_STATUS[c.status] || c.status).toLowerCase())}${c.date_from ? `, ${esc(c.date_from)}${c.date_to ? " to " + esc(c.date_to) : ""}` : ""}${c.gaps ? `<br><span class="note">Not yet covered: ${esc(c.gaps)}</span>` : ""}</li>`).join("");
+  const leads = p.leads.map((l) => `<li>${esc(l.question)}<br><span class="note">Where to look: ${esc(l.next_source)} (${esc(l.lead_id)})</span></li>`).join("");
+  return `<h3>What has been searched</h3><p><span class="badge ${coverageClass(p.coverage_label)}">${esc(p.coverage_label)}</span></p>
+    ${cov ? `<ul class="plain">${cov}</ul>` : ""}
+    ${leads ? `<h3>Open questions (${p.leads.length})</h3><ul class="plain">${leads}</ul>` : `<p class="meta">Next place to look: ${esc(p.next_source)}</p>`}`;
 }
 
 function municipalityList(cid) {
@@ -293,13 +315,13 @@ function renderPanel() {
   let h = `<h2>${esc(p.name)}</h2><p class="kind">${esc(p.kind)}${inside.length ? " in " + inside.join(", ") : ""}</p>`;
   if (p.notes) h += `<p class="note">${esc(p.notes)}</p>`;
   const buyer = p.buyer_of, area = p.service_area_of.filter((pid) => !buyer.includes(pid));
-  h += `<h3>As buyer</h3>` + (buyer.length ? buyer.map((pid) => projectCard(pid, "buyer")).join("") : `<p class="empty">No purchase by this government found in the sources checked.</p>`);
+  h += `<h3>Purchases it made</h3>` + (buyer.length ? buyer.map((pid) => projectCard(pid, "buyer")).join("") : `<p class="empty">No purchase by this government found in the records searched so far.</p>`);
   const contrib = p.contributor_of || [];
-  if (contrib.length) h += `<h3>As contributor</h3><p class="note">Agreed to pay part of the cost of a purchase another government made. Amounts are ceilings; no payment record found.</p>` + contrib.map((pid) => projectCard(pid, "contributor")).join("");
-  h += `<h3>As service area</h3>` + (area.length ? `<p class="note">Named in the coverage area of a purchase another government made.</p>` + area.map((pid) => projectCard(pid, "area")).join("") : `<p class="empty">Not named as a service area in any record found.</p>`);
+  if (contrib.length) h += `<h3>Purchases it helped pay for</h3><p class="note">It agreed to pay part of another government's purchase. The amounts are upper limits; no payment record has been found.</p>` + contrib.map((pid) => projectCard(pid, "contributor")).join("");
+  h += `<h3>Imagery that covers it</h3>` + (area.length ? `<p class="note">Bought by another government, with this place named in the area covered.</p>` + area.map((pid) => projectCard(pid, "area")).join("") : `<p class="empty">Not named in the area of any purchase found so far.</p>`);
   if (p.kind === "county") {
     const inner = placesInCounty(id).filter((i) => R.places[i].buyer_of.length);
-    if (inner.length) h += `<h3>Buyers inside this county</h3><ul>${inner.map((i) => `<li>${placeLink(i)}</li>`).join("")}</ul>`;
+    if (inner.length) h += `<h3>Governments in this county that bought imagery</h3><ul>${inner.map((i) => `<li>${placeLink(i)}</li>`).join("")}</ul>`;
   }
   h += coverageBlock(p);
   if (p.kind === "county") h += municipalityList(id);
@@ -309,28 +331,30 @@ function renderPanel() {
 function statePanel() {
   const its = R.places["ny-state"];
   const stateProjects = Object.entries(R.projects).filter(([, p]) => p.buyer_jurisdiction === "ny-state").map(([pid]) => pid);
+  const c = R.meta.counts;
   return `<h2>New York State</h2>
-    <p>Pick a county on the map or from the list. Counties pay the state (ITS) to upgrade the free statewide imagery; ITS buys the imagery from vendors.</p>
+    <p>Choose a county on the map or in the list to see its records.</p>
+    <p>How New York buys imagery: the state flies about a quarter of the state each year and gives the imagery to local governments for free. A county that wants sharper imagery pays the state's IT office (ITS) for an upgrade, and ITS pays the company that flies it. Some counties also buy straight from a company.</p>
     <p class="note">${esc(R.meta.payment_note)}</p>
-    <p class="meta">${R.meta.counts.projects} purchases, ${R.meta.counts.verified_events} verified events, ${R.meta.counts.contracts} contracts, ${R.meta.counts.sources} sources.</p>
-    <h3>State purchases</h3>${stateProjects.map((pid) => projectCard(pid, "buyer")).join("")}
+    <p class="meta">In the database: ${c.projects} purchases, ${c.verified_events} steps, ${c.contracts} contracts and ${c.sources} source documents. <button class="linklike" data-view-go="database">See the database</button></p>
+    <h3>The state's own imagery contracts</h3>${stateProjects.map((pid) => projectCard(pid, "buyer")).join("")}
     ${coverageBlock(its)}`;
 }
 
 function opportunitiesPanel() {
   const all = allSolicitations();
   const open = all.filter((x) => x.open), closed = all.filter((x) => !x.open);
-  const row = (x) => `<tr><td>${x.buyer_jurisdiction && R.places[x.buyer_jurisdiction] ? placeLink(x.buyer_jurisdiction) : esc(x.buyer)}</td>
-    <td>${esc(x.title)}<br><span class="note">${esc(x.e.identifier || "")}</span></td>
-    <td class="num">${esc(x.e.event_date || "")}</td><td class="num">${esc(x.e.deadline || "")}</td>
-    <td>${[...new Set(x.e.evidence.map((v) => v.source_id))].map(sourceLink).join(", ")}</td></tr>`;
-  const table = (rows) => `<table><thead><tr><th>Buyer</th><th>What</th><th class="num">Issued</th><th class="num">Due</th><th>Source</th></tr></thead><tbody>${rows.map(row).join("")}</tbody></table>`;
+  const item = (x) => `<li class="ev">
+    <div class="ev-top"><span class="ev-stage">${esc(x.title)}</span></div>
+    <div class="ev-sub">${x.buyer_jurisdiction && R.places[x.buyer_jurisdiction] ? placeLink(x.buyer_jurisdiction) : esc(x.buyer)}${x.e.identifier ? ` · ${esc(x.e.identifier)}` : ""}</div>
+    <div class="ev-sub">Issued ${esc(x.e.event_date || "date not stated")} · due ${esc(x.e.deadline || "date not stated")}</div>
+    <div class="ev-sub">Source: ${[...new Set(x.e.evidence.map((v) => v.source_id))].map(sourceName).join(", ")}</div></li>`;
   return `<h2>Opportunities</h2>
-    ${open.length ? `<h3>Open now</h3>${table(open)}` : `<div class="empty"><p><b>No open imagery bid found on ${esc(R.meta.last_checked)}.</b></p>
+    ${open.length ? `<h3>Open now</h3><ol class="events">${open.map(item).join("")}</ol>` : `<div class="empty"><p><b>No open imagery bid found on ${esc(R.meta.last_checked)}.</b></p>
       <p>The NYS Contract Reporter's open ads were searched for orthoimagery, imagery, aerial, LiDAR, planimetric, photogrammetry, Pictometry, oblique and change detection. None was an imagery bid.</p>
-      <p class="gap">County purchasing pages and BidNet Direct have not been searched, so a county bid posted only there would be missed.</p></div>`}
+      <p>County purchasing pages and BidNet Direct have not been searched, so a bid posted only there would be missed.</p></div>`}
     <h3>Closed</h3>
-    ${closed.length ? `<p class="note">A bid counts as open only while its dated deadline has not passed.</p>${table(closed)}` : `<p class="empty">None found.</p>`}`;
+    ${closed.length ? `<p class="note">A bid counts as open only while its dated deadline has not passed.</p><ol class="events">${closed.map(item).join("")}</ol>` : `<p class="empty">None found.</p>`}`;
 }
 
 // ---------- summaries and table ----------
@@ -381,6 +405,36 @@ function renderTable(showAll) {
   $("#show-all").addEventListener("change", (e) => renderTable(e.target.checked));
 }
 
+// ---------- database ----------
+function renderDatabase() {
+  const d = R.meta.database;
+  const hidden = d.hidden_projects + d.hidden_events;
+  const rowsHtml = d.tables.map((t) => `<tr><td><a href="${esc(t.csv)}" target="_blank" rel="noopener">${esc(t.name)}</a></td><td class="num">${t.rows.toLocaleString()}</td><td>${esc(t.note)}</td></tr>`).join("");
+  // coverage by county: what has been searched, what was found, what is open
+  const cs = counties().map((cid) => {
+    const ids = [cid, ...placesInCounty(cid)];
+    const bought = new Set(ids.flatMap((i) => R.places[i].buyer_of)).size;
+    const leads = new Set(ids.flatMap((i) => R.places[i].leads.map((l) => l.lead_id))).size;
+    const types = ids.flatMap((i) => R.places[i].coverage.filter((c) => c.status !== "not_started").map((c) => c.source_type));
+    return { cid, cov: countyCoverage(cid), bought, leads, types };
+  });
+  const order = { "Reviewed": 0, "Partly reviewed": 1, "Blocked by site rules": 2 };
+  cs.sort((a, b) => (order[a.cov] ?? 3) - (order[b.cov] ?? 3) || b.bought - a.bought || R.places[a.cid].name.localeCompare(R.places[b.cid].name));
+  const searched = cs.filter((c) => c.types.length).length;
+  const covRows = cs.filter((c) => c.types.length || c.bought).map((c) => `<tr><td>${placeLink(c.cid)}</td><td><span class="badge ${coverageClass(c.cov)}">${esc(c.cov)}</span></td>
+    <td>${esc([...new Set(c.types)].join("; ") || "None yet")}</td><td class="num">${c.bought}</td><td class="num">${c.leads}</td></tr>`).join("");
+  $("#view-database").innerHTML = `<div>
+    <h2>The database</h2>
+    <p>Everything on this site comes from one database, rebuilt from files in a public GitHub repository. The map and tables are views of it. Records hidden from the site stay in the database, and no record is ever deleted: the build stops if a record it has seen before goes missing.</p>
+    <p><a href="${esc(d.repo)}" target="_blank" rel="noopener">Open the repository on GitHub</a> · <a href="${esc(d.repo)}/tree/main/data/export" target="_blank" rel="noopener">every table as a CSV file</a> · <a href="${esc(d.repo)}/blob/main/DATABASE.md" target="_blank" rel="noopener">how the database is set up</a></p>
+    ${hidden ? `<p class="note">${hidden} record${hidden === 1 ? " is" : "s are"} in the database but not shown on this site (listed in data/verified/site.yaml).</p>` : `<p class="note">Every record in the database is shown on this site.</p>`}
+    <table><caption>Tables<span class="note">Click a name to see the rows on GitHub.</span></caption>
+      <thead><tr><th>Table</th><th class="num">Rows</th><th>What it holds</th></tr></thead><tbody>${rowsHtml}</tbody></table>
+    <table><caption>Coverage by county<span class="note">${searched} of 62 counties have had at least one source searched. The others appear only through the statewide Open Book list of agreements over $25,000.</span></caption>
+      <thead><tr><th>County</th><th>Status</th><th>Sources searched</th><th class="num">Purchases</th><th class="num">Open questions</th></tr></thead><tbody>${covRows}</tbody></table>
+  </div>`;
+}
+
 // ---------- navigation ----------
 function select(id) {
   const p = R.places[id];
@@ -400,6 +454,8 @@ function setView(v) {
   $("#view-map").hidden = !(v === "awards" || v === "opportunities");
   $("#view-summary").hidden = v !== "summary";
   $("#view-table").hidden = v !== "table";
+  $("#view-database").hidden = v !== "database";
+  if (v === "database") renderDatabase();
   if (v === "summary") renderSummary();
   if (v === "table") renderTable(false);
 }
@@ -450,7 +506,11 @@ function wire() {
     if (e.key !== "Enter" && e.key !== " ") return;
     const el = e.target.closest("path[data-id]"); if (el) { e.preventDefault(); select(el.dataset.id); }
   });
-  document.body.addEventListener("click", (e) => { const b = e.target.closest("[data-goto]"); if (b) select(b.dataset.goto); });
+  document.body.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-goto]"); if (b) { select(b.dataset.goto); return; }
+    const v = e.target.closest("[data-view-go]");
+    if (v) { e.preventDefault(); setView(v.dataset.viewGo); writeHash(); window.scrollTo({ top: $("#tabs").offsetTop, behavior: "smooth" }); }
+  });
   window.addEventListener("hashchange", route);
 }
 

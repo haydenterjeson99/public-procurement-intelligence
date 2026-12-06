@@ -25,14 +25,15 @@
   <a href="#view=awards" role="tab" id="tab-awards" aria-controls="view-map" aria-selected="true" data-view="awards">Awards and approvals</a>
   <a href="#view=opportunities" role="tab" id="tab-opps" aria-controls="view-map" aria-selected="false" data-view="opportunities">Opportunities <span class="pill" id="opp-pill">0 open</span></a>
   <a href="#view=summary" role="tab" id="tab-summary" aria-controls="view-summary" aria-selected="false" data-view="summary">Summaries</a>
-  <a href="#view=table" role="tab" id="tab-table" aria-controls="view-table" aria-selected="false" data-view="table">Table</a>
+  <a href="#view=table" role="tab" id="tab-table" aria-controls="view-table" aria-selected="false" data-view="table">Places table</a>
+  <a href="#view=database" role="tab" id="tab-database" aria-controls="view-database" aria-selected="false" data-view="database">Database</a>
 </nav>
 
 <main>
   <div class="mast">
     <p class="eyebrow">New York State · counties, cities, towns and villages</p>
     <h1>Who buys aerial imagery in New York, and for how much.</h1>
-    <p class="headline" id="headline">Every amount links to the public record it came from. Estimates, approvals, contracts and payments are kept apart.</p>
+    <p class="headline" id="headline">This page is a view of an open database of public records. Every amount links to the record it came from, and estimates, approvals, contracts and payments are kept apart. <a href="#view=database" data-view-go="database">Open the database</a>.</p>
   </div>
 
   <div class="tiles" id="band" aria-label="Key numbers"></div>
@@ -67,6 +68,7 @@
 
   <section id="view-summary" class="view" hidden aria-label="Summaries"></section>
   <section id="view-table" class="view" hidden aria-label="Table view"></section>
+  <section id="view-database" class="view" hidden aria-label="Database"></section>
 
   <div class="method" id="method">
     <p><b>Method.</b> Public records only. Each amount is labeled as an estimate, appropriation, authorization, contract amount or payment, and a contract counts once however many documents mention it. A bid shows as open only when a dated official source gives a deadline that has not passed.</p>

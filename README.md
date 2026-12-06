@@ -2,6 +2,8 @@
 
 What New York public agencies buy in geospatial imagery, from whom, for how much, and what they plan to buy next. Every number links to the public record it came from.
 
+The database is the product; the map is a view of it. Where to read the database and how it is set up: [DATABASE.md](DATABASE.md).
+
 The plan is in [docs/plan.md](docs/plan.md) (copied from the Google Doc "Public Procurement Intelligence", 1W_ZP1dyASiOkY94RYN0yAe1TJVTjGMA42qzOFvkgtso).
 
 ## Status
@@ -58,7 +60,8 @@ Column definitions: [docs/data-dictionary.md](docs/data-dictionary.md).
 - `registry/searches.csv`: search strings tried and what they returned.
 - `registry/leads.csv`: unresolved leads, including records that look FOIL-only.
 - `schema/schema.sql`: warehouse schema. `pipeline/build.py`: loader. `tests/`: pipeline tests.
-- `data/verified/`: hand-checked facts with citations (YAML) and import rules.
+- `data/verified/`: hand-checked facts with citations (YAML), import rules, and `site.yaml` (records hidden from the map, kept in the database).
+- `data/export/`: every table as CSV, written by the build. `data/ledger.csv`: every record ID ever loaded.
 - `eval/`: the Session 2 model comparison: 15 documents, scorer, reference key, runs and results.
 - `prompts/`: role prompts and the shared input/output contract.
 - `queries/`: summary SQL. `pipeline/queries.py` runs it.

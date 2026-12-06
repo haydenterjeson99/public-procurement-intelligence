@@ -7,6 +7,7 @@ Output: site/data/records.json (records, coverage, summaries) and site/data/boun
 import datetime as dt, decimal, json, os, re, sys
 
 import duckdb
+import yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "pipeline"))
@@ -64,7 +65,33 @@ def payment_note(con):
             + "Every other amount is an estimate, authorization or contract ceiling, as labeled.")
 
 
-def export(db_path, out_dir=None):
+REPO = "https://github.com/haydenterjeson99/public-procurement-intelligence"
+TABLE_NOTES = {
+    "projects": "One purchase, followed across every document that mentions it.",
+    "events": "One step of a purchase: planned, budgeted, bid, approved, awarded, contracted, amended or paid.",
+    "evidence": "The exact passage in a source document behind each fact.",
+    "contracts": "Each contract once, with the original amount and amendments kept apart.",
+    "event_parties": "Who did what in each step: buyer, seller, vendor, contributor.",
+    "organizations": "Governments, state agencies and companies.",
+    "source_documents": "Every document or dataset checked, with its link and the date it was checked.",
+    "coverage": "What has been searched for each place, and what is still missing.",
+    "leads": "Questions the records raise that are not answered yet.",
+    "searches": "Every search run, including the ones that found nothing.",
+    "project_service_areas": "The places a purchase covers, kept apart from who paid.",
+    "jurisdictions": "Every county, city, town and village in New York, from the state's civil boundaries.",
+    "jurisdiction_within": "Which towns and counties each place lies in.",
+}
+
+
+def database_meta(con, hidden_projects, hidden_events):
+    tables = [{"name": t, "rows": con.execute(f"SELECT count(*) FROM {t}").fetchone()[0], "note": n,
+               "csv": f"{REPO}/blob/main/data/export/{t}.csv"} for t, n in TABLE_NOTES.items()]
+    first = con.execute("SELECT count(*) FROM events").fetchone()[0]
+    return {"repo": REPO, "tables": tables, "hidden_projects": hidden_projects, "hidden_events": hidden_events,
+            "all_events": first}
+
+
+def export(db_path, out_dir=None, site_yaml=None):
     out_dir = out_dir or os.path.join(ROOT, "site", "data")
     os.makedirs(out_dir, exist_ok=True)
     con = duckdb.connect(db_path, read_only=True)
@@ -93,8 +120,21 @@ def export(db_path, out_dir=None):
     for c in rows(con, "SELECT * FROM contracts"):
         contracts.setdefault(c["project_id"], []).append(c)
 
+    with open(site_yaml or os.path.join(ROOT, "data", "verified", "site.yaml")) as f:
+        hide = yaml.safe_load(f) or {}
+    hidden_projects = {h["id"] for h in hide.get("hide_projects") or []}
+    hidden_events = {h["id"] for h in hide.get("hide_events") or []}
+    known_p = {r[0] for r in con.execute("SELECT project_id FROM projects").fetchall()}
+    known_e = {e["event_id"] for e in events}
+    unknown = sorted((hidden_projects - known_p) | (hidden_events - known_e))
+    if unknown:
+        raise RuntimeError(f"site.yaml hides records that are not in the database: {', '.join(unknown)}")
+    events = [e for e in events if e["event_id"] not in hidden_events]
+
     projects = {}
     for pr in rows(con, "SELECT * FROM projects ORDER BY project_id"):
+        if pr["project_id"] in hidden_projects:
+            continue
         buyer = orgs[pr["buyer_org_id"]]
         evs = []
         for e in events:
@@ -138,9 +178,7 @@ def export(db_path, out_dir=None):
                           if any(pt["role"] == "contributor" and pt["org_id"] in gov for e in p["events"] for pt in e["parties"])]
         cr = cov.get(jid, [])
         ls = leads_for(jid)
-        if j["kind"] == "state":
-            nxt = "See open leads"
-        elif any(c["status"] == "blocked" for c in cr):
+        if any(c["status"] == "blocked" for c in cr):
             nxt = BLOCKED_NEXT
         elif ls:
             nxt = "; ".join(f"{l['lead_id']}: {l['next_source']}" for l in ls)
@@ -173,6 +211,7 @@ def export(db_path, out_dir=None):
             "counts": {"projects": len(projects), "verified_events": len(events),
                        "contracts": sum(len(v) for v in contracts.values()), "sources": len(sources)},
             "payment_note": payment_note(con),
+            "database": database_meta(con, len(hidden_projects), len(hidden_events)),
         },
         "places": places, "projects": projects, "sources": sources,
         "summaries": summaries, "open_solicitations": open_solicitations,
