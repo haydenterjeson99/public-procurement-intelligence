@@ -6,7 +6,27 @@ The plan is in [docs/plan.md](docs/plan.md) (copied from the Google Doc "Public 
 
 ## Status
 
-Session 1 (trace one procurement, build the source registry) is done and waiting for review. Pilot: Albany County, City of Albany, Town of Bethlehem. First trace: [Albany County's 2024 orthoimagery upgrade](docs/trace-albany-county-2024-ortho-upgrade.md). Details in [docs/run-log.md](docs/run-log.md).
+- Session 1 (trace one procurement, build the source registry): done, waiting for review. Pilot: Albany County, City of Albany, Town of Bethlehem. First trace: [Albany County's 2024 orthoimagery upgrade](docs/trace-albany-county-2024-ortho-upgrade.md).
+- Session 2, pipeline half: schema, loader and tests done. The warehouse holds 31 verified events from Albany County, Warren County and Open Book.
+- Session 2, role comparison: waiting for Hayden's hand labels in [eval/](eval/README.md).
+
+Details in [docs/run-log.md](docs/run-log.md).
+
+## Setup and refresh
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python pipeline/build.py                       # rebuild build/warehouse.duckdb and build/export/*.parquet
+.venv/bin/python -m unittest discover -s tests -v        # tests (fixtures never reach build/)
+```
+
+Query it:
+
+```bash
+.venv/bin/python -c "import duckdb; print(duckdb.connect('build/warehouse.duckdb', read_only=True).sql('SELECT * FROM contracts ORDER BY term_start'))"
+```
+
+Column definitions: [docs/data-dictionary.md](docs/data-dictionary.md).
 
 ## Layout
 
@@ -16,6 +36,9 @@ Session 1 (trace one procurement, build the source registry) is done and waiting
 - `registry/sources.csv`: every source checked, with URL, type, access notes and date checked.
 - `registry/searches.csv`: search strings tried and what they returned.
 - `registry/leads.csv`: unresolved leads, including records that look FOIL-only.
+- `schema/schema.sql`: warehouse schema. `pipeline/build.py`: loader. `tests/`: pipeline tests.
+- `data/verified/`: hand-checked facts with citations (YAML) and import rules.
+- `eval/`: the 15-document labeling set for the Session 2 model comparison.
 - `tools/`: Legistar search and matter-dump scripts (Python standard library).
 - `data/snapshots/`: small public data snapshots, dated. Raw downloads go in `data/raw/`, which is not committed.
 - `docs/run-log.md`: factual run log kept by Claude.

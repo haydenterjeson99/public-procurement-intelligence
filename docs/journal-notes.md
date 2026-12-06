@@ -28,3 +28,19 @@ Open questions worth a sentence
 What to change next
 - Start from the Open Book list and the Legistar API before web search.
 - Check robots.txt before the first request to any site.
+
+## For 2026-12-06 (Session 2, first half)
+
+What was tried
+- Looked for a second county that publishes resolutions as plain files. Warren County does: one PDF per resolution, easy to fetch and read.
+- Built the warehouse so every number has to carry a quote from its source, and the build stops if a quote isn't found in the document.
+
+What the sources showed
+- Warren County authorized $86,200 twice for state imagery, but the one contract in Open Book is $66,406.60. The resolution amounts are ceilings. The link between that contract and the 2022 resolution rests on matching dates, not on a document that names both.
+- Eight other counties on the Open Book list were checked for a Legistar API (Ulster was not checked). None has one under its obvious name.
+
+What failed
+- The first City of Albany "negative" example was just a page of file names. Swapped for the murals resolution.
+
+Open questions
+- Should the map show authorization ceilings at all, or only contract amounts?

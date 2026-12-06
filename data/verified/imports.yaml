@@ -1,0 +1,23 @@
+# Bulk imports from dated Open Book snapshots in data/snapshots/.
+# Each Open Book row becomes one event. A contract already carried by a curated project
+# (same identifier) is skipped; a contract named in a project's link_contracts is attached there.
+
+openbook:
+  - snapshot: data/snapshots/openbook-its-revenue-contracts-2026-12-06.csv
+    source: S-NYS-001
+    checked: 2026-12-06
+    keep_if_description_matches: "(?i)ortho"
+    # In ITS revenue contracts the "vendor" column is the government paying ITS.
+    buyer_from: vendor
+    seller: org-nys-its
+    product_category_rules:
+      - {match: "(?i)upgrade|enhancement", category: orthoimagery_upgrade}
+      - {match: ".*", category: orthoimagery}
+  - snapshot: data/snapshots/openbook-vendor-sanborn-2026-12-06.csv
+    source: S-NYS-004
+    checked: 2026-12-06
+    keep_if_department_is: Office of Information Technology Services
+    buyer: org-nys-its
+    vendor_from: vendor
+    product_category_rules:
+      - {match: ".*", category: imagery_and_lidar}

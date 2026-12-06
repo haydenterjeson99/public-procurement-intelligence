@@ -23,3 +23,6 @@ search_date,tool,query,target,result_count,useful,notes
 2026-12-06,CivicPlus Agenda Center,imagery / orthoimagery / aerial (2016-2026),bethlehemny.gov,0,no,Bethlehem may not put small IMA payments on agendas
 2026-12-06,web search,Town of Bethlehem town board aerial imagery Albany County intermunicipal agreement 2021,web,17,no,only county records
 2026-12-06,web search,City of Albany Common Council resolution aerial imagery orthoimagery,web,19,no,only county records
+2026-12-06,Legistar API,bodies endpoint for allegany chemung cortland greene ontario schuyler stlawrence warren dutchess (and *county variants),webapi.legistar.com,0 of 18,no,none of these counties use Legistar under those client names
+2026-12-06,web search,St. Lawrence / Chemung / Schuyler county resolution orthoimagery ITS,web,~50,no,only index pages and minutes compilations
+2026-12-06,web search,Warren County Board of Supervisors resolution orthoimagery upgrade NYS ITS 2022,web,19,yes,R593 2021 / R457 2022 / R086 2026 as single-resolution PDFs

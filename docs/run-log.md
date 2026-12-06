@@ -49,3 +49,21 @@ Open Book export (ITS revenue generating contracts):
 ```bash
 curl -sL -A "ppi-research/0.1 (Claude Code)" -o data/raw/openbook/its-revenue-contracts.csv "https://wwe2.osc.state.ny.us/transparency/contracts/contractresults.cfm?DocType=csv&a=OFT01&ac=&v=&vo=B&cn=&c=X&selOrigDateChoiceOperator=0&txtOrigFromDate=&txtOrigToDate=&selCTDateChoice=0&selCTDateChoiceOperator=0&txtCTFromDate=&txtCTToDate=&selContractAmountChoice=0&txtContractAmount1=&txtContractAmount2=&b=Search"
 ```
+
+## 2026-12-06: Session 2, pipeline half and labeling set
+
+Model: Claude Opus 5.5 (main session only, no subagents).
+
+What was done:
+1. Labeling set: 15 public documents in `eval/sources/` with SHA-256 fingerprints, one blank label sheet each in `eval/docs/`, field rules in `eval/README.md`. Nine Albany County records, three Warren County resolutions, one Open Book export, one City of Albany council resolution with no procurement facts (it mentions "imagery" in another sense), and one scanned Albany resolution from 2017.
+2. Warren County added as a second county for the labeling set. It publishes single-resolution PDFs. Its resolutions authorize $86,200 for spring 2022 and spring 2023 imagery, while Open Book shows X000738 at $66,406.60 (lead L-010). Resolution 86 of 2026 authorizes $32,000 with no Open Book contract yet (L-011).
+3. Checked eight other Open Book counties (all but Ulster) plus Dutchess for a Legistar API: none under the obvious client names.
+4. Schema v1 in DuckDB (`schema/schema.sql`), loader `pipeline/build.py`, 15 tests in `tests/test_pipeline.py`.
+5. Loaded: 24 sources, 25 jurisdictions, 15 organizations, 22 projects, 31 events, 40 evidence rows, 19 contracts. 20 events came from Open Book snapshots; 11 are curated with quoted passages.
+
+Checks:
+- Two builds gave identical counts.
+- All 14 quoted passages with a local text copy were found in their sources. 24 citations are renderings of API or CSV rows and were not text-checked; 2 cite the scanned commitment letter.
+- Tests cover: identical repeat builds, X000827 counted once though it appears in two sources, amendments kept apart (C000567: $7,000,000 original plus $580,000 amendments), no payments without a payment record, a village inside its town, buyer kept apart from service area, no unit price without a documented area, an inferred link labeled as inferred, a missing amount staying NULL, a paid event with the wrong amount type failing, an event without evidence failing, a duplicate entry failing, a made-up passage failing, and a closed solicitation not counted as open. All 15 pass.
+
+Not done: the four research roles and the baseline comparison (waiting for labels); Parquet exports are built locally in `build/` and not committed.

@@ -1,0 +1,43 @@
+# Places, organizations and name aliases. Hand-maintained.
+# Municipal kinds (city/town/village) are general knowledge and are confirmed against
+# NYS civil boundaries in Session 3; boundary_source stays empty until then.
+
+jurisdictions:
+  - {id: ny-state, name: New York State, kind: state}
+  - {id: ny-county-albany, name: Albany County, kind: county}
+  - {id: ny-county-warren, name: Warren County, kind: county}
+  - {id: ny-city-albany, name: City of Albany, kind: city, county: ny-county-albany}
+  - {id: ny-city-cohoes, name: City of Cohoes, kind: city, county: ny-county-albany}
+  - {id: ny-city-watervliet, name: City of Watervliet, kind: city, county: ny-county-albany}
+  - {id: ny-town-bethlehem, name: Town of Bethlehem, kind: town, county: ny-county-albany}
+  - {id: ny-town-coeymans, name: Town of Coeymans, kind: town, county: ny-county-albany}
+  - {id: ny-town-colonie, name: Town of Colonie, kind: town, county: ny-county-albany}
+  - {id: ny-town-guilderland, name: Town of Guilderland, kind: town, county: ny-county-albany}
+  - {id: ny-town-green-island, name: Town of Green Island, kind: town, county: ny-county-albany, notes: "Town and Village of Green Island share a boundary; the ITS agreement says only 'Green Island'"}
+  - {id: ny-town-new-scotland, name: Town of New Scotland, kind: town, county: ny-county-albany}
+  - {id: ny-town-berne, name: Town of Berne, kind: town, county: ny-county-albany}
+  - {id: ny-town-knox, name: Town of Knox, kind: town, county: ny-county-albany}
+  - {id: ny-town-westerlo, name: Town of Westerlo, kind: town, county: ny-county-albany}
+  - {id: ny-village-menands, name: Village of Menands, kind: village, county: ny-county-albany, contained_in: ny-town-colonie}
+
+organizations:
+  - {id: org-nys-its, name: NYS Office of Information Technology Services, kind: state_agency, jurisdiction: ny-state}
+  - {id: org-albany-county, name: Albany County, kind: local_government, jurisdiction: ny-county-albany}
+  - {id: org-warren-county, name: Warren County, kind: local_government, jurisdiction: ny-county-warren}
+  - {id: org-city-of-albany, name: City of Albany, kind: local_government, jurisdiction: ny-city-albany}
+  - {id: org-town-of-bethlehem, name: Town of Bethlehem, kind: local_government, jurisdiction: ny-town-bethlehem}
+  - {id: org-sanborn, name: The Sanborn Map Company Inc, kind: vendor}
+
+aliases:
+  "ALBANY COUNTY OF": org-albany-county
+  "WARREN COUNTY OF": org-warren-county
+  "Office of Information Technology Services": org-nys-its
+  "THE SANBORN MAP COMPANY INC": org-sanborn
+
+coverage:
+  - {jurisdiction: ny-county-albany, source_type: legislature (Legistar), date_from: 2020-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "Title search only; matters before 2020 not checked; purchasing and bid pages not checked"}
+  - {jurisdiction: ny-county-albany, source_type: payments, status: not_started, gaps: "No public check register found"}
+  - {jurisdiction: ny-city-albany, source_type: council agendas (CivicPlus), date_from: 2016-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "Keyword search only; 'aerial' hits unread"}
+  - {jurisdiction: ny-town-bethlehem, source_type: town board agendas (CivicPlus), date_from: 2016-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "Keyword search returned nothing"}
+  - {jurisdiction: ny-county-warren, source_type: board resolutions, date_from: 2021-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "Three resolutions found by web search; index not browsed"}
+  - {jurisdiction: ny-state, source_type: Open Book contracts, date_from: 2014-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "ITS revenue contracts and named vendors only; agreements at or under $25000 are not in Open Book"}

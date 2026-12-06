@@ -1,0 +1,63 @@
+# Verified Warren County procurements. Checked 2026-12-06.
+# Dates are the board meeting dates printed on each resolution.
+
+projects:
+  - id: war-2022-imagery
+    title: Warren County imagery through NYS ITS, spring 2022 flight
+    buyer: org-warren-county
+    product_category: orthoimagery
+    product_description: Acquire new imagery for Warren County in the Spring of 2022
+    events:
+      - id: war-2022-imagery/approved
+        stage: approved
+        date: 2021-12-17
+        amount: 86200
+        amount_type: authorization_ceiling
+        identifier: Warren County Resolution 593 of 2021
+        term_end: 2022-12-31
+        parties: {buyer: org-warren-county, seller: org-nys-its}
+        notes: Budget code A.8022 470 Planning GIS Program, Contract. No matching ITS revenue contract in Open Book.
+        evidence:
+          - {field: amount, source: S-WAR-001, passage: "to acquire new imagery for Warren County in the Spring of 2022, for a term commencing upon execution by both parties and terminating December 31, 2022, for an amount not to exceed Eighty-Six Thousand Two Hundred Dollars ($86,200)"}
+          - {field: event_date, source: S-WAR-001, passage: "DECEMBER 17, 2021 BOARD MEETING"}
+
+  - id: war-2023-imagery
+    title: Warren County imagery through NYS ITS, spring 2023 flight
+    buyer: org-warren-county
+    product_category: orthoimagery
+    product_description: Acquire new imagery for Warren County in the Spring of 2023
+    events:
+      - id: war-2023-imagery/approved
+        stage: approved
+        date: 2022-09-16
+        amount: 86200
+        amount_type: authorization_ceiling
+        identifier: Warren County Resolution 457 of 2022
+        term_start: 2023-01-01
+        term_end: 2023-12-31
+        parties: {buyer: org-warren-county, seller: org-nys-its}
+        evidence:
+          - {field: amount, source: S-WAR-002, passage: "to acquire new imagery for Warren County in the Spring of 2023, for an amount not to exceed Eighty-Six Thousand Two Hundred Dollars ($86,200), for a term commencing January 1, 2023 and terminating December 31, 2023"}
+          - {field: event_date, source: S-WAR-002, passage: "SEPTEMBER 16, 2022 BOARD MEETING"}
+    # Open Book X000738 ($66,406.60, 2022-11-08 to 2023-12-31) is attached to this project by
+    # the importer with link=inferred: its term matches, but no document names X000738 with 457/2022.
+    link_contracts: {X000738: inferred}
+
+  - id: war-2026-imagery-upgrade
+    title: Warren County 2026 imagery resolution upgrade through NYS ITS
+    buyer: org-warren-county
+    product_category: orthoimagery_upgrade
+    product_description: Upgrades of the image resolution of aerial imagery
+    events:
+      - id: war-2026-imagery-upgrade/approved
+        stage: approved
+        date: 2026-02-20
+        amount: 32000
+        amount_type: authorization_ceiling
+        identifier: Warren County Resolution 86 of 2026
+        term_end: 2027-02-01
+        parties: {buyer: org-warren-county, seller: org-nys-its}
+        notes: No 2026 Warren contract in Open Book as of 2026-12-06.
+        evidence:
+          - {field: amount, source: S-WAR-003, passage: "in an amount not to exceed Thirty-Two Thousand Dollars ($32,000) to provide upgrades of the image resolution of aerial imagery"}
+          - {field: event_date, source: S-WAR-003, passage: "FEBRUARY 20, 2026 BOARD MEETING"}

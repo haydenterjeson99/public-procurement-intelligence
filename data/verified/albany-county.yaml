@@ -1,0 +1,106 @@
+# Verified Albany County procurements. Every event cites a source in registry/sources.csv
+# with an exact passage. Checked 2026-12-06.
+
+projects:
+  - id: alb-2024-ortho-upgrade
+    title: Albany County 2024 orthoimagery upgrade (1 ft to 0.5 ft)
+    buyer: org-albany-county
+    product_category: orthoimagery_upgrade
+    product_description: Substitute 0.5-ft resolution orthoimagery for 1.0-ft orthoimagery, spring 2024 state flight
+    service_areas:
+      source: S-ALB-006
+      full: [ny-city-albany, ny-town-bethlehem, ny-town-coeymans, ny-city-cohoes, ny-town-colonie, ny-town-guilderland, ny-town-green-island, ny-village-menands, ny-town-new-scotland, ny-city-watervliet]
+      partial: [ny-town-berne, ny-town-knox, ny-town-westerlo]
+    events:
+      - id: alb-2024-ortho-upgrade/planned
+        stage: planned
+        date: 2024-02-29
+        amount: 41000
+        amount_type: estimate
+        parties: {buyer: org-albany-county, seller: org-nys-its}
+        evidence:
+          - {field: amount, source: S-ALB-003, passage: "Total estimated cost of requested option $41,000", locator: page 1}
+          - {field: event_date, source: S-ALB-003, passage: "February, 29th 2024", locator: page 1}
+      - id: alb-2024-ortho-upgrade/budgeted
+        stage: budgeted
+        date: 2024
+        date_precision: year
+        amount: 41000
+        amount_type: appropriation
+        parties: {buyer: org-albany-county}
+        notes: Appropriation account A 8020 4 4046. Amount from the request form; the 2024 budget document itself is unchecked.
+        evidence:
+          - {field: amount, source: S-ALB-005, passage: "Appropriation Amount:  $41,000", locator: page 1}
+          - {field: stage, source: S-ALB-005, passage: "The cost was anticipated and included in the 2024 budget.", locator: page 2}
+      - id: alb-2024-ortho-upgrade/approved
+        stage: approved
+        date: 2024-11-12
+        amount: 41000
+        amount_type: authorization_ceiling
+        identifier: Albany County Resolution 732 of 2024
+        term_end: 2025-12-31
+        parties: {buyer: org-albany-county, seller: org-nys-its}
+        evidence:
+          - {field: amount, source: S-ALB-002, passage: "in an amount not to exceed $41,000 toward the cost of imaging upgrades for Albany County for a term commencing immediately and ending December 31, 2025"}
+          - {field: event_date, source: S-ALB-001, passage: "2024-11-12 County Legislature | adopted", locator: "histories[].MatterHistoryActionDate / MatterHistoryActionName"}
+      - id: alb-2024-ortho-upgrade/contracted
+        stage: contracted
+        date: 2025-03-03
+        amount: 41000
+        amount_type: contract_amount
+        identifier: X000827
+        term_start: 2025-03-03
+        term_end: 2025-12-31
+        parties: {buyer: org-albany-county, seller: org-nys-its}
+        notes: Open Book lists the county as "vendor" because this is an ITS revenue contract. Final cost is the actual ITS cost, up to $41,000.
+        evidence:
+          - {field: amount, source: S-NYS-001, passage: "ALBANY COUNTY OF | Office of Information Technology Services | X000827 | $41,000.00 | 03/03/2025 | 12/31/2025 | Digital orthoimagery data enhancement agreement", locator: Open Book contract search row}
+          - {field: identifier, source: S-ALB-006, passage: "Contract # X000827", locator: title block (unsigned draft)}
+
+  - id: alb-2021-ortho-upgrade
+    title: Albany County 2021 orthoimagery upgrade with Bethlehem and City of Albany cost share
+    buyer: org-albany-county
+    product_category: orthoimagery_upgrade
+    product_description: Upgrade portions of the County from 1 ft to 1/2 ft, spring 2021 state flight
+    events:
+      - id: alb-2021-ortho-upgrade/approved
+        stage: approved
+        date: 2021-03-08
+        amount: 41000
+        amount_type: authorization_ceiling
+        identifier: Albany County Resolution 80 of 2021
+        parties: {buyer: org-albany-county, seller: org-nys-its}
+        evidence:
+          - {field: amount, source: S-ALB-007, passage: "enter into an agreement with the NYSOIT in an amount not to exceed $41,000 toward the cost of imaging upgrades for Albany County", locator: matter text}
+          - {field: event_date, source: S-ALB-007, passage: "2021-03-08 County Legislature | adopted", locator: "histories[]"}
+      - id: alb-2021-ortho-upgrade/bethlehem-share
+        stage: approved
+        date: 2021-03-08
+        amount: 9700
+        amount_type: contribution_ceiling
+        identifier: Albany County Resolution 80 of 2021
+        parties: {buyer: org-albany-county, contributor: org-town-of-bethlehem}
+        notes: Ceiling on the town's contribution to the county. Actual payment not found.
+        evidence:
+          - {field: amount, source: S-ALB-007, passage: "intermunicipal agreements up to the amount of $9,700 with the Town of Bethlehem", locator: matter text}
+      - id: alb-2021-ortho-upgrade/city-share
+        stage: approved
+        date: 2021-03-08
+        amount: 5950
+        amount_type: contribution_ceiling
+        identifier: Albany County Resolution 80 of 2021
+        parties: {buyer: org-albany-county, contributor: org-city-of-albany}
+        notes: Ceiling on the city's contribution to the county. Actual payment not found.
+        evidence:
+          - {field: amount, source: S-ALB-007, passage: "up to the amount of $5,950 with the City of Albany regarding funding for aerial imaging upgrades", locator: matter text}
+      - id: alb-2021-ortho-upgrade/budget-amendment
+        stage: budgeted
+        date: 2021-03-08
+        amount: 15650
+        amount_type: budget_amendment
+        identifier: Albany County Resolution 80 of 2021
+        parties: {buyer: org-albany-county}
+        notes: Revenue A1624 Orthoimagery Update; appropriation A8020 4 4046 Fees for Service.
+        evidence:
+          - {field: amount, source: S-ALB-007, passage: "Increase Revenue Account A1624 Orthoimagery Update by $15,650", locator: matter text}
+          - {field: amount, source: S-ALB-010, passage: "TOTAL APPROPRATIONS | 15650.0", locator: worksheet}

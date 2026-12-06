@@ -1,0 +1,4 @@
+duckdb==1.4.5
+pypdf==6.21.4
+PyYAML==6.0.3
+xlrd==2.0.2
