@@ -87,3 +87,22 @@ Correction found by the run: Resolution 80 of 2021 recites the $41,000 ITS reque
 Limits: the key is Opus-made, the same family as the verifier; the D06 key change came from the verifier's reading; no dollar cost; 15 short documents; one run per configuration; discovery untested.
 
 Write-up: `eval/results/2026-12-06.md`.
+
+## 2026-12-06: Session 3, the map
+
+Model: Claude Opus 5.5 (main session only, no subagents).
+
+What was done:
+1. Boundaries: NYS Civil Boundaries FeatureServer (NYS GIS Clearinghouse), service description "Publication Date: March 2026". No robots.txt on nysgeohub.ny.gov or gisdata.ny.gov (both 404). Downloaded Counties Shoreline (62), Cities Towns (995: 62 cities, 933 towns) and Villages (532) as GeoJSON simplified to 0.0004 degrees, with `tools/fetch_boundaries.py`. Files and `meta.json` in `data/boundaries/`.
+2. Schema v2: all 1,589 places load from the boundaries with stable IDs. Ten town names repeat across counties and get the county appended. New table `jurisdiction_within`: 76 villages span two or more towns (Ballston Spa: Ballston and Milton). The build checks every hand-entered jurisdiction against the boundaries.
+3. Payments: Open Book's results page shows "Spending to Date" for ITS's Sanborn contracts: $7,576,195.10 on C000567 and $395,259.05 on C000835, as of 2026-12-06. The CSV exports used before do not carry that column. Saved both pages (S-NYS-007, S-NYS-008) and loaded each as one paid event (cumulative, not a single payment). County revenue agreements show $0.00, which is expected because the money goes to the state.
+4. Summary queries in `queries/` (awards by buyer, vendor, product; unit prices; deadlines), run by `pipeline/queries.py`.
+5. Map in `site/`: plain HTML, CSS and JavaScript, no libraries or tile servers. County selection, municipal drilldown with villages inside their towns, a detail panel kept apart by role (buyer, contributor, service area), coverage labels with the next source to check, an opportunities view, summaries and a table view. Open Book contract numbers link to the contract's own results page.
+
+Checks:
+- Two builds gave identical counts (test). 25 tests pass, 10 of them new: boundary counts, a village in two towns, a jurisdiction that disagrees with the boundaries failing, drilldown, empty state for Hamilton County, buyer vs service area vs contributor, X000827 listed once on the site, every event linking to a source, no open bid, one shape per place. The old "no payments" test was rewritten: payments must come from a Spending to Date record, and no county project has one.
+- Spot checks against live Open Book: C000567 $7,580,000.00 (site: $7,000,000 plus $580,000 amendments), X000738 $66,406.60, X000829 $166,751.89, X000827 $41,000.00, terms matching.
+- Browser checks: state view, Albany County drilldown, Bethlehem, Menands, Ballston Spa, Hamilton, Ulster (blocked), coverage colors, opportunities empty state, summaries, table (77 rows, 1,590 with "show all"), keyboard focus on the 62 county shapes.
+- Link check: Warren, City of Albany, Bethlehem, gis.ny.gov and orthos.its.ny.gov links answer 200. All Albany County Legistar links failed on 2026-12-06 after working earlier the same day: the Legistar API returns "A network-related or instance-specific error occurred while establishing a connection to SQL Server", and the attachment host resets TLS connections. A Granicus outage; recheck with `tools/check_links.py`. Ulster was not fetched (robots.txt).
+
+Fixed while testing: a requested $41,000 ceiling displayed as "authorized ceiling" (now "ceiling requested, not authorized"); the service-area note said "made and paid for" (no payment is documented); a year-only budget date displayed as 2024-01-01; Bethlehem's 2021 contribution was missing from its panel (contributor role added).

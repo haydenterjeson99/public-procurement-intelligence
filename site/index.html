@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New York public imagery purchases</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>New York public imagery purchases</h1>
+  <p class="sub">What state and local governments buy in aerial imagery, from public records. <span id="last-checked"></span></p>
+  <nav aria-label="Views">
+    <div role="tablist" id="tabs">
+      <button role="tab" id="tab-awards" aria-controls="view-map" aria-selected="true" data-view="awards">Awards and approvals</button>
+      <button role="tab" id="tab-opps" aria-controls="view-map" aria-selected="false" data-view="opportunities">Upcoming opportunities</button>
+      <button role="tab" id="tab-summary" aria-controls="view-summary" aria-selected="false" data-view="summary">Summaries</button>
+      <button role="tab" id="tab-table" aria-controls="view-table" aria-selected="false" data-view="table">Table view</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section id="view-map" class="view" aria-label="Map">
+    <div class="map-col">
+      <div class="controls">
+        <label for="county-select">County</label>
+        <select id="county-select"><option value="">All of New York</option></select>
+        <button id="back" type="button" hidden>Back to the state</button>
+        <fieldset id="color-mode">
+          <legend>Color by</legend>
+          <label><input type="radio" name="mode" value="records" checked> Records</label>
+          <label><input type="radio" name="mode" value="coverage"> Coverage</label>
+        </fieldset>
+      </div>
+      <svg id="map" role="group" aria-label="Map of New York jurisdictions" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <pattern id="hatch" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)">
+            <rect width="6" height="6" class="hatch-bg"></rect>
+            <line x1="0" y1="0" x2="0" y2="6" class="hatch-line"></line>
+          </pattern>
+        </defs>
+        <g id="layer-counties"></g>
+        <g id="layer-munis"></g>
+        <g id="layer-villages"></g>
+      </svg>
+      <div id="legend" aria-label="Legend"></div>
+      <p class="attrib" id="attrib"></p>
+    </div>
+    <aside id="panel" aria-live="polite" tabindex="-1"></aside>
+  </section>
+
+  <section id="view-summary" class="view" hidden aria-label="Summaries"></section>
+  <section id="view-table" class="view" hidden aria-label="Table view"></section>
+</main>
+
+<footer>
+  <p>Public records only. Amounts are labeled as estimates, appropriations, authorizations or contract amounts; none is a payment. A bid is shown as open only when a dated official source gives a deadline that has not passed.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

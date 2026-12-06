@@ -1,6 +1,6 @@
 # Data dictionary
 
-Schema version 1. Full definitions and constraints: [schema/schema.sql](../schema/schema.sql).
+Schema version 2 (adds `jurisdiction_within` and civil boundaries). Full definitions and constraints: [schema/schema.sql](../schema/schema.sql).
 
 ## Where rows come from
 
@@ -8,13 +8,16 @@ Schema version 1. Full definitions and constraints: [schema/schema.sql](../schem
 |---|---|
 | `registry/sources.csv` | `source_documents`, `retrievals` |
 | `registry/searches.csv`, `registry/leads.csv` | `searches`, `leads` |
-| `data/verified/reference.yaml` | `jurisdictions`, `organizations`, `org_aliases`, `coverage` |
+| `data/boundaries/*.geojson` (NYS civil boundaries, March 2026) | all 1,589 `jurisdictions` below the state, and `jurisdiction_within` |
+| `data/verified/reference.yaml` | names and notes for curated `jurisdictions` (checked against the boundaries), `organizations`, `org_aliases`, `coverage` |
 | `data/verified/<county>.yaml` | curated `projects`, `project_service_areas`, `events`, `event_parties`, `evidence` |
 | `data/verified/imports.yaml` + `data/snapshots/openbook-*.csv` | imported `projects` and `events` (one event per Open Book row) |
+| `data/verified/imports.yaml` + `data/snapshots/openbook-results-*.html` | `paid` events: the state's cumulative "Spending to Date" on its vendor contracts |
 
 ## Tables
 
-- `jurisdictions`: places. `kind` is state, county, city, town, village or nyc_borough. A village has `contained_in_id` set to its town, so a village purchase also falls inside the town.
+- `jurisdictions`: places, from NYS civil boundaries. `kind` is state, county, city, town or village (nyc_borough is allowed but unused: the five boroughs are loaded as counties). IDs are `ny-<kind>-<name>`; the ten town names used in more than one county get the county appended (`ny-town-franklin-delaware`). `contained_in_id` is a village's first town. `boundary_source` names the layer and SWIS code; `boundary_vintage` gives the publication and retrieval dates.
+- `jurisdiction_within`: every town and county a place lies in. 76 villages span two or more towns, and a few villages and cities span counties, so use this table (not `contained_in_id`) for drilldown.
 - `organizations`: governments, state agencies, vendors. Open Book names map through `org_aliases`; unknown county names create a county and its government on import.
 - `source_documents`: every document or dataset checked, with URL, date checked, robots.txt finding and a 16-character SHA-256 prefix of the file.
 - `projects`: one purchase followed across documents. `buyer_org_id` is who pays. `origin` is `curated` (hand-checked YAML) or `import` (Open Book row).
@@ -31,10 +34,21 @@ Schema version 1. Full definitions and constraints: [schema/schema.sql](../schem
 - `comparable_prices`: unit prices, only where a source documents the survey area. Empty today.
 - `open_solicitations`: solicitations whose documented deadline has not passed on the day you query.
 
+## Summary queries
+
+`queries/*.sql`, run with `.venv/bin/python pipeline/queries.py`: awards by buyer, by seller or vendor, by product, comparable unit prices and upcoming deadlines. Award queries read the `contracts` view, so each contract counts once. Groups under 5 contracts are labeled "small sample".
+
+## Map data
+
+`pipeline/site_data.py` (run by the build) writes `site/data/records.json` (places with coverage labels and next source to check, projects with events, evidence and source links, summaries) and `site/data/boundaries.json` (one simplified shape per place, keyed by jurisdiction ID). A place with no coverage rows is labeled "Not reviewed"; counties add "statewide Open Book list only", because the statewide Open Book search covers agreements over $25,000 in every county.
+
 ## Rules the build enforces
 
 - A `paid` event must have `amount_type = payment`, and `payment` only appears on `paid` events.
 - Every verified event cites at least one registered source.
+- Every curated jurisdiction must exist in the civil boundaries with the same kind, county and town.
+- A village's town must lie in one of the village's counties.
+- Paid events come only from payment records (today: Open Book Spending to Date on ITS vendor contracts). County revenue agreements show $0.00 spent because money flows to the state, so they get no paid event.
 - Quoted passages are checked against the local text of the source when one exists in `eval/sources/`. A passage that is not found stops the build.
 - Event, project and source IDs are unique; a duplicate entry stops the build.
 - A contract carried by a curated project is skipped on import, so it is counted once.

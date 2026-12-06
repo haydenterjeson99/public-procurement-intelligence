@@ -59,3 +59,19 @@ What failed
 
 Open questions
 - The chain cost about three times the tokens of a single pass for 4 or 5 better stage calls. Is a cheaper targeted check on stage enough?
+
+## For 2026-12-06 (Session 3, the map)
+
+What was tried
+- Built the map from the state's own boundary files, with no map library and no tiles, so it runs on a laptop with nothing to pay for.
+- Kept three roles apart on every place: the government that bought, one that chipped in, and places the imagery covers.
+
+What the sources showed
+- Open Book's results page has a "Spending to Date" column that its CSV export leaves out. On the state's Sanborn contract it reads $7,576,195.10 of $7,580,000. That is the first real payment figure in the project, and it is the state paying the vendor, not a county paying the state.
+- 76 villages sit in more than one town. A map that puts each village in one town would be wrong for them.
+
+What failed
+- Albany County's Legistar went down partway through the day (a database error on their side), so every Albany link failed the link check.
+
+Open questions
+- Should the map show the state's vendor payments next to each county's upgrade, even though no record ties a given county's upgrade to a given payment?
