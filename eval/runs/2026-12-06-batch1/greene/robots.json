@@ -1,0 +1,17 @@
+{
+ "https://www.greenecountyny.gov": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /?s=\nDisallow: /page/*/?s=\nDisallow: /search/\n# 30 Nov 2026: The Events Calendar date, list-view, past-events and iCal variants are endless and cannot be cached.\n# Single event pages (/event/...) and the main calendar pages stay open to crawlers.\nDisallow: /*tribe-bar-date=\nDisallow: /*eventDisplay=\nDisallow: /*eventDate=\nDisallow: /*ical=1\n\nSitemap: http://greenecountyny.gov/sitemap_index.xml\n",
+  "read": "2026-12-06"
+ },
+ "https://greenecountyny.gov": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /?s=\nDisallow: /page/*/?s=\nDisallow: /search/\n# 30 Nov 2026: The Events Calendar date, list-view, past-events and iCal variants are endless and cannot be cached.\n# Single event pages (/event/...) and the main calendar pages stay open to crawlers.\nDisallow: /*tribe-bar-date=\nDisallow: /*eventDisplay=\nDisallow: /*eventDate=\nDisallow: /*ical=1\n\nSitemap: http://greenecountyny.gov/sitemap_index.xml\n",
+  "read": "2026-12-06"
+ },
+ "https://greenecountyny.iqm2.com": {
+  "status": "The read operation timed out",
+  "text": null,
+  "read": "2026-12-06"
+ }
+}

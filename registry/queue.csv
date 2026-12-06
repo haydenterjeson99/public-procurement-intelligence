@@ -1,8 +1,8 @@
 jurisdiction,priority,reason,site_check_2026_12_06,status,batch
-St. Lawrence County,1,Open Book imagery agreement X000829 ($166751.89; 2024),allowed,in_progress,2026-12-06-batch1
-Greene County,1,Open Book imagery agreement X000705 ($44556.96; 2021),allowed,in_progress,2026-12-06-batch1
-Schuyler County,1,Open Book imagery agreement X000939 ($31627.12; 2026),allowed (crawl delay 10 s),in_progress,2026-12-06-batch1
-Cortland County,1,Open Book imagery agreement X000737 ($33790.25; 2022),domain not known,in_progress,2026-12-06-batch1
+St. Lawrence County,1,Open Book imagery agreement X000829 ($166751.89; 2024),allowed,done,2026-12-06-batch1
+Greene County,1,Open Book imagery agreement X000705 ($44556.96; 2021),allowed,done,2026-12-06-batch1
+Schuyler County,1,Open Book imagery agreement X000939 ($31627.12; 2026),allowed (crawl delay 10 s),done,2026-12-06-batch1
+Cortland County,1,Open Book imagery agreement X000737 ($33790.25; 2022),domain not known,done,2026-12-06-batch1
 Allegany County,2,Open Book imagery agreement X000773 ($66403.82; 2024),robots.txt returns 403,queued,
 Ontario County,2,Open Book imagery agreement X000495 ($53400; 2018),robots.txt returns 403 on two domains,queued,
 New York City,2,Largest buyer: X000891 ($1681300) and five more ITS agreements; Checkbook NYC is its own source,not checked,queued,

@@ -1,0 +1,125 @@
+# B1-09: Cortland County, eval/runs/2026-12-06-batch1/cortland/raw/fbca4a1c26bf7df6.pdf
+# 118 of 20018 lines kept
+----- [excerpt from line 6191] -----
+or designee, is hereby authorized to enter into a contract with  UA Maintenance of 1075 Buffalo Road, 
+Rochester, New York 14624 for the sealing, cleaning, crack sealing and striping of County-owned parking 
+lots at a cost not to exceed $36,675.
+AGENDA ITEM NO. 5 – Appoint Cortland County Security Officer and Continue Cortland County IT 
+Steering Committee - Information Technology
+RESULT: ADOPTED [UNANIMOUS]
+MOVER: Paul Heider, Legislator
+SECONDER: Beau Harbin, Minority Leader
+AYES: Bentley, Harbin, Bischoff, Van Dee, Wilson, Stock, Fitch, Jones, Newell, 
+Nauseef, Waldbauer, Price, Wagner, Heider, Eccleston
+EXCUSED: Ann Homer, Kelly L. Fairchild-Preston
+ON MOTION OF HEIDER RESOLUTION NO. 104-23
+Appoint Cortland County Security Officer and Continue Cortland County IT Steering Committee -
+Information Technology
+WHEREAS, Resolution No. 51-21 established the Information Techn ology (IT) Steering 
+Committee to define a vision of delivering information technology services in Cortland County to support 
+all departments and employees in the most cost efficient, secure and flexible methods possible, AND
+WHEREAS, Resolution No. 51-21 stated that the Information Technology Steering Committee is 
+to dissolve on December 31, 2023, AND
+WHEREAS, it is the recommendation of the Buildings and Grounds Committee to keep the 
+Information Technology Steering Committee beyond the December 3 1, 2023 date to continually improve 
+and address the technological needs of Cortland County due to the ever changing advances in technology 
+and technological requirements, AND 
+WHEREAS, it is the recommendation of the IT Steering Committee to appoint a Security Officer 
+for Cortland County, AND
+WHEREAS, it is the recommendation of the Buildings and Grounds Committee to appoint Lisa 
+Perfetti as the Security Officer for Cortland County, NOW THEREFORE BE IT 
+111
+RESOLVED, the Cortland County Legislature hereby establishes th at the Cortland County 
+Information Technology Steering Committee be and hereby will re main in effect indefinitely, unless 
+discharged by a subsequent resolution, AND BE IT FURTHER 
+
+----- [excerpt from line 7383] -----
+MRB Group D.P.C. - $200,000
+220 Salina Meadows Parkway #180
+Syracuse, NY 13212
+C&S Engineers, Inc. - $200,000
+499 Col Eileen Collins Blvd
+Syracuse, NY 13212
+, NOW THEREFORE BE IT
+141
+RESOLVED, that in accordance with the recommendations of involv ed parties, the County 
+Legislature hereby awards the contract for consulting services to create a Cortland County strategic 
+development plan to MRB Group, D.P.C., AND BE IT FURTHER
+RESOLVED, that the County Administrator, upon review and approv al as to form by the County 
+Attorney or designee, is hereby authorized to execute the neces sary agreements for said contract, AND 
+BE IT FURTHER
+RESOLVED, that all costs associated with the consulting service s to create a Cortland County 
+strategic development plan shall be paid from account #A80205.54055.
+AGENDA ITEM NO. 20– Adopt Cortland County Charter Service Permission and Reporting Policy –
+Planning Department
+RESULT: ADOPTED [UNANIMOUS]
+MOVER: Beau Harbin, Minority Leader
+SECONDER: Ann Homer, Legislator
+AYES: Bentley, Harbin, Bischoff, Van Dee, Wilson, Stock, Homer, Fitch, Jones, 
+Fairchild-Preston, Newell, Waldbauer, Price, Wagner, Heider, Eccleston
+EXCUSED: Joseph Nauseef
+ON MOTION OF HARBIN RESOLUTION NO. 138-23
+Adopt Cortland County Charter Service Permission and Reporting Policy – Planning Department
+WHEREAS, Cortland County would like to establish a policy for u sing Federal Transit 
+Administration (FTA) funded vehicles to follow FTA Charter Bus Service Regulations and request New 
+York State Department of Transportation (NYSDOT) permission prior to accepting any charter trip, AND
+WHEREAS, NYSDOT requires all transit systems who would like to offer charter services with 
+federally funded equipment to request approval to provide a charter service, AND
+
+----- [excerpt from line 16858] -----
+    TOTAL SNOWMOBILE CLUBS            -92,556.00     -95,616.00    -111,630.84     -95,616.00     -95,616.00     -95,616.00  -14.3%
+A79895   SNOWMOBILE CLUBS                   
+A79895   54815        CONT AGNC        83,300.40      86,054.00     101,015.04      86,054.00      86,054.00      86,054.00  -14.8%
+    TOTAL SNOWMOBILE CLUBS             83,300.40      86,054.00     101,015.04      86,054.00      86,054.00      86,054.00  -14.8%
+    TOTAL SNOWMOBILE CLUBS             -9,255.60      -9,562.00     -10,615.80      -9,562.00      -9,562.00      -9,562.00   -9.9%
+510
+Cortland County
+NEXT YEAR BUDGET COMPARISON REPORT
+  PROJECTION: 2024   2024 County Budget                                                                               FOR PERIOD 99
+ACCOUNTS FOR:                              2022          2023         2023            2024           2024           2024      PCT
+GENERAL FUND                              ACTUAL       ORIG BUD    REVISED BUD     Dept Reqst     Cty Admin      Adopted    CHANGE 
+8020     PLANNING                           
+A802042  PLANNING                           
+A802042  42189        OTHER COMM             .00         -50.00         -50.00         -50.00         -50.00         -50.00     .0%
+    TOTAL PLANNING                           .00         -50.00         -50.00         -50.00         -50.00         -50.00     .0%
+A80205   PLANNING                           
+A80205   43902        PLANNING               .00     -90,000.00     -90,000.00     -90,000.00     -90,000.00     -90,000.00     .0%
+A80205   44902        Planning               .00    -100,000.00    -100,000.00    -100,000.00    -100,000.00    -100,000.00     .0%
+A80205   51005        PERS SERV       223,987.12     265,849.60     259,849.60     393,430.94     393,430.94     393,430.94   51.4%
+A80205   51010        PT PAY                 .00            .00       6,000.00            .00            .00            .00     .0%
+A80205   51020        OVERTIME               .00       2,000.00       2,000.00            .00            .00            .00 -100.0%
+A80205   51035        OTHER COMP       24,730.05            .00            .00            .00            .00            .00     .0%
+A80205   54000        TELEPHONE           660.00         924.00         924.00         792.00         792.00         792.00  -14.3%
+A80205   54004        SOFTWARE               .00       3,000.00       4,000.00      10,000.00      10,000.00      10,000.00  150.0%
+A80205   54005        Off Supp          1,140.39      10,200.00      10,200.00       5,000.00       5,000.00       5,000.00  -51.0%
+A80205   54015        Maint Agmt        4,200.00       4,200.00       4,200.00       4,700.00       4,700.00       4,700.00   11.9%
+A80205   54020        POSTAGE             108.15         400.00         400.00         400.00         400.00         400.00     .0%
+A80205   54035        ED & TRAIN        1,395.64       7,825.00       6,825.00       7,800.00       7,800.00       7,800.00   14.3%
+A80205   54040        DUES/SUB               .00      41,912.00      41,912.00      46,134.00      46,134.00      46,134.00   10.1%
+A80205   54045        Travel               89.63       5,000.00       5,000.00       4,000.00       4,000.00       4,000.00  -20.0%
+A80205   54055        PROF SERV        33,790.25     200,000.00     200,000.00     200,000.00     200,000.00     200,000.00     .0%
+A80205   54060        LEGAL ADV            70.79         906.00         906.00         950.00         950.00         950.00    4.9%
+A80205   54070        INSURANCE         1,758.42       1,828.31       1,828.31       2,265.61       2,265.61       2,265.61   23.9%
+A80205   54078        Fuel                   .00            .00            .00         100.00         100.00         100.00     .0%
+A80205   54213        I/D COPIER        1,767.60       2,337.12       2,337.12       4,700.00       4,700.00       4,700.00  101.1%
+A80205   58020        RETIREMENT       28,476.16      37,218.95      37,218.95      47,211.71      47,211.71      47,211.71   26.8%
+A80205   58030        FICA             18,123.16      20,337.50      20,337.50      30,097.47      30,097.47      30,097.47   48.0%
+A80205   58040        WRKS COMP         8,165.93      10,225.00      10,225.00      10,800.00      10,800.00      10,800.00    5.6%
+A80205   58060        HEALTH INS       45,854.51      78,875.28      78,875.28      92,716.55      92,716.55      92,716.55   17.5%
+A80205   58062        DENTAL INS          337.56         451.20         451.20         541.44         541.44         541.44   20.0%
+A80205   58065        VISION INS           72.75          98.00          98.00         117.60         117.60         117.60   20.0%
+    TOTAL PLANNING                    394,728.11     503,587.96     503,587.96     671,757.32     671,757.32     671,757.32   33.4%
+    TOTAL PLANNING                    394,728.11     503,537.96     503,537.96     671,707.32     671,707.32     671,707.32   33.4%
+511
+Cortland County
+NEXT YEAR BUDGET COMPARISON REPORT
+  PROJECTION: 2024   2024 County Budget                                                                               FOR PERIOD 99
+ACCOUNTS FOR:                              2022          2023         2023            2024           2024           2024      PCT
+GENERAL FUND                              ACTUAL       ORIG BUD    REVISED BUD     Dept Reqst     Cty Admin      Adopted    CHANGE 
+8710     CONSERVATION PROGRAMS              
+A87105   CONSERVATION PROGRAMS              
+A87105   54815        CONT AGNC       182,500.00     221,344.00     221,344.00     260,857.00     240,000.00     240,000.00   17.9%
+A87105   54815  ARP   CONT AGNC       300,000.00            .00            .00            .00            .00            .00     .0%
+    TOTAL CONSERVATION PROGRAMS       482,500.00     221,344.00     221,344.00     260,857.00     240,000.00     240,000.00   17.9%
+    TOTAL CONSERVATION PROGRAMS       482,500.00     221,344.00     221,344.00     260,857.00     240,000.00     240,000.00   17.9%
+512

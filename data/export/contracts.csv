@@ -10,11 +10,11 @@ X000705,ob-x000705,org-greene-county,orthoimagery_upgrade,44556.96,0.00,2021-12-
 X000706,ob-x000706,org-ulster-county,orthoimagery_upgrade,76829.14,0.00,2022-01-25,2022-12-31,1
 X000727,ob-x000727,org-new-york-city,orthoimagery_upgrade,150308.30,0.00,2022-12-07,2025-01-09,1
 X000736,ob-x000736,org-chemung-county,orthoimagery_upgrade,27389.63,0.00,2023-05-10,2023-12-31,1
-X000737,ob-x000737,org-cortland-county,orthoimagery_upgrade,33790.25,0.00,2022-11-14,2023-12-13,1
+X000737,cor-2022-ortho-upgrade,org-cortland-county,orthoimagery_upgrade,33790.25,0.00,2022-11-14,2023-12-13,1
 X000738,war-2023-imagery,org-warren-county,orthoimagery,66406.60,0.00,2022-11-08,2023-12-31,1
 X000773,ob-x000773,org-allegany-county,orthoimagery_upgrade,66403.82,0.00,2024-01-03,2024-12-31,1
 X000827,alb-2024-ortho-upgrade,org-albany-county,orthoimagery_upgrade,41000.00,0.00,2025-03-03,2025-12-31,1
-X000829,ob-x000829,org-st-lawrence-county,orthoimagery_upgrade,166751.89,0.00,2024-10-03,2025-12-31,1
+X000829,stl-2024-ortho-upgrade,org-st-lawrence-county,orthoimagery_upgrade,166751.89,0.00,2024-10-03,2025-12-31,1
 X000891,ob-x000891,org-new-york-city,orthoimagery_upgrade,1681300.00,0.00,2025-11-14,2027-01-09,1
-X000939,ob-x000939,org-schuyler-county,orthoimagery_upgrade,31627.12,0.00,2026-03-04,2026-12-31,1
+X000939,sch-2025-ortho-upgrade,org-schuyler-county,orthoimagery_upgrade,31627.12,0.00,2026-03-04,2026-12-31,1
 X000940,ob-x000940,org-chemung-county,orthoimagery_upgrade,37583.37,0.00,2026-06-23,2026-12-31,1

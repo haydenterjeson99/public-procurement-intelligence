@@ -13,6 +13,9 @@ alb-2024-ortho-upgrade/contracted,org-albany-county,buyer
 alb-2024-ortho-upgrade/contracted,org-nys-its,seller
 alb-2024-ortho-upgrade/planned,org-albany-county,buyer
 alb-2024-ortho-upgrade/planned,org-nys-its,seller
+cor-2022-ortho-upgrade/approved,org-cortland-county,buyer
+cor-2022-ortho-upgrade/approved,org-nys-its,seller
+cor-2022-ortho-upgrade/budget-amendment,org-cortland-county,buyer
 erie-2026-ortho-oblique/approved,org-eagleview,vendor
 erie-2026-ortho-oblique/approved,org-erie-county,buyer
 erie-2026-ortho-oblique/carry-forward,org-erie-county,buyer
@@ -63,6 +66,15 @@ ob-x000940/contracted-1,org-chemung-county,buyer
 ob-x000940/contracted-1,org-nys-its,seller
 rck-2026-aerial-imagery/solicited,org-rockland-county,buyer
 rck-2026-street-level/solicited,org-rockland-county,buyer
+sch-2022-ortho-upgrade/commitment,org-nys-its,seller
+sch-2022-ortho-upgrade/commitment,org-schuyler-county,buyer
+sch-2025-ortho-upgrade/approved,org-nys-its,seller
+sch-2025-ortho-upgrade/approved,org-schuyler-county,buyer
+sch-2025-ortho-upgrade/commitment,org-nys-its,seller
+sch-2025-ortho-upgrade/commitment,org-schuyler-county,buyer
+stl-2024-ortho-upgrade/approved,org-nys-its,seller
+stl-2024-ortho-upgrade/approved,org-st-lawrence-county,buyer
+stl-2024-ortho-upgrade/budget-modification,org-st-lawrence-county,buyer
 war-2022-imagery/approved,org-nys-its,seller
 war-2022-imagery/approved,org-warren-county,buyer
 war-2023-imagery/approved,org-nys-its,seller

@@ -1,0 +1,36 @@
+# St. Lawrence County: 2024 orthoimagery upgrade through the state program.
+# Batch 1 of the research loop (eval/runs/2026-12-06-batch1). Checked 2026-12-06.
+
+projects:
+  - id: stl-2024-ortho-upgrade
+    title: St. Lawrence County 2024 orthoimagery upgrade (1 ft to 0.5 ft) through NYS ITS
+    buyer: org-st-lawrence-county
+    product_category: orthoimagery_upgrade
+    product_description: Upgrade of the spring 2024 state flight from 1-foot to 0.5-foot four-band orthoimagery
+    notes: "The resolution gives the upgrade cost as $182,200 in a WHEREAS clause and moves $182,200 in the budget. Open Book X000829 is $166,751.89 (lead L-016)."
+    service_areas:
+      source: S-STL-001
+      full: [ny-county-st-lawrence]
+    events:
+      - id: stl-2024-ortho-upgrade/approved
+        stage: approved
+        date: 2024-01-02
+        identifier: St. Lawrence County Resolution No. 25-2024
+        parties: {buyer: org-st-lawrence-county, seller: org-nys-its}
+        notes: "Authorizes the Chair to sign the ITS agreement; the RESOLVED clause states no amount. Adopted 15-0."
+        evidence:
+          - {field: stage, source: S-STL-001, passage: "NOW, THEREFORE, BE IT RESOLVED that the Board of Legislators authorizes the Chair to sign an agreement with New York State Office of Information Technology Services (ITS) for upgraded digital orthoimagery program"}
+          - {field: event_date, source: S-STL-001, passage: "Board of Legislators Monday, January 2, 2024"}
+      - id: stl-2024-ortho-upgrade/budget-modification
+        stage: budgeted
+        date: 2024-01-02
+        amount: 182200
+        amount_type: budget_amendment
+        identifier: St. Lawrence County Resolution No. 25-2024
+        parties: {buyer: org-st-lawrence-county}
+        notes: "Moves $182,200 from the contingency account to County Administrator's Office Other Fees & Services. The WHEREAS clause gives the same figure as the upgrade cost; that line is not a separate event (rejected as a duplicate by the check)."
+        evidence:
+          - {field: amount, source: S-STL-001, passage: "BL010104 43007  B LB Other Fees & Services $182,200"}
+          - {field: amount, source: S-STL-002, passage: "BL010104 43007  B LB Other Fees & Services $182,200"}
+          - {field: event_date, source: S-STL-001, passage: "Board of Legislators Monday, January 2, 2024"}
+    link_contracts: {X000829: inferred}

@@ -210,17 +210,37 @@ LEDGER_TABLES = {  # record type -> (table, id column)
 }
 
 
+def read_merges():
+    mpath = p("data", "verified", "merges.yaml")
+    return (load_yaml(mpath).get("merges") or []) if os.path.exists(mpath) else []
+
+
+def insert_merges(con):
+    con.execute("CREATE TABLE merges (record_type VARCHAR, record_id VARCHAR, merged_into_type VARCHAR, "
+                "merged_into_id VARCHAR, merged_on DATE, reason VARCHAR)")
+    for m in read_merges():
+        (ft, fid), (tt, tid) = m["from"].split(" ", 1), m["to"].split(" ", 1)
+        con.execute("INSERT INTO merges VALUES (?,?,?,?,?,?)", [ft, fid, tt, tid, m.get("date"), m.get("reason")])
+
+
 def check_ledger(con, write, path=None):
     """The database only grows. data/ledger.csv lists every record ID the build has ever loaded.
     A listed ID that is missing now stops the build: hide it from the site (data/verified/site.yaml)
-    or correct it in place, but never delete it. New IDs are appended with today's date."""
+    or correct it in place, but never delete it. An ID may leave the live tables only by a merge listed in
+    data/verified/merges.yaml whose target exists. New IDs are appended with today's date."""
     path = path or p("data", "ledger.csv")
     ledger = read_csv(path) if os.path.exists(path) else []
     known = {(r["record_type"], r["record_id"]) for r in ledger}
     current = set()
     for rtype, (table, col) in LEDGER_TABLES.items():
         current |= {(rtype, r[0]) for r in con.execute(f"SELECT {col} FROM {table}").fetchall()}
-    missing = sorted(known - current)
+    merged = {}
+    for m in read_merges():
+        (ft, fid), (tt, tid) = m["from"].split(" ", 1), m["to"].split(" ", 1)
+        if (tt, tid) not in current:
+            raise BuildError(f"merges.yaml: target {m['to']} of {m['from']} is not in the database")
+        merged[(ft, fid)] = (tt, tid)
+    missing = sorted(known - current - set(merged))
     if missing:
         raise BuildError("records in data/ledger.csv are missing from the database (the database never shrinks; "
                          "hide them in data/verified/site.yaml instead):\n  " + "\n  ".join(f"{t} {i}" for t, i in missing))
@@ -236,7 +256,7 @@ def check_ledger(con, write, path=None):
 
 
 EXPORT_TABLES = ("jurisdictions", "jurisdiction_within", "organizations", "source_documents", "projects",
-                 "project_service_areas", "events", "event_parties", "evidence", "coverage", "searches", "leads", "contracts")
+                 "project_service_areas", "events", "event_parties", "evidence", "coverage", "searches", "leads", "contracts", "merges")
 
 
 def export_csv(con):
@@ -382,7 +402,7 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
     # curated projects
     for path in sorted(glob.glob(os.path.join(verified_dir, "*.yaml"))):
         name = os.path.basename(path)
-        if name in ("reference.yaml", "imports.yaml", "site.yaml"):
+        if name in ("reference.yaml", "imports.yaml", "site.yaml", "merges.yaml"):
             continue
         doc = load_yaml(path)
         for pr in doc.get("projects", []):
@@ -499,6 +519,7 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
         "source_documents", "jurisdictions", "jurisdiction_within", "organizations", "projects", "project_service_areas",
         "events", "event_parties", "evidence", "coverage", "searches", "leads", "contracts", "comparable_prices")}
 
+    insert_merges(con)
     ledger_new = check_ledger(con, verified_dir == p("data", "verified") and export)
 
     if export:

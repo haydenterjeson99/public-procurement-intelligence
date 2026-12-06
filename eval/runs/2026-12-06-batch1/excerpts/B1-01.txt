@@ -1,0 +1,90 @@
+# B1-01: St. Lawrence County, eval/runs/2026-12-06-batch1/st-lawrence/raw/7a7e69227b396ec0.pdf
+# 85 of 2984 lines kept
+----- [excerpt from line 1] -----
+1 
+ 
+St. Lawrence County Organizational Board Meeting 
+Board of Legislators Monday, January 2, 2024 
+Board Room 6:00 p.m. 
+ 
+Deputy Clerk Bigwarfe called the meeting to order at 6:00 p.m.  
+ 
+Ms. Bigwarfe asked for nominations for Temporary Chair.  
+ 
+Mr. Forsythe nominated Mr. Webster for Temporary Chair, seconded by Ms. Haggard.  
+ 
+There were no further nominations for Temporary Chair.  
+ 
+Mr. Reagen moved to close the nominations for Temporary Chair, seconded by Ms. Curran, and 
+carried unanimously by a voice vote with fifteen (15) yes votes.  
+ 
+Mr. Webster was elected as Temporary Chair unanimously by a voice vote with fourteen (14) yes 
+votes, and one (1) no vote (Webster). 
+
+----- [excerpt from line 2433] -----
+ 
+Mr. Gennett moved to adopt Resolution No. 24-2024, seconded by Ms. Curran and Mr. Perkins, 
+and carried unanimously by a voice vote with fifteen (15) yes votes.   
+ 
+ 
+January 2, 2024 
+ 
+ 
+50 
+ 
+Finance Committee:  12-18-2023 
+ 
+RESOLUTION NO. 25-2024 
+ 
+AUTHORIZING THE CHAIR TO SIGN AN AGREEMENT WITH NEW YORK STATE 
+OFFICE OF INFORMATION TECHNOLOGY SERVICES (ITS) FOR  
+UPGRADED DIGITAL ORTHOIMAGERY PROGRAM AND MODIFYING  
+THE 2024 BUDGET FOR THE COUNTY ADMINISTRATOR’S OFFICE 
+ 
+By Mr. Gennett, Chair, Finance Committee 
+ 
+WHEREAS, orthoimagery is invaluable for emergency response, environmental, 
+planning and real property uses, and 
+ 
+WHEREAS, the New York Statewide Digital Orthoimagery Program (NYSDOP) has 
+collected aerial imagery for a portion of the State every year, and  
+ 
+WHEREAS, St. Lawrence County is planned for inclusion of new imagery in the Spring 
+of 2024, and  
+ 
+ WHEREAS, the New York State Office of Information Technology Services (ITS) funds 
+a base program covering counties with 1-foot pixel four-band orthoimagery at no cost to the 
+County, and 
+ 
+ WHEREAS, an upgrade is available to increase the imagery resolution to 0.5-foot pixel 
+four-band orthoimagery, providing a sharper, more detailed image, at a cost of $182,200,  
+ 
+ NOW, THEREFORE, BE IT RESOLVED that the Board of Legislators authorizes the 
+Chair to sign an agreement with New York State Office of Information Technology Services 
+(ITS) for upgraded digital orthoimagery program, upon approval of the County Attorney, and  
+ 
+BE IT FURTHER RESOLVED that the Board of Legislators authorizes the Treasurer 
+to modify the 2024 Budget for the County Administrator’s Office, as follows: 
+ 
+DECREASE APPROPRIATIONS: 
+ 
+ B1019904 49700 B SPEC Contingency Account $182,200 
+ 
+INCREASE APPROPRIATIONS:  
+ 
+ BL010104 43007  B LB Other Fees & Services $182,200 
+    
+*** 
+ 
+Mr. Gennett moved to adopt Resolution No. 25-2024, seconded by Mr. Burke and Ms. Curran, 
+and carried unanimously by a roll call vote with fifteen (15) yes votes.   
+January 2, 2024 
+ 
+ 
+51 
+ 
+Finance Committee:  12-18-2023 
+ 
+RESOLUTION NO. 26-2024 
+ 
+AUTHORIZING THE CHAIR TO SIGN CONTRACTS

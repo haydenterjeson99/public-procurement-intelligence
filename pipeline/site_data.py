@@ -80,6 +80,7 @@ TABLE_NOTES = {
     "project_service_areas": "The places a purchase covers, kept apart from who paid.",
     "jurisdictions": "Every county, city, town and village in New York, from the state's civil boundaries.",
     "jurisdiction_within": "Which towns and counties each place lies in.",
+    "merges": "Records folded into another record (the only way an ID leaves the live tables), with the reason.",
 }
 
 

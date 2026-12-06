@@ -12,6 +12,9 @@ alb-2024-ortho-upgrade,ny-town-knox,partial,S-ALB-006
 alb-2024-ortho-upgrade,ny-town-new-scotland,full,S-ALB-006
 alb-2024-ortho-upgrade,ny-town-westerlo,partial,S-ALB-006
 alb-2024-ortho-upgrade,ny-village-menands,full,S-ALB-006
+cor-2022-ortho-upgrade,ny-county-cortland,full,S-COR-001
 erie-2026-ortho-oblique,ny-county-erie,full,S-ERI-001
 rck-2026-aerial-imagery,ny-county-rockland,unknown,S-NYS-009
 rck-2026-street-level,ny-county-rockland,unknown,S-NYS-009
+sch-2025-ortho-upgrade,ny-county-schuyler,full,S-SCH-001
+stl-2024-ortho-upgrade,ny-county-st-lawrence,full,S-STL-001

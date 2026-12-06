@@ -36,6 +36,7 @@ Because everything comes from committed files, the Git history is the database's
 
 - `data/ledger.csv` lists every source, organization, purchase, event and lead ID the build has loaded, with the date it first appeared.
 - If a later build is missing any of those IDs, the build stops with an error. A record can be corrected in place (its ID stays) but not deleted.
+- The one exception is a merge: when two records turn out to be the same purchase (an Open Book contract and the county resolution behind it), the old ID is listed in `data/verified/merges.yaml` with its target and reason. Merges are exported to `data/export/merges.csv`.
 - To take something off the website, list its ID in `data/verified/site.yaml` with a reason. It stays in every table and every CSV; the site's Database tab says how many records it is not showing.
 - Snapshots in `data/snapshots/` are dated and never overwritten. A refresh adds a new file. For the state's running "Spending to Date" totals, each check date becomes its own paid event, so earlier totals stay in the database.
 

@@ -1,0 +1,322 @@
+# B1-02: St. Lawrence County, eval/runs/2026-12-06-batch1/st-lawrence/raw/6f74bd7e990d2e86.pdf
+# 310 of 29630 lines kept
+----- [excerpt from line 2498] -----
+ 
+I, Kelly S. Bigwarfe, Deputy Clerk of the St. Lawrence County Board of Legislators, DO HEREBY CERTIFY that I have compared this 
+Resolution No. 24-2024 Entitled “Authorizing Petty Cash Account and Departmental Cash Drawers”, adopted January 2, 2024, with the original 
+record in this office and that the same is a correct transcript thereof and of the whole of said original record. 
+ 
+ Kelly S. Bigwarfe  
+      Kelly S. Bigwarfe, Deputy Clerk 
+      St. Lawrence County Board of Legislators 
+January 3, 2024 
+  
+January 2, 2024 
+ 
+ 
+Finance Committee:  12-18-2023 
+ 
+RESOLUTION NO. 25-2024 
+ 
+AUTHORIZING THE CHAIR TO SIGN AN AGREEMENT WITH NEW YORK STATE 
+OFFICE OF INFORMATION TECHNOLOGY SERVICES (ITS) FOR  
+UPGRADED DIGITAL ORTHOIMAGERY PROGRAM AND MODIFYING  
+THE 2024 BUDGET FOR THE COUNTY ADMINISTRATOR’S OFFICE 
+ 
+By Mr. Gennett, Chair, Finance Committee 
+ 
+WHEREAS, orthoimagery is invaluable for emergency response, environmental, 
+planning and real property uses, and 
+ 
+WHEREAS, the New York Statewide Digital Orthoimagery Program (NYSDOP) has 
+collected aerial imagery for a portion of the State every year, and  
+ 
+WHEREAS, St. Lawrence County is planned for inclusion of new imagery in the Spring 
+of 2024, and  
+ 
+ WHEREAS, the New York State Office of Information Technology Services (ITS) funds 
+a base program covering counties with 1-foot pixel four-band orthoimagery at no cost to the 
+County, and 
+ 
+ WHEREAS, an upgrade is available to increase the imagery resolution to 0.5-foot pixel 
+four-band orthoimagery, providing a sharper, more detailed image, at a cost of $182,200,  
+ 
+ NOW, THEREFORE, BE IT RESOLVED that the Board of Legislators authorizes the 
+Chair to sign an agreement with New York State Office of Information Technology Services 
+(ITS) for upgraded digital orthoimagery program, upon approval of the County Attorney, and  
+ 
+BE IT FURTHER RESOLVED that the Board of Legislators authorizes the Treasurer 
+to modify the 2024 Budget for the County Administrator’s Office, as follows: 
+ 
+DECREASE APPROPRIATIONS: 
+ 
+ B1019904 49700 B SPEC Contingency Account $182,200 
+ 
+INCREASE APPROPRIATIONS:  
+ 
+ BL010104 43007  B LB Other Fees & Services $182,200 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+January 2, 2024 
+ 
+ 
+STATE OF NEW YORK  ) 
+    )  ss: 
+COUNTY OF ST. LAWRENCE  ) 
+ 
+I, Kelly S. Bigwarfe, Deputy Clerk of the St. Lawrence County Board of Legislators, DO HEREBY CERTIFY that I have compared this 
+Resolution No. 25-2024 Entitled “Authorizing the Chair to Sign an Agreement with New York State Office of Information Technology Services 
+(ITS) for Upgraded Digital Orthoimagery Program and Modifying the 2024 Budget for the County Administrator’s Office”, adopted January 2, 
+2024, with the original record in this office and that the same is a correct transcript thereof and of the whole of said original record. 
+ 
+ Kelly S. Bigwarfe  
+      Kelly S. Bigwarfe, Deputy Clerk 
+      St. Lawrence County Board of Legislators 
+January 3, 2024 
+ 
+  
+January 2, 2024 
+ 
+ 
+Finance Committee:  12-18-2023 
+ 
+RESOLUTION NO. 26-2024 
+ 
+
+----- [excerpt from line 15860] -----
+July 1, 2024 
+ 
+ 
+Operations Committee: 6-10-2024  
+RESOLUTION NO. 203-2024 
+ACCEPTING MODIFICATIONS TO AGRICULTURE DISTRICT 1 AND 
+AUTHORIZING THE CONSOLIDATION OF AGRICULTURE DISTRICT 1 AND 2 
+INTO A SINGLE AGRICULTURE DISTRICT CALLED AGRICULTURE DISTRICT 1 
+By Ms. Curran, Chair, Operations Committee 
+            WHEREAS,  St. Lawrence County has established an Agricultural Districts Program to 
+protect and enhance its agricultural resources, and 
+            WHEREAS, Section 303-a of the New York State Agriculture and Markets Law 
+requires agricultural districts to be reviewed every eight (8) years to authorize the continuation, 
+with or without modifications to said district, and 
+            WHEREAS, during the eight-year review, the County can modify the districts by 
+adding or removing parcels based on review of agricultural tax exemptions, aerial imagery, soil 
+classification, and real property classification, and 
+            WHEREAS, Section 303-b of the New York State Agriculture and Markets Law 
+authorizes annual reviews to receive requests from property owners to add land to an 
+agricultural district, and 
+            WHEREAS, Section 303-c of the New York State Agriculture and Markets Law 
+authorizes the County to consolidate agricultural districts, and  
+            WHEREAS, from March 1st to March 30th, the County received requests to add three 
+(3) parcels to Agricultural District 2, received no requests to add parcels to Agricultural District 
+1, and received no requests to remove parcels from Agricultural District 1, and 
+            WHEREAS, consolidation of districts will save time and resources by conducting a 
+single eight-year review rather than two each eight-year period, and 
+            WHEREAS, the Agricultural and Farmland Protection Board recommends accepting all 
+modifications as requested by each property owner, and 
+            WHEREAS, the Agricultural and Farmland Protection Board recommends adding 19 
+parcels totaling 1,125 acres of viable agricultural land to Agricultural District 1, and removing 
+
+----- [excerpt from line 23191] -----
+St. Lawrence County Board of Legislators 
+November 5, 2024 
+ 
+ 
+ 
+ 
+  
+November 4, 2024 
+ 
+ 
+ 
+Operations Committee: 10-21-2024  
+RESOLUTION NO. 313-2024 
+AUTHORIZING THE CHAIR TO SIGN A CYBER INFORMATION SHARING AND 
+COLLABORATION AGREEMENT WITH THE NEW YORK STATE OFFICE OF 
+INFORMATION TECHNOLOGY SERVICES AND THE NEW YORK STATE 
+DIVISION OF HOMELAND SECURITY SERVICES  
+FOR INFORMATION TECHNOLOGY 
+By Ms. Curran, Chair, Operations Committee 
+            WHEREAS, New York State established a Joint Security Operations Center (JSOC) to 
+serve as an around-the-clock operational center for the purpose of sharing cyber threat 
+information that is uniquely positioned as a sharing hub to integrate information and facilitate 
+operational collaboration from multiple sources, and 
+            WHEREAS, the New York Security Operations Center Initiative (NY SOC) is a one-of-
+a kind cooperative approach between state and local governments to enhance collective 
+cybersecurity and risk management capabilities and provide Participating Entities with 
+actionable information to prevent, detect, respond to, and recover from cyberattacks, and 
+            WHEREAS, Division of Homeland Security and Emergency Services (DHSES) is 
+required to work with federal, state, local, and private entities to protect critical infrastructure of 
+the State from cyber threats and vulnerabilities and to coordinate and facilitate information and 
+intelligence sharing among these entities to assist in the early identification of and response to 
+natural and man-made disasters, and 
+            WHEREAS, Information Technology Services (ITS) is responsible for protecting the 
+cybersecurity infrastructure of New York State Government and does so by employing a multi-
+faceted approach that includes coordinating policies, standards and programs on cybersecurity 
+across the State, partnering with State agencies and law enforcement, monitoring the technology 
+assets of the State and responding to abnormalities and threats to their systems, and 
+            WHEREAS, the Participating Entity provides vital services to the residents of New 
+York State, specifically St. Lawrence County, within its jurisdictional boundaries, and 
+            WHEREAS, the Participating Entity will provide the State with Confidential 
+Information or Cyber Information and logging data to contribute to an unprecedented level of 
+visibility into potential threats across the State and increase efficiency in detecting and 
+responding to cybersecurity events and incidents, and 
+            WHEREAS, the State will receive, analyze, integrate and disseminate Confidential 
+Information and Cyber Information from the Participating Entity and improve the collective 
+cybersecurity and risk management capabilities of the State, and 
+November 4, 2024 
+ 
+
+----- [excerpt from line 23245] -----
+the Chair to Sign a Cyber Information Sharing Agreement with the New York State Office of 
+Information Technology and the New York State Division of Homeland Security and 
+Emergency Services for the Information Technology Department, upon approval of the County 
+Attorney.  
+ 
+ 
+ 
+STATE OF NEW YORK 
+ 
+COUNTY OF ST. LAWRENCE 
+) 
+) ss: 
+) 
+I, Rebekah Zuhlsdorf, Deputy Clerk of the St. Lawrence County Board of Legislators, DO HEREBY CERTIFY that I have compared this 
+Resolution No. 313-2024 Entitled “Authorizing the Chair to Sign a Cyber Information Sharing and Collaboration Agreement with the New York 
+State Office of Information Technology Services and the New York State Division of Homeland Security Services for Information 
+Technology”, adopted November 4, 2024, with the original record in this office and that the same is a correct transcript thereof and of the whole 
+of said original record. 
+ Rebekah Zuhlsdorf 
+ Rebekah Zuhlsdorf, Deputy Clerk 
+St. Lawrence County Board of Legislators 
+November 5, 2024 
+ 
+ 
+ 
+ 
+ 
+  
+November 4, 2024 
+ 
+ 
+
+----- [excerpt from line 23895] -----
+ Rebekah Zuhlsdorf, Deputy Clerk 
+St. Lawrence County Board of Legislators 
+November 5, 2024 
+ 
+ 
+ 
+ 
+ 
+November 4, 2024 
+ 
+ 
+ 
+Operations Committee: 10-21-2024  
+RESOLUTION NO. 325-2024 
+ENCOURAGING GOVERNOR KATHY HOCHUL TO RECOGNIZE NEW YORK’S 
+FRESHWATER WETLANDS ACT RULEMAKING AND ITS IMPACT ON CRITICAL 
+LOCAL HIGHWAY, BRIDGE, AND CULVERT PROJECTS 
+By Ms. Curran, Chair, Operations Committee 
+            WHEREAS, in 2022, New York’s Freshwater Wetlands Act (Environmental 
+Conservation Law Article 24) was amended to increase application fees and make several 
+significant changes to program administration, and 
+            WHEREAS, beginning January 1, 2023, water quality permit application fees were 
+increased for public works projects in certain wetlands to support wetland resource protection 
+activities by the State Environmental Conservation Department, and 
+            WHEREAS, beginning in 2025, the current official New York State Freshwater 
+Wetlands Maps will no longer limit NYSDEC regulatory jurisdiction to wetlands depicted on 
+those maps and instead, maps will become informational and any wetlands that meet new 
+applicable definitions and criteria will be regulated by NYSDEC and subject to permitting, 
+regardless of whether they appear on the informational maps, and  
+            WHEREAS, by January 1, 2028, the default size threshold for regulated wetlands will 
+decrease from 12.4 acres to 7.4 acres, and small wetlands of “unusual importance” will continue 
+
+----- [excerpt from line 26244] -----
+ Rebekah Zuhlsdorf, Deputy Clerk 
+St. Lawrence County Board of Legislators 
+December 3, 2024 
+ 
+ 
+ 
+ 
+  
+December 2, 2024 
+ 
+ 
+ 
+Services Committee: 11-18-2024  
+RESOLUTION NO. 358-2024 
+AUTHORIZING THE CHAIR TO SIGN A CONTRACT WITH E-VOLVE 
+INFORMATION TECHNOLOGY SERVICES, LLC. FOR IMPROVEMENTS  
+TO ELECTRONIC HEALTH RECORD SYSTEM AND MODIFYING  
+THE 2024 BUDGET FOR COMMUNITY SERVICES 
+By Mr. Hull, Chair, Services Committee 
+            WHEREAS, Community Services has recognized the need for improvements with 
+Electronic Health Record for the Mental Health, Opioid Treatment Program, and Addictions 
+Clinics, and  
+            WHEREAS, Resolution No. 272-2024, adopted September 9, 2024, authorized the 
+Chair to sign a contract accepting targeted grant funding to update the existing Electronic Health 
+Record for Community Services, and  
+            WHEREAS, Community Services has been awarded up to $119,975 in funding from 
+the New York State (NYS) Office of Addictions and Supports to address the need of the 
+Department to update the existing Electronic Health Record (EHR) System for clinics, and 
+            WHEREAS, Community Services has collaborated with Purchasing and Information 
+Technology to complete a Request for Proposal (RFP), and subsequent review, E-Volve 
+Information Technology Services, LLC was the sole internet service provider that submitted a 
+viable proposal for this service in response, and 
+            WHEREAS, the RFP Review Committee selected E-Volve Information Technology 
+Services, LLC at the rate of $175 per hour, not to exceed $119,975,  
+ 
+            NOW, THEREFORE, BE IT RESOLVED that the Board of Legislators authorizes 
+the Chair to sign a contract with E-Volve Information Technology Services, LLC, for 
+improvements to the Electronic Health Record System, upon approval of the County Attorney, 
+and  
+ 
+            BE IT FURTHER RESOLVED that the Treasurer is authorized to modify the 2024 
+Budget for Community Services, as follows: 
+ 
+ INCREASE APPROPRIATIONS: 
+A1Z42504 42004 EMR EMR Computer Software $119,975 
+   
+INCREASE REVENUE: 
+A1Z44865 57000 EMR EMR FA Software OASAS $119,975 
+ 
+December 2, 2024 
+ 
+ 
+
+----- [excerpt from line 26297] -----
+            BE IT FURTHER RESOLVED that any remaining funds will be rolled over to 
+future budgets until the grant is fully expended.  
+            
+            BE IT FURTHER RESOLVED that a summary of the changes made and progress 
+for improvement will be shared with the Board of Legislators. 
+ 
+ 
+ 
+STATE OF NEW YORK 
+ 
+COUNTY OF ST. LAWRENCE 
+) 
+) ss: 
+) 
+I, Rebekah Zuhlsdorf, Deputy Clerk of the St. Lawrence County Board of Legislators, DO HEREBY CERTIFY that I have compared this 
+Resolution No. 358-2024 Entitled “Authorizing the Chair to Sign a Contract with E-Volve Information Technology Services, LLC. for 
+Improvements to Electronic Health Record System and Modifying the 2024 Budget for Community Services”, adopted December 2, 2024, with 
+the original record in this office and that the same is a correct transcript thereof and of the whole of said original record. 
+ Rebekah Zuhlsdorf 
+ Rebekah Zuhlsdorf, Deputy Clerk 
+St. Lawrence County Board of Legislators 
+December 3, 2024 
+ 
+ 
+ 
+ 
+  
+December 2, 2024

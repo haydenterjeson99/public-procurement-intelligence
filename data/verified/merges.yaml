@@ -1,0 +1,11 @@
+# Records merged into another record. A merge is the only way an ID can leave the live tables:
+# the ledger accepts a missing ID only if it is listed here and its target exists. Merged IDs are
+# exported to data/export/merges.csv, so a link to the old ID can still be followed.
+#
+# Typical case: an Open Book contract first loaded as its own project (ob-x...) is later tied to the
+# county's own approval, and the importer attaches the contract to that curated project instead.
+
+merges:
+  - {from: project ob-x000737, to: project cor-2022-ortho-upgrade, date: 2026-12-06, reason: "Open Book X000737 attached to Cortland Resolution 61-22 (link inferred: term and county match)"}
+  - {from: project ob-x000829, to: project stl-2024-ortho-upgrade, date: 2026-12-06, reason: "Open Book X000829 attached to St. Lawrence Resolution 25-2024 (link inferred: term and county match)"}
+  - {from: project ob-x000939, to: project sch-2025-ortho-upgrade, date: 2026-12-06, reason: "Open Book X000939 attached to Schuyler Resolution 25 of 2026 (link inferred: same amount and end date)"}

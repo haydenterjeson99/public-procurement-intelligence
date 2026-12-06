@@ -1,0 +1,58 @@
+# Schuyler County: state program upgrades for the 2022 and 2025 flights.
+# Batch 1 of the research loop (eval/runs/2026-12-06-batch1). Checked 2026-12-06.
+
+projects:
+  - id: sch-2022-ortho-upgrade
+    title: Schuyler County 2022 orthoimagery upgrade (0.5 ft) through NYS ITS
+    buyer: org-schuyler-county
+    product_category: orthoimagery_upgrade
+    product_description: 0.5-foot imagery upgrade of the spring 2022 state flight
+    notes: "No 2022 or 2023 Schuyler contract appears in Open Book (agreements of $25,000 or less are not listed there). Contract and payment not found."
+    events:
+      - id: sch-2022-ortho-upgrade/commitment
+        stage: planned
+        date: 2022-02-14
+        amount: 47500
+        amount_type: estimate
+        identifier: Schuyler County Resolution No. 59 of 2022
+        parties: {buyer: org-schuyler-county, seller: org-nys-its}
+        notes: "The cost appears only in a WHEREAS clause. The RESOLVED clause authorizes a commitment letter, a 2023 budget request and the resulting contract, with no amount. Stage corrected from approved by the check."
+        evidence:
+          - {field: amount, source: S-SCH-003, passage: "listed to be $47,500.00"}
+          - {field: stage, source: S-SCH-003, passage: "authorizes the Chairman of the  Legislature to sign a commitment"}
+          - {field: event_date, source: S-SCH-003, passage: "The February 14, 2022 Regular Meeting of the Schuyler County Legislature"}
+
+  - id: sch-2025-ortho-upgrade
+    title: Schuyler County 2025 orthoimagery upgrade (0.5 ft) through NYS ITS, contracted 2026
+    buyer: org-schuyler-county
+    product_category: orthoimagery_upgrade
+    product_description: 0.5-foot (6 inch) imagery upgrade of the spring 2025 state flight
+    service_areas:
+      source: S-SCH-001
+      full: [ny-county-schuyler]
+    events:
+      - id: sch-2025-ortho-upgrade/commitment
+        stage: planned
+        date: 2025-02-10
+        amount: 49400
+        amount_type: estimate
+        identifier: Schuyler County Resolution No. 71 of 2025
+        parties: {buyer: org-schuyler-county, seller: org-nys-its}
+        notes: "Listed cost, payable February 1, 2026; the RESOLVED clause authorizes a commitment letter and a 2026 budget request. Stage corrected from approved by the check."
+        evidence:
+          - {field: amount, source: S-SCH-002, passage: "is listed to be $49,400.00 for Schuyler"}
+          - {field: event_date, source: S-SCH-002, passage: "The February 10, 2025"}
+      - id: sch-2025-ortho-upgrade/approved
+        stage: approved
+        date: 2026-01-12
+        amount: 31627.12
+        amount_type: contract_amount
+        identifier: Schuyler County Resolution No. 25 of 2026
+        term_end: 2026-12-31
+        parties: {buyer: org-schuyler-county, seller: org-nys-its}
+        notes: "Authorizes the ITS contract at $31,627.12 through December 31, 2026, account 001.8020.0401. Adopted 8-0. Open Book X000939 has the same amount (2026-03-04 to 2026-12-31)."
+        evidence:
+          - {field: amount, source: S-SCH-001, passage: "at a cost of $31,627.12, funding available in account no."}
+          - {field: identifier, source: S-SCH-001, passage: "RESOLUTION NO. 25 Motion by Rondinaro, Second by Gray"}
+          - {field: event_date, source: S-SCH-001, passage: "The January 12, 2026"}
+    link_contracts: {X000939: inferred}

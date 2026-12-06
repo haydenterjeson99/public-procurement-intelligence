@@ -1,0 +1,10 @@
+doc_id,jurisdiction,path,extra_terms,note
+B1-01,St. Lawrence County,eval/runs/2026-12-06-batch1/st-lawrence/raw/7a7e69227b396ec0.pdf,"X000829;182,200;Board of Legislators Monday, January 2, 2024",Organizational meeting 2024-01-02
+B1-02,St. Lawrence County,eval/runs/2026-12-06-batch1/st-lawrence/raw/6f74bd7e990d2e86.pdf,"X000829;182,200;Resolution No. 25-2024",2024 certified resolutions
+B1-03,Greene County,eval/runs/2026-12-06-batch1/greene/raw/fadf5a62a0339e86.pdf,"X000705;44,556",RPTS 2021 annual report
+B1-04,Greene County,eval/runs/2026-12-06-batch1/greene/raw/f87e1ce990cc2407.pdf,,RPTS 2020 annual report
+B1-05,Schuyler County,eval/runs/2026-12-06-batch1/schuyler/raw/ddf03f498904b33e.pdf,"X000939;31,627;The January 12, 2026",Minutes 2026
+B1-06,Schuyler County,eval/runs/2026-12-06-batch1/schuyler/raw/ad1f18fd46e4791d.pdf,"49,400;The February 10, 2025",Minutes 2025
+B1-07,Schuyler County,eval/runs/2026-12-06-batch1/schuyler/raw/c265631c914da904.pdf,"47,500;The February 14, 2022 Regular",Minutes 2022
+B1-08,Cortland County,eval/runs/2026-12-06-batch1/cortland/raw/d7f69747b3a0dc10.pdf,"X000737;56,900;Thursday, February 24, 2022;RESOLUTION NO. 61-22",2022 Journal of Proceedings
+B1-09,Cortland County,eval/runs/2026-12-06-batch1/cortland/raw/fbca4a1c26bf7df6.pdf,"X000737;33,790;A80205",2023 Journal of Proceedings (2024 budget)

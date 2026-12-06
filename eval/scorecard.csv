@@ -6,3 +6,15 @@ date,batch,jurisdiction,role,model,prompt_version,searches,fetches,blocked,rule_
 2026-12-06,new-counties,Erie County; Rockland County,baseline,sonnet,baseline v1,,,,,,,0,5,0,,,,,68901,0.4,4/4 reference facts plus 1 the reference missed
 2026-12-06,new-counties,Erie County; Rockland County,verification,opus,verification v1,,,,,,,0,,0,1,0,7,,78810,1.2,added 2 duplicates
 2026-12-06,discovery-v1,Chemung County,discovery,sonnet,discovery v1,5,29,1,2,2,0.06,8,,,,,,0,106935,6.8,legislature portal (CivicClerk) blocks agents; 2 requests before a subdomain's robots.txt
+2026-12-06,2026-12-06-batch1,Cortland County,discovery,sonnet,discovery v2,9,13,1,0,1,0.05,0,,,,,,0,103138,5.3,local approval of X000737 found (Res 61-22); IQM2 portal robots.txt timed out
+2026-12-06,2026-12-06-batch1,Greene County,discovery,sonnet,discovery v2,7,17,1,0,1,0.04,0,,,,,,0,92042,2.2,IQM2 minutes portal robots.txt timed out; 2021 upgrade confirmed without an amount
+2026-12-06,2026-12-06-batch1,Schuyler County,discovery,sonnet,discovery v2,5,13,0,0,3,0.17,0,,,,,,1,93832,3.4,approvals for 2022 and 2025 cycles found; 2017 to 2021 minutes not online
+2026-12-06,2026-12-06-batch1,St. Lawrence County,discovery,sonnet,discovery v2,6,43,1,0,2,0.04,0,,,,,,0,95519,4.7,"local approval of X000829 found (Res 25-2024); 43 fetches, over budget"
+2026-12-06,2026-12-06-batch1,Cortland County,check,opus,check v1,,,,,,,,3,0,1,0,2,,,,
+2026-12-06,2026-12-06-batch1,Cortland County,baseline,sonnet,baseline v1 + batch notes,,,,,,,,3,0,,,,,,,
+2026-12-06,2026-12-06-batch1,Schuyler County,check,opus,check v1,,,,,,,,3,0,2,0,3,,,,
+2026-12-06,2026-12-06-batch1,Schuyler County,baseline,sonnet,baseline v1 + batch notes,,,,,,,,3,0,,,,,,,
+2026-12-06,2026-12-06-batch1,St. Lawrence County,check,opus,check v1,,,,,,,,4,0,0,2,2,,,,
+2026-12-06,2026-12-06-batch1,St. Lawrence County,baseline,sonnet,baseline v1 + batch notes,,,,,,,,4,0,,,,,,,
+2026-12-06,2026-12-06-batch1,all (batch total),baseline,sonnet,baseline v1 + batch notes,,,,,,,,,,,,,,99992,0.8,tokens and time for the whole batch
+2026-12-06,2026-12-06-batch1,all (batch total),check,opus,check v1,,,,,,,,,,,,,,94677,2.0,tokens and time for the whole batch

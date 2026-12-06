@@ -3,17 +3,17 @@ org-albany-county,Albany County,local_government,ny-county-albany,
 org-allegany-county,Allegany County,local_government,ny-county-allegany,created by import
 org-chemung-county,Chemung County,local_government,ny-county-chemung,created by import
 org-city-of-albany,City of Albany,local_government,ny-city-albany,
-org-cortland-county,Cortland County,local_government,ny-county-cortland,created by import
+org-cortland-county,Cortland County,local_government,ny-county-cortland,
 org-eagleview,EagleView,vendor,,Named 'Eagleview' in Erie Resolution 26 of 2026; legal entity not stated there
 org-erie-county,Erie County,local_government,ny-county-erie,
-org-greene-county,Greene County,local_government,ny-county-greene,created by import
+org-greene-county,Greene County,local_government,ny-county-greene,
 org-new-york-city,New York City,local_government,ny-city-new-york,created by import
 org-nys-its,NYS Office of Information Technology Services,state_agency,ny-state,
 org-ontario-county,Ontario County,local_government,ny-county-ontario,created by import
 org-rockland-county,Rockland County,local_government,ny-county-rockland,
 org-sanborn,The Sanborn Map Company Inc,vendor,,
-org-schuyler-county,Schuyler County,local_government,ny-county-schuyler,created by import
-org-st-lawrence-county,St. Lawrence County,local_government,ny-county-st-lawrence,created by import
+org-schuyler-county,Schuyler County,local_government,ny-county-schuyler,
+org-st-lawrence-county,St. Lawrence County,local_government,ny-county-st-lawrence,
 org-town-of-bethlehem,Town of Bethlehem,local_government,ny-town-bethlehem,
 org-ulster-county,Ulster County,local_government,ny-county-ulster,created by import
 org-warren-county,Warren County,local_government,ny-county-warren,

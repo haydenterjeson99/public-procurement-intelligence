@@ -1,0 +1,4 @@
+record_type,record_id,merged_into_type,merged_into_id,merged_on,reason
+project,ob-x000737,project,cor-2022-ortho-upgrade,2026-12-06,Open Book X000737 attached to Cortland Resolution 61-22 (link inferred: term and county match)
+project,ob-x000829,project,stl-2024-ortho-upgrade,2026-12-06,Open Book X000829 attached to St. Lawrence Resolution 25-2024 (link inferred: term and county match)
+project,ob-x000939,project,sch-2025-ortho-upgrade,2026-12-06,Open Book X000939 attached to Schuyler Resolution 25 of 2026 (link inferred: same amount and end date)

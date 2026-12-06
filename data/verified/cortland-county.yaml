@@ -1,0 +1,36 @@
+# Cortland County: 2022 orthoimagery upgrade through the state program.
+# Batch 1 of the research loop (eval/runs/2026-12-06-batch1). Checked 2026-12-06.
+
+projects:
+  - id: cor-2022-ortho-upgrade
+    title: Cortland County 2022 orthoimagery upgrade (1 ft to 0.5 ft) through NYS ITS
+    buyer: org-cortland-county
+    product_category: orthoimagery_upgrade
+    product_description: Upgrade from 1-foot to 0.5-foot (6 inch) orthoimagery
+    notes: "Authorized up to $56,900; Open Book X000737 is $33,790.25. The 2024 budget lists a 2022 actual of $33,790.25 on the account the resolution charged, but that account also received $200,000 for a planning study in 2022, so the line is not recorded as a payment (lead L-017)."
+    service_areas:
+      source: S-COR-001
+      full: [ny-county-cortland]
+    events:
+      - id: cor-2022-ortho-upgrade/approved
+        stage: approved
+        date: 2022-02-24
+        amount: 56900
+        amount_type: authorization_ceiling
+        identifier: Cortland County Resolution No. 61-22
+        parties: {buyer: org-cortland-county, seller: org-nys-its}
+        evidence:
+          - {field: amount, source: S-COR-001, passage: "amount not to exceed of $56,900.00"}
+          - {field: identifier, source: S-COR-001, passage: "RESOLUTION NO. 61-22"}
+          - {field: event_date, source: S-COR-001, passage: "Thursday, February 24, 2022 6:00 PM Board Room"}
+      - id: cor-2022-ortho-upgrade/budget-amendment
+        stage: budgeted
+        date: 2022-02-24
+        amount: 56900
+        amount_type: budget_amendment
+        identifier: Cortland County Resolution No. 61-22
+        parties: {buyer: org-cortland-county}
+        notes: "Increase to A80205.54055 Professional Services, funded from appropriated fund balance."
+        evidence:
+          - {field: amount, source: S-COR-001, passage: "A80205.54055 Professional Services $56,900.00"}
+    link_contracts: {X000737: inferred}

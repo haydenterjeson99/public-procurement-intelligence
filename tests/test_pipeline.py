@@ -295,6 +295,20 @@ class TestDatabaseOnlyGrows(Base):
             self.run_build()
         self.assertIn("never shrinks", str(cm.exception))
 
+    def test_merge_needs_an_existing_target(self):
+        path = os.path.join(ROOT, "data", "verified", "merges.yaml")
+        with open(path) as f:
+            original = f.read()
+        try:
+            with open(path, "w") as f:
+                f.write(original.replace("to: project cor-2022-ortho-upgrade", "to: project no-such-project"))
+            with self.assertRaises(B.BuildError) as cm:
+                self.run_build()
+            self.assertIn("merges.yaml", str(cm.exception))
+        finally:
+            with open(path, "w") as f:
+                f.write(original)
+
     def test_new_records_are_added_to_the_ledger(self):
         db, _ = self.run_build()
         con = duckdb.connect(db, read_only=True)

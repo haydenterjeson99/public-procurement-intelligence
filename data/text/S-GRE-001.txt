@@ -1,0 +1,40 @@
+# B1-03: Greene County, eval/runs/2026-12-06-batch1/greene/raw/fadf5a62a0339e86.pdf
+# 37 of 4216 lines kept
+----- [excerpt from line 250] -----
+• Processed 6 Boundary Line Agreements (1 in 2020). A 500% increase. 
+• Processed 12 Abandonment of Subdivisions (5 in 2020). A 140% increase.
+• Processed 223 Recorded Plat Maps. (124 in 2020). An 80% increase. 
+• Processed 372 Revisions to Greene County’s Tax Maps (231 in 2020). A 61% increase.
+• Continued updates of tax parcels on the GreeneWebMap. 
+• Continued Assessment & Parcel History updates to ImageMate Online. 
+• Completed the update of the tax parcel physical addresses in Tax Map and Assessment databases 
+to interface with E911 addressing. 
+GEOGRAPHIC INFORMATION SYSTEM (GIS) 
+• Continue to work with Greene County Emergency Services staff to update and enhance the data 
+and mapping included in the EOC CAD and Mobile systems. 
+• Created and/or edited more than 266 Address Points, compared to 159 in 2020, in the New York
+State Street and Address Management (SAM) portal. This data populates the E911 Computer 
+Aided Dispatch (CAD) systems, the Greene County Web Map and is used to complete analysis 
+for many GIS projects. 
+• Partnered with the NYS GIS Program Office to enhance the 2021 flight for the County’s digital 
+orthoimagery from 12” to 6” resolution. Thank you to the Legislature for providing the funding
+for this important upgrade. The new imagery was delivered to the County in November and is 
+available in the Greene Web Map application for use by all. 
+ 
+9 of 64
+• With the 2021 digital orthoimagery we have been able to locate new structures since 2016 and
+move address points being used in E911 to more precise locations. 
+• The department provided extensive mapping and analytic support to Greene County’s Broadband
+Initiative. Using Addresses versus Census Block data allowed for identification of the “last mile”
+households that do not have access to adequate high-speed internet. 
+• Migrated more of the Highway data to our fledgling Enterprise GIS to prepare for sign collection 
+and mapping.
+• The Greene Web Map at https://gis.gcgovny.com/greenewebmap/ launched on December 23,
+2019 and has had 141,524 views throughout the year (average of 392 views per day). 
+• Developed and Launched the new Greene County Polling Site Finder application hosted on the 
+Greene County Board of Elections web page. It had 5,637 views which supported the November
+2021 elections. 
+ 
+  
+10 of 64
+• Numerous mapping and analysis projects completed. A few examples:

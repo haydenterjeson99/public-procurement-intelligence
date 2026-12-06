@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-06",
+ "names": {"st-lawrence": "St. Lawrence County", "greene": "Greene County", "schuyler": "Schuyler County", "cortland": "Cortland County"},
+ "models": {"discovery": "sonnet", "baseline": "sonnet", "check": "opus"},
+ "prompt_versions": {"discovery": "discovery v2", "baseline": "baseline v1 + batch notes", "check": "check v1"},
+ "tokens": {"st-lawrence": 95519, "greene": 92042, "schuyler": 93832, "cortland": 103138, "baseline": 99992, "check": 94677},
+ "minutes": {"st-lawrence": 4.7, "greene": 2.2, "schuyler": 3.4, "cortland": 5.3, "baseline": 0.8, "check": 2.0},
+ "loaded": {"St. Lawrence County": 2, "Greene County": 0, "Schuyler County": 3, "Cortland County": 2},
+ "new_purchases": {"St. Lawrence County": 0, "Greene County": 0, "Schuyler County": 1, "Cortland County": 0},
+ "notes": {
+  "st-lawrence": "local approval of X000829 found (Res 25-2024); 43 fetches, over budget",
+  "greene": "IQM2 minutes portal robots.txt timed out; 2021 upgrade confirmed without an amount",
+  "schuyler": "approvals for 2022 and 2025 cycles found; 2017 to 2021 minutes not online",
+  "cortland": "local approval of X000737 found (Res 61-22); IQM2 portal robots.txt timed out"
+ }
+}

@@ -29,6 +29,10 @@ organizations:
   - {id: org-sanborn, name: The Sanborn Map Company Inc, kind: vendor}
   - {id: org-erie-county, name: Erie County, kind: local_government, jurisdiction: ny-county-erie}
   - {id: org-rockland-county, name: Rockland County, kind: local_government, jurisdiction: ny-county-rockland}
+  - {id: org-st-lawrence-county, name: St. Lawrence County, kind: local_government, jurisdiction: ny-county-st-lawrence}
+  - {id: org-schuyler-county, name: Schuyler County, kind: local_government, jurisdiction: ny-county-schuyler}
+  - {id: org-cortland-county, name: Cortland County, kind: local_government, jurisdiction: ny-county-cortland}
+  - {id: org-greene-county, name: Greene County, kind: local_government, jurisdiction: ny-county-greene}
   - {id: org-eagleview, name: EagleView, kind: vendor, notes: "Named 'Eagleview' in Erie Resolution 26 of 2026; legal entity not stated there"}
 
 aliases:
@@ -36,6 +40,10 @@ aliases:
   "WARREN COUNTY OF": org-warren-county
   "Office of Information Technology Services": org-nys-its
   "THE SANBORN MAP COMPANY INC": org-sanborn
+  "ST LAWRENCE COUNTY OF": org-st-lawrence-county
+  "SCHUYLER COUNTY OF": org-schuyler-county
+  "CORTLAND COUNTY OF": org-cortland-county
+  "GREENE COUNTY OF": org-greene-county
 
 coverage:
   - {jurisdiction: ny-county-albany, source_type: legislature (Legistar), date_from: 2020-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "Title search only; matters before 2020 not checked; purchasing and bid pages not checked"}
@@ -50,3 +58,9 @@ coverage:
   - {jurisdiction: ny-state, source_type: Open Book contracts, date_from: 2014-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "ITS revenue contracts and named vendors only; agreements at or under $25000 are not in Open Book"}
   - {jurisdiction: ny-county-chemung, source_type: county website and budgets, date_from: 2016-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "Discovery test run (eval/results/2026-12-06-discovery.md). Budgets 2016 to 2023 are scans with no text layer; bids page disallowed for AI agents"}
   - {jurisdiction: ny-county-chemung, source_type: legislature (CivicClerk), last_success: 2026-12-06, status: blocked, gaps: "chemungcony.portal.civicclerk.com robots.txt disallows ClaudeBot and GPTBot; agendas, minutes and resolutions not read"}
+  - {jurisdiction: ny-county-st-lawrence, source_type: certified resolutions and minutes, date_from: 2017-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "Batch 1: 2017 and 2020 to 2024 certified resolutions keyword-searched; 2016, 2018, 2019, 2025 and 2026 files not read"}
+  - {jurisdiction: ny-county-schuyler, source_type: legislature minutes, date_from: 2016-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "Batch 1: 2016 and 2022 to 2026 minutes searched; 2017 to 2021 minutes not linked on the county site"}
+  - {jurisdiction: ny-county-cortland, source_type: journals of proceedings, date_from: 2020-01-01, date_to: 2023-12-31, last_success: 2026-12-06, status: partial, gaps: "Batch 1: 2020 to 2023 journals searched; 2016 to 2019 and 2024 on not read"}
+  - {jurisdiction: ny-county-cortland, source_type: legislature meeting portal (IQM2), last_success: 2026-12-06, status: blocked, gaps: "cortlandcountyny.iqm2.com robots.txt could not be read (timed out twice), so tools/fetch.py did not fetch"}
+  - {jurisdiction: ny-county-greene, source_type: real property tax services reports, date_from: 2020-01-01, date_to: 2021-12-31, last_success: 2026-12-06, status: partial, gaps: "Batch 1: the 2021 report confirms a county-funded 2021 upgrade with no amount; the 2020 report mentions an EagleView presentation, no purchase"}
+  - {jurisdiction: ny-county-greene, source_type: legislature agendas and minutes (IQM2), last_success: 2026-12-06, status: blocked, gaps: "greenecountyny.iqm2.com robots.txt could not be read (timed out twice), so tools/fetch.py did not fetch"}
