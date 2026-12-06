@@ -12,7 +12,7 @@ Tracks New York public spending on geospatial imagery from public records. Plan 
 - The README journal is Hayden's own writing. Claude keeps `docs/run-log.md` (facts) and drafts `docs/journal-notes.md`.
 - No money changes hands (decided 2026-12-06). Hayden pays for nothing: no paid data, subscriptions, APIs or record fees. The site is free to viewers: no paywall, donations or checkout. Tracking what governments pay for is the point and stays in scope.
 - No hand labeling (decided 2026-12-06). Hayden will not label documents; the tool extracts the facts. Evaluations use automatic source checks and a model-made reference key, labeled as such.
-- Repo stays private until Hayden picks code and data licenses.
+- Licenses (decided 2026-12-06): MIT for code (`LICENSE`), CC BY 4.0 for compiled data (`LICENSE-DATA.md`). The map is public on Cloudflare Pages. The GitHub repo stays private unless Hayden asks to make it public.
 - Writing rules from the global CLAUDE.md apply (no AI patterns, no em dashes).
 
 ## Housekeeping
