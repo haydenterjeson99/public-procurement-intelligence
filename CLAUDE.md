@@ -7,7 +7,7 @@ Tracks New York public spending on geospatial imagery from public records. Plan 
 - Every published fact carries source URL, date checked and the supporting passage or page.
 - Keep estimates, appropriations, award ceilings, amendments and payments distinct. Never infer a payment from an award.
 - A lead you cannot verify stays in `registry/leads.csv` as unresolved.
-- FOIL: log records that look FOIL-only as leads. Ask Hayden before filing anything.
+- FOIL: no requests for now (decided 2026-12-06). Log records that look FOIL-only as leads and don't draft or suggest requests. If Hayden later asks for one, Claude drafts it and also sends the email or submits the portal form; Hayden does not handle FOIL paperwork.
 - Follow each site's terms of use and robots.txt; record sources that forbid automated access.
 - The README journal is Hayden's own writing. Claude keeps `docs/run-log.md` (facts) and drafts `docs/journal-notes.md`.
 - Repo stays private until Hayden picks code and data licenses.

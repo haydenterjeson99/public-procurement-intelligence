@@ -21,7 +21,7 @@ What failed
 - The 2017 resolution is a scanned PDF with no text layer.
 
 Open questions worth a sentence
-- Should FOIL start now for the payment records (L-001 to L-003)?
+- FOIL is on hold (decided 2026-12-06). Payment records (L-001 to L-003) stay open leads until then.
 - Is following the money to ITS enough, or does the map need the vendor too? (The vendor link is still an inference.)
 - Search cost: one Legistar API call did what a dozen web searches could not. Worth testing whether other counties use Legistar.
 

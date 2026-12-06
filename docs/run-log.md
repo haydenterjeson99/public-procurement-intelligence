@@ -28,7 +28,7 @@ Records verified (each against the source document text):
 
 Not verified: any payment amount or date; which vendor contract produced the 2024 Albany upgrade; Resolution 56 of 2017 (scanned PDF, not OCR'd).
 
-FOIL: none filed. Leads L-001 to L-004 may need FOIL. Waiting on Hayden.
+FOIL: none filed. Leads L-001 to L-004 may need FOIL; Hayden put FOIL on hold on 2026-12-06.
 
 Tools written: `tools/legistar_search.py`, `tools/legistar_matter.py`.
 
