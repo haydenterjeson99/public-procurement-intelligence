@@ -2,7 +2,7 @@
 
 Live at https://public-procurement-intelligence.pages.dev since 2026-12-06.
 
-The site is the `site/` folder: plain files, no build step. It is hosted on Cloudflare Pages (free plan, no card) from this private GitHub repo, so the code stays private and the map is public.
+The site is the `site/` folder: plain files, no build step. It is hosted on Cloudflare Pages (free plan, no card) from this GitHub repo, which is public since 2026-12-06.
 
 Settings in Cloudflare (Workers & Pages, project `public-procurement-intelligence`):
 - Git repository: haydenterjeson99/public-procurement-intelligence, production branch `main`
