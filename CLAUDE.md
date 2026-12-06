@@ -10,6 +10,7 @@ Tracks New York public spending on geospatial imagery from public records. Plan 
 - FOIL: no requests for now (decided 2026-12-06). Log records that look FOIL-only as leads and don't draft or suggest requests. If Hayden later asks for one, Claude drafts it and also sends the email or submits the portal form; Hayden does not handle FOIL paperwork.
 - Follow each site's terms of use and robots.txt; record sources that forbid automated access.
 - The README journal is Hayden's own writing. Claude keeps `docs/run-log.md` (facts) and drafts `docs/journal-notes.md`.
+- No money changes hands (decided 2026-12-06). Hayden pays for nothing: no paid data, subscriptions, APIs or record fees. The site is free to viewers: no paywall, donations or checkout. Tracking what governments pay for is the point and stays in scope.
 - Repo stays private until Hayden picks code and data licenses.
 - Writing rules from the global CLAUDE.md apply (no AI patterns, no em dashes).
 
