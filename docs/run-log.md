@@ -119,3 +119,14 @@ What was done:
 5. New-county pipeline test: see `eval/results/2026-12-06-new-counties.md`. Both models found all four reference facts plus the carry-forward the hand record missed; Opus added two duplicates.
 6. Site restyled with the brand guide (Newsreader, Inter, IBM Plex Mono from Google Fonts; Radar blue accent; PI mark; key-number tiles; method note). Opportunities view lists open and closed bids.
 7. Licenses chosen by Hayden: MIT (code), CC BY 4.0 (data). Published on Cloudflare Pages at https://public-procurement-intelligence.pages.dev from `main`, output folder `site`. Checked live: map, key numbers and the Opportunities list (both Rockland bids, Erie RFP) load.
+
+## 2026-12-06: dashboard, database ledger, weekly bid check, discovery test
+
+Model: Claude Opus 5.5 (main session); one subagent on `sonnet` for the discovery test.
+
+What was done:
+1. Side panel: steps of a purchase are now one block each (stage, amount, date, contract number, source publisher) in place of a five-column table that wrapped and ran off the panel. The panel column is wider and stacks under the map below 960px. Stage and section names are in plain words. Open Book purchases get titles like "Chemung County: <description> (X000940)".
+2. Database tab on the site: row counts per table with links to the CSVs on GitHub, and coverage by county.
+3. The database only grows: `data/ledger.csv` lists every source, organization, project, event and lead ID loaded (126 at the start); a build missing one stops. `data/verified/site.yaml` hides records from the site without removing them. Every table is written to `data/export/*.csv`. See DATABASE.md. 4 new tests, 31 pass.
+4. `tools/check_contract_reporter.py` searches 13 terms in open and closed Contract Reporter ads, saves `data/snapshots/nyscr-<date>.json`, appends new ads to `data/watch/nyscr-seen.csv`. First run: 26 searches, 5 ads, 2 look like imagery (the two Rockland ads already recorded). `.github/workflows/contract-reporter.yml` runs it every Monday and opens a GitHub issue for new imagery ads.
+5. Discovery role test on Chemung County: 34 searches, 2 useful sources, no new purchase. The legislature portal (CivicClerk) blocks AI agents; budgets 2016 to 2023 are scans. Two requests went to the CivicClerk API host before its robots.txt was read; nothing from them was used. Results: `eval/results/2026-12-06-discovery.md`. Lead L-015 added.

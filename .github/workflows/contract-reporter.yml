@@ -1,0 +1,37 @@
+# Weekly check of the NYS Contract Reporter for imagery bids (tools/check_contract_reporter.py).
+# Free: GitHub Actions minutes on a public repo. Closed ads leave the list after about two months,
+# so this keeps a dated copy each week. New ads that look like imagery work open an issue,
+# which emails the repo owner. Nothing is added to the database without a person checking it.
+name: Contract Reporter weekly check
+
+on:
+  schedule:
+    - cron: "17 13 * * 1"   # Mondays 13:17 UTC (8:17 or 9:17 in New York)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Search the Contract Reporter
+        run: python tools/check_contract_reporter.py --report new-ads.md
+      - name: Save the snapshot and the seen list
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshots/nyscr-*.json data/watch/nyscr-seen.csv
+          git diff --cached --quiet || git commit -m "Contract Reporter weekly check $(date -u +%F)"
+          git push
+      - name: Open an issue for new imagery ads
+        if: hashFiles('new-ads.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "New imagery bid on the Contract Reporter ($(date -u +%F))" --body-file new-ads.md
