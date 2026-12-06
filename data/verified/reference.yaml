@@ -27,6 +27,9 @@ organizations:
   - {id: org-city-of-albany, name: City of Albany, kind: local_government, jurisdiction: ny-city-albany}
   - {id: org-town-of-bethlehem, name: Town of Bethlehem, kind: local_government, jurisdiction: ny-town-bethlehem}
   - {id: org-sanborn, name: The Sanborn Map Company Inc, kind: vendor}
+  - {id: org-erie-county, name: Erie County, kind: local_government, jurisdiction: ny-county-erie}
+  - {id: org-rockland-county, name: Rockland County, kind: local_government, jurisdiction: ny-county-rockland}
+  - {id: org-eagleview, name: EagleView, kind: vendor, notes: "Named 'Eagleview' in Erie Resolution 26 of 2026; legal entity not stated there"}
 
 aliases:
   "ALBANY COUNTY OF": org-albany-county
@@ -41,4 +44,7 @@ coverage:
   - {jurisdiction: ny-town-bethlehem, source_type: town board agendas (CivicPlus), date_from: 2016-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "Keyword search returned nothing"}
   - {jurisdiction: ny-county-warren, source_type: board resolutions, date_from: 2021-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "Three resolutions found by web search; index not browsed"}
   - {jurisdiction: ny-county-ulster, source_type: county website, last_success: 2026-12-06, status: blocked, gaps: "ulstercountyny.gov robots.txt blocks AI agents (S-ULS-001); the Open Book agreement X000706 is shown from state records"}
+  - {jurisdiction: ny-county-erie, source_type: legislature minutes and purchasing, date_from: 2025-12-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "Found by web search; 2026 minutes for meetings 4 to 8 checked; contract, payments and older imagery buys not checked"}
+  - {jurisdiction: ny-county-rockland, source_type: NYS Contract Reporter listings, date_from: 2026-10-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "County and legislature sites refuse scripted downloads; awards for the two 2026 solicitations not found"}
+  - {jurisdiction: ny-state, source_type: NYS Contract Reporter, date_from: 2026-10-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "Title keyword search of open ads and of closed ads still listed (about two months); ad details need a free login"}
   - {jurisdiction: ny-state, source_type: Open Book contracts, date_from: 2014-01-01, date_to: 2026-12-06, last_success: 2026-12-06, status: partial, gaps: "ITS revenue contracts and named vendors only; agreements at or under $25000 are not in Open Book"}

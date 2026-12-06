@@ -106,3 +106,16 @@ Checks:
 - Link check: Warren, City of Albany, Bethlehem, gis.ny.gov and orthos.its.ny.gov links answer 200. All Albany County Legistar links failed on 2026-12-06 after working earlier the same day: the Legistar API returns "A network-related or instance-specific error occurred while establishing a connection to SQL Server", and the attachment host resets TLS connections. A Granicus outage; recheck with `tools/check_links.py`. Ulster was not fetched (robots.txt).
 
 Fixed while testing: a requested $41,000 ceiling displayed as "authorized ceiling" (now "ceiling requested, not authorized"); the service-area note said "made and paid for" (no payment is documented); a year-only budget date displayed as 2024-01-01; Bethlehem's 2021 contribution was missing from its panel (contributor role added).
+
+## 2026-12-06: after Session 3 (bids, new counties, branding)
+
+Model: Claude Opus 5.5 (main session); subagents on `sonnet` and `opus` for the new-county test. Browser work in Claude in Chrome.
+
+What was done:
+1. NYS Contract Reporter (nyscr.ny.gov, no robots.txt): the ad list is public; details need a free login (not created). Open ads searched by title for orthoimagery, orthophoto, imagery, LiDAR, planimetric, photogrammetry, Pictometry, oblique, change detection, aerial, mapping: no imagery bid open. Closed ads (kept about two months) gave two Rockland County bids: CR# 2140294 "High Resolution Aerial Imagery & Geospatial Data Products" (issued 2026-10-27, due 2026-11-23) and CR# 2139730 street level imagery and LiDAR (issued 2026-10-08, due 2026-10-29). Saved as S-NYS-009.
+2. Erie County (new): RFP #2025-050VF (issued 2025-12-05, due 2025-12-22, about 1,060 sq mi, three flights 2026 to 2030), committee agenda 2026-02-12, and Legislature Resolution No. 26 of 2026 (adopted 2026-02-26, 6-0) authorizing a contract with EagleView up to $811,668 and a carry-forward of $811,688. The county's text gives two RFP numbers (#2025-050VF and #2025-037VF) and the two amounts; both recorded as written.
+3. Rockland County: its county and legislature sites return Akamai "Access Denied" to scripted requests; robots.txt (read in Chrome) does not disallow public pages. A search snippet points to a 2021 EagleView bond resolution up to $669,615 (lead L-012). Awards for the 2026 bids not found (L-013).
+4. Build: quotes are now also checked against `data/text/<source_id>.txt`. All 27 local passages found. 27 tests pass.
+5. New-county pipeline test: see `eval/results/2026-12-06-new-counties.md`. Both models found all four reference facts plus the carry-forward the hand record missed; Opus added two duplicates.
+6. Site restyled with the brand guide (Newsreader, Inter, IBM Plex Mono from Google Fonts; Radar blue accent; PI mark; key-number tiles; method note). Opportunities view lists open and closed bids.
+7. Publishing prepared in `docs/publishing.md`; not done (needs licenses and a Cloudflare account).

@@ -1,0 +1,50 @@
+# Erie County: county-wide orthoimagery and oblique imagery, bought directly from a vendor
+# (not through the state program). Checked 2026-12-06.
+
+projects:
+  - id: erie-2026-ortho-oblique
+    title: Erie County county-wide orthoimagery and oblique imagery, 2026 to 2030 (three flights)
+    buyer: org-erie-county
+    product_category: orthoimagery_and_oblique
+    product_description: "Natural color orthoimagery and oblique imagery, Spring 2026, 2028 and 2030; 3-inch GSD in developed areas (about 554 sq mi) and 6-inch elsewhere; web viewer and ArcGIS add-in"
+    area_value: 1060
+    area_unit: square miles (approximate county land area, per the RFP)
+    area_source: S-ERI-001
+    notes: "The resolution cites RFP #2025-037VF; the RFP document is numbered #2025-050VF. The carry-forward clause says $811,688 against a ceiling of $811,668. Both are as written in the county's records. No unit price: the amount is an authorization ceiling for three flights plus a viewer, not a contract price per flight."
+    service_areas:
+      source: S-ERI-001
+      full: [ny-county-erie]
+    events:
+      - id: erie-2026-ortho-oblique/solicited
+        stage: solicited
+        date: 2025-12-05
+        deadline: 2025-12-22
+        identifier: "Erie County RFP #2025-050VF"
+        parties: {buyer: org-erie-county}
+        evidence:
+          - {field: identifier, source: S-ERI-001, passage: "RFP #2025-050VF", locator: cover page}
+          - {field: event_date, source: S-ERI-001, passage: "RFP Issue Date: December 5, 2025", locator: cover page}
+          - {field: deadline, source: S-ERI-001, passage: "Due Date: December 22, 2025 at or before 3:00pm", locator: cover page}
+      - id: erie-2026-ortho-oblique/approved
+        stage: approved
+        date: 2026-02-26
+        amount: 811668
+        amount_type: authorization_ceiling
+        identifier: "Erie County Resolution No. 26 of 2026 (Comm. 3E-23)"
+        parties: {buyer: org-erie-county, vendor: org-eagleview}
+        notes: "Adopted with Energy & Environment Committee Report No. 2 (committee met 2026-02-12). Five-year, three flight contract. Signed contract and payments not found."
+        evidence:
+          - {field: amount, source: S-ERI-003, passage: "enter into contract with Eagleview for a five-year, three flight orthoimagery and oblique imagery acquisition project in an amount not to exceed $811,668", locator: "minutes p. 110"}
+          - {field: identifier, source: S-ERI-003, passage: "RESOLUTION NO. 26", locator: "minutes p. 109"}
+          - {field: event_date, source: S-ERI-003, passage: "FEBRUARY 26, 2026", locator: "minutes page header"}
+          - {field: stage, source: S-ERI-002, passage: "Authorization to Enter into Contract with Eagleview for the Acquisition of County- Wide Orthoimagery & Oblique Imagery", locator: "committee agenda item 10"}
+      - id: erie-2026-ortho-oblique/carry-forward
+        stage: budgeted
+        date: 2026-02-26
+        amount: 811688
+        amount_type: budget_amendment
+        identifier: "Erie County Resolution No. 26 of 2026 (Comm. 3E-23)"
+        parties: {buyer: org-erie-county}
+        notes: "Moves 2025 adopted funds (Fund 110, Funds Center 16200, Account 516020) into 2026. The figure is $20 above the $811,668 ceiling in the same resolution, as written. Added after both the Sonnet pass and the Opus check extracted it (2026-12-06)."
+        evidence:
+          - {field: amount, source: S-ERI-003, passage: "carry-forward $811,688 in available funds within the Department of Environment and Planning", locator: "minutes p. 110"}

@@ -71,8 +71,10 @@ def parse_date(v):
 # ---------- text of local source copies, for passage checks ----------
 
 def source_text_map():
-    """source_id -> extracted text, for sources with a local copy in eval/sources."""
+    """source_id -> extracted text, from eval/sources (via its manifest) and data/text/<source_id>.txt."""
     out = {}
+    for path in sorted(glob.glob(p("data", "text", "*.txt"))):
+        out[os.path.splitext(os.path.basename(path))[0]] = read_text(path)
     man = p("eval", "manifest.csv")
     if not os.path.exists(man):
         return out

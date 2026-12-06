@@ -106,6 +106,22 @@ class TestRealData(Base):
                                               WHERE jurisdiction_id = 'ny-village-ballston-spa' AND within_id LIKE 'ny-town-%'""").fetchall()}
         self.assertEqual(towns, {"ny-town-ballston", "ny-town-milton"})
 
+    def test_closed_solicitations_from_contract_reporter(self):
+        # Rockland's two bids are recorded with their deadlines but are not open after them.
+        db = shared_db()
+        con = duckdb.connect(db, read_only=True)
+        rows = con.execute("""SELECT identifier, deadline FROM events WHERE project_id LIKE 'rck-%' AND stage = 'solicited' ORDER BY deadline""").fetchall()
+        self.assertEqual([str(r[1]) for r in rows], ["2026-10-29", "2026-11-23"])
+        still_open = con.execute("SELECT count(*) FROM open_solicitations WHERE project_id LIKE 'rck-%' AND deadline < DATE '2026-12-06'").fetchone()[0]
+        self.assertEqual(still_open, 0)
+
+    def test_area_without_contract_price_gives_no_unit_price(self):
+        # Erie documents its area, but $811,668 is an authorization ceiling, not a contract price.
+        db = shared_db()
+        con = duckdb.connect(db, read_only=True)
+        self.assertEqual(con.execute("SELECT area_value FROM projects WHERE project_id='erie-2026-ortho-oblique'").fetchone()[0], 1060)
+        self.assertEqual(con.execute("SELECT count(*) FROM comparable_prices").fetchone()[0], 0)
+
     def test_every_verified_event_has_evidence(self):
         db = shared_db()
         con = duckdb.connect(db, read_only=True)

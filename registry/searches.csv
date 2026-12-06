@@ -26,3 +26,9 @@ search_date,tool,query,target,result_count,useful,notes
 2026-12-06,Legistar API,bodies endpoint for allegany chemung cortland greene ontario schuyler stlawrence warren dutchess (and *county variants),webapi.legistar.com,0 of 18,no,none of these counties use Legistar under those client names
 2026-12-06,web search,St. Lawrence / Chemung / Schuyler county resolution orthoimagery ITS,web,~50,no,only index pages and minutes compilations
 2026-12-06,web search,Warren County Board of Supervisors resolution orthoimagery upgrade NYS ITS 2022,web,19,yes,R593 2021 / R457 2022 / R086 2026 as single-resolution PDFs
+2026-12-06,NYSCR open ads,orthoimagery; orthophoto; imagery; planimetric; photogrammetry; pictometry; oblique; change detection,nyscr.ny.gov,0,yes,No open imagery solicitation statewide on 2026-12-06
+2026-12-06,NYSCR open ads,aerial; lidar; mapping,nyscr.ny.gov,2; 1; 4,no,"Hits were fiber construction, an energy study, engineering RFQs"
+2026-12-06,NYSCR closed ads,imagery; aerial; lidar; geospatial,nyscr.ny.gov,2,yes,Rockland CR# 2140294 and 2139730; no other imagery ads in the closed list (about two months kept)
+2026-12-06,web search,Rockland County purchasing High Resolution Aerial Imagery Geospatial Data Products RFP 2026,web,18,yes,No Rockland document; found Erie RFP #2025-050VF
+2026-12-06,web search,Erie County Legislature 2026 orthoimagery oblique contract award,web,16,yes,Feb 12 2026 committee agenda; minutes meeting 4 has Resolution 26
+2026-12-06,web search,Rockland County aerial imagery 2026 bid award legislature resolution,web,18,partial,Snippet of 2021 EagleView bond resolution; documents refuse scripted download (L-012)

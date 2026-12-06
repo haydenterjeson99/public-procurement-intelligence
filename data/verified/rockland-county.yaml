@@ -1,0 +1,41 @@
+# Rockland County: two imagery solicitations listed on the NYS Contract Reporter in fall 2026.
+# Both deadlines have passed. Awards not found yet (lead L-013). Checked 2026-12-06.
+
+projects:
+  - id: rck-2026-aerial-imagery
+    title: Rockland County high resolution aerial imagery and geospatial data products (2026 solicitation)
+    buyer: org-rockland-county
+    product_category: orthoimagery
+    product_description: High Resolution Aerial Imagery & Geospatial Data Products (title as advertised; full specifications need a free Contract Reporter login)
+    service_areas:
+      source: S-NYS-009
+      unknown: [ny-county-rockland]
+    events:
+      - id: rck-2026-aerial-imagery/solicited
+        stage: solicited
+        date: 2026-10-27
+        deadline: 2026-11-23
+        identifier: "NYS Contract Reporter CR# 2140294"
+        parties: {buyer: org-rockland-county}
+        evidence:
+          - {field: identifier, source: S-NYS-009, passage: "High Resolution Aerial Imagery & Geospatial Data Products", locator: closed opportunities list}
+          - {field: deadline, source: S-NYS-009, passage: "CR#: 2140294 Agency: Rockland County Division: General Services Issue date: 10/27/2026 Due date: 11/23/2026", locator: closed opportunities list}
+
+  - id: rck-2026-street-level
+    title: Rockland County street level panoramic imagery, LiDAR and GIS asset inventory (2026 solicitation)
+    buyer: org-rockland-county
+    product_category: other
+    product_description: Street Level Panoramic Imagery, LiDAR and GIS Asset Inventory Services (ground-level, not aerial)
+    service_areas:
+      source: S-NYS-009
+      unknown: [ny-county-rockland]
+    events:
+      - id: rck-2026-street-level/solicited
+        stage: solicited
+        date: 2026-10-08
+        deadline: 2026-10-29
+        identifier: "NYS Contract Reporter CR# 2139730"
+        parties: {buyer: org-rockland-county}
+        evidence:
+          - {field: identifier, source: S-NYS-009, passage: "Street Level Panoramic Imagery, LiDAR and GIS Asset Inventory Services", locator: closed opportunities list}
+          - {field: deadline, source: S-NYS-009, passage: "CR#: 2139730 Agency: Rockland County Issue date: 10/8/2026 Due date: 10/29/2026", locator: closed opportunities list}

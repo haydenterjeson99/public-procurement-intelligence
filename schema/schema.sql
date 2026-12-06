@@ -65,7 +65,7 @@ CREATE TABLE projects (
     project_id        VARCHAR PRIMARY KEY,      -- e.g. alb-2024-ortho-upgrade, ob-x000827
     title             VARCHAR NOT NULL,
     buyer_org_id      VARCHAR NOT NULL,
-    product_category  VARCHAR NOT NULL CHECK (product_category IN ('orthoimagery','orthoimagery_upgrade','oblique_imagery','planimetric','change_detection','lidar','imagery_and_lidar','other')),
+    product_category  VARCHAR NOT NULL CHECK (product_category IN ('orthoimagery','orthoimagery_upgrade','oblique_imagery','orthoimagery_and_oblique','planimetric','change_detection','lidar','imagery_and_lidar','other')),
     product_description VARCHAR,
     area_value        DOUBLE,                   -- documented survey area, only if a source states it
     area_unit         VARCHAR,
