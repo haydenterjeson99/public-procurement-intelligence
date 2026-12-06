@@ -1,0 +1,8 @@
+date,batch,jurisdiction,role,model,prompt_version,searches,fetches,blocked,rule_breaks,useful_sources,yield,scans,facts_extracted,unsupported,corrected,rejected,facts_loaded,new_purchases,tokens,minutes,notes
+2026-12-06,eval-15docs,fixed 15 documents,baseline,sonnet,baseline v1,,,,,,,2,33,0,,,,,86713,0.6,33/33 reference amounts; stage 31/35; buyer 35/35
+2026-12-06,eval-15docs,fixed 15 documents,extraction,haiku,extraction v1,,,,,,,2,39,0,,,,,109055,1.7,33/33 reference amounts; 3 duplicates; stage 31/36; buyer 30/36
+2026-12-06,eval-15docs,fixed 15 documents,verification,opus,verification v1,,,,,,,2,,0,15,0,,,98292,1.3,stage 36/36; added 1 fact and 4 extras
+2026-12-06,eval-15docs,fixed 15 documents,integration,sonnet,integration v1,,,,,,,,,,,,,,66007,0.3,grouping F1 1.0
+2026-12-06,new-counties,Erie County; Rockland County,baseline,sonnet,baseline v1,,,,,,,0,5,0,,,,,68901,0.4,4/4 reference facts plus 1 the reference missed
+2026-12-06,new-counties,Erie County; Rockland County,verification,opus,verification v1,,,,,,,0,,0,1,0,7,,78810,1.2,added 2 duplicates
+2026-12-06,discovery-v1,Chemung County,discovery,sonnet,discovery v1,5,29,1,2,2,0.06,8,,,,,,0,106935,6.8,legislature portal (CivicClerk) blocks agents; 2 requests before a subdomain's robots.txt

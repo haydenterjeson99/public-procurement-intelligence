@@ -8,3 +8,8 @@ __pycache__/
 data/raw/
 *.duckdb
 build/
+
+# research run downloads (text copies are kept for quote checks)
+eval/runs/**/raw/*
+!eval/runs/**/raw/*.txt
+eval/runs/**/last_request.json

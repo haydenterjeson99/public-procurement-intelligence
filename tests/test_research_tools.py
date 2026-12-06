@@ -1,0 +1,73 @@
+"""Tests for the research tools: fetch.py access rules and score_batch.py checks. No network."""
+import json, os, shutil, sys, tempfile, unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import fetch  # noqa: E402
+import score_batch  # noqa: E402
+
+
+def cached(run, origin, text, status=200):
+    os.makedirs(run, exist_ok=True)
+    with open(os.path.join(run, "robots.json"), "w") as f:
+        json.dump({origin: {"status": status, "text": text, "read": "2026-12-06"}}, f)
+
+
+class TestFetchRules(unittest.TestCase):
+    def setUp(self):
+        self.run = tempfile.mkdtemp()
+
+    def tearDown(self):
+        shutil.rmtree(self.run)
+
+    def test_site_wide_claudebot_block_refuses(self):
+        cached(self.run, "https://a.gov", "User-agent: ClaudeBot\nDisallow: /\n")
+        ok, reason, _ = fetch.robots("https://a.gov/page", self.run)
+        self.assertFalse(ok)
+        self.assertIn("ClaudeBot", reason)
+
+    def test_path_block_refuses_only_that_path(self):
+        cached(self.run, "https://a.gov", "User-agent: ClaudeBot\nDisallow: /bids.aspx\n")
+        self.assertFalse(fetch.robots("https://a.gov/bids.aspx", self.run)[0])
+        self.assertTrue(fetch.robots("https://a.gov/minutes", self.run)[0])
+
+    def test_gptbot_only_block_allows_and_says_so(self):
+        cached(self.run, "https://a.gov", "User-agent: GPTBot\nDisallow: /\n")
+        ok, reason, _ = fetch.robots("https://a.gov/x", self.run)
+        self.assertTrue(ok)
+        self.assertIn("GPTBot", reason)
+
+    def test_403_on_robots_is_a_refusal(self):
+        cached(self.run, "https://a.gov", "", status=403)
+        self.assertFalse(fetch.robots("https://a.gov/x", self.run)[0])
+
+    def test_missing_robots_allows(self):
+        cached(self.run, "https://a.gov", "", status=404)
+        self.assertTrue(fetch.robots("https://a.gov/x", self.run)[0])
+
+    def test_crawl_delay_is_read(self):
+        cached(self.run, "https://a.gov", "User-agent: *\nCrawl-delay: 10\n")
+        self.assertEqual(fetch.robots("https://a.gov/x", self.run)[2], 10.0)
+
+
+class TestScoreBatch(unittest.TestCase):
+    def test_fetch_before_robots_is_a_rule_break(self):
+        run = tempfile.mkdtemp()
+        os.makedirs(os.path.join(run, "c"))
+        with open(os.path.join(run, "c", "searches.jsonl"), "w") as f:
+            f.write(json.dumps({"tool": "fetch", "url": "https://b.gov/x"}) + "\n")
+            f.write(json.dumps({"tool": "robots.txt", "url": "https://a.gov/robots.txt"}) + "\n")
+            f.write(json.dumps({"tool": "fetch", "url": "https://a.gov/y"}) + "\n")
+            f.write(json.dumps({"tool": "web search", "query": "q"}) + "\n")
+        row = score_batch.discovery_row(run, "c")
+        self.assertEqual(row["rule_breaks"], 1)
+        self.assertEqual((row["searches"], row["fetches"]), (1, 2))
+        shutil.rmtree(run)
+
+    def test_amount_must_be_in_passage(self):
+        self.assertTrue(score_batch.amount_in(41000, "not to exceed $41,000 toward"))
+        self.assertFalse(score_batch.amount_in(41000, "not to exceed $14,000"))
+
+
+if __name__ == "__main__":
+    unittest.main()
