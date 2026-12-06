@@ -1,0 +1,30 @@
+# Draft notes for the journal
+
+Raw material for Hayden's dated README entries. Facts only; the voice and opinions are Hayden's to add.
+
+## For 2026-12-06 (Session 1)
+
+What was tried
+- Started with web search for county imagery resolutions. It mostly found old PDFs, and every Albany County link it returned was dead (404) after a site move.
+- Picked Ulster County first because its resolutions showed up in search. Then found its robots.txt blocks AI agents by name, so it was dropped.
+- Switched to Albany County, which had moved its legislature to Legistar. Legistar has a free public API, so one query by title ("Aerial") returned the 2024 resolution with the cover letter, the request form and the draft state agreement attached.
+
+What the sources showed
+- Most county "imagery spending" in New York under the state program is a payment to the state (ITS), not to a vendor. The county signs an agreement with ITS, ITS orders the upgrade from its vendor (Sanborn since 2020, Axis before).
+- Open Book has a filter that turns this into a list: ITS contracts of type "Revenue Generating" include every county upgrade agreement over $25,000. 17 agreements from 10 counties and New York City since 2016. New York City's latest is $1,681,300.
+- Albany County asked for the same $41,000 ceiling in 2021 and 2024. In 2021 the Town of Bethlehem and the City of Albany chipped in; in 2024 the county paid it all.
+
+What failed
+- Search engine results were stale for Albany County.
+- The CivicPlus agenda search for "imagery" on the City of Albany site found a resolution about murals.
+- Actual payments: not found anywhere public so far.
+- The 2017 resolution is a scanned PDF with no text layer.
+
+Open questions worth a sentence
+- Should FOIL start now for the payment records (L-001 to L-003)?
+- Is following the money to ITS enough, or does the map need the vendor too? (The vendor link is still an inference.)
+- Search cost: one Legistar API call did what a dozen web searches could not. Worth testing whether other counties use Legistar.
+
+What to change next
+- Start from the Open Book list and the Legistar API before web search.
+- Check robots.txt before the first request to any site.

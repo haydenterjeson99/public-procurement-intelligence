@@ -1,0 +1,25 @@
+search_date,tool,query,target,result_count,useful,notes
+2026-12-06,web search,NYS Digital Orthoimagery Program county upgrade resolution cost share gis.ny.gov,web,19,yes,found Ulster and Albany county resolutions; no state page on upgrade terms
+2026-12-06,web search,New York county legislature resolution orthoimagery upgrade NYS GIS Program Office 2024 OR 2025,web,15,partial,same Ulster/Albany results
+2026-12-06,web search,New York county resolution EagleView Pictometry contract assessor oblique imagery 2025,web,16,no,vendor marketing only; Milwaukee (WI) EagleView ending note is out of scope
+2026-12-06,web fetch,gis.ny.gov/orthoimagery and FAQ pages,gis.ny.gov,7 pages,partial,year table by county; no upgrade terms or vendor named
+2026-12-06,curl,albanycountyny.gov/home/showpublisheddocument/* (12 IDs from search results),albanycountyny.gov,0 of 12,no,all 404 after site move; search engine index is stale
+2026-12-06,Legistar API,MatterTitle contains Imagery,albanycounty,1,yes,21-080
+2026-12-06,Legistar API,MatterTitle contains Aerial,albanycounty,2,yes,21-080 and 24-732
+2026-12-06,Legistar API,MatterTitle contains Ortho,albanycounty,1,no,Orthopedics lease
+2026-12-06,Legistar API,MatterTitle contains Pictometry / EagleView / Planimetric / Change Detection / Lidar,albanycounty,0,no,none in titles
+2026-12-06,Legistar API,MatterTitle contains GIS,albanycounty,115,no,substring matches LEGISLATURE etc; useless term
+2026-12-06,Open Book,contract number X000827,all agencies,2,yes,Albany County ITS agreement + unrelated LIPA contract with same number
+2026-12-06,Open Book,agency ITS + type Revenue Generating,ITS,34,yes,17 orthoimagery agreements (10 counties + NYC); the best statewide lead list so far
+2026-12-06,Open Book,vendor contains SANBORN,all agencies,6,yes,ITS C000567 and C000835
+2026-12-06,Open Book,vendor contains AXIS,all agencies,29,yes,Axis Geospatial C300036; rest unrelated
+2026-12-06,Open Book,vendor contains PICTOMETRY,all agencies,3,yes,OGS centralized contract PT64410
+2026-12-06,Open Book,vendor contains EAGLEVIEW / EAGLE VIEW / QUANTUM SPATIAL / WOOLPERT / VEXCEL / NEARMAP / SURDEX,all agencies,0,no,
+2026-12-06,Open Book,vendor contains NV5 / KEYSTONE / GPI / DEWBERRY / MERRICK / CANDID,all agencies,many,no,unrelated engineering or name collisions
+2026-12-06,web search,NYS ITS statewide digital orthoimagery program contract vendor 2024 annual lot,web,16,yes,points to RFP C000835 (2025) and Sanborn
+2026-12-06,CivicPlus Agenda Center,imagery (2016-2026),albanyny.gov,24 links,no,dead end: 2021-02-01 Common Council hit is about Native American imagery murals on an overpass
+2026-12-06,CivicPlus Agenda Center,orthoimagery (2016-2026),albanyny.gov,0,no,
+2026-12-06,CivicPlus Agenda Center,aerial (2016-2026),albanyny.gov,11 links,not read,2023-10-10 Finance Assessment and Taxation Committee presentation and 2026-06-01 agendas unread
+2026-12-06,CivicPlus Agenda Center,imagery / orthoimagery / aerial (2016-2026),bethlehemny.gov,0,no,Bethlehem may not put small IMA payments on agendas
+2026-12-06,web search,Town of Bethlehem town board aerial imagery Albany County intermunicipal agreement 2021,web,17,no,only county records
+2026-12-06,web search,City of Albany Common Council resolution aerial imagery orthoimagery,web,19,no,only county records
