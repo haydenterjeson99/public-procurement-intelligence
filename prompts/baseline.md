@@ -11,4 +11,9 @@ Rules:
 - One Fact per dollar amount tied to buying, budgeting, authorizing, contracting, amending or paying for imagery or mapping work. Copy the passage containing the amount exactly.
 - Fill only what the document states. No payment unless money was actually paid. Skip thresholds and legal limits.
 - A document with no imagery procurement yields no facts.
+- One fact per event. The same money often appears more than once: a resolution book and the minutes that print it again, a capital plan that repeats a line in several tables, a later report that restates an appropriation. Extract it once, from the most operative source (resolution text over minutes, the first table over its repeats, the original record over a later report), and list the other places in `also_in` (doc_id and the start of the passage). Different events stay separate even when the amount is the same: a request, the budget transfer that funds it and the spending to date are three facts.
 - Group facts about the same purchase (same buyer, product and cycle) under one `group` label like `albany-county-2024-ortho-upgrade`.
+
+## Changes
+
+- 2026-12-07: "one fact per event" rule (batch 2: 7 of 14 facts were duplicates). See `prompts/CHANGELOG.md`.

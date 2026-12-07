@@ -132,3 +132,18 @@ What was done:
 5. Discovery role test on Chemung County: 34 searches, 2 useful sources, no new purchase. The legislature portal (CivicClerk) blocks AI agents; budgets 2016 to 2023 are scans. Two requests went to the CivicClerk API host before its robots.txt was read; nothing from them was used. Results: `eval/results/2026-12-06-discovery.md`. Lead L-015 added.
 6. Vermont scoping: robots.txt read on eight Vermont state hosts. vcgi, bgs, spotlight and tax.vermont.gov block ClaudeBot and anthropic-ai site-wide; vtbuys.vermont.gov disallows all agents; data.vermont.gov, geodata.vermont.gov and legislature.vermont.gov allow access. The open data portal's vendor payments dataset (p5kg-p2h8) has 14 Agency of Digital Services payments to The Sanborn Map Company, 2022 to 2026, saved as data/snapshots/vt-vendor-payments-sanborn-2026-12-06.json. Not loaded into the database. Plan: docs/vermont-scope.md.
 7. The weekly Contract Reporter workflow was run once by hand on GitHub: it succeeded in 1m3s, found no ad not already seen, and so made no commit and opened no issue.
+
+## 2026-12-07: research loop batch 2 (Saratoga, Dutchess, Monroe, Oneida)
+
+Model: Claude Opus 5.5 (main session); discovery and extraction subagents on `sonnet`, the check on `opus`.
+
+What was done:
+1. Site check for the next counties with `tools/fetch.py robots`: Monroe, Dutchess, Saratoga, Oneida and Broome allow access. Westchester and Suffolk disallow ClaudeBot; Orange, Tompkins, Allegany and checkbooknyc.com answer 403 for robots.txt; ongov.net refused the connection. Queue updated.
+2. Discovery v2 on four counties with no orthoimagery agreement in Open Book. 4 to 12 searches and 14 to 33 fetches each, rule breaks 0.
+3. Extraction (one Sonnet pass over excerpts with meeting headers): 14 facts. The Opus check verified 7 and rejected 7, all as duplicates, and changed one stage (budget transfer: approved to budgeted).
+4. Loaded: Saratoga County's Pictometry (EagleView) agreements (Resolution 294-2019, up to $500,000, reported in the 2023 text; contract signed 2020-01-27; Resolution 274-2023, up to $225,000) and Dutchess County's 2020 orthophotography (estimate $150,000; request $100,000; Resolution 2020020 transfer $100,000; $26,000 spent to date as of 2020-08-31). New leads L-019 to L-022. Coverage rows for all four counties.
+5. The payment guard test now allows exactly one county payment record, the Dutchess capital report (S-DUT-003). The S-DUT-003 excerpt was rebuilt to include the "Expenditures to Date" header and its footnote, so the build can check them.
+6. Scored with `tools/score_batch.py`; review in `eval/results/2026-12-07-batch2.md`. The header change worked: the check filled 0 dates (5 in batch 1).
+7. Next change: extraction rule "one fact per event" (`prompts/baseline.md`, `also_in` field in `prompts/contracts.md`); discovery v2.1 keeps helper scripts in each agent's own run folder.
+
+Not done: the 15-document regression rerun for the changed extraction prompt (do it before batch 3).

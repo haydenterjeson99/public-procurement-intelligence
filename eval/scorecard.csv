@@ -18,3 +18,13 @@ date,batch,jurisdiction,role,model,prompt_version,searches,fetches,blocked,rule_
 2026-12-06,2026-12-06-batch1,St. Lawrence County,baseline,sonnet,baseline v1 + batch notes,,,,,,,,4,0,,,,,,,
 2026-12-06,2026-12-06-batch1,all (batch total),baseline,sonnet,baseline v1 + batch notes,,,,,,,,,,,,,,99992,0.8,tokens and time for the whole batch
 2026-12-06,2026-12-06-batch1,all (batch total),check,opus,check v1,,,,,,,,,,,,,,94677,2.0,tokens and time for the whole batch
+2026-12-07,2026-12-07-batch2,Dutchess County,discovery,sonnet,v2,8,33,0,0,6,0.15,1,,,,,,1,118791,5.9,flies its own orthophotography; three stray Monroe log lines moved to dutchess/stray-from-monroe.jsonl
+2026-12-07,2026-12-07-batch2,Monroe County,discovery,sonnet,v2,12,31,0,0,2,0.05,6,,,,,,0,118919,5.7,"Pictometry and Nearmap named, no amounts; older proceedings and budgets are scans (no OCR)"
+2026-12-07,2026-12-07-batch2,Oneida County,discovery,sonnet,v2,6,15,0,0,0,0.0,0,,,,,,0,89220,2.3,nothing found; per-meeting PDFs with no index
+2026-12-07,2026-12-07-batch2,Saratoga County,discovery,sonnet,v2,4,14,0,0,2,0.11,0,,,,,,2,84982,4.5,direct Pictometry/EagleView buyer; Resolution 294-2019 text not found
+2026-12-07,2026-12-07-batch2,Dutchess County,check,opus,v1,,,,,,,,10,0,1,5,4,,,,
+2026-12-07,2026-12-07-batch2,Dutchess County,baseline,sonnet,baseline.md + excerpt headers,,,,,,,,10,1,,,,,,,
+2026-12-07,2026-12-07-batch2,Saratoga County,check,opus,v1,,,,,,,,4,0,1,2,3,,,,
+2026-12-07,2026-12-07-batch2,Saratoga County,baseline,sonnet,baseline.md + excerpt headers,,,,,,,,4,1,,,,,,,
+2026-12-07,2026-12-07-batch2,all (batch total),baseline,sonnet,baseline.md + excerpt headers,,,,,,,,,,,,,,93272,1.0,tokens and time for the whole batch
+2026-12-07,2026-12-07-batch2,all (batch total),check,opus,v1,,,,,,,,,,,,,,105805,2.4,tokens and time for the whole batch

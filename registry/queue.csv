@@ -11,11 +11,11 @@ Albany County,3,Partly reviewed; Legistar API down 2026-12-06,partly reviewed,qu
 Erie County,3,Partly reviewed; lead L-014 (signed contract and payments),partly reviewed,queued,
 Chemung County,3,Discovery v1 run; legislature portal blocks agents,partly reviewed,queued,
 Schenectady County,4,No imagery agreement in Open Book; check for direct purchases,TLS error from this machine,queued,
-Dutchess County,2,No imagery agreement in Open Book; look for direct purchases,allowed,in_progress,2026-12-07-batch2
+Dutchess County,2,No imagery agreement in Open Book; look for direct purchases,allowed,done,2026-12-07-batch2
 Every other county,5,No imagery agreement over $25000 in Open Book; check for direct purchases (EagleView) and smaller ITS upgrades,not checked,queued,
-Monroe County,2,No imagery agreement in Open Book; large county; look for direct purchases,allowed,in_progress,2026-12-07-batch2
-Saratoga County,2,No imagery agreement in Open Book; look for direct purchases,allowed,in_progress,2026-12-07-batch2
-Oneida County,2,No imagery agreement in Open Book; look for direct purchases,allowed,in_progress,2026-12-07-batch2
+Monroe County,2,No imagery agreement in Open Book; large county; look for direct purchases,allowed,done,2026-12-07-batch2
+Saratoga County,2,No imagery agreement in Open Book; look for direct purchases,allowed,done,2026-12-07-batch2
+Oneida County,2,No imagery agreement in Open Book; look for direct purchases,allowed,done,2026-12-07-batch2
 Broome County,3,No imagery agreement in Open Book,allowed,queued,
 Westchester County,4,No imagery agreement in Open Book,robots.txt disallows ClaudeBot,blocked,
 Suffolk County,4,No imagery agreement in Open Book,robots.txt disallows ClaudeBot and anthropic-ai,blocked,

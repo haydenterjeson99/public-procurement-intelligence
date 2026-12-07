@@ -37,7 +37,8 @@ Every role reads and writes the same shape. Unknown fields are omitted or null; 
 
 - `stage`: planned, budgeted, solicited, approved, awarded, contracted, amended, paid, delivered.
 - `amount_type`: estimate, appropriation, budget_amendment, authorization_ceiling, contract_amount, amendment, payment, contribution_ceiling, other.
-- `amount`: a number, no $ or commas. One Fact per amount stated.
+- `amount`: a number, no $ or commas. One Fact per event; the same money printed again elsewhere is not a new Fact (see `also_in`).
+- `also_in` (optional): other places the same money appears, as a list of `{"doc_id", "passage_start"}`. Added 2026-12-07.
 - `passage`: exact text copied from the document that contains the amount. The scorer checks that it is in the document.
 - `status`: `candidate` (extraction), `verified` or `rejected` (verification).
 - `verdict`: verification's one-line reason ("supported", "amount is a threshold, not a purchase", "stage corrected from paid to approved").
