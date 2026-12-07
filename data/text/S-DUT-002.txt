@@ -1,0 +1,170 @@
+# B2-04: Dutchess County, eval/runs/2026-12-07-batch2/dutchess/raw/0bfa24ee07a32fd3.pdf
+# 159 of 1703 lines kept
+----- [excerpt from line 112] -----
+Projects are spread over the five‐year period to manage the impact on annual debt service. 
+• Recommended 20 20 capital projects involving existing County buildings include planning, design and renovati ons to var ious County 
+buildings, placement and upgrades to heating, ventilation and air conditioning (HVAC) systems, and removal and replacement of 
+petroleum bulk storage tanks. 
+• The Highway Construction and Maintenance Division of  DPW has scheduled the replacement o f various vehicles and equipment during 
+2020. 
+• The maintenance of County roads and bridges is an ongoing priority in Dutchess County. 2020 funding is provided for the DPW Engineering 
+Division to continue our commitment to maintaining roads and bridges, preventing deterioration, and repairing hazardous conditions. 
+• DPW Parks plans to focus 2020 investments on the design and construction of a new urban trail on the former CSX railbed, the design and 
+implementation of the Parks Master Plan, as well as, improvements to Dutchess Stadium. 
+• Investment in a new youth services center. 
+• DPW Public Transit plans to purchase two transit support vehicles. 
+• DPW Airport has scheduled for  replacement of airport equipment, replacement of guidance signs at runways and  taxiways, rehabilitate 
+pavement surface at the airport terminal apron and taxiways E & F, as well as, create a runway safety area at both end of runway 6/24.  
+Page 2
+• Office of Central and Information Services plans to update the County’s aerial photos (Orthophot os) in the spring of 2020 to provide the 
+necessary updated background information for GIS and web mapping applications. 
+• Dutchess Community College projects for 2020 are the acquisition of technology equipment, laboratory equipment and furniture for the 
+new DCC South location, additional funding for the Hudson Hall Walkway, planning and design for the repairs to campus walkways, exterior 
+stairs and sidewalks, and modifications to two pedestrian crossings leading from Lot E, and evaluate alternative scenarios to repair and/or 
+replace the façade of Hudson Hall, as well as, continuation of their phased infrastructure project and the purchase of a property on Creek 
+Road. 
+• In 20 20, the Department of Planning & Development will request funds for the Partnership for Manageable Growth. This grant fund 
+matches available Federal, State, municipal and/or other funds in order to protect Dutchess County open space and farmland. 
+• The Water & Wastewaster Authority plans to build a Water Storage Facility based on the Engineering Feasibility Study to serve the Central 
+Dutchess Water Transmission Line (CDWTL). 
+The Annual Process 
+The annual capital programming process, which is coordinated by the Dutchess County Department of Planning and Development, begins with 
+County departments submitting capital budget requests for a five‐year period. For each capital project submitted by a departmen t, its 
+commissioner assigns a departmental priority ranking. This rating assists the Capital Program Committee in comparing projects in different 
+departments. 
+
+----- [excerpt from line 230] -----
+Along with the routine ongoing capital projects listed above which occur on an annual basis, there are a number of necessary non-recurring capital 
+projects included in the plan. The following projects have been proposed as part of the Capital Improvement Program for 2020.  
+ 
+Page 6
+Non-Recurring Capital Projects for 2020 
+Department Project Estimated County Cost 
+Dutchess Community College Purchase Creek Road Property $150,000 
+DPW – Airport Terminal Apron & Taxiway Rehabilitation $7,000 
+DPW – Airport Replacement of Snow Removal Trucks with Spreaders $42,000 
+DPW – Airport Airport Guidance Sign Replacement (Construction) $37,800 
+DPW – Airport Runway Safety Improvements $15,000 
+DPW – Buildings Youth Services Center $3,000,000 
+DPW – Buildings 230 North Road Campus and Building Renovations $1,000,000 
+DPW – Parks Dutchess Rail Trail (DRT) Extension $750,000 
+DPW – Parks Dutchess Stadium Capital Improvements $3,600,000 
+Central & Information Services Orthophotography $150,000 
+Water & Wastewater Authority Water Storage Facility $150,000 
+Total $8,901,800 
+For detailed information regarding these projects, including project descriptions and total project costs, please refer to th e 2020 – 2024 Capital 
+Program Requests for Dutchess County section.  
+Impacts on Operating Costs 
+Capital projects and the capital improvement program impact the budget in a number of ways. When debt is issued for a particular project, those 
+costs increase the total debt service cost included in the ensuing year’s operating budget.  
+Dutchess County strives to minimize frequency of borrowing and to utilize a pay -as-you-go project financing method when possible. The fiscal 
+impact of each project is carefully reviewed to determine if and when borrowing becomes necessary to finance the project.  
+Many of the on-going capital projects, such as roof replacements and energy efficiency improvements at County facilities, minimize departmental 
+operating expenses by reducing utility and maintenance costs.  These adjustments are included in the calculation of the annual operating budget 
+during the budget process and are included in the analysis and decision-making process for individual capital projects.  
+Page 7
+The 2020 Debt Service Obligation by Fund is detailed in the table below. 
+2020 Debt Service Summary by Fund 
+
+----- [excerpt from line 584] -----
+Total Est. 
+Project Cost
+Projected
+County Share
+Total Est.
+Project Cost
+Total Est.
+Project Cost
+Total Est.
+Project Cost
+Total Est.
+Project Cost
+% / Projected
+Amount
+Source
+This project involves updating the County's aerial photos (Orthophotos) in the spring of 2020. The orthophotos will be captured at 
+a 1/2 foot resolution that is similar to the previous 2016 flight. This data will provide the necessary updated background 
+information for GIS and web mapping applications that continue to be heavily depended on by County departments, 
+municipalities, and the public.
+2020 Orthophotography 150.0 0.0 0.0 0.0 0.0150.0
+TOTAL - Office of Central and 
+Information Services (OCIS)  
+150.0 150.0 0.0 0.0 0.0 0.0
+2020 - 2024 Capital Program Requests for Dutchess County ($000)
+Page 16
+Planning & Development
+The Department of Planning and Development is responsible for comprehensive county-wide planning, Greenway program implementation, farmland and open space 
+preservation, review of municipal planning and zoning development projects, planning assistance to local governments, community development, housing and prevention of 
+homelessness, comprehensive transportation planning and capital programming, County-wide shared services plan, implementation of the Agency Partner Grant (APG) and 
+Municipal Innovation Grant (MIG) programs, public information, citizen participation, and comprehensive mapping and geographic information systems (GIS) data.
+2020 2020 2021 2022 2023 2024 Other than County Sources
+Project
+Total Est. 
+Project Cost
+Projected
+
+----- [excerpt from line 1297] -----
+Appropr.
+State and 
+Federal Aid
+County 
+Bonds
+County 
+Budget App
+Future Projects
+Authorization Expected in Ensuing 5 Fiscal Years
+Campus IT Infrastructure Upgrades - Phase 1 2020 $650,000 $650,000 50% 50%
+Campus Site Repairs and Upgrades - Phase 1 2020 473,000           473,000           50% 50%
+DCC South - Furniture, Fixtures and Equipment 2020 900,000           900,000           50% 50%
+Hudson Hall Walkway (Additional Funding) 2020 100,000           100,000           50% 50%
+Hudson Hall Design 2020 250,000           250,000           50% 50%
+Purchase Creek Road Property 2020 300,000           300,000           50% 50%
+2020 Orthophotography 2020 150,000           150,000           100%
+Partnership for Manageable Growth (PMG) 2020 2,500,000       2,500,000       100%
+Airport Guide Sign Replacements (Construction) 2020 755,000           755,000           95% 5%
+Replace two Snow Removal Trucks with spreaders 2020 840,000           840,000           95% 5%
+Runway 6/24 Safety Area Improvements -Design 2020 300,000           300,000           95% 5%
+Terminal Apron and Taxiways E & F Rehab 2020 140,000           140,000           95% 5%
+230 North Road Campus and Building Renovations 2020 1,000,000       1,000,000       100%
+HVAC Piping & Infrastructure Replacement Program 2020 1,000,000       1,000,000       100%
+Petroleum Bulk Storage Projects - Various Locations 2020 250,000           250,000           100%
+Planning, Design and Renovation - Various Buildings 2020 5,000,000       5,000,000       100%
+Roof Replacements at Various Buildings 2020 750,000           750,000           100%
+Youth Services Center 2020 3,000,000       3,000,000       100%
+Dutchess Stadium Capital Improvements 2020 4,500,000       4,500,000       20% 80%
+Dutchess Rail Extension 2020 750,000           750,000           100%
+Highway & Bridge Improvements and Reconstruction 2020 8,500,000       8,500,000       47% 53%
+Department of Public Works Capital Equipment 2020 1,527,000       1,527,000       100%
+
+----- [excerpt from line 1551] -----
+Budget App
+Future Projects
+Authorization Expected in Current Year
+2019 Ballot Marking Devices H0543       1,713,970         1,713,970 100% -  1,713,970 -                
+2019 OCIS Network Infrastructure H0544           353,500            353,500 100% -  353,500  -                
+2019 Disaster Recovery System H0545           353,500            353,500 100% -  353,500  -                
+2019 Vehicles H0546           725,000            725,000 100% -  725,000  -                
+Total Expected Current Year Approval $0       3,145,970 $0 $3,145,970 $0 $3,145,970 $0 
+Authorization Expected in Ensuing 5 Fiscal Years
+Campus IT Infrastructure Upgrades - Phase 1 2020           650,000            650,000 50% 50% 325,000         32 5,000         -                
+Campus Site Repairs and Upgrades - Phase 1 2020           473,000            473,000 50% 50% 236,500         23 6,500         -                
+DCC South - Furniture, Fixtures and Equipment 2020           900,000            900,000 50% 50% 450,000         45 0,000         -                
+Hudson Hall Walkway (Additional Funding) 2020           100,000            100,000 50% 50% 50,000           50 ,000            -                
+Hudson Hall Design 2020           250,000            250,000 50% 50% 125,000         12 5,000         -                
+Purchase Creek Road Property 2020           300,000            300,000 50% 50% 150,000         15 0,000         -                
+2020 Orthophotography 2020           150,000            150,000 100% -  150,000  -                
+Partnership for Manageable Growth (PMG) 2020       2,500,000         2,500,000 100% -  2,500,000 -                
+Airport Guide Sign Replacements (Construction) 2020           755,000            755,000 95% 5% 717,250         37 ,750            -                
+Replace two Snow Removal Trucks with spreaders 2020           840,000            840,000 95% 5% 798,000         42 ,000            -                
+Runway 6/24 Safety Area Improvements -Design 2020           300,000            300,000 95% 5% 285,000         15 ,000            -                
+Terminal Apron and Taxiways E & F Rehab 2020           140,000            140,000 95% 5% 133,000         -  7, 000 
+230 North Road Campus and Building Renovations 2020       1,000,000         1,000,000 100% -  1,000,000 -  
+HVAC Piping & Infrastructure Replacement Program 2020       1,000,000         1,000,000 100% -  1,000,000 -                
+Petroleum Bulk Storage Projects - Various Locations 2020           250,000            250,000 100% -  250,000  -                
+Planning, Design and Renovation - Various Buildings 2020       5,000,000         5,000,000 100% -  5,000,000 -                
+Roof Replacements at Various Buildings 2020           750,000            750,000 100% -  750,000  -                
+Youth Services Center 2020       3,000,000         3,000,000 100% -  3,000,000 -                
+Dutchess Stadium Capital Improvements 2020       4,500,000         4,500,000 20% 80% 900,000         3, 600,000 -                
+Dutchess Rail Extension 2020           750,000            750,000 100% -  750,000  -                
+Highway & Bridge Improvements and Reconstruction 2020       8,500,000         8,500,000 47% 53% 3,995,000      4, 505,000 -                
+Department of Public Works Capital Equipment 2020       1,527,000         1,527,000 100% -  1,527,000  -

@@ -1,0 +1,334 @@
+# S-DUT-003: Dutchess County 2021 Capital Improvement Program, excerpt (tools/excerpt.py, window 15, terms H0552; Orthophotography; Capital Project Expenditure and Finance Report; total amount the County has spent)
+----- [excerpt from line 2] -----
+Dutchess County Executive 
+dutchess county capital plan
+2021
+  Capital Improvement Program 
+Dutchess Community College
+2.3%
+Public Works
+97.7%
+2021
+Table of Contents 
+Letter to Legislators & Resolution  ........................................... 1 
+Introduction ............................................................................. 2 
+Capital Projects & Debt Service ................................................ 4 
+Summary  ............................................................................... 10 
+Projects ................................................................................... 11 
+Capital Project Expenditure and Finance Report ................... 28 
+Capital Project Appropriations and Financing Method .......... 35 
+Finances .................................................................................. 37 
+Capital Program Committee 
+Marcus J. Molinaro, County Executive, Chair 
+William O’Neil, Deputy County Executive 
+A. Gregg Pulver, Chair of County Legislature  
+Don Sagliano, Chair of Public Works and Capital Projects  
+Jessica White, Budget Director 
+Heidi Seelbach, Commissioner of Finance 
+Eoin Wrafter, Commissioner of Planning and Development 
+Robert H. Balkind, P.E., Commissioner of Public Works 
+David C. Whalen, Deputy Commissioner of Public Works 
+Pr
+ogram prepared by: 
+The Dutchess County Department of Planning & Development 
+
+----- [excerpt from line 1066] -----
+Total Est.
+Project Cost
+% / Projected
+Amount
+Source
+Water Storage Facility for the Central Dutchess Water Transmission Line (CDWTL), Dutchess County Airport Water Line, and 
+Hudson Valley Regional Airport. This project builds on the 2006 Engineering Feasibility Study which assessed the storage volume 
+needed, siting considerations, evaluation of potential sites, and estimates of probable cost for selected options. A potential 
+opportunity to partner with the nearby municipalities will inform the project needs and design. Project costs will be determined 
+once all participants and their potential needs are identified. 
+Water Storage Facility TBD TBD TBD 0.0 0.0TBD
+TOTAL - Water & Wastewater Authority  TBD TBD TBD TBD 0.0 0.0
+TOTAL - ALL DEPARTMENTS 36,539.0 28,569.9 58,264.0 25,024.8 27,918.0 27,300.0
+2021 - 2025 Capital Program Requests for Dutchess County ($000)
+Page 27
+Capital Project Expenditure and Finance Report
+As of August 31, 2020
+Capital Projects
+Code / 
+Year (a)
+Estimated 
+Total Cost
+Budgeted 
+Approp. (b)
+Expenditures 
+to Date (c)
+Encumb.
+to Date (d)
+Remaining 
+Approp. (e)
+New
+
+----- [excerpt from line 1120] -----
+230 North Rd Renov/Crisis Stabil H0486 4,848,000       4,848,000       4,378,840       -                   469,160           100%
+DC Justice & Transition Ctr Proj H0487 192,150,000   192,150,000   42,627,726     4,936,082       144,586,192   100%
+2016 Building Repairs/Renovation H0496 3,333,000       3,333,000       2,525,638       5,250               802,112           100%
+2016 Acq/Renov 45 Market Street H0499 6,988,000       6,988,000       6,938,697       -                   49,303             7% 66% 27%
+2017 Emergency Generators H0508 2,614,811       2,614,811       1,351,938       3,873               1,259,000       100%
+2018 Capital Equipment H0516 1,384,104       1,384,104       1,148,158       -                   235,946           99% 1%
+2018 Auto Center Vehicle Bond H0520 1,132,210       1,132,210       974,963           105,041           52,206             100%
+2018 Building Repairs/Renovation H0528 6,772,050       6,772,050       1,654,493       2,388,399       2,729,158       100%
+2019 Auto Center Vehicle Bond H0537 1,216,040       1,216,040       904,288           112,063           199,689           100%
+2019 HVAC Infrastr. 10,22 Market H0539 16,665,000     16,665,000     119,508           211,325           16,334,167     100%
+2019 Capital Equipment H0540 1,525,100       1,525,100       1,472,632       -                   52,468             100%
+2019 Ballot Marking Devices H0543 1,713,970       1,713,970       1,700,863       -                   13,107             100%
+2019 Network Infrastructure H0544 353,500           353,500           1,189               349,887           2,424               100%
+2019 Disaster Recovery System H0545 353,500           353,500           301,053           -                   52,447             100%
+2019 Auto Center Vehicle Bond H0546 833,250           833,250           132,711           645,052           55,487             100%
+2020 Orthophotography H0552 100,000           100,000           26,000             -                   74,000             100%
+Projects
+Financing Source - %
+Page 28
+Capital Project Expenditure and Finance Report
+As of August 31, 2020
+Capital Projects
+Code / 
+Year (a)
+Estimated 
+Total Cost
+Budgeted 
+Approp. (b)
+Expenditures 
+to Date (c)
+Encumb.
+to Date (d)
+Remaining 
+Approp. (e)
+New
+
+----- [excerpt from line 1182] -----
+2000 Roads (ISTEA/TEA 21) H0290 10,238,000     10,238,000     9,558,758       -                   679,242           94% 6%
+2007 Bridges - ISTEA H0383 6,066,909       6,066,909       3,235,398       -                   2,831,511       90% 10%
+2007 Roads - ISTEA H0384 4,909,699       4,909,699       4,304,776       86,850             518,073           43% 57%
+CR 92 Project - DEP H0468 800,000           800,000           -                   -                   800,000           100%
+2014 Economic Dev Bridge Proj's H0469 6,738,000       6,738,000       5,737,674       385,010           615,316           25% 75%
+2016 Hwy & Bridge Improvements H0491 7,735,040       7,735,040       6,911,764       219,824           603,452           48% 52%
+2016 Fallkill Dam Improvements H0498 425,000           425,000           100,451           7,135               317,414           100%
+2017 Hwy & Bridge Improvements H0506 6,928,500       6,928,500       5,572,058       216,442           1,140,000       58% 42%
+2018 Highway & Bridge Improve. H0515 6,948,695       6,948,695       5,541,618       70,098             1,336,979       58% 42%
+2018 Federal Aid Highway Improve H0527 30,437,011     30,437,011     10,816,450     18,550,778     1,069,783       81% 19%
+2019 Bridge Reconstruction Proj H0531 2,525,000       2,525,000       1,847,921       -                   677,079           100%
+2019 Highway & Bridge Improvemen H0538 10,432,047     10,432,047     4,643,334       1,959,471       3,829,242       42% 58%
+Projects
+Financing Source - %
+Page 29
+Capital Project Expenditure and Finance Report
+As of August 31, 2020
+Capital Projects
+Code / 
+Year (a)
+Estimated 
+Total Cost
+Budgeted 
+Approp. (b)
+Expenditures 
+to Date (c)
+Encumb.
+to Date (d)
+Remaining 
+Approp. (e)
+New
+
+----- [excerpt from line 1235] -----
+2019 Airport Guidance Sign Repl EA0536 818,000           818, 000           63, 158             -  754, 842           95% 5%
+2020 Airport Design Apron & Taxiway EA0553 140,000           140, 000           2, 000               -  138, 000           95% 5%
+2020 Airport Snow Removal Vehicles EA0554 900,000           900, 000           -  872, 500           27, 500             95% 5%
+Economic Assistance and Opportunity
+2018 OFA Building Equipment* H0521 1,000,000       1, 000,000       927, 149           -  72, 851             100%
+* Although funding was allocated by the state to this project, it has since been reassigned to project H0516 and will be submitted for correction to the Legislature when the grant funding is finalized.
+Total Current Capital Projects $450,414,090 $450,414,090 $198,665,791 $44,873,304 $206,874,995 $0 
+Future Projects
+Authorization Expected in Current Year 2020
+2020 Quiet Cove Improvements H0555 $479,500 $479,500 $479,500 100%
+2020 Highway and Bridge Improvements H0556 5,434,567       5, 434,567       5, 434,567       100%
+Total Expected Current Year Approval $5,914,067 $5,914,067 $0 $0 $0 $5,914,067 
+Financing Source - %
+Projects
+Page 30
+Capital Project Expenditure and Finance Report
+As of August 31, 2020
+Capital Projects
+Code / 
+Year (a)
+Estimated 
+Total Cost
+Budgeted 
+Approp. (b)
+Expenditures 
+to Date (c)
+Encumb.
+to Date (d)
+Remaining 
+Approp. (e)
+New
+
+----- [excerpt from line 1298] -----
+Law Enforcement Replacement Vehicles 2021 810,000           810, 000           100%
+Replacement Vehicles for Various Departments 2021 576,000           576, 000           100%
+Dutchess Stadium Capital Improvements 2021 4,500,000       4, 500,000       20% 80%
+Parks Master Plan Design and Construction 2021 2,000,000       2, 000,000       100%
+Purchase of Land at Dutchess Stadium 2021 TBD TBD 100%
+Dutchess Rail Trail (DRT) Extension (Construction) 2021 TBD TBD 100%
+Replace thirteen 30' Medium Duty Diesel Buses 2021 2,672,000       2, 672,000       90% 10%
+Water Storage Facility 2021 TBD TBD 100%
+FF&E and Technology Replacements and Upgrades 2022 200,000           200, 000           100%
+Sports Field Improvements 2022 TBD TBD 50% 50%
+Campus Site Repairs and Upgrades - Phase 2 2022 TBD TBD 50% 50%
+Hudson Hall Upgrades and Renovations 2022 TBD TBD 50% 50%
+Projects
+Financing Source - %
+Page 31
+Capital Project Expenditure and Finance Report
+As of August 31, 2020
+Capital Projects
+Code / 
+Year (a)
+Estimated 
+Total Cost
+Budgeted 
+Approp. (b)
+Expenditures 
+to Date (c)
+Encumb.
+to Date (d)
+Remaining 
+Approp. (e)
+New
+
+----- [excerpt from line 1361] -----
+Replace two heavy Duty  Buses (40') 2022 1,080,000       1,080,000       90% 10%
+Replace Six (6) 40’ Heavy Duty Diesel Buses 2022 3,240,000       3,240,000       90% 10%
+Water Storage Facility 2022 TBD TBD
+FF&E and Technology Replacements and Upgrades 2023 200,000           200,000           100%
+Campus Infrastrucute - Phase 3 Construction 2023 780,800           780,800           50% 50%
+Washington Hall Improvements and Repairs 2023 TBD TBD 100%
+Dutchess Hall Renovations 2023 TBD TBD 100%
+Falcon Hall Upgrades and Renovations 2023 TBD TBD 100%
+Taconic Hall Renovations 2023 TBD TBD 44% 56%
+Planning, Design and Renovation - Various Buildings 2023 TBD TBD 100%
+Partnership for Manageable Growth (PMG) 2023 1,000,000       1,000,000       100%
+Appraisals & Pre-Negotation for Easement Acquistion  2023 72,000             72,000             95% 5%
+Projects
+Financing Source - %
+Page 32
+Capital Project Expenditure and Finance Report
+As of August 31, 2020
+Capital Projects
+Code / 
+Year (a)
+Estimated 
+Total Cost
+Budgeted 
+Approp. (b)
+Expenditures 
+to Date (c)
+Encumb.
+to Date (d)
+Remaining 
+Approp. (e)
+New
+
+----- [excerpt from line 1424] -----
+Law Enforcement Replacement Vehicles 2024 900,000           900,000           100%
+Replacement Vehicles for Various Departments 2024 684,000           684,000           100%
+Parks Master Plan Design and Construction 2024 1,000,000       1,000,000       100%
+FF&E and Technology Replacements and Upgrades 2025 200,000           200,000           100%
+Planning, Design and Renovation - Various Buildings 2025 TBD TBD 100%
+Partnership for Manageable Growth (PMG) 2025 1,000,000       1,000,000       100%
+Off Airport Obstruction Removal - Runway 33 (Design  2025 345,000           345,000           95% 5%
+Off Airport Obstruction Removal - Runway 6/24 (Cons 2025 651,000           651,000           95% 5%
+Runway 15/33 Rehabilitation - Runway Re-Surfacing &  2025 3,616,000       3,616,000       95% 5%
+HVAC Piping & Infrastructure Replacement Program -  2025 1,000,000       1,000,000       100%
+Planning, Design and Renovation - Various Buildings 2025 3,000,000       3,000,000       100%
+Roof Replacements at Various Buildings 2025 1,000,000       1,000,000       100%
+Projects
+Financing Source - %
+Page 33
+Capital Project Expenditure and Finance Report
+As of August 31, 2020
+Capital Projects
+Code / 
+Year (a)
+Estimated 
+Total Cost
+Budgeted 
+Approp. (b)
+Expenditures 
+to Date (c)
+Encumb.
+to Date (d)
+Remaining 
+Approp. (e)
+New
+
+----- [excerpt from line 1459] -----
+Bonds
+County 
+Budget App
+Future Projects
+Authorization Expected in Ensuing 5 Fiscal Years
+Highway & Bridge Improvements and Reconstruction 2025 12,225,000     12,225,000     33% 67%
+Department of Public Works Capital Equipment 2025 1,607,000       1,607,000       100%
+Law Enforcement Replacement Vehicles 2025 936,000           936,000           100%
+Replacement Vehicles for Various Departments 2025 720,000           720,000           100%
+Parks Master Plan Design and Construction 2025 1,000,000       1,000,000       100%
+Total Expected Future Year Approval $175,045,800 $0 $0 $0 $0 $175,045,800 
+Grand Total    631,373,957    456,328,157    198,665,791       44,873,304    206,874,995    180,959,867 
+(a)  Refers to the year or project number assigned to each individual capital project in the County's accounting records. The letter refers to the fund as follows: ET - Enterprise Transportation (Bus), EA - 
+Enterprise Airport and H - Capital Projects (all other).
+(b)  The total amount the Legislature has authorized the County to spend in connection with the specific capital project.
+(c)  The total amount the County has spent (expended) in connection with the specific capital project.
+(e)  The remaining amount the County is authorized to spend in connection with the specific capital project.
+(d)  The total amount the County has committed to spend in the future (encumbered) in connection with the specific capital project.
+Projects
+Financing Source - %
+Page 34
+Capital Project Appropriations and Financing Method
+As of August 31, 2020
+Capital Projects Code
+2019
+Actual
+2020
+Actual
+2021
+Estimated Total
+State and 
+
+----- [excerpt from line 1513] -----
+2018 Federal Aid Highway Improve H0527       7,381,241         7,381,241 100% 7,381,241      -                  -                
+2019 Integration/911 Phone Syste H0530           616,793            616,793 100% 616,793         -                  -                
+2019 Bridge Reconstruction Proj H0531       2,525,000         2,525,000 100% -                  2,525,000      -                
+2019 Lake Walton Acquisition H0532       1,652,360         1,652,360 100% -                  1,652,360      -                
+2019 Auto Center Vehicle Bond H0537       1,216,040         1,216,040 100% -                  1,216,040      -                
+2019 Highway & Bridge Improvemen H0538     10,432,047      10,432,047 42% 58% 4,412,447      6,019,600      -                
+2019 HVAC Infrastr. 10,22 Market H0539     16,665,000      16,665,000 100% -                  16,665,000    -                
+2019 DPW Capital Equipment H0540       1,525,100         1,525,100 100% -                  1,525,100      -                
+2019 Partner/Manageable Growth H0541           485,810            485,810 100% -                  485,810         -                
+2019 DRT Extension H0542             98,000           757,500            855,500 89% 11% -                  757,500         98,000          
+2019 Ballot Marking Devices H0543       1,713,970         1,713,970 100% -                  1,713,970      -                
+2019 OCIS Network Infrastructure H0544           353,500            353,500 100% -                  353,500         -                
+2019 Disaster Recovery System H0545           353,500            353,500 100% -                  353,500         -                
+2019 Vehicles H0546           833,250            833,250 100% -                  833,250         -                
+2019 Partner/Manageable Growth-II H0547       2,525,000         2,525,000 100% -                  2,525,000      -                
+2020 Orthophotography H0552                      -             100,000            100,000 100% -                  -                  100,000       
+2020 Interoperable Communication H0557                      -             564,024            564,024 100% 564,024         -                  -                
+DCC South Campus FF&E HC0548           900,000            900,000 50% 50% 450,000         450,000         -                
+DCC Campus IT Upgrades Phase 1 HC0549           650,000            650,000 50% 50% 325,000         325,000         -                
+DCC Campus Site Upgrades Phase 1 HC0550           473,000            473,000 50% 50% 236,500         236,500         -                
+Total Approved Capital Projects $47,039,679 $10,594,765 $0 $57,634,444 $17,877,228 $38,945,080 $812,136 
+Future Projects
+Authorization Expected in Current Year
+2020 Quiet Cove Improvements H0555           479,500            479,500 100% -                  479,500         -                
+2020 Highway and Bridge Improvements H0556       5,434,567         5,434,567 100% -                  5,434,567      -                
+Total Expected Current Year Approval $0       5,914,067 $0 $5,914,067 $0 $5,914,067 $0 
+Financing Source - %Appropriations Financing Source - $
+Page 35
+Capital Project Appropriations and Financing Method
+As of August 31, 2020
+Capital Projects Code

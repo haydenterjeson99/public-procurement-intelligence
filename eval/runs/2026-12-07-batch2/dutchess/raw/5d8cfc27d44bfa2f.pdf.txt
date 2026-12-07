@@ -1,0 +1,776 @@
+SPECIAL REPORT
+DuTChESS  COunTy
+CAPITAL  PLAn REvIEw - PART 2
+Office Of the 
+Dutchess cOunty cOmptrOller 
+A. GreGG Pulver, ComPtroller
+DeCemBer 2024
+
+    
+A. Gregg Pulver
+Comptroller
+Ibis Guzman
+Deputy Comptroller
+Heli Shah
+Director of  Audit
+Dear County Officials and Taxpayers,
+The Dutchess County Comptroller’s Office has completed its second report in a three-part series dedicated to examining all open major 
+capital projects. The first part was released May 20221 and focused on major Buildings and Parks projects over $1 million. Part 2 focuses on the 
+current state and effectiveness of  the planning process for capital projects. In order to establish a baseline for said efficacy, the Comptroller’s 
+Office referred to the Office of  the State Comptroller and New York State Government Finance Officers’ Association (NYSGFOA) for 
+guidelines and best practices.
+The 5-year Capital Plan is updated annually and is coordinated by the Dutchess County Department of  Planning and Development. 
+Department commissioners submit proposals to the Capital Plan Committee after a priority ranking assigned by that department. The Capital 
+Plan Committee then reviews and adjusts these projects as necessary, in coordination with the County Legislature. During the course of  its 
+review, the Comptroller’s Office examined 115 Resolutions related to capital spending adopted from January 1, 2019 to December 31, 2023, 
+totaling $302 million dollars.
+Our audit revealed there were 21 capital projects that were approved via Resolution and not part of  the annually adopted capital plan and are 
+considered capital expenditures. These projects totaled $61.7 million dollars and consisted of  parkland, vehicle purchases, Board of  Election’s 
+purchase of  ballot-marking devices, and park upgrades. Much of  this spending can be attributed to the County receiving American Rescue 
+Plan funding, which allowed the County to move forward with projects not initially included in the 5-year plan. 
+Given the amount of  funding associated with capital planning and the long-term costs incurred, it is of  the opinion of  the Comptroller’s 
+Office that a greater formality be used in conjunction with its development. Part 3 of  this series will be released in 2025 and focus specifically 
+on the financing related to capital projects. The Comptroller’s Office will continue to monitor and report on capital projects. 
+Respectfully submitted,
+A. Gregg Pulver
+Dutchess County Comptroller
+1 Dutchess County Major Capital Projects, Part 1
+
+2 | SPECIAL REPORT - CAPITAL PLAN REVIEW - PT. 2
+Table of Contents
+Background ..........................................................................................................................................................3
+Scope & Objective ................................................................................................................................................3
+Methodology .........................................................................................................................................................4
+Dutchess County 5-Year Capital Plan Preparation Process .................................................................................4
+New York State Office of the Comptroller (OSC) Guide on Multi-Year Capital Planning ......................................5
+Comptroller’s Summary and Opinion ...................................................................................................................6
+Dutchess County’s 5-Year Capital Plan Preparation Process: Findings & Recommendations ............................7
+Dutchess County’s 5-Year Capital Plan Execution Process: Findings & Recommendations ...............................8
+Dutchess Community College ..............................................................................................................................8
+Dutchess County’s 5-Year Capital Plan Review by Year .................................................................................9-17
+2019 .........................................................................................................................................................9-10
+2020 ............................................................................................................................................................11
+2021 ............................................................................................................................................................12
+2022 .......................................................................................................................................................13-15
+2023 .......................................................................................................................................................16-17
+Exhibit I: Article XXIX, Section 29.03 .............................................................................................................18-19
+Exhibit II: Article III, Section 3.01 ........................................................................................................................20
+Addendum ..........................................................................................................................................................21
+Department Response...................................................................................................................................22-23
+OFFICE OF THE DUTCHESS COUNTY COMPTROLLER     DECEMBER 2024   | 3 
+Background
+Capital Plans include expansive and fiscally substantial projects often associated with maintaining municipal 
+infrastructure over a long period of time. As stated in the County’s Capital Plan, the Capital Plan provides the 
+funding sources (see Addendum for details) and projected expenditures related to acquisition and improvement 
+or addition to capital assets, which are fixed assets with a useful life of more than one year. Dutchess County’s 
+Capital program covers a five-year period and is revised annually to reflect the needs and priorities for the 
+County departments, Dutchess County Water and Wastewater Authority (DCWWA), and Dutchess Community 
+College (DCC).  
+Like most governments, Dutchess County utilizes borrowing to finance capital expenditures such as roads & 
+bridges, purchasing equipment, building construction & renovations, and other authorized activities. Capital 
+Projects are typically multi-year projects financed by the issuance of debt (serial bonds) which is repaid with 
+interest over the useful life of the project or capital asset. The County’s budget includes annual re-payment of 
+principal and payment of interest through Debt Service. Funding must be approved by the Legislature, either 
+through departmental funding in the annual budget, or by Resolution with funding from the Issuance of Debt, 
+Capital Reserve, Contingency Funds, or the County’s General Fund Balance.  
+As 1 of 23 Counties in New York State operating as a Charter Government, Dutchess County is granted a 
+degree of municipal autonomy that allows for a type of local governance that lends itself to having a greater 
+anticipation of needs according to the specific region in which it operates. According to the NY Department of 
+State’s 2023 publication on the County charters1, the following governing measures can be implemented at the 
+County’s discretion: 
+• Provide for the basic structure and organization of the County government; 
+• Specify the powers and authority of the County government and allocate those powers among the agencies 
+and officers of the County to establish responsibility and accountability for the exercise of those powers; 
+and 
+• Prescribe certain procedures for the exercise of the County powers.
+Scope & Objective
+The Comptroller’s Office review of Dutchess County’s capital spending is a three-part series, the first part was 
+released in May 2022 (Major Capital Project Status Review). The report can be found on the Comptroller’s 
+website. 
+The objective of the second part of this series is to determine the effectiveness of the current Capital Project 
+planning process and whether or not the Capital Plan as adopted by the County Legislature has been followed 
+during a specific period of time. This report will note any differences between the adopted Capital Plan and the 
+actual Capital Projects initiated between January 1, 2019 and December 31, 2023.  
+The third report will focus on the debt service related to the existing Capital Projects, which amounts to $156 
+million and analyze its financial implications over the next several years.
+1 https://dos.ny.gov/system/files/documents/2023/01/adopting-and-amending-county-charters_1.pdf
+4 | SPECIAL REPORT - CAPITAL PLAN REVIEW - PT. 2
+Methodology
+• All Capital Plan documents and adopted Resolutions from January 1, 2019 to December 31, 2023 were 
+examined.
+• 115 Resolutions totaling $302 million were examined and cross referenced. Capital Plans2 and 
+Resolutions3 can be found on the Dutchess County Website. Key elements in the Capital Plan, such as 
+project descriptions, funding allocations, and timelines were identified. 
+• Capital projects in the Capital Plan were cross-referenced with the corresponding Resolutions. Any 
+differences or deviations between the two were evaluated.
+• Procedural elements as provided by the County were evaluated within the context of guidelines provided 
+by the New York State Office of State Comptroller (OSC).
+Dutchess County: 5-Year Capital Plan Preparation Process
+The annual Capital program process is coordinated by the Dutchess County Department of Planning & 
+Development with input from the Office of the County Executive and Budget Office. The process begins with 
+County departments submitting capital budget requests for a five-year period using the Capital Projects online 
+application. Buildings-related project requests are made to the Department of Public Works (DPW) and could 
+become part of larger initiatives managed by DPW. DPW staff review the request and determine if the project 
+will be included within DPW’s capital request or become a stand-alone project.  All other non-building-related 
+projects are requested via the Capital Projects application. 
+2 https://www.dutchessny.gov/Departments/Budget/2023-Budget.htm
+3 https://www.dutchessny.gov/DutchessCountyPublicAccess/Resolutions/Resolutions.aspx
+
+OFFICE OF THE DUTCHESS COUNTY COMPTROLLER     DECEMBER 2024   | 5 
+For each capital project submitted by a department, its commissioner assigns a departmental priority 
+ranking. This ranking assists the Capital Program Committee in comparing projects in different departments.  
+The Capital Program Committee is comprised of the County Executive, County Legislators, and selected 
+department heads. The Committee evaluates the requests based on overall County government priority and 
+needs.  This evaluation process includes discussion with department heads, and review of all open and new 
+Capital Projects, assets and infrastructure, a review of the short and long-term fiscal impacts of proposed 
+projects, and the adoption of the Capital Program by the committee. The resulting Capital Program identifies 
+recommended projects, their estimated costs, and financing sources for the next five years.  
+The Comptroller’s Office review of the Capital Plan Preparation Process was limited due to our inability to 
+access the online County software utilized for creating a five-year Capital Plan.
+New York State Office of the Comptroller (OSC) 
+Guide on Multi-Year Capital Planning
+Capital assets represent the most significant investment of municipal resources. Over time, purchases of 
+buildings, equipment, machinery, and other long-term assets can result in the accumulation of tens of millions 
+of dollars in municipal property. These assets need to be actively managed to ensure the most value is 
+received from this considerable investment. There are many benefits to a robust and comprehensive capital 
+planning process. The OSC guide on Capital Assets can be found here.4  
+The OSC has encouraged government officials to develop, implement, and maintain a multiyear capital 
+planning process. The Office of New York State Comptroller guide can be found here.5 Capital plans should 
+have a clear mission – to maintain and improve capital assets over time. As per the OSC guide, the first 
+step in building a multiyear capital plan is to gain consensus on the goals and objectives of the capital plan. 
+Objectives should include: 
+• Comprehensive Inventory of capital assets.  
+• Assessment of future capital needs.  
+• Prioritizing capital projects. 
+• Cost analysis for construction, operation, and maintenance. 
+• Fiscal capacity to sustain capital spending. 
+• Most effective methods of financing these capital investments. 
+• How to effectively manage these projects. 
+According to the OSC, these objectives should be included in a formal policy, generally adopted by the 
+governing board. The next step should be to create and manage a Capital Plan. A set timeline should be 
+established for the departments and the committee to follow throughout the process. A public meeting or 
+hearing should be scheduled to encourage community participation. The plan should also go through an 
+approval process for project selection that coincides with the County’s annual budgeting cycle in order to 
+determine the impact projects will have on County’s ability to take on current and future debt service costs, 
+capital reserve fund, cashflow, and fund balance.  Monitoring and periodically evaluating the ratio of cash 
+versus debt financing should be done. Creating Capital Plans can also demonstrate strong management 
+abilities to our capital market participants, such as bond rating agencies and municipal bond investors. The 
+Capital Plan should be flexible enough to respond to new and or emergency needs. The final step is to 
+formally adopt the multi-year Capital Plan, which is essential for sound budgeting and fiscal oversight of the 
+County government.
+4 https://www.osc.ny.gov/files/local-government/publications/pdf/capital-assets.pdf
+5 https://www.osc.ny.gov/files/local-government/publications/pdf/multiyear-capital-planning.pdf
+6 | SPECIAL REPORT - CAPITAL PLAN REVIEW - PT. 2
+Comptroller’s Summary and Opinion
+1. Capital Plan vs. Resolutions 
+21 Resolutions and Capital Projects were not included in the adopted Capital Plans. These Capital Projects 
+amounted to a total of $61.7 million. The funding sources for these initiatives were as follows: 
+• $27.1 million from the General Fund Balance 
+• $448,000 from the Capital Reserve 
+• $42,500 from the General Fund Contingency 
+• $34.1 million (55% of total cost) raised by the issuance of Serial Bonds. 
+For more details, please refer to page 8, Dutchess County’s 5-Year Capital Plan Execution Process. 
+2. Funding  
+The top funding category involved issuing serial bonds totaling $156 million, which carries long-term 
+financial obligations. Given the cost and importance, it is essential to acknowledge the significance of these 
+investments and strategically plan for its long-term impact, considering the potential creation of future debt 
+and long-term liabilities.
+Funding Source Total Investment
+Serial Bond $156,189,306*
+State/Federal Grants $68,382,904
+Fund Balance $43,938,951
+ARPA Funds $31,490,750
+Capital Reserve $1,720,078
+General Fund Contingency $799,352
+Total $302,521,341
+*Authorized amounts may differ from issued amounts.
+3. Inventory 
+The OSC and the Administrative Code of Dutchess County recommends a single, centralized inventory list 
+to serve as a guide for identifying necessary projects or purchases in the future, ensuring that key assets are 
+proactively repaired or replaced before emergencies occur. The current process allows each Department to 
+house its own inventory list, however, per the County’s Administrative Code, the Office of County Executive 
+should prepare and update an inventory of all real or personal property of the County and make the list 
+available to all the County departments (see Exhibit II).  
+4. Policies and Procedures 
+The Comptroller’s office recommends that the County administration formally adopt a Debt Issuance and 
+Management policy, Fund Balance Management policy, Capital Plan Policy and Investment policy which 
+are best practices recommended by the OSC and Government Finance Officers Association (GFOA). By 
+implementing these recommendations, the County can enhance its financial governance and strengthen its 
+policy framework. 
+OFFICE OF THE DUTCHESS COUNTY COMPTROLLER     DECEMBER 2024   | 7 
+Dutchess County’s 5-Year Capital Plan Preparation Process
+Findings & Recommendations
+Findings:  
+• The County only has a policy and procedure for Capital Projects – Buildings. There is no comprehensive 
+multi-year Capital Plan policy that includes the goals, objectives, and procedures for managing capital 
+projects across various departments as recommended by the OSC Multiyear Capital Planning guide.  
+• Multi-year Capital Plans do not include a mission statement.  
+• We requested a Comprehensive Inventory List which should include all real and personal property owned 
+by the County and whether this list is being used in the process of preparing the Capital Plan. Each 
+department owns its own Inventory List, no Comprehensive List is currently available.  
+• The County’s adopted budgets refer to the following as policies, however they are not included within the 
+Dutchess County Manual of Policies and Procedures: Debt Issuance and Management; Fund Balance 
+Management policy and Capital Planning strategies. 
+• Some Capital Project requests do not specify the useful life of the requested projects in the reports 
+generated from the Capital Project’s online application. 
+Recommendations:  
+• Multi-year Capital Plan policy that outlines goals, objectives, policies and procedures should be created 
+and adopted by the governing board.  
+• The County’s multi-year Capital Plan should have a clear mission statement that aligns with the County’s 
+strategic objectives, long-term vision and commitment to maintaining and enhancing its capital assets over 
+time. 
+• The County Executive’s Office should prepare and annually update a comprehensive Inventory List of all 
+real or personal property owned by the County and distribute it to all County departments. This list should 
+adhere to County Charter Section 3.01 (see Exhibit II) of the Chapter A, Administrative Code, Article III 
+Executive Branch for various categories of assets such as but not limited to:  
+• sewer and water systems;  
+• solid waste facilities;  
+• municipal electric and lighting systems; 
+• highways, roads and bridges, public buildings, equipment, vehicles, furnishings; 
+• land or rights to land, and certain improvements to land other than buildings.  
+• The County should formally adopt the Debt Management policy, Fund Balance policy, General Fund 
+Reserve policy and Capital Asset Management policy by including them within the written Dutchess 
+County Manual of Policies and Procedures to ensure consistency, transparency, and effective financial 
+management. The governing body should review and approve these policies to establish clear guidelines 
+and procedures. If the County refers to a process or procedure as a “policy,” it should be included within 
+the formal Policies and Procedures document. 
+• The requesting departments should ensure that all capital project requests include information about 
+the expected useful life of the proposed projects as per County Charter Section 29.03 of Chapter 
+A, Administrative Code, Article XXIX Financial Procedures (see Exhibit I). This helps with planning, 
+prioritization, and decision-making. 
+8 | SPECIAL REPORT - CAPITAL PLAN REVIEW - PT. 2
+Dutchess County’s 5-Year Capital Plan Execution Process
+Findings & Recommendations
+Finding: 
+• 21 Capital Projects were not initially included in the approved Capital Plan and instead approved by 
+Resolution. Capital projects and corresponding Resolutions that were not part of the Capital Plan did not 
+have clear explanations regarding the nature of urgency or purpose. The chart below represents Capital 
+Projects approved via Resolution during the time period audited.
+Year Resolution Amount Serial Bond Fund Balance Capital Reserve General Fund Contingency
+2019  $8,792,080  $8,694,080 $-    $98,000  $-   
+2021  2,954,755  2,954,755  -    -    -   
+2022  32,353,088  4,860,588  27,100,000  350,000  42,500 
+2023  17,599,250  17,599,250  -    -    -   
+Total  $61,699,173  $34,108,673  $27,100,000  $448,000  $42,500 
+Recommendations: 
+• The Resolutions for Capital projects that fall outside the Capital Plan should explicitly specify their urgency 
+or purpose. The County should adhere to and implement the adopted Capital Plan when initiating Capital 
+Projects. Transparency in these matters, both written accessibility and in-person (i.e., Public Hearings), is 
+crucial for maintaining accountability and effective project management.
+Dutchess Community College
+Dutchess Community College (DCC) has numerous capital projects. The cost of these projects are funded 
+evenly: 50% by New York State and 50% by a sponsor’s share which is Dutchess County. It should be noted 
+that DCC operates on a fiscal year from 9/1 to 8/31, while the County follows a calendar fiscal year. All 
+DCC capital projects require prior approval as outlined in the NYCRR Education Law 603.7. The requests 
+for Capital Projects from DCC are consistently included in the year following the passage of the associated 
+Resolutions. 
+Please note that Dutchess Community College receives all chargeback revenues and allocates some of these 
+funds to specific capital projects. However, this report does not cover the review of those capital projects, as 
+they are not part of the County financial system, and the County does not oversee the construction of these 
+capital projects.
+OFFICE OF THE DUTCHESS COUNTY COMPTROLLER     DECEMBER 2024   | 9 
+Dutchess County’s 5-Year Capital Plan Review by Year
+2019 Capital Plan Review: 
+In 2019, the total capital projects budget amounted to $47.63 million. Of this, approximately 19% of the funding came through Federal and State grants, 
+1% from the Capital Reserve, and the remaining 80% through the issuance of serial bonds.  
+The County had to utilize $98,000 from the capital reserve and raise $8.7 million from the issuance of serial bonds to fund these capital projects that were 
+not part of Capital Plan and were not funded by the Federal/State Grants.
+Funding Source
+Account 
+Code
+Project Description Resolution # Additional 
+Resolutions
+Resolution 
+Amount
+Part of 
+Capital Plan
+State/Federal 
+Grants
+Serial 
+Bond
+Capital 
+Reserve
+H0530 Integration of 911 phone system 2019007  $616,793  No (Grant Funded)  $616,793  $-    $-   
+H0531 County Bridge Improvement Project 2019050  2,525,000  No  -    2,525,000  -   
+H0532 Lake Walton Acquisition 2019051  1,652,360  No  -    1,652,360  -   
+EA0534 Airport Site Characterization and Necessary Mitigation 2019083  165,000  Yes  -    -    165,000 
+EA0533 Airport Master Plan 2019084  543,000  Yes  515,850  -    27,150 
+EA0536 Airport Guidance Sign Replacement 2019085  66,000  Yes  62,700  -    3,300 
+EA0535 Airport Vehicles and Equipment 2019105  595,000  Yes  427,500  -    167,500 
+H0539 HVAC Infrastructure 10 & 22 Market Street 2019107  16,665,000  Yes  -    16,665,000  -   
+H0537 Auto Center Vehicle Bond 2019108  1,216,040  Yes  -    1,216,040  -   
+H0538 Highway and Bridge Improvements 2019109  10,059,600  Yes  4,040,000  6,019,600  -   
+H0540 Capital Equipment 2019140  1,525,100  Yes  -    1,525,100  -   
+H0541 Partner/Manageable Growth (PMG) 2019148  485,810  Yes (PMG)  -    485,810  -   
+H0516 Capital Equipment 2019161  1,011,235  No (Grant Funded)  1,000,000  -    11,235 
+H0542 DRT Extension 2019191  98,000  No  -    -    98,000 
+EA0501 DCC Airport Educational Facility 2019222  1,262,500  No  -    1,262,500  -   
+H0545 Disaster Recovery System 2019245  353,500  No  -    353,500  -   
+H0544 Network Infrastructure 2019246  353,500  No  -    353,500  -   
+H0543 BOE Ballot Marking Devices 2019247  1,713,970  No  -    1,713,970  -   
+H0546 Auto Center Vehicle Bond 2019257  833,250  No  -    833,250  -   
+ET0551 Bus Replacement and Facility Improvement 2019280  1,344,359  No (Grant Funded)  1,209,923  -    134,436 
+HC0550 DCC Campus Site Upgrades Phase 1 2019283 2019284  473,000  Yes  236,500  236,500  -   
+HC0548 DCC South Campus (FF&E) 2019285 2019286  900,000  Yes  450,000  450,000  -   
+HC0549 DCC Campus IT Upgrades Phase 1 2019287 2019288  650,000  Yes  325,000  325,000  -   
+H0547 Partner/Manageable Growth 2019303  2,525,000  Yes (PMG)  -    2,525,000  -   
+Total  $47,633,017  $8,884,266  $38,142,130  $606,621 
+Note: Capital Projects and Costs that are not included in the Capital Plan are highlighted in green.
+10 | SPECIAL REPORT - CAPITAL PLAN REVIEW - PT. 2
+Dutchess County’s 5-Year Capital Plan Review by Year, Cont.
+2019 Project Details:
+The County’s financial resources were allocated to fund the following capital projects:  
+Resolution #2019050: 
+• Authorized the issuance of serial bonds in the amount of $2,525,000 to fund the construction of two 
+bridges located adjacent to each other on Bruzgal Rd (County Route 21) in the Town of Union Vale.  
+Resolution #2019051: 
+• The County Legislature acknowledged the significance of passive park land, the need for community 
+recreational activities, and the protection of vital natural resources. As a result, approximately 239 acres 
+of land from the Scenic Hudson Land Trust was acquired. The County authorized the issuance of serial 
+bonds in the amount of $1,652,360 to purchase this land.   
+Resolution #2019191: 
+• Dutchess County entered into an agreement to acquire 4 parcels of land previously owned by the Scenic 
+Hudson Land Trust, Inc. These parcels are the former CSX Rail Line and since the passage of this 
+Resolution have been re-developed into an urban trail system, with anticipated completion by the end 
+of 2024. This Resolution authorized the use of $98,000 in capital reserve funds to pay for due diligence 
+studies, closing costs and other related fees and legal expenses necessary to acquire the properties.  
+Resolution #2019222:  
+• In 2016, construction began on a new educational facility for Dutchess Community College at the Hudson 
+Valley Regional Airport. The estimated cost to complete the construction was $14.39 million, which 
+required an additional $1,262,500 contribution from the County. To cover this increased cost, the County 
+authorized the issuance of serial bonds. 
+Resolution #2019245 & #2019246: 
+• It was identified that the County’s current disaster recovery process would need to be updated with newer 
+technology to allow continuous backups, in order for the system to recover within hours with minimal data 
+loss. The Resolution authorized the issuance of serial bonds totaling $707,000 to fund the replacement of 
+network switches. 
+Resolution #2019247:  
+• To protect the integrity of the election process, it was necessary to replace 10-year-old Ballot Marking 
+Devices used for casting ballots. Serial Bonds were authorized totaling $1,713,970 to cover the associated 
+costs.  
+Resolution #2019257:  
+• Authorized the acquisition of several motor vehicles across various County departments. Specifically, 
+this Resolution allocated $615,000 for 15 replacement vehicles for the Sheriff’s Office and $210,000 for 
+8 replacement vehicles for other County Departments. As a result, the County authorized the issuance of 
+serial bonds totaling $833,250 to fund these vehicles.  
+OFFICE OF THE DUTCHESS COUNTY COMPTROLLER     DECEMBER 2024   | 11 
+Dutchess County’s 5-Year Capital Plan Review by Year, Cont.
+2020 Capital Plan Review: 
+In 2020, $10.5 million was allocated for capital projects, Federal/State grants covered about 25%, 1% of funding was from the Capital reserve and 74% of 
+the funding was through the issuance of debt. All of the executed capital projects were part of the 2020 Capital Plan.
+Funding Source
+Account 
+Code Project Description Resolution # Additional Resolutions Resolution Amount Part of Capital Plan State/Federal Grants Serial Bond Capital Reserve
+H0552 2020 Orthophotography 2020020  $100,000 Yes  $-    $-    $100,000 
+EA0536 Airport Guidance sign replacement 2020058  752,000 Yes  714,400  37,600  -   
+EA0553 2020 Terminal Apron & Taxiway Rehabilitation 2020059  140,000 Yes  133,000  -    7,000 
+EA0554 2020 Airport Snow Removal Equipment 2020060  900,000 Yes  855,000  -    45,000 
+H0557 2020 Interoperable Communications Recording System 2020078  564,024 No (Grant Funded)  564,024  -    -   
+H0542 DRT Extension 2020108  757,500 Yes  -    757,500  -   
+HC0558 DCC  Campus IT Upgrades Phase 2 2020153 2020154  650,000 Yes  325,000  325,000  -   
+H0555 2020 Park Improvements 2020169  1,212,000 Yes  -    1,212,000  -   
+H0556 2020 Highway & Bridge Improvements 2020170  5,433,800 Yes  -    5,433,800  -   
+Total  $10,509,324  $2,591,424  $7,765,900  $152,000 
+Note: Capital Projects and Costs that are not included in the Capital Plan are highlighted in green.
+  
+ 
+12 | SPECIAL REPORT - CAPITAL PLAN REVIEW - PT. 2
+Dutchess County’s 5-Year Capital Plan Review by Year, Cont.
+2021 Capital Plan Review: 
+In 2021, the capital projects budget totaled $66.2 million. Approximately 12% of the funding originated from Federal and State grants, 38% from American 
+Rescue Plan Act of 2021 (ARPA) funds, 4% from Fund balance, and the remaining 46% was funded with serial bonds.  
+To address unforeseen capital projects without Federal or State Grants, the County authorized borrowing $1.4 million through serial bonds.
+Funding Source
+Account 
+Code
+Project 
+Description Resolution # Resolution Amount Part of Capital Plan State/Federal Grants ARPA Funds Serial Bond Fund Balance Capital Reserve General Fund Contingency
+H0559 Stadium Improvements 2021017  $1,439,250 No $-   $-    $1,439,250  $-    $-    $-   
+H0560 2021 Highway and Bridge Improvements 2021043  12,160,654 Yes  3,509,529  -    8,651,125  -    -    -   
+H0561 2021 Capital Equipment 2021044  1,700,000 Yes  -    -    1,700,000  -    -    -   
+EA0562 Airport Security Enhancements 2021045  35,000 Yes  33,250  -    -    -    -    1,750 
+H0563 2021 HVAC Projects 2021060  995,000 Yes  -    -    995,000  -    -    -   
+EA0564 2021 Roof Replacements 2021061  980,000 Yes  -    -    980,000  -   
+H0565 Mobile Office Vehicle 2021075  400,000 No (Grant fund-ed)  250,000  150,000  -    -    -   
+H0559 Stadium Improvements 2021089  12,500,000 Yes  900,000  11,600,000  -    -    -   
+H0566 Parks Improvements 2021119  5,000,000 Yes  -    5,000,000  -    -    -   
+ET0568 2021 Bus Replacements 2021120  1,143,440 No (Grant fund-ed)  1,029,096  -    -    114,344  -   
+H0567 Building Improvements 2021122  3,787,500 Yes  -    -    3,787,500  -    -    -   
+H0569 Youth Opportunity Center 2021124  8,500,000 Yes  -    8,500,000  -    -    -   
+H0571 2021 Auto Center Vehicle Purchase 2021169  1,429,000 Yes  90,000  -    1,339,000  -    -   
+ET0570 2021 Transit Vehicle Replacement 2021170  1,020,058 Yes  1,020,058  -    -    -    -   
+HC0572 DCC Campus Site Upgrades Phase 2 2021174  1,500,000 Yes  750,000  -    -    750,000  -    -   
+HC0573 DCC Plumbing and Utility Upgrades 2021175  1,000,000 Yes  500,000  -    -    500,000  -    -   
+H0574 2021 Partner/Manageable Growth 2021189  1,515,505 No  -    -    1,515,505  -    -    -   
+H0575 2021 Poughkeepsie Urban Trail 2021220  11,110,000 Yes  -    -    11,110,000  -    -    -   
+Totals $66,215,407  $8,081,933  $25,250,000  $30,178,380  $2,589,000 $114,344 $1,750 
+Note: Capital Projects and Costs that are not included in the Capital Plan, are highlighted in green.
+ 
+2021 Project Details: 
+• Resolution #2021017 approved the issuance of a serial bond to cover the cost of Stadium Improvements, specifically LED lighting at the Stadium. 
+This expense was not included in the 2021 Capital Plan, totaling $1,439,250. 
+• Resolution #2021189 authorized the issuance of $1,515,505 in serial bonds for acquiring land to preserve open space and farmland. This acquisition 
+of land was not included in the 2021 Capital Plan. 
+ 
+OFFICE OF THE DUTCHESS COUNTY COMPTROLLER     DECEMBER 2024   | 13 
+Dutchess County’s 5-Year Capital Plan Review by Year, Cont.
+2022 Capital Plan Review: 
+In 2022, the capital projects amounted to $90.3 million. Approximately 21% of the funding came from Federal and State grants, 11.8% from ARPA funds, 
+4% from Fund balance, and the remaining 20.8% through serial bonds. To finance capital projects not covered by grants, the County expended funds from 
+capital reserve, fund balance, or authorized issuance of serial bonds to cover the cost of projects that were not part of the annual Capital Plan. 
+To finance unforeseen capital projects, the county secured a total of $32.6 million in funding from the following sources: fund balance ($27,725,000), 
+contingency fund ($42,500), and serial bonds ($4,860,588).
+Funding Source
+Account 
+Code
+Project 
+Description Resolution # Additional Resolutions Resolution Amount Part of Capital Plan State/Federal Grants ARPA Funds Serial Bond Fund Balance Capital Reserve General Fund Contingency
+H0577 ER Capital Equipment/Vehicles 2022023  $2,100,000 No  $-    $-    $-    $2,100,000  $-   $-   
+H0576 ER Consolidated two-way radio system 2022024 2023139  10,000,000 Yes  558,267  6,000,000  -    3,441,733  -    -   
+H0555 Funding increase for Lake Walton 2022028  42,500 No  -    -    -    -    -    42,500 
+EA0580 Taxiway A Rehabilitation 2022029  178,000 Yes  169,100  -    -    -    8,900  -   
+EA0582 Operational Support Buildings 2022031  1,581,880 No (Grant funded)  1,423,692  -    -    -    158,188  -   
+EA0525 Airport Runway Safety Area 2022033  401,000 Yes  380,950  -    -    -    20,050  -   
+EA0579 Airport Snow Removal Vehicle 2022034  950,000 Yes  902,500  -    -    -    47,500  -   
+EA0562 Airport Security enhancements 2022035  355,000 Yes  337,250  -    -    -    17,750  -   
+ET0583 Public Transit Facility Improvements 2022046  5,535,000 Yes  4,981,500  -    -    553,500  -    -   
+H0585 Roof Replacement/ Rehabilitation 2022047  1,500,000 Yes  -    -    -    1,500,000  -    -   
+H0584 Highway and Bridge Improvements 2022048  13,693,733 Yes  4,226,748  -    9,466,985  -    -    -   
+EA0589 Build Now-NY Program 2022066  350,000 No (Grant funded)  -    350,000  -    -    -    -   
+H0588 Camp Nooteeming 2022067  4,800,000 No  -    -    4,800,000  -    -    -   
+H0587 Emergency Housing Facility (26 Oakley St.) 2022068  3,100,000 Yes  -    3,100,000  -    -    -    -   
+HC0586 DCC Mechatronics Lab 2022070  1,215,750 No (Grant funded)  -    1,215,750  -    -    -    -   
+H0590 Digital Infrastructure Management Project 2022098  500,000 Yes  -    -    -    500,000  -    -   
+ET0591 Bus Replacement 2022103  1,052,701 Yes  947,431  -    -    -    105,270  -   
+H0592 Building Improvements 2022104  3,500,000 Yes  -    -    -    3,500,000  -    -   
+H0593 Highway ADA and Universal Accessibility 2022105  1,500,000 Yes  -    -    -    1,500,000  -    -   
+H0597 Board of Elections On-Demand Ballot Printing 2022179  1,025,000 No (Grant funded)  307,282  -    -    717,718  -    -   
+ 
+14 | SPECIAL REPORT - CAPITAL PLAN REVIEW - PT. 2
+Dutchess County’s 5-Year Capital Plan Review by Year, Cont.
+2022 Capital Plan Review, Cont. 
+Funding Source
+Account 
+Code
+Project 
+Description Resolution # Additional Resolutions Resolution Amount Part of Capital Plan State/Federal Grants ARPA Funds Serial Bond Fund Balance Capital Reserve General Fund Contingency
+H0594/
+EA0595 Capital Equipment 2022180  1,910,170 Yes $-    $-    $1,835,170  $75,000 $-    $-   
+H0596 Auto Center Vehicle Bond 2022184  802,000 Yes  -    -    -    802,000  -    -   
+H0598 CR32 Road Improvements 2022199  350,000 No  -    -    -    -    350,000  -   
+EA0553 Airport Design Apron & Taxiway 2022201 2022032  2,347,090 Yes  2,229,735  -    -    -    117,355  -   
+H0555 Parks Improvements 2022202  200,000 Yes  -    -    -    200,000  -    -   
+ET0570 Public Transit MEP NYSDOT supplemental#1 2022203  510,029 No (Grant funded)  510,029  -    -    -    -    -   
+H0599 Rail Trail Capital Maintenance Program 2022204  500,000 Yes  -    -    -    500,000  -    -   
+HC0602 DCC Educational Equipment and Technology 2022210  500,000 Yes  250,000  -    -    250,000  -    -   
+HC0601 Hudson Hall Renovations 2022211  1,400,000 Yes  700,000  -    700,000  -    -    -   
+HC0600 Dutchess Hall Renovations 2022212  2,000,000 Yes  1,000,000  -    1,000,000  -    -    -   
+H0605 Stadium Improvements 2022217  25,000,000 No  -    -    25,000,000  -    -   
+H0604 Sheriff Vehicle Bond 2022231  941,320 Yes  -    -    941,320  -    -    -   
+H0555 Improvements @ Lake Walton Preserve - Phase I 2022233  60,588 No  -    -    60,588  -    -    -   
+Total  $89,901,761  $18,924,484  $10,665,750 $18,804,063  $40,639,951  $825,013  $42,500 
+Note: Capital Projects and Costs that are not included in the Capital Plan, are highlighted in green.
+2022 Project Details: 
+Resolution #2022023: 
+• Authorized the purchase of a 45-foot mobile communications truck, a 2022 Chevrolet Silverado, and a forklift by expending $2.1 million from the Fund 
+balance. 
+Resolution #2022028: 
+• Authorized additional funding for project planning, environmental investigation, and design of Phase I improvements at Lake Walton Preserve funded 
+by the County’s contingency fund in the amount of $42,500. 
+Resolution #2022067: 
+• Approved the purchase of Camp Nooteeming located at 22-169 Camp Nooteeming Rd in the Town of Pleasant Valley. This acquisition was funded by 
+issuing serial bonds for a total of $4.8 million.
+ 
+OFFICE OF THE DUTCHESS COUNTY COMPTROLLER     DECEMBER 2024   | 15 
+Dutchess County’s 5-Year Capital Plan Review by Year, Cont.
+2022 Project Details, Cont.
+Resolution #2022199: 
+• Expended $350,000 from the Capital Reserve fund for improvements including new guide rail, drainage, 
+signage and pavement marking upgrades at the intersection (Pleasant Ridge Rd. & Gardener Hollow Rd.) 
+of County Road 32. 
+Resolution #2022217: 
+• Authorized the use of $25 million from the Fund balance to cover Stadium improvements that were not 
+part of the 2022 Capital Plan. 
+Resolution #2022233: 
+• Authorized the issuance of serial bonds in the amount of $60,588 for additional funding for the Lake 
+Walton Preserve Design and Engineering Services for Phase I.
+16 | SPECIAL REPORT - CAPITAL PLAN REVIEW - PT. 2
+Dutchess County’s 5-Year Capital Plan Review by Year, Cont.
+2023 Capital Plan Review: 
+In 2023, the total value of capital projects amounted to $88.3 million. The funding was comprised of approximately 28% from Federal and State grants, 
+1% from ARPA funds, 1% from Fund balance, and the remaining 69% through serial bonds.  
+For capital projects that were not part of 2023 Capital Plan, the County obtained a total of $17.6 million by issuing serial bonds.
+Funding Source
+Account 
+Code Project Description Resolution # Additional Resolutions Resolution Amount Part of Capital Plan State/Federal Grants ARPA Funds Serial Bond Fund Balance Capital Reserve General Fund Contingency
+EA0579 Airport Snow Removal Equipment 2023046  $353,333 No (Grant Funded)  $335,666 $- $- $- $-  $17,667 
+EA0581 Runway 6-24 Lighting and Signage 2023047  67,000 No (Grant Funded)  63,650 - - -  3,350 -
+H0606 HVAC Project - 60 Market St 2023049  479,750 Yes  -   -  479,750 - - -
+H0607 Highway & Bridge Improvements 2023050 14,643,542 Yes  5,195,818 -  9,447,724 - - -
+H0498 Fallkill Dam Improvements 2023069  2,525,000 Yes  -   -  2,525,000 - - -
+H0608 Roof Replacement/Rehab 2023070  2,484,600 Yes  -   -  2,484,600 - - -
+H0609 Camp Nooteeming Master Plan 2023071  150,000 Yes  -   - - - -  150,000 
+H0603 Veterans Cemetery 2023083  378,750 No  -   -  378,750 - - -
+H0614 Security Upgrades Various 2023096  1,590,750 No  -   -  1,590,750 - - -
+ET0615 Security Upgrades -Public Transit 2023096  65,650 No  -   -  65,650 - - -
+EA0616 Security Upgrades -Airport 2023096  212,100 No  -   -  212,100 - - -
+ET0612 Capital Equipment & Improv 2023097  3,100,000 Yes  2,790,000 - - - -  310,000 
+ET0610 Bus Replacement 2023098  1,100,000 Yes  990,000 - - - -  110,000 
+ET0611 Low Cutaway Buses/Bus Wash/Equipment 2023101  763,935 No (Grant Funded)  763,935 - - - - -
+H0613 Temporary Homeless Shelter - 150 N Hamilton St 2023123  725,000 No (Grant Funded)  -    725,000 - - - -
+H0576 ER Consolidated two-way radio system 2023139 2022024 22,179,076 Yes  4,092,478 - - - - -
+ET0617 Bus Shelters 2023165  763,935 No (Grant Funded)  763,935 - - - - -
+H0618 Auto Center Vehicle Replacement 2023184  710,000 Yes  -   - -  710,000 - -
+H0619 Capital Equipment 2023185  2,216,950 Yes  -   -  2,216,950 - - -
+EA0620 Capital Equipment 2023185  485,810 Yes  -   -  485,810 - - -
+H0627 Sheriff Boat 2023199  760,000 No (Grant Funded)  642,565 - - - -  117,435 
+ET0628 Electric Bus & Infrastructure Study 2023202  500,000 No (Grant Funded)  450,000 - - - -  50,000 
+OFFICE OF THE DUTCHESS COUNTY COMPTROLLER     DECEMBER 2024   | 17 
+Dutchess County’s 5-Year Capital Plan Review by Year, Cont.
+2023 Capital Plan Review, Cont.
+Funding Source
+Account 
+Code Project Description Resolution # Additional Resolutions Resolution Amount Part of Capital Plan State/Federal Grants ARPA Funds Serial Bond Fund Balance Capital Reserve General Fund Contingency
+HC0623 Fishkill Campus Modifications 2023207  $973,000 Yes  $486,500 $-  486,500 $- $- $-
+HC0624 CBI- Replacement of HVAC Rooftop units 2023208  3,309,000 Yes  1,654,500 -  1,654,500 - - -
+HC0625 Campus Repairs and Upgrades Phase 3 2023209  2,200,000 Yes  1,100,000 -  1,100,000 - - -
+HC0626 Campus ADA Upgrades 2023210  1,465,000 Yes  732,500 -  732,500 - - -
+HC0621 Sports Field Improvements 2023211  2,000,000 Yes  1,000,000 -  1,000,000 - - -
+HC0622 Hudson Hall Interior Reconfiguration- Phase I 2023212  3,666,000 Yes  1,833,000 -  1,833,000 - - -
+H0539 Amending HVAC Infrastructure of 10 & 22 Market St 2023225  15,352,000 No  -   - - - - -
+H0629 BridgeNY CR-49 Culvert Replacement 2023226  2,666,651 No (Grant Funded)  1,500,000 -  1,166,651 - - -
+H0630 BridgeNY CR-103 Saw Kill Bridge Replacement 2023227  375,000 No (Grant Funded)  356,250 - - -  18,750 -
+Total $88,261,832  $24,750,797 $725,000  $710,000  $22,100  $755,102 
+Note: Capital Projects and Costs that are not included in the Capital Plan are highlighted in green.
+ 
+2023 Project Details: 
+Resolution #2023083: 
+• Veteran’s Monument at DC Veteran’s Cemetery at Wappingers Falls Rural Cemetery in the Town of Poughkeepsie. 
+Resolution #2023096: 
+• Security system upgrades at various County facilities including Hudson Valley Regional Airport and Public Transit.  
+Resolution #2023225: 
+• Reconstruction of HVAC systems at County buildings located at 10 & 22 Market St.
+18 | SPECIAL REPORT - CAPITAL PLAN REVIEW - PT. 2
+Exhibit I: Dutchess County Administrative Code
+Article XXIX - 1 
+A R T I C L E  XXIX
+__________________
+FINANCIAL PROCEDURES53
+Section
+29.01.  Fiscal Year. 
+29.02.  Preparation of Tentative Budget. 
+29.03.  Capital Program; Capital Projects; Procedure. 
+29.04.  Tentative Operating Budget; Procedure. 
+29.05.  Tentative County Budget; Subm ission to County Legislature. 
+29.06.  Public Hearing. 
+29.07.  Adoption of Budget. 
+29.08.  Levy of Taxes. 
+29.09.  Appropriations; Supplemental and Emergency. 
+29.10.  Appropriations; Reduction. 
+29.11.  Transfer Within Administrative Unit. 
+29.12.  Budget Controls. 
+29.13.  Contingent Fund. 
+Section 29.01. Fiscal Year.
+The fiscal year of the County shall begi n with the first day of January and end 
+with the last day of December of each year. 
+Section 29.02. Preparation of Tentative Budget.
+The County Executive may designate a pe rson from the Executive Branch, who 
+shall assist him in preparing the tentative County budget. 
+Section 29.03. Capital Program; Capital Projects; Procedure.
+(a) Submission of Capital Project Requests.  On or before the first day of August 
+in each year or such earlier date as the County Executive may prescribe, the head of each unit of 
+county government shall furnish to the County Executive, a description, justification and 
+estimate for each physical public improvement or works, hereinafter called capital project, which 
+he proposes for development during one or more of  the ensuing five (5) fiscal years.  Each 
+capital project request shall s how: recommended priority; development time schedule; estimated 
+useful life in years; estimated costs for planni ng, site or right-of-way, construction, equipment 
+and other features; status of plans and land acqui sition; anticipated eff ect of project on annual 
+operating budget; proposed method of paying fo r project; possible sources  of financial aid; 
+recommended expenditures by years; including total expenditures remaining beyond the five-
+year period of the capital program, if any; and such other information as the County Executive 
+may deem advisable. 
+(b) Capital Program Committee.  To assist in the consideration of capital projects 
+and the capital program, there shall be a capital program committee consisting of the County 
+Executive, as Chairman, the Commissioner of Finance, the Commissioner of Planning and 
+Development, the Commissioner of Public Works,  and such other administrative heads as the 
+Article XXIX - 2 
+OFFICE OF THE DUTCHESS COUNTY COMPTROLLER     DECEMBER 2024   | 19 
+Exhibit I: Dutchess County Administrative Code, Cont.
+County Executive may designate, and the following members of the County Legislature:  The 
+chairman and the Chairman of the committee designated by such board to consider capital 
+improvements. 
+(c) Tentative Capital Program.  The County Executive shall, each year, with the 
+advice of the Capital Program Committee, prepare a tentative capital program for the next five 
+(5) fiscal years, showing the purpose and amount of recommended capital expenditures by years 
+and including total expenditure s remaining beyond the five-year period for capital projects 
+included in the five-year capital program, if any, the suggested me thods of paying for the capital 
+projects included in such program, and the estim ated effect of such program on future budgets, 
+with respect to operating, maintena nce, debt service and other cost s; and such other information 
+as they may deem advisable. 
+(d) Tentative Capital Budget.   The County Executive shall prepare a tentative 
+capital budget which shall be arranged so as to  give in parallel co lumns not less than the 
+following comparative information for the appr opriations and methods of financing capital 
+projects:  (1) appropriations for the last complete d fiscal year; (2) appropriations for the present 
+fiscal year; (3) recommendations of the County Executive for the ensuing fiscal year.  The 
+tentative capital budget shall also  contain a statement as to each pending and proposed capital 
+project incorporating in columnar form the followi ng data:  (1)  estimated ultimate total cost; (2) 
+amount appropriated to date; (3) amount expended to date; (4) amount of additional or new 
+appropriations included in the tentative capit al budget for each project; and (5) method of 
+financing each pending and proposed capital project. 
+Section 29.04. Tentative Operating Budget; Procedure.
+Article XXIX - 3 
+20 | SPECIAL REPORT - CAPITAL PLAN REVIEW - PT. 2
+Exhibit II: Dutchess County Administrative Code
+Section 3.01. County Executive; Procurement Policies.
+The County Executive, within  appropriations provided th erefor, may designate a 
+person or unit within the executiv e branch to assist him in th e purchasing, sale, rental and 
+servicing of all materials, supplies and equipmen t for the County as provided in Article XXVIII 
+of the Code.  The County Executiv e may authorize such designee to  approve and execute any or 
+all such contracts on behalf of the County.  The County Executive, or his designee, shall, among 
+other related powers and duties: 
+(a)  establish and maintain a central purchasing system; 
+(b)  establish and enforce standard specifications with respect to supplies, 
+materials, equipment and services; 
+(c)  inspect or supervise, or otherwise provide for the inspection or supervision of, 
+all deliveries of supplies, materials and equi pment and determine thei r quality, quantity and 
+conformance to specifications; 
+(d)  disburse and transfer supplies, materials and equipment among and between 
+the various units of government; 
+(e)  sell or lease surplus, obsolete or  unused supplies, materials and equipment 
+under such rules and regulations as may be established by resolution of the County Legislature. 
+(f)  prepare and update annually an inventor y of all real or personal property of 
+the County, and make such inventory available to the various units of government; and  
+(g)  upon the request of any city, town, village, school district or other unit of 
+local government, provide central purchasing servi ces for all or part of its purchases, upon such 
+conditions as may be prescribed by the County Legislature. 
+Section 3.02. County Executive; Personnel Administration.
+Code Article III - 2 
+reissued 02/04 
+
+OFFICE OF THE DUTCHESS COUNTY COMPTROLLER     DECEMBER 2024   | 21 
+Addendum
+Funding Sources for Capital Projects: 
+State and Federal Funding (Grants): The Federal government awards hundreds of billions of dollars in grants 
+to state and local governments each year. Department officials periodically explore available grant opportuni -
+ties. After assessing the County’s needs and priorities, Dutchess County applies for grants that can be used for 
+specific capital projects. However, this funding can be unpredictable, making it challenging for the County to 
+budget for its portion of payment during the Capital Plan preparation.  
+American Rescue Plan Act of 2021 (ARPA) Funds: Dutchess County received a total of $57,148,397 in ARPA 
+funds through the Coronavirus State and Local Fiscal Recovery Funds (SLFRF) Program, authorized by the 
+American Rescue Plan Act. A portion of this funding was allocated to capital projects, as outlined in the County 
+Executive’s plan. The ARPA Strategic Plan can be found on the Dutchess County website. It is important to note 
+that these revenues are one-time and non-recurring revenues.  
+Serial Bonds: Dutchess County utilizes serial bonds as a funding mechanism to fulfil some capital project 
+needs. These serial bonds are authorized to be issued with staggered maturity dates, allowing the County to 
+repay over time. The proceeds from serial bonds are typically earmarked for specific projects, such as infra -
+structure improvements, facilities, or equipment.  
+General Fund Balance:  Fund balance represents the net position of governmental funds calculated in ac -
+cordance with generally accepted accounting principles (GAAP). It reflects the difference between assets and 
+liabilities at a single point in time. Dutchess County allocates fund balance to support capital projects. Fund bal-
+ance represents the accumulated surplus of financial resources from previous years. By utilizing fund balance, 
+the County can finance capital initiatives without incurring additional debt.  
+Capital Reserve: During the budget process the County sets aside funds that can be used towards funding for 
+the capital projects.  
+General Fund Contingency: Contingency funds are monies budgeted for unforeseen events or circumstances 
+that are possible but cannot be predicted with certainty. 
+Partnership for Manageable Growth (PMG): The Partnership for Manageable Growth (PMG) program helps 
+protect important agricultural and open space resources. The program provides a locally funded match for a 
+land preservation purchase (up to 50% of the total project cost).
+22 | SPECIAL REPORT - CAPITAL PLAN REVIEW - PT. 2
+Department Response
+   
+Sue Serino 
+County Executive 
+22 Market Street 
+Poughkeepsie, NY 12601 
+Phone: 845-486-2000 
+ 
+November 22, 2024 
+ 
+ 
+Gregg Pulver 
+Dutchess County Comptroller 
+22 Market Street 
+Poughkeepsie, NY 12601 
+ 
+ 
+Dear Comptroller Pulver, 
+ 
+Thank you for the opportunity to respond to your Special Report- Capital Plan Review – Part 2.  I 
+found your report to be insightful and will use it to improve the County’s Capital Plan and process. 
+The County has already implemented or is in the process of implementing changes you 
+recommended in your review, which are highlighted below: 
+ 
+• The few projects that were missing a useful life were updated during your review process, 
+the “Useful Life” field is now a required field instead of an optional field in the capital 
+project system. 
+ 
+• To enhance accessibility, the Dutchess County Manual of Policies and Procedures is in the 
+process of being transitioned to an online repository that all County employees can 
+access.  The policies adopted as part of the County’s Adopted Budget will be formatted 
+consistent with the other updated County policies and included in this online repository. 
+ 
+• The capital plan format, requirements and process is largely driven by the County Charter.  
+The policy committee will work on converting the Capital Plan Charter and Code 
+requirements into a Capital Plan policy format to be included with the other policies in 
+the online repository. 
+ 
+• The asset module within Logos.net is maintained by both Central Services and the 
+Department of Finance. Additionally, The Office of Risk Management maintains lists of all 
+insured properties, buildings and vehicles.  Central Services, on an annual basis, 
+inventories through an asset verification process all remaining assets, equipment , 
+furniture and machinery.  Going forward,  the Department of Planning will collect these 
+lists and compile them into one master inventory that can be uploaded to the Capital 
+Planning TEAMS channel so that departments can use it to begin their review and capital 
+planning process.    
+OFFICE OF THE DUTCHESS COUNTY COMPTROLLER     DECEMBER 2024   | 23 
+Department Response
+ 
+ 
+ 
+November 22, 2024 
+Page 2 
+ 
+Your audit further recommends that resolutions for capital projects that fall outside of the Capital 
+Plan should explicitly specify their urgency or purpose and the County should adhere to and 
+implement the adopted capital plan.   
+ 
+Every resolution brought before the County Legislature for consideration includes documentation 
+and justification related to both the purpose and timeliness of the project.  Additionally, capital 
+requests proposed are reviewed publicly with opportunity for public comment often at multiple 
+Legislative meetings, providing a transparent and open process. 
+ 
+Finally, while the County often seeks to adhere to the adopted capital plan in many respects, the 
+Capital Plan is just that- a plan.  The projects submitted for consideration are in accordance with 
+the professional judgement of the administration and are based on current needs, the economy, 
+other budgetary factors and priorities of the departments . This may necessitate  the 
+administration bringing forward capital projects for consideration by the Legislature even though 
+they were not included in the plan.   
+ 
+Conversely, t here are many variables, some uncontrollable by the County, that  can impact 
+whether a project is able to move forward during any given year.  The County should not move 
+forward projects that do not rise to the level of readiness, simply because they were included in 
+the Capital Plan. 
+ 
+Thank you for your recommendations and feedback.  As with all reviews and audits, the County 
+will use them to enhance our internal policies and procedures , ultimately making for a better 
+Capital Planning process.  I appreciate the opportunity to offer this response and am thankful for 
+the professionalism and thoroughness of your staff.      
+ 
+ 
+Sincerely, 
+ 
+ 
+ 
+Sue Serino 
+Dutchess County Executive 
+ 
+ 
+
+Office Of the Dutchess cOunty cOmptrOller
+A. GreGG Pulver, ComPtroller
+22 MARKET STREET, 4TH FLOOR
+POUGHKEEPSIE, NEW YORK 12601
+WWW.DUTCHESSNY.GOV/COMPTROLLER
+COMPTROLLER@DUTCHESSNY.GOV
+(845) 486-2050

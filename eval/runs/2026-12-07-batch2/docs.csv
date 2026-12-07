@@ -1,0 +1,8 @@
+doc_id,jurisdiction,path,extra_terms,note
+B2-01,Saratoga County,eval/runs/2026-12-07-batch2/saratoga/raw/febff1131339c758.pdf,"225,000;294-2019;Pictometry","Board of Supervisors resolutions, October 17, 2023"
+B2-02,Saratoga County,eval/runs/2026-12-07-batch2/saratoga/raw/82229332c43a18c9.pdf,"225,000;Pictometry","Board of Supervisors minutes, October 17, 2023"
+B2-03,Dutchess County,eval/runs/2026-12-07-batch2/dutchess/raw/d7f5f5e74082acfb.pdf,2020020;H0552;Orthophotography,"Legislature minutes, January 21, 2020"
+B2-04,Dutchess County,eval/runs/2026-12-07-batch2/dutchess/raw/0bfa24ee07a32fd3.pdf,H0552;Orthophotography,2020-2024 Capital Plan
+B2-05,Dutchess County,eval/runs/2026-12-07-batch2/dutchess/raw/e1f8ab022e229a86.pdf,H0552;Orthophotography,2021 Capital Improvement Program
+B2-06,Dutchess County,eval/runs/2026-12-07-batch2/dutchess/raw/5d8cfc27d44bfa2f.pdf,H0552;Orthophotography,"Comptroller Capital Plan Review Part 2, November 2024"
+B2-07,Monroe County,eval/runs/2026-12-07-batch2/monroe/raw/143c4005f579aba6.pdf,Pictometry,2019 Shared Services Plan

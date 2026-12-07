@@ -1,0 +1,17 @@
+{
+ "https://www.saratogacountyny.gov": {
+  "status": 200,
+  "text": "User-agent: *\r\nDisallow: /wp/wp-admin/\r\nAllow: /wp/wp-admin/admin-ajax.php\r\n\r\n",
+  "read": "2026-12-07"
+ },
+ "https://saratogatodaynewspaper.com": {
+  "status": 200,
+  "text": "# START WPFORMS BLOCK\n# ---------------------------\nUser-agent: *\nDisallow: /wp-content/uploads/wpforms/\n# ---------------------------\n# END WPFORMS BLOCK\n\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://saratogatodaynewspaper.com/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+  "read": "2026-12-07"
+ },
+ "https://saratogacountyny.gov": {
+  "status": 200,
+  "text": "User-agent: *\r\nDisallow: /wp/wp-admin/\r\nAllow: /wp/wp-admin/admin-ajax.php\r\n\r\n",
+  "read": "2026-12-07"
+ }
+}

@@ -1,0 +1,1181 @@
+ 
+      
+ 
+Real Property Tax Committee 
+Tuesday, July 2, 2024  2:30PM 
+40 McMaster Street, Ballston Spa, NY   
+ 
+Chair: Eric Connolly 
+Members: JD Arnold, Jesse Fish, Sandra Winney VC, Cynthia Young 
+ 
+ 
+Agenda 
+ 
+ 
+I. Welcome and Attendance 
+ 
+ 
+II. Approval of the minutes of the April 3, 2024 meeting 
+ 
+ 
+III. 2024 1st Quarter Report  – Julie Bosley, County Auditor 
+ 
+ 
+IV. Authorizing an agreement with LiRo GIS, Inc. d/b/a LiRo-Hill to perform GIS 
+conversion services – Anna Stanko, Real Property Tax 
+ 
+ 
+V. Other Business 
+ 
+ 
+VI. Adjournment 
+ 
+ 
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+GIS Conversion Services 24-RFP-RPGCS-1
+Saratoga County Department of Central Services
+Saratoga County, NY
+PROPOSAL
+
+
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Table of Contents | 1 
+TABLE OF CONTENTS 
+ 
+Cover Letter 
+1. Firm Profile 
+2. Understanding and Approach 
+3. Staffing 
+4. Similar Project Experiences 
+5. Cost Proposal  
+6. Required Forms 
+1.  Firm Profile
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Firm Profile | 1 
+FIRM PROFILE 
+LiRo GIS, Inc. (LiRo-Hill), a division of LiRo-Hill, is one of the largest public 
+sector-focused IT and GIS consulting firms in the region. LiRo -Hill has 
+grown from a small construction management firm into a 
+multidisciplinary organization with approximately  1,100 employees, 
+including certified GIS professionals (GISP), licensed land surveyors, 
+certified project managers (PMPs), IT professionals, business and systems 
+analysts, application developers, GIS analysts, specialists and technicians, 
+licensed professional engineers, registered architects and landsc ape 
+architects, schedulers, estimators and inspectors. 
+The LiRo -Hill GIS practice began in 1982 and serves public and private 
+clients throughout the nation. LiRo -Hill has been developing GIS 
+databases, deploying desktop and web-based GIS applications, and 
+performing GPS based field data collection for over 30 years. These 
+applications have served the land records community, the public works 
+and asset management work force, and public safety agencies across the 
+nation. 
+This significant work effort has helped us develop the most experienced and talented tax mapping team in 
+the Northeast and have become a Silver Level Esri Business Partner .  W e are growing as the marketplace 
+changes.  LiRo-Hill is responsible for the development of over two million tax parcels in the State of New York.   
+We now provide a mix of traditional services including: 
+ Land records research 
+ Tax map maintenance (using Esri, AutoCAD or Microstation) 
+ Tax map generation (paper, mylar, PDF, PDF/A, TIFF) 
+ Onsite updating of hardcopy tax map books 
+Our talented team now tackles a wide range of other tax map-related services including: 
+ Migrate legacy ArcMap tax mapping solutions to ArcGIS Pro 
+ Converting existing digital tax mapping to Esri’s parcel fabric 
+ Training county or municipal tax mapper professionals to maintain their own digital tax maps 
+ Providing as-needed technical mentoring and support 
+ Re-engineering tax map maintenance workflows to save time and improve data quality 
+ Developing custom tax map maintenance solutions for government staff to use 
+ Creating interactive Web map-based GIS applications for intranet and public use 
+ Supporting grievance management and revaluations with GIS analysis 
+With offices in Rochester, Buffalo, New York City, Long Island, Boston,  New Jersey, Pennsylvania, and 
+Connecticut, LiRo-Hill has become one most respected GIS consulting firms in the Northeast, enjoying a solid 
+Legal Name of Organization: 
+LiRo GIS, Inc. 
+D/B/A: 
+LiRo-Hill 
+Corporate Form: 
+Corporation 
+State of Incorporation: 
+New York 
+Legal Name of Parent Entity: 
+RT Asset Holdings, LLC. 
+Principal Place of Business: 
+235 East Jericho Turnpike 
+Mineola, NY 11501 
+Headquarters: 
+3 Aerial Way 
+Syosset, NY 11791 
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Firm Profile | 2 
+reputation among our clients, vendors, consultants, and financial communities. Repeat business from an 
+extensive list of public agencies and local municipalities with a steady need for our services accounts for 95% 
+of our sales.  
+LiRo-Hill team members deliver quality GIS solutions to our clients. Over time, we have become one of the 
+leading spatial information technology consulting firms in the Northeast U.S. LiRo -Hill’s services encompass 
+full lifecycle consulting and management, ranging from needs assessment, requirements definition and 
+system design through acquisition assistance, implementation, training, and ongoing support.  
+2.  Understanding and Approach
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Project Understanding and Approach | 1 
+PROJECT UNDERSTANDING AND APPROACH 
+Overview 
+The County has requested the following services: 
+• Convert the current ArcGIS for Desktop map documents (*.mxd) into ArcGIS Pro projects (*.aprx).  
+The County maintains ~102,000 lots, organized into 22 Esri Geodatabases, which represent 19 
+towns, 2 cities and 9 villages (the villages are currently maintained within their respective town 
+geodatabases).  Each municipality has multiple MXDs (one for parcel maintenance, one for printing 
+the tax maps and another for printing the index maps). 
+• The County will provide a pilot geodatabase, which will be a Town that includes a village.  The 
+parcel data will be converted to the latest Esri Geodatabase format.  It is assumed that the latest 
+version of ArcGIS Pro is being used.  An ArcGIS Pro Map Series will be created, and the pilot 
+Geodatabase will be used to create sample tax maps in PDF format.  These maps will undergo an 
+internal review and forwarded to the County for review and approval.  The County expects to take 
+two weeks to review and comments on the proposed tax maps. 
+• Provide a way to convert the SBL from print key values into a 26-digit expanded SBL, and 
+automatically update northing, easting and acreage values as features are modified. 
+• Convert available ortho-imagery for the years 2001, 2004, 2007, 2011, 2014, 2017, 2020, 2021 & 
+2023 when available from raster datasets to mosaic datasets for each municipality. 
+• A minimum of two days of training for an Introduction to ArcPro class and two additional days of 
+training for Tax Mapping in ArcPro in accordance with NYS Tax Mapping Rules and guidelines. 
+• A minimum of 16 hours of technical support (beyond the training classes) for tax map maintenance 
+questions and issues 
+LiRo-Hill has recently completed the exact ArcMap to ArcGIS Pro conversion for the New York City 
+Department of Finance, Rockland County, and will complete Oneida County shortly.  We understand the 
+process, requirements, and steps very well. 
+Conversion of ArcMap Documents 
+The RFP states that there are three (3) mxds for each municipality; one for maintenance, a second for tax 
+map printing, and a third for printing the index maps.  LiRo-Hill recommends that the County consider 
+combining the maintenance and tax map printing mxds into a single ArcGIS Pro project (aprx) for each 
+municipality.  This will reduce the number of projects and streamline maintenance.  The index map mxd will 
+be converted into its own aprx for each municipality (see below for exploring a single County-wide aprx – it 
+may be possible to have a single aprx for each Town). 
+Each Village will be in its applicable Town aprx.  Figure 1 is an example in Oneida County; the Town of 
+Whitestown with multiple villages – all in the same aprx. 
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Project Understanding and Approach | 2 
+ 
+Figure 1 
+The steps that will be used to convert the mxds into Pro projects are the following (note: these steps may 
+be modified once that data is received, and the pilot is underway. 
+1. Upgrade the Geodatabase to the most recent version.  The current County Geodatabase model will 
+be migrated, including the tax_map_tolopology.  An issue was encountered in Oneida which also 
+exists in Saratoga – an upgrade is needed to support annotation and tic marks.  This was observed 
+in the Town of Moreau sample data that was sent (note red exclamation in Figure 2).  Note that 
+once the annotation is upgraded, ArcMap will no longer be able to read the data. 
+
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Project Understanding and Approach | 3 
+ 
+Figure 2 
+2. Using the ArcGIS Pro Import Map command, import the mxds. 
+3. Fix the scale bar 
+4. Fix the scale text 
+5. Create globalID for each parcel record.  These are needed to create and configure Attribute Rules in 
+the Geodatabases. 
+6. Create attribute rules for editing and configure in each geodatabase.  The rules will be saved so that 
+if they need to be removed for any reason (e.g., for some reason ArcMap may be needed to read 
+the data), they can be re-applied. 
+7. Possibly automate the Special District values in legend.  These are currently all text.  If they exist in 
+a table, then the Map Series can automate the population of the legend for the Special Districts. 
+8. Automate the Sheet Index, which is currently text and linework.  The Feature Class for the index 
+should be used. 
+9. Automate the date printed, the municipality and the sheet number. 
+10. Work with the County to cleanup the Annotation (can also be a component of the training). 
+11. For the index maps, explore the possibility of a single geodatabase and aprx for the entire County 
+and pointing to each Town geodatabase. 
+The same sheet index and scales will be used that are currently used for the tax map printing.  The data for 
+the Town of Moreau was used to build a prototype Map Series.  A few steps were taken, like removing the 
+
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Project Understanding and Approach | 4 
+manual definition queries to filter annotation by section number and replacing the static text with dynamic 
+text (Figure 3).  Based on the successful creation of the Map Series for the Town of Moreau, a PDF tax map 
+was created (Figure 4).  A more legible 11” x17” copy of the prototype is included in the hard copy 
+submittal.  Figure 5 illustrates the Villages in the Town; these will be on a separate tab in the aprx. 
+ 
+Figure 3 
+
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Project Understanding and Approach | 5 
+ 
+Figure 4 
+
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Project Understanding and Approach | 6 
+ 
+ 
+Figure 5 
+Convert Available Ortho-Imagery from Raster Datasets to Mosaic 
+Datasets 
+LiRo-Hill will create a mosaic dataset for each municipality and year (e.g. Halfmoon 2020).  The ArcGIS Pro 
+Mosaic Dataset toolset will be used to create the Mosaic Dataset. 
+Convert the SBL from Print Key Values into a 26-Digit Expanded SBL 
+LiRo-Hill intends to automate the conversion of the SBL.  The first step is to understand the conversion rules 
+and then to develop and deliver and document a script (Python or Arcade) to automate the conversion. 
+An Attribute Rule will be created to automatically update northing, easting and acreage values as features 
+are modified. 
+Training and Support 
+One of the proposal review factors is “Creativity and approach to training components”.  This is an area 
+where we believe that LiRo-Hill excels, and our approach will provide significant value to the County.  LiRo-
+Hill is constantly engaging with our customers to provide training and mentoring services.  Kristine Blanco, 
+who is serving as the Project Manager, will be the primary trainer and support analyst.  Kristine has 
+conducted hundreds of training and mentoring sessions and is the lead trainer and support analyst for our 
+NYC Department of Finance Replacement DTM project, which is based on ArcGIS Pro and produces tax 
+maps using ArcGIS Pro Map series. 
+The County is requesting a minimum of two days of training for an Introduction to ArcGIS Pro.  The 
+approach that LiRo-Hill proposes is the following: 
+• We believe that remote sessions, via Microsoft Teams and Class View, is superior to onsite training 
+for multiple reasons.  First, people can work at their own desks and during the training they will 
+experience the same behavior and performance that they will experience when they are doing 
+
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Project Understanding and Approach | 7 
+production work.  Secondly, LiRo-Hill will be able to add subject matter experts to the training 
+almost instantaneously to answer questions or to help resolve a complex tax map edit.  Finally, 
+remote training provides maximum flexibility to the County.  For example, if an urgent issue arises 
+at the County and the training must be cut short, it not an issue.  Also, the duration of the training 
+can be adjusted. 
+• LiRo-Hill proposes that only 8 hours be allocated to the Introduction to ArcGIS Pro and it should be 
+focused on the tools that the tax mappers will use.  The additional 8 hours will be allocated to 
+editing, maintaining, and printing tax maps class.  We strongly suggest that the County personnel 
+first take the free Esri ArcGIS Pro classes:  
+o https://www.esri.com/training/catalog/6010a37d03ffb92c80d3d2d1/migrating-to-arcgis-
+pro-from-arcmap/ (1 hour) 
+o https://www.esri.com/training/catalog/5cad02469b1f4010cad9ac46/arcgis-pro-basics/ (50 
+minutes) 
+• Each user would have the pilot Town Geodatabase on their machines for the Introduction to ArcGIS 
+Pro as well as the tax map training.  No “generic” training data will be used.   
+• We are proposing three (3) days for the tax map editing and maintenance training ( 2days plus the 
+additional day from Introduction to ArcGIS Pro).  Prior to the training, LiRo-Hill will conduct a 
+session with the tax mappers to understand their current workflows and the most used editing 
+tools.  In this training, the goal will be to replicate daily tasks such as mergers and apportionments 
+using “real-world” examples, if possible – i.e. RPS 5217 transactions that are pending for the Town.  
+One of the primary focuses will be using the ArcGIS Pro COTS editing tools.  LiRo-Hill has deployed 
+and uses these in many NYS municipalities.  As per the RFP, slide deck(s) and recordings of both 
+training classes will be supplied to the County for future reference. 
+Kristine will also be the lead in supplying the requested 16 hours of technical support (beyond the training 
+classes) for tax map maintenance questions and issues to be used during or after the project is complete.   
+Sample Tax Maps 
+Three (3) sample tax maps that are the result of the ArcMap to ArcGIS Pro conversion process have been 
+included.  Both Oneida and Rockland counties and the New York City Department of Finance use an ArcGIS 
+Pro map series created by LiRo-Hill from original ArcMap map documents to produce their tax maps.  Figure 
+1 is a tax map of the Village of Pomona in the Town of Ramapo, New York (Rockland County).  Figure 2 is a 
+tax map for the Town of Kirkland, New York (Oneida County).  Figure 3 is a tax map of Block 33 in the 
+Borough of Queens. 
+Both the Rockland and Oneida County maps are produced at a size of 42” x 30“.  The NYC map is produced 
+at a size of 11” x 17”.  The hard copy submittal of LiRo-Hill’s response contains 11” x 17” versions of the 
+maps. 
+ 
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Project Understanding and Approach | 8 
+ 
+Figure 6 
+ 
+
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Project Understanding and Approach | 9 
+ 
+Figure 7 
+ 
+
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Project Understanding and Approach | 10 
+ 
+Figure 8 
+
+3.  Staffing
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Staffing | 1 
+STAFFING 
+The LiRo-Hill team has been carefully assembled and organized to provide a high -quality work product to 
+Oneida County. Our entire team has extensive experience working with the County’s GIS and has the required 
+thorough, in-depth knowledge to hit the ground running, with no ramp-up time required. 
+Richard Annitto, Principal -in-Charge, heads LiRo-Hill’s GIS and Survey Division. With a wide range of 
+competencies in geospatial information and location services, as well as advanced technology solutions and 
+architecture, he has an exceptional ability to accurately translate client requirements into functioning 
+solutions. He has been a leader in the GIS community in the NY metropolitan area for more than three 
+decades and is a certified Geographic Information System professional. Throughout his 3 7-year career, he 
+has played a major role in significant public and private GIS projects, and developed LiRo -Hill’s GIS practice 
+in the areas of public safety, land records, survey/GIS integration, and asset management.  
+Kristine Blanco, Project Manager, is a member of the company’s  GIS Group and is a skilled GIS analyst and 
+trainer. She also serves the role of project manager, meeting with the customer, managing budgets and 
+ensuring successful project delivery. Ms. Blanco is fluent in desktop GIS and spatial database technology. Her 
+technical skills include Development (XML, ArcXML, HTML); GIS Environment (ArcGIS Suite, ArcGIS for Server, 
+ArcSDE); RDBMS (Oracle, SQL Server, Microsoft Access); Hosting Environments (Oracle, IIS); Operating 
+Systems (Windows Server Family, XP); Structured Analysis/Design (Microsoft Visio); and Office Automation 
+(Microsoft Office Suite, Crystal Reports). 
+Leland Bailey, Tax Map Subject Matter Expert, has 44 years of experience in GIS design, data development, 
+and implementation. Since 2002, he has served as the GIS Group Team Leader, directing a staff of 20 
+professionals. Mr. Bailey has management responsibility for all services related to GIS design, data 
+development and implementation, including the firm’s Esri Solutions Group, and is intimately familiar with 
+complex, large-scale GIS implementations (use of spatial database products, internet map servers, desktop 
+GIS spatial analysis, mapping, editing, and Relational Database Security models). In addition to his 
+comprehensive Esri skills, Mr. Bailey is fluent in the AutoDesk software suite, including AutoCAD 2012. 
+Jeremy Manor, GIS Technician, has eight years of experience in GIS and has experience with ArcGIS, ArcGIS 
+Online, Google Maps, Google Earth, Adobe, TIGER and CAD. Mr. Manor served on the project team for the 
+Oneida County Tax Mapping, where he converted CAD data to GIS for each municip ality; and created and 
+edited parcels, tax sections, tax blocks, special districts, and the legends for the tax maps. He is a recent 
+graduate of the University of Connecticut. His technical skills include ArcGIS, ArcGIS Online, Google Maps and 
+Google Earth, TIGER and Microsoft Office Suite.  
+ 
+ 
+Key Staff Resumes are provided on the following pages. 
+Richard Annitto, GISP 
+Principal-in-Charge 
+Education 
+B.A., Geography, University of 
+Connecticut 
+M.S., Geographic Information 
+System, University of Connecticut 
+Certifications 
+Certified Geographic Information 
+Systems Professional 
+  
+PROFESSIONAL PROFILE 
+Mr. Annitto has a wide range of competencies in Information Technology solutions and 
+architecture, giving him an exceptional ability to accurately translate client requirements into 
+functioning solutions. Although his formal training is in Geographic Information Systems, he is 
+equally capable in the analysis, design, and implementation of many state -of-the-art information 
+technology solutions. His project experience includes geographic information systems, data 
+warehousing, web-based applications, local and wide area networks, and legacy system 
+conversions. Mr. Annitto’s technical background and project experience began in 1987.  
+EXPERIENCE 
+Oneida County Department of Finance, Tax Map Migration and Tax Map Maintenance, NY, 
+Principal - In 2016, LiRo -Hill staff mig rated the County’s 105,000 parcels from AutoCAD format 
+to Esri Geodatabase and provided the required linkage to the State of New York’s RP -5
+217 Real 
+Property Transfer Report/Sales Reporting data for applicable parcels.  In Oneida County, the 
+County is responsible for the maintenance of tax map while the local jurisdictions are 
+responsible for assessment. The migration required the development of an Esri Data Model and 
+a mapping of AutoCAD data types and geometry to Esri Geodatabase geometry and domains.  
+The data for 26 Towns, 3 cities, and 18 villages separate villages (and AutoCAD drawings) was 
+migrated into a single, comprehensive parcel database for the entire County.  Editing occurs in a 
+Working File Geodatabase, structured by Town and edits are posted to the main Geodatabase.  
+Tax maps are generated using ArcGIS Pro Map series. 
+Since 2019, LiRo -Hill has maintained the County’s digital tax maps in Esri Geodatabase format 
+and provides regular updates and a revised Esri Geodatabase.  The County transmits documents 
+(i.e. NYS RPS 5217 and deeds) that support the work to be completed.  LiRo -Hill interacts with 
+the County’s Clerk’s site as required. 
+Oneida County Department of Finance – Mr. Annitto is the account manager for the County’s 
+tax map migration and maintenance projects.   He oversees the projects and communicates with 
+the County’s Real Property Director. 
+N
+ew York City Department of Finance Replacement, Next Generation Digital Tax Map System, 
+Principal/Project Manager, NY - LiRo is working with the NYC Department of Finance to replace 
+their current Digital Tax Map (DTM) system with the Replacement DTM that meets the 
+requirements of DOF and creates a blueprint for the future vision of DOF. LiRo is providing a 
+carefully crafted, integrated set of services, cloud computing, Infrastructure as a Service (IaaS), 
+next generation GIS desktop software and data model enhancements. In addition, it includes 
+integration with state -
+of-
+the-
+art Building Information Model (BIM) technology, which will have 
+immediate and lo ng-t
+erm benefits for DOF.  The Replacement DTM went into production on 
+12/1/2023.  The system tightly integrates Microsoft Azure, ArcGIS Enterprise, and ArcGIS Online 
+and ArcGIS Pro.  The system is 100% service based. 
+N
+ew York City Department of Finance, Account Manager  – Mr. Annitto was the account 
+manager on the system integration project to Digitize Surveyor Tax Maps.   Mr. Annitto has been 
+working on the Tax Map Conversion Specification, Data Model, long term Esri maintenance 
+issues, client liaison, and prime contract coordination. This work was being done as part of a 
+subcontract to BearingPoint. 
+Town of Mount Pleasant, Tax Map Maintenance, NY, Principal - LiRo is providing maintenance 
+of the Town’s Digital Tax Map, which is maintained using AutoCAD. On an as -needed basis, LiRo 
+re-plots the Tax Map and exports the CAD data to an Esri -compatible format for use by Town 
+staff who have Esri’s ArcGIS Desktop software (e.g. in the Engineering Department).  
+Rockland County Department of Planning, Annual Maintenance of Digital Tax Maps, NY, 
+
+Richard Annitto, GISP 
+Principal-in-Charge 
+Principal - LiRo is providing professional services for digital tax mapping maintenance for the 
+County of Rockland Department of Planning. Tasks include maintaining the existing digital tax 
+map vector information, maintaining an existing digital tax map database and generating 
+thousands of tax maps. The County uses ESRI ArcGIS 10.5.  The current digital tax map data 
+exists as a county-wide layer in an ESRI Enterprise Geodatabase format. 
+Suffolk County Real Property Tax Service Agency – Mr. Annitto is the account manager that 
+supports the County’s tax map maintenance program and its Internet based platform for public 
+and subscription based services. The system maintains more than 450,000 tax lots in Suffolk 
+County and is a major source of County revenue in terms of verification and economic 
+development. 
+Town of Brookhaven, Tax System Migration – Mr. Annitto is the project manager for the Town’s 
+effort to migrate its “tax system” from a mainframe -based system to a web -based system. This 
+project involved modules for relevy, banks, tax bill printing and an advanced grid -based query 
+system to eliminate the needs for custom reporting and custom program development. 
+Nassau County GIS, Project Manager - Since 1990, Mr. Annitto has worked to implement one of 
+the most advanced municipal GIS environments in the United States. As part of his work 
+activities, he has supervised and conducted User Needs Assessment interviews, authored 
+portions of the aerial photography and photogrammetric compilation specifications, co-designed 
+the Accelerated Basemap, authored portions of regular GIS newsletters, developed Conceptual 
+Design specifications, and participated in all phases of Project Oversight. Mr. Annitto also 
+supervised the initial implementation of over 341 GIS seats in nine departments and 31 sites. 
+Products used included Oracle 7.x, Esri’s Spatial Database Engine (ArcSDE) product, Windows NT 
+and HP/UX, and Esri’s ArcView product. Since that time, Mr. Annitto has overseen two (2) 
+upgrades to the system architecture, which has resulted in an Oracle 10g RAC solution that 
+support high availability and disaster recovery. This scenario includes delivery of services to 
+desktop, intranet, and internet clients (My Nassau Property). 
+AT&T, ArcGIS Online Webmap Development and Franchise Maintenance, NY, Principal -  LiRo 
+provided AT&T with a comprehensive Esri ArcGIS Online WebMap, to visualize and analysis 
+where AT&T owned fiber optic cables are present on New York City streets.   The data is 
+accurately mapped and supports the AT&T NYC OTI franchise agreement. To create an ArcGIS 
+Online WebMap that mirrored AT&T’s GMO/GeoLink database, LiRo identified centerline street 
+measurements where AT&T owned fiber optic cable assets are present along the highway right -
+of-way of New York City DOT streets in all five boroughs. The ArcGIS Online WebMap 
+distinguishes between aerial and underground and is accompanied by measurement data with 
+street names and measurements. Access to the ArcGIS Online WebMap is restricted and not 
+open to the public. 
+Nassau Community College, Campus Utility Mapping & Document Archiving Services, 
+Principal-in-Charge – LiRo GIS is working with the College’s Department of Design and 
+Construction to create an accurate GIS model of the core utility networks on the campus 
+(electric, stormwater, gas, sanitary sewer, telecom, potable water, and hot/cold water system).   
+The project has two major phases: 1) Create a record plan version of the utility networks based 
+upon existing scanned plans, 2) Based upon the record plan GIS model, identify areas where 
+utilities are missing or incomplete and perform utilit y mark outs and subsurface investigation.   
+As part of the project, new aerial imagery was developed, and the Campus Basemap was 
+updated.  In addition, LiRo will scan and index over 10,000 record plans stored in College 
+archives. 
+ 
+ 
+Kristine Blanco 
+Project Manager 
+Education 
+B.A., Geography, State University of 
+New York at Geneseo 
+M.A., Geography with GIS 
+Certification, University of 
+Connecticut 
+  
+PROFESSIONAL PROFILE 
+Ms. Blanco is a member of company’s GIS Group and is a skilled GIS analyst and trainer. She also 
+serves the role of project manager, meeting with the customer, managing budgets and ensuring 
+successful project delivery. Ms. Blanco is fluent in desktop GIS and spatial database technology. 
+Her technical skills include Development (XML, ArcXML, HTML); GIS Environment (ArcGIS Suite, 
+ArcGIS for Server, ArcSDE); RDBMS (Oracle, SQL Server, Microsoft Access); Hosting Environments 
+(Oracle, IIS); Operating Systems (Windows Server Family, XP); Structured Analysis/Design 
+(Microsoft Visio); and Office Automation (Microsoft Office Suite, Crystal Reports). 
+EXPERIENCE 
+New York City Department of Finance, Digitization of Tax Maps, NY, GIS Specialist - LiRo is 
+working with the NYC Department of Finance to replace their current Digital Tax Map  (DTM) 
+system with the Replacement DTM that meets the requirements of DOF and creates a blueprint 
+for the future vision of DOF. LiRo is providing a carefully crafted, integrated set of services, cloud 
+computing, Infrastructure as a Service (IaaS), next generation GIS desktop software and data 
+model enhancements. In addition, it includes integration with state -of-the-art Building 
+Information Model (BIM) technology, which will have immediate and long -t erm benefits for 
+DOF.  The Replacement DTM went into production on 12/1/2023.  The system tightly integrates 
+Microsoft Azure, ArcGIS Enterprise, and ArcGIS Online and ArcGIS Pro.  The system is 100% 
+service based. 
+Rockland County Department of Planning, Annual Maintenance of Digital Tax Maps, NY, GIS 
+Analyst - LiRo is providing professional services for digital tax mapping maintenance for the 
+County of Rockland Department of Planning. Tasks include maintaining the existing digital tax 
+map vector information, maintaining an existing digital tax map database and generating 
+thousands of tax maps. The County uses ESRI ArcGIS 10.5.  The current digital tax map data 
+exists as a county-wide layer in an ESRI Enterprise Geodatabase format. 
+City of New Rochelle  – Ms. Blanco supported the City’s GIS users starting in the year 2000. She 
+has worked on Tax Map maintenance and has provided training using the Esri software. In 2011, 
+she started working with the City as a Project Manager and worked with the City to update their 
+zoning maps. 
+Suffolk County Real Property Tax Service Agency, Tax Map Maintenance Application, Tax Map 
+Updates, GIS Analyst – Ms. Blanco plays the lead role in supporting the County’s Tax Map and 
+Maintenance Application (TMMA) and the users in an on -site role and remote role as required. 
+Ms. Blanco was part of the team that originally migrated the County’s Microstation Design File 
+(DGN) environment to Esri’s ArcGIS environment. The AREIS online viewer is supported by Ms. 
+Blanco as well. She has also played a role in migrating the County’s Real Property GIS data into 
+the Parcel Fabric. In addition to the data  migration, she has also conducted many training and 
+mentoring sessions to aid the real property staff with the transition to the parcel fabric. 
+Cortland County, Parcel Fabric Training  – Ms. Blanco provided WebEx training for Tax Mapper 
+staff in the basics of ArcGIS Desktop and Parcel Fabric. This class involved the use of County GIS 
+data and covered GIS functions that RPTS staff are expected to use in their daily activities. 
+City of Yonkers, Assessment Tax Mapping – Ms. Blanco worked on a team that created a parcel 
+fabric from existing GIS data. 
+Nassau Community College, Campus Utility Mapping & Document Archiving Services, GIS 
+Technician – LiRo GIS is working with the College’s Department of Design and Construction to 
+create an accurate GIS model of the core utility networks on the campus (electric, stormwater, 
+gas, sanitary sewer, telecom, potable water, and hot/cold water system).   The project has two 
+major phases: 1) Create a record plan version of the utility networks based upon existing 
+scanned plans, 2) Based upon the record plan GIS model, identify areas where utilities are 
+missing or incomplete and perform utility mark outs and subsurface investigation.   As part of the 
+project, new aerial imagery was developed, and the Campus Basemap was updated.  In addition, 
+LiRo will scan and index over 10,000 record plans stored in College archives. 
+
+Kristine Blanco 
+Project Manager 
+Long Island Regional Planning Council, Long Island Waterfront Uses and Zoning, GIS Analyst, 
+NY – LiRo is currently building a GIS based inventory of waterfront uses for marinas and 
+commercial fishing in Nassau and Suffolk Counties on Long Island. The inventory will examine 
+how each of the waterfront uses are currently zoned. The project includes an analysis and survey 
+of waterfront areas/land parcels that currently exist as active commercial and municipally 
+owned marinas and as commercial fishing facilities. LiRo will deliver data in Esri format, which is 
+the GIS standard for both Nassau and Suffolk Counties. 
+AT&T, ArcGIS Online Webmap Development and Franchise Maintenance, GIS Analyst, NY  - 
+LiRo provided AT&T with a comprehensive Esri ArcGIS Online WebMap, to visualize and analysis 
+where AT&T owned fiber optic cables are present on New York City streets.   The data is 
+accurately mapped and supports the AT&T NYC OTI franchise agreement. To create an ArcGIS 
+Online WebMap that mirrored AT&T’s GMO/GeoLink database, LiRo identified centerline street 
+measurements where AT&T owned fiber optic cable assets are present along the highway right -
+of-way of New York City DOT streets in all five boroughs. The ArcGIS Online WebMap 
+distinguishes between aerial and underground and is accompanied by measurement data with 
+street names and measurements. Access to the ArcGIS Online WebMap is restricted and not 
+open to the public. 
+City of Yonkers Water Digitization - LiRo is providing the City of Yonkers services for scanning all 
+water bureau documents, such as sections maps and as -built drawings, and creating a system to 
+retrieve these documents in the field. The work includes spatially representing and retrieving 
+documents using a mapping interface; updating water system records (approximately 1,150 
+sheets ranging in size from 30” X 20” and larger), as well as updating approximately 40 
+pipeline/system improvement projects on the sections sheets; and doing field wor k to confirm 
+conflicting or missing information. 
+Town of Oyster Bay Department of Public Works, Single Stream Routing for Public Works - 
+Phase 1 was the development of the required data to support the long -term routing effort.  LiRo 
+worked iteratively with Sanitation, Recycling, and Public Works staff and conducted multiple 
+work sessions and map reviews to ensure that all customers served are in the correct Sanitation 
+Districts and Recycling Zones. 
+LiRo developed and delivered the following Esri Geodatabase layers: 
+• Sanitation District Boundaries 
+• Recycling (SORT) Zones 
+• Service Point Locations 
+• Town Facility Locations 
+Suffolk County Department of Public Works Feasibility Study Wastewater Mgmt - LiRo was a 
+subconsultant to Raftelis Financial Consultants supporting the countywide water quality 
+management district feasibility study and implementation plan. LiRo prepared a high level cost 
+estimate of the long -term infrastructure repair and replacement needs for the sewer districts, 
+which included collection system piping, pump stations, and sewage treatment plants. LiRo also 
+provided GIS services, such as mapping sewer districts, collection of treatment plant/collection 
+system data, and producing assessed value information by sewer district. 
+Suffolk County, Sewer Capacity Study, GIS Analyst – Ms. Blanco visited the Suffolk County 
+Department of Public Works (DPW) and the Department of Health to collect and compile the 
+plans needed for the project. She utilized DPW's Plan Viewer to search for scanned images by 
+Sewer Agency, Sewer Project or Sewer District and worked with DOH to identify all of the plans 
+that could not be obtained from DPW. Internally, Ms. Blanco set up a spreadsheet to organize all 
+of the data that was collected. 
+ 
+Leland Bailey 
+Tax Map Subject Matter Expert 
+Education 
+A.A.S., Construction Technology, 
+SUNY - Farmingdale 
+  
+PROFESSIONAL PROFILE 
+Mr. Bailey has 44 years of experience in GIS design, data development, and implementation. 
+Since 2002, he has served as the GIS Group Team Leader, directing a staff of 20 professionals. 
+Mr. Bailey has management responsibility for all services related to GIS design, data 
+development and implementation, including the firm’s Esri Solutions Group, and is intimately 
+familiar with complex, large -scale GIS implementations (use of spatial database products, 
+internet map servers, desktop GIS spatial analysis, mapping, editing, and Relational Database 
+Security models).  
+EXPERIENCE 
+Oneida County Department of Finance, Tax Map Migration and Tax Map Maintenance, NY, GIS 
+Analyst - In 2016, LiRo-Hill staff migrated the County’s 105,000 parcels from AutoCAD format to 
+Esri Geodatabase and provided the required linkage to the State of New York’s RP -5
+217 Real 
+Property Transfer Report/Sales Reporting data for applicable parcels.  In Oneida County, the 
+County is responsible for the maintenance of tax map while the local jurisdictions are 
+responsible for assessment. The migration required the development of an Esri Data Model and 
+a mapping of AutoCAD data types and geometry to Esri Geodatabase geometry and domains.  
+The data for 26 Towns, 3 cities, and 18 villages separate villages (and AutoCAD drawings) was 
+migrated into a single, comprehensive parcel database for the entire County.  Editing occurs in a 
+Working File Geodatabase, structured by Town and edits a re posted to the main Geodatabase.  
+Tax maps are generated using ArcGIS Pro Map series. 
+Since 2019, LiRo -Hill has maintained the County’s digital tax maps in Esri Geodatabase format 
+and provides regular updates and a revised Esri Geodatabase.  The County transmits documents 
+(i.e. NYS RPS 5217 and deeds) that support the work to be completed.  LiRo -Hill interacts with 
+the County’s Clerk’s site as required. 
+Oneida County Tax Map Migration to Esri Format –  Mr. Bailey supervised the migration of the 
+County’s tax maps form AutoCAD to Esri Geodatabase format.   Mr.  Bailey created the 
+conversion script to transform the AutoCAD data and was responsible for the creation of the 
+County’s tax maps using Esri’s Data Driven Pages. 
+New York City Department of Finance, Digitization of Tax  Maps, GIS Analyst – LiRo is working 
+with the NYC Department of Finance to replace their current Digital Tax Map (DTM) system with 
+the Replacement DTM that meets the requirements of DOF and creates a blueprint for the 
+future vision of DOF. L iRo is providing a carefully crafted, integrated set of services, cloud 
+computing, Infrastructure as a Service (IaaS), next generation GIS desktop software and data 
+model enhancements. In addition, it includes integration with state -of-the-art Building 
+Information Model (BIM) technology, which will have immediate and long -t erm benefits for 
+DOF.  The Replacement DTM went into production on 12/1/2023.  The system tightly integrates 
+Microsoft Azure, ArcGIS Enterprise, and ArcGIS Online and ArcGIS Pro.  The sys tem is 100% 
+service based. 
+Town of Mount Pleasant, Tax Map Maintenance, NY, GIS Analyst - LiRo is providing 
+maintenance of the Town’s Digital Tax Map, which is maintained using AutoCAD. On an as -
+needed basis, LiRo re -plots the Tax Map and exports the CAD d ata to an Esri -compatible format 
+for use by Town staff who have Esri’s ArcGIS Desktop software (e.g. in the Engineering 
+Department).  
+Rockland County Department of Planning, Annual Maintenance of Digital Tax Maps, NY, GIS 
+Analyst - LiRo is providing professional services for digital tax mapping maintenance for the 
+County of Rockland Department of Planning. Tasks include maintaining the existing digital tax 
+map vector information, maintaining an existing digital tax map database and generating 
+thousands of tax maps. The County uses ESRI ArcGIS 10.5.  The current digital tax map data 
+exists as a county-wide layer in an ESRI Enterprise Geodatabase format. 
+
+Leland Bailey 
+Tax Map Subject Matter Expert 
+Suffolk County RPTSA Migration to Parcel Fabric - Mr. Bailey performed a requirements matrix 
+and fit gap analysis, developed strategy for running parallel with maintenance, data migration 
+plan, production implementation plan, quality assurance and quality control procedure plan, 
+defect/error/issue management plan and provided training and documentation for parcel 
+maintenance, tax map book production, tax map products and administration. 
+City of Yonkers Migration to Parcel Fabric – Mr. Bailey gathered all existing and relevant data 
+and map templates and defined target Parcel Fabric data model and conversion specifications. 
+He migrated existing Esri geodatabase data to the Esri LGIM, Parcel Fabric data standard and 
+converted map templates to use Esri’s Data Driven Pages to generate the Esri map templates. 
+Mr. Bailey performed an internal quality control review of the converted data and map 
+templates and fix any deficiencies found and created a Parcelkey link to the Real Property 
+System database. Lastly, Mr. Bailey provided the following areas of training and documentation: 
+Parcel Maintenance; Tax Map Products; and Administration. 
+MTA-Metro North GIS for Railroad Property Management - Mr. Bailey participated in weekly 
+project status conference calls and on -site monthly meetings to coordinate with the Project 
+stakeholders. He coordinated and integrated the digital data products developed by the 
+company and our subcontractors into the specified deliverables from the following list of data 
+gathering requirements: obtain GIS tax parcel data; geo -reference all relevant Metro -North 
+service territory Valuation Maps in preparation for digitizing property boundary data; digitize 
+relevant property  boundary data from val maps to GIS; digitize relevant surveys and 
+conveyancing exhibits; digitize relevant easement exhibits; validate, Harmonize, Resolve, and 
+Correct Property Boundary Data as Necessary; create GIS Shapes Corresponding to Yardi 
+Property ID; Geo -reference Available Subterranean GCT Drawings; Digitize Relevant Room 
+Shape, Doors, and Passageway Data, and lastly Validate Harmonize, Resolve, and Correct GCT 
+Room and Passageway Data as Necessary. 
+Nassau County, Department of Assessment, Tax Map and System Support, GIS Analyst – Mr. 
+Bailey provided tax map maintenance support through a combination of on -site and off -site 
+support activities which included: 
+• Maintenance of the Oracle lot centroid and tax map DWF table, which supports 
+the County’s Land Record Assessment Viewer 
+• PVCS user support for the check-in and check-out of AutoCAD tax maps 
+• ArcMap user support to maintain Lots and Parcels in the County-wide GIS 
+• AutoCAD user support to edit and maintain the County’s Tax Map drawings 
+Suffolk County, Real Property Tax Conversion – Mr. Bailey provided support and assistance in 
+the migration of the County’s Oracle 10g ArcSDE Tax Map installation to a new Oracle 11g server 
+environment. 
+Nassau County Department of Assessment, GIS Analyst – Mr. Bailey is part of the Team that 
+provides a complete program of contract oversight and quality control of the tax mapping 
+compilation contractor. Work items include: 
+• Using Oracle InterMedia and Java, designed a storage methodology for more than 
+1 million property photographs and PDF documents. 
+• Needs and workflow analysis 
+• Software design and implementation 
+• Conduct group and individual training seminars for custom software 
+• Deploy and maintain version control system for digital tax mapping 
+• Integrating digitized AutoCAD drawings into ArcSDE 
+ 
+Jeremy Manor 
+GIS Technician 
+Education 
+B.A., Geography, University of 
+Connecticut 
+B.A., Sociology, University of 
+Connecticut 
+Certifications 
+OSHA 10 Certified 
+  
+PROFESSIONAL PROFILE 
+Mr. Manor has eight years of experience in GIS and is experienced with ArcGIS, ArcGIS Online, 
+Google Maps, Google Earth, Adobe, TIGER and CAD. His technical skills include GIS Environment 
+(ArcGIS, ArcGIS Online, Google Maps and Google Earth, TIGER) and Office Automation (Microsoft 
+Office Suite). 
+EXPERIENCE 
+Oneida County Tax Map Maintenance, NY, GIS Analyst – In 2016, LiRo -Hill staff migrated the 
+County’s 105,000 parcels from AutoCAD format to Esri Geodatabase and provided the required 
+linkage to the State of New York’s RP -5
+217 Real Property Transfer Report/Sales Reporting data 
+for applicable parcels.  In Oneida County, the County is responsible for the maintenance of tax 
+map while the local jurisdictions are responsible for assessment. The migration required the 
+development of an Esri Data Model and a mapping of AutoCAD data types and geometry to Esri 
+Geodatabase geometry and domains.  The data for 26 Towns, 3 cities, and 18 villages separate 
+villages (and AutoCAD drawings) was migrated into a single, comprehensive parcel database for 
+the entire County.  Editing occurs in a Working File Geodatabase, structured by Town and edits 
+are posted to the main Geodatabase.  Tax maps are generated using ArcGIS Pro Map series. 
+S
+ince 2019, LiRo -Hill has maintained the County’s digital tax maps in Esri Geodatabase format 
+and provides regular updates and a revised Esri Geodatabase.  The County transmits documents 
+(i.e. NYS RPS 5217 and deeds) that support the work to be completed.  LiRo -Hill interacts with 
+the County’s Clerk’s site as required. 
+N
+ew York City Department of Finance Replacement, Next Generation Digital Tax Map System, 
+GIS Analyst, NY - LiRo is working with the NYC Department of Finance to replace their current 
+Digital Tax Map (DTM) system with the Replacement DTM that meets the requirements of DOF 
+and creates a blueprint for the future vision of DOF. LiRo is providing a carefully crafted, 
+integrated set of services, cloud computing, Infrastructure as a Service (IaaS), next generation 
+GIS desktop software and data model enhancements. In addition, it includes integration with 
+state-
+of-
+the-
+art Building Information Model (BIM) technology, which will have immediate and 
+long-t
+erm benefits for DOF.  The Replacement DTM went into production on 12/1/2023.  The 
+system tightly integrates Microsoft Azure, ArcGIS Enterprise, and ArcGIS Online and ArcGIS Pro.  
+The system is 100% service based. 
+T
+own of Mount Pleasant Tax Mapping, NY, GIS Analyst – Mr. Manor is providing tax map 
+updates to the Town of Mt. Pleasant by editing tax map data in GIS and CAD. 
+Rockland County Department of Planning, Annual Maintenance of Digital Tax Maps, NY, GIS 
+Technician - LiRo is providing professional services for digital tax mapping maintenance for the 
+County of Rockland Department of Planning. Tasks include maintaining the existing digital tax 
+map vector information, maintaining an existing digital tax map database and generating 
+thousands of tax maps. The County uses ESRI ArcGIS 10.5.  The current digital tax map data 
+exists as a county-wide layer in an ESRI Enterprise Geodatabase format. 
+Nassau Community College, Campus Utility Mapping and Document Archiving, NY  - LiRo GIS is 
+working with the College’s Department of Design and Construction to create an accurate GIS 
+model of the core utility networks on the campus (electric, stormwater, gas, sanitary sewer, 
+telecom, potable water, and hot/cold water system). The project has two major phases: 1) 
+Create a record plan version of the utility networks based upon existing scanned plans, 2) Based 
+upon the record plan GIS model, identify areas where utilities are missing or incomplete and 
+perform utility mark outs and subs urface investigation.   As part of the project, new aerial 
+imagery was developed, and the Campus Basemap was updated.   In addition, LiRo will scan and 
+index over 10,000 record plans stored in College archives. 
+
+Jeremy Manor 
+GIS Technician 
+Suffolk County Tax Map Migration to Parcel Fabric, NY, GIS Analyst – Mr. Manor was the lead 
+tax map technician on the migration of parcel data into Esri’s Parcel Fabric Data Model. 
+Town of Yorktown Tax Mapping, NY, GIS Analyst – Mr. Manor is providing tax map updates to 
+the Town of Yorktown by editing tax map data in GIS. 
+Town of Lewisboro, Tax Mapping, NY, GIS Analyst – Mr. Manor is providing tax map updates to 
+the Town of Lewisboro by editing tax map data in GIS. 
+City of Yonkers Department of Assessment, Tax Map Update, Yonkers, NY, GIS Analyst - Mr. 
+Manor recorded a list in Excel of parcel keys for the tax parcels in Yonkers. He also helped create 
+a tax map book and edited the labels and tax parcel information in ArcMap. 
+City of Bridgeport, GIS Sewer System Development, Bridgeport, CT, GIS Analyst - Working with 
+the City Engineer and the WPCA (Water Pollution Control Authority), LiRo is providing GIS data 
+creation and editing services in the development of a sanitary sewer, combined sewer, and 
+storm sewer GIS layer.   The key component is to differentiate the three systems and to trace 
+each network to either an outfall or the City’s wastewater treatment plant. The deliverable is an 
+Esri Stormwater and Sewer Utility network.   Scanned and georeferenced record plans are used 
+to verify the system and to add assets and infrastructure. 
+Town of Oyster Bay DPW, Highway Improvements, Intervale Avenue, Farmingdale, NY, GIS 
+Analyst - LiRo was retained to prepare a report assessing the current deteriorated roads of the 
+area, comparing alternatives for repair, and recommending the most effective method. 
+Recommendations included ADA compliant pedestrian ramps, upgraded drainage system, mixed 
+in place asphalt, monolithic curb and gutter and new driveway aprons. The services provided by 
+LiRo also included a survey of the project area. The ground survey work established baselines 
+that serve as the network to provide data of topograp hic conditions and utility positions for use 
+in design applications. The supplemental survey work to investigate sanitary sewer and storm 
+water drainage determined pipe inverts elevations and structure capacities. ($8 million) 
+Village of Sleepy Hollow, WQIP Round 12 for SHMC, NY, GIS Analyst – Mr. Manor is digitizing 
+drainage structures and pipes based on reports and plans provided by the village as well as the 
+other municipalities involved with the project. 
+City of Yonkers Water Digitization - LiRo is providing the City of Yonkers services for scanning all 
+water bureau documents, such as sections maps and as -built drawings, and creating a system to 
+retrieve these documents in the field. The work includes spatially representing and retrieving 
+documents using a mapping interface; updating water system records (approximately 1,150 
+sheets ranging in size from 30” X 20” and larger), as well as updating approximately 40 
+pipeline/system improvement projects on the sections sheets; and doing field work to confirm 
+conflicting or missing information. 
+New York City Department of Design and Construction, Reconstruction of Grand Concourse, 
+Phase 3 - LiRo provided resident/construction engineering and inspection services for the 
+Reconstruction of Grand Concourse Service Roads Phase 3. The scope of work involved 
+reconstruction of Grand Concourse service roads, resurfacing of the main roadway and widening 
+of medians from East 171st Street to East 175th Street, including sewer, water main, street 
+lighting, and traffic signal work and all other work incidental thereto, in the Bronx; Maintenance 
+and Protection of Traffic; installation of new watermain and sewer, catch basins and manholes, 
+utilities relocation; installation of new pavement markings and permanent roadway and 
+regulatory signs; removal and installation of new street -lighting; and preparation of daily 
+reports. ($23 million) 
+  
+ 
+4.  Similar Project Experiences
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Experience | 1 
+EXPERIENCE 
+LiRo-Hill is one of the largest public sector- focused IT and GIS consulting firms in the region. LiRo -Hill has grown from a 
+small construction management firm into a multidisciplinary organization with approximately 1,100 employees, including 
+certified GIS professionals (GISP), licensed land surveyors, certified project managers (PMPs), IT professionals, business 
+and systems analysts, application developers, GIS analysts, specialists and technicians, licensed professional engineers, 
+registered architects and landscape architects, schedulers, estimators and inspectors. 
+The LiRo-Hill GIS practice began in 1982 and serves public and private clients throughout the nation. LiRo -Hill has been 
+developing GIS databases, deploying desktop and web -based GIS applications and performing GPS based field data 
+collection for over 30 years. These applications have served the land records community, the public works and asset 
+management work force, and public safety agencies across the nation. 
+This significant work effort has helped us develop the most experienced and talented tax mapping team in the Northeast 
+and we are growing as the marketplace changes.  LiRo -Hill is responsible for the development of over two million tax 
+parcels in the State of New York.  We now provide a mix of traditional services including: 
+ Land records research 
+ Tax map maintenance (using Esri, AutoCAD or Microstation) 
+ Tax map generation (paper, mylar, PDF, PDF/A, TIFF) 
+ Onsite updating of hardcopy tax map books 
+Our talented team now tackles a wide range of other tax map-related services including: 
+ Converting existing digital tax mapping to Esri’s parcel fabric 
+ Training county or municipal tax mapper professionals to maintain their own digital tax maps 
+ Providing as-needed technical mentoring and support 
+ Re-engineering tax map maintenance workflows to save time and improve data quality 
+ Developing custom tax map maintenance solutions for government staff to use 
+ Creating interactive Web map-based GIS applications for intranet and public use 
+ Supporting grievance management and revaluations with GIS analysis 
+With offices in Rochester, Buffalo, New York City, Long Island, New Jersey, Pennsylvania, Boston, and Connecticut, LiRo -
+Hill has become one most respected GIS consulting firms in the Northeast, enjoying a solid reputation among our clients, 
+vendors, consultants and financial communities. Repeat business from an extensive list of public agencies and local 
+municipalities with a steady need for our services accounts for 95% of our sales.  
+LiRo-Hill team members deliver quality GIS solutions to our clients.  Over time, we have become one of the leading spatial 
+information technology consulting firms in the Northeast U.S. and have become a Silver Level Esri Business Partner.  LiRo-
+Hill’s services encompass full lifecycle consulting and management, ranging from needs assessment, requirements 
+definition and system design through acquisition assistance, implementation, training and ongoing support.  
+As demonstrated within our proposal, LiRo-Hill has been providing a full range of GIS services similar to those required by 
+the County for a wide variety of government clients. Detailed descriptions of this work and other relevant projects are 
+provided on the following pages. 
+ 
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Experience | 2 
+ONEIDA COUNTY - DIGITAL TAX MAP MIGRATION TO ESRI TECHNOLOGY & 
+MAINTENANCE 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CLIENT 
+Oneida County Finance 
+Department 
+800 Park Avenue 
+Utica, New York 13501 
+ 
+REFERENCE 
+Jeff Quackenbush, Deputy 
+Commissioner of Planning 
+315-798-5710 
+jquackenbush@ocgov.net 
+ 
+COMPLETION DATE 
+Ongoing 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PROJECT PROFILE  
+I
+n 2016, LiRo-Hill staff migrated the County’s 105,000 parcels from AutoCAD format to Esri Geodatabase 
+and provided the required linkage to the State of New York’s RP -5
+217 Real Property Transfer 
+Report/Sales Reporting data for applicable parcels.  In Oneida County, the County is responsible for the 
+maintenance of tax map while the local jurisdictions are responsible for assessment.  
+ 
+T
+he migration required the development of an Esri Data Model and a mapping of AutoCAD data types 
+and geometry to Esri Geodatabase geometry and domains.  The data for 26 Towns, 3 cities, and 18 
+villages separate villages (and AutoCAD drawings) was migrated into a single, comprehensive parcel 
+database for the entire County.  Editing occurs in a Working File Geodatabase, structured by Town and 
+edits are posted to the main Geodatabase.  Tax maps are generated using ArcGIS Pro Map series. 
+ 
+Since 2019, LiRo -Hill has maintained the County’s digital tax maps in Esri Geodatabase format and 
+provides regular updates and a revised Esri Geodatabase.  The County transmits documents (i.e. NYS RPS 
+5217 and deeds) that support the work to be completed.  LiRo- Hill interacts with the County’s Clerk’s 
+site as required. 
+
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Experience | 3 
+NYC DEPARTMENT OF FINANCE – REPLACEMENT DIGITAL TAX MAP SYSTEM 
+ 
+ 
+ 
+CLIENT 
+NYC Department of Finance 
+1 Centre Street 
+10th Floor, Room 1040 
+New York, NY 10007 
+ 
+REFERENCE 
+Carmela Quintos, Asst. 
+Commissioner, Property 
+Valuation & Mapping 
+212-291-4876 
+quintosc@finance.nyc.gov 
+ 
+COMPLETION DATE 
+Ongoing 
+ 
+ 
+ 
+ 
+ 
+PROJECT PROFILE  
+L
+iRo-Hill is working with the NYC Department of Finance to replace their current Digital Tax Map (DTM) 
+system with the Replacement DTM that meets the requirements of DOF and creates a blueprint for the 
+future vision of DOF. LiRo-Hill is providing a carefully crafted, integrated set of services, cloud computing, 
+Infrastructure as a Service (IaaS), next generation GIS desktop software and data model enhancements. 
+In addition, it includes integration with state -o
+f-t
+he-a
+rt Building Information Model (BIM) technology, 
+which will have immediate and long-t
+erm benefits for DOF.  The Replacement DTM went into production 
+on 12/1/2023.  The system tightly integrates Microsoft Azure, ArcGIS Enterprise, and ArcGIS Online and 
+ArcGIS Pro.  The system is 100% service based. 
+T
+he DTM system is comprised of a series of Esri ArcGIS Pro editing “wizards”, which are used by the City 
+tax mappers to perform their work using a step-by-step process, and a public facing presence – “Property 
+Information Portal”, a custom Javascript app which 
+allows the public to view current tax maps, millions 
+of assessment records, Cyclomedia imagery, 3D tax 
+lost, and historical tax maps.  All data is stored in the 
+cloud in a branched versioned Esri Geodatabase. 
+The enhanced DTM will engage architects and 
+planners in a way that was previously not possible 
+and will provide DOF staff with digital tools to 
+enhance productivity and participation. The 
+enhanced DTM will provide the foundation and tools 
+for the next generation of Assessment applications 
+and public engagement. 
+
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Experience | 4 
+TOWN OF MOUNT PLEASANT – TAX MAP MAINTENANCE 
+ 
+ 
+ 
+CLIENT 
+Town of Mount Pleasant 
+1 Town Hall Plaza 
+Valhalla, NY 10595 
+ 
+REFERENCE 
+James Timmings, Assessor 
+(914) 742-2345 
+ 
+COMPLETION DATE 
+Ongoing 
+ 
+ 
+ 
+ 
+ 
+PROJECT PROFILE  
+LiRo-Hill is providing maintenance of the Town’s Digital Tax Map, which is maintained using AutoCAD. 
+On an as- needed basis, LiRo- Hill re-plots the Tax Map and exports the CAD data to an Esri -compatible 
+format for use by Town staff who have Esri’s ArcGIS Desktop software (e.g. in the Engineering 
+Department).  
+In 2014, LiRo-Hill staff proactively offered to generate the hardcopy Tax Maps in color instead of the 
+traditional black and white. Several rounds of sample maps were generated and all of the Town’s 
+requested changes were incorporated into the final plot configuration. Now all hardcopy maps are 
+generated only in color – a sample of the map content appears below. 
+Since 2015, LiRo-Hill has maintained the Towns tax maps. 
+
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Experience | 5 
+ROCKLAND COUNTY - DIGITAL TAX MAPPING MAINTENANCE 
+ 
+ 
+ 
+CLIENT 
+County of Rockland Department of 
+Planning and Public Transportation 
+50 Sanatorium Road, Bldg T 
+Pomona, NY 10970 
+ 
+REFERENCE 
+Douglas J. Schuetz, Acting 
+Commissioner of Planning and 
+Public Transportation 
+845-364-3421 
+schuetzd@co.rockland.ny.us 
+ 
+COMPLETION DATE 
+Ongoing 
+ 
+ 
+ 
+ 
+ 
+PROJECT PROFILE  
+Since 2019, LiRo -Hill has been providing digital tax map maintenance for the County of Rockland 
+Department of Planning.  Tasks include maintaining the existing digital tax map vector information, 
+maintaining an existing digital tax map database, and generating thousands of tax maps. The current 
+digital tax map data exists as a County-wide layer in an ESRI Enterprise Geodatabase format. 
+Key features include: 
+ Cadastral Mapping 
+ Map generation via ArcGIS Pro Map Series 
+ Enterprise Geodatabase and Editing  
+ Out of the Box Esri COTS Solution 
+ Daily interaction with the Rockland County Clerk’s site 
+ Automation via Esri Geoprocessing Toolbox 
+
+5.  Cost Proposal 
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Cost Proposal | 1 
+COST PROPOSAL 
+LiRo-Hill’s proposed fee for the Scope of Work identified by the County is $39,432.85.  The cost for each 
+task is contained in Table 1. 
+Table 1 
+Conv ersio n 
+Subtotal    $19,031.24 
+     
+Training 
+Subtotal    $9,803.73 
+     
+Ortho-Ima gery 
+Subtotal    $7,102.42 
+     
+Post Training Support 
+Subtotal    $2,330.30 
+     
+Meetings 
+Subtotal    $1,165.15 
+     
+Total Cost    $39,432.84 
+ 
+6.  Required Forms
+GIS Conversion Services 24-RFP-RPGCS-1 
+Saratoga County Department of Central Services 
+Saratoga County, NY 
+ 
+ 
+ 
+ 
+Required Forms | 1 
+REQUIRED FORMS 
+The forms listed below are provided on the following pages. 
+ 
+• Indemnity and Insurance Agreement 
+• Certification of Compliance with Iran Divestment Act 
+• Certification of Compliance for the Prevention of Sexual Harassment 
+• Vendor Information for the County of Saratoga 
+ 
+ 
+ 
+ 
+
+
+

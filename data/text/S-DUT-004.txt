@@ -1,0 +1,34 @@
+# B2-06: Dutchess County, eval/runs/2026-12-07-batch2/dutchess/raw/5d8cfc27d44bfa2f.pdf
+# 31 of 776 lines kept
+----- [excerpt from line 349] -----
+Devices used for casting ballots. Serial Bonds were authorized totaling $1,713,970 to cover the associated 
+costs.  
+Resolution #2019257:  
+• Authorized the acquisition of several motor vehicles across various County departments. Specifically, 
+this Resolution allocated $615,000 for 15 replacement vehicles for the Sheriff’s Office and $210,000 for 
+8 replacement vehicles for other County Departments. As a result, the County authorized the issuance of 
+serial bonds totaling $833,250 to fund these vehicles.  
+OFFICE OF THE DUTCHESS COUNTY COMPTROLLER     DECEMBER 2024   | 11 
+Dutchess County’s 5-Year Capital Plan Review by Year, Cont.
+2020 Capital Plan Review: 
+In 2020, $10.5 million was allocated for capital projects, Federal/State grants covered about 25%, 1% of funding was from the Capital reserve and 74% of 
+the funding was through the issuance of debt. All of the executed capital projects were part of the 2020 Capital Plan.
+Funding Source
+Account 
+Code Project Description Resolution # Additional Resolutions Resolution Amount Part of Capital Plan State/Federal Grants Serial Bond Capital Reserve
+H0552 2020 Orthophotography 2020020  $100,000 Yes  $-    $-    $100,000 
+EA0536 Airport Guidance sign replacement 2020058  752,000 Yes  714,400  37,600  -   
+EA0553 2020 Terminal Apron & Taxiway Rehabilitation 2020059  140,000 Yes  133,000  -    7,000 
+EA0554 2020 Airport Snow Removal Equipment 2020060  900,000 Yes  855,000  -    45,000 
+H0557 2020 Interoperable Communications Recording System 2020078  564,024 No (Grant Funded)  564,024  -    -   
+H0542 DRT Extension 2020108  757,500 Yes  -    757,500  -   
+HC0558 DCC  Campus IT Upgrades Phase 2 2020153 2020154  650,000 Yes  325,000  325,000  -   
+H0555 2020 Park Improvements 2020169  1,212,000 Yes  -    1,212,000  -   
+H0556 2020 Highway & Bridge Improvements 2020170  5,433,800 Yes  -    5,433,800  -   
+Total  $10,509,324  $2,591,424  $7,765,900  $152,000 
+Note: Capital Projects and Costs that are not included in the Capital Plan are highlighted in green.
+  
+ 
+12 | SPECIAL REPORT - CAPITAL PLAN REVIEW - PT. 2
+Dutchess County’s 5-Year Capital Plan Review by Year, Cont.
+2021 Capital Plan Review:

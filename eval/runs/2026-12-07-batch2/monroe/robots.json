@@ -1,0 +1,12 @@
+{
+ "https://www.monroecounty.gov": {
+  "status": 200,
+  "text": "# See http://www.robotstxt.org/robotstxt.html for documentation on how to use the robots.txt file\n#\n# To ban all spiders from the entire site uncomment the next two lines:\n# User-agent: *\n# Disallow: /\n",
+  "read": "2026-12-07"
+ },
+ "https://monroecounty.gov": {
+  "status": 200,
+  "text": "# See http://www.robotstxt.org/robotstxt.html for documentation on how to use the robots.txt file\n#\n# To ban all spiders from the entire site uncomment the next two lines:\n# User-agent: *\n# Disallow: /\n",
+  "read": "2026-12-07"
+ }
+}

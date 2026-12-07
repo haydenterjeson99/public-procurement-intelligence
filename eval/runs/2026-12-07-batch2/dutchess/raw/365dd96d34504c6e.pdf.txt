@@ -1,0 +1,853 @@
+AGREEMENT 
+THIS AGREEMENT, bearing the date set forth on the signature page, by and between the 
+COUNTY OF DUTCHESS, a municipal corporation with offices at 22 Market Street, 
+Poughkeepsie, New York 12601 (hereinafter referred to as the "COUNTY") and FLOCK GROUP, 
+INC., an independent contractor and corporation whose address is 1170 Howell Mill Road NW, 
+STE 210, Atlanta, Georgia 30318 (hereinafter referred to as the "CONTRACTOR"). 
+WITNESSETH: 
+WHEREAS, the Dutchess County Sheriffs Office desires the services of the Contractor to 
+provide a leased access to its Flock System LPR Camera system, including but not limited to 8 
+Falcon cameras, 5 Falcon Flex cameras, and Flock IP livestream services; and 
+WHEREAS, the Contractor is qualified and is willing and able to perform such services in 
+a timely manner, and 
+WHEREAS, the funds necessary to pay for such services are appropriated in the 2022 
+Adopted County Budget, now, therefore, it is mutually agreed by and between the parties hereto 
+as follows: 
+1. SCOPE OF SERVICES. The Contractor shall perform, using standards of care 
+acceptable to the County and in strict compliance with all applicable Federal, State and local laws, 
+regulations and procedures, the services set forth in Exhibit "A" annexed hereto and made a part 
+of this Agreement. 
+If any term of the Scope of Services contradicts or creates an ambiguity with any term of 
+this Agreement, this Agreement shall govern. 
+2. TERM OF AGREEMENT. This Agreement shall be effective October 1, 2022 
+and shall terminate on September 30, 2024 unless otherwise terminated as set forth herein. 
+For Wing Suite products: the term shall commence upon execution of this Agreement and 
+continue for one year after which time the term may be extended by mutual consent of the parties. 
+For Falcon and Sparrow products: the term shall commence upon first installation and 
+validation of Flock hardware. 
+For Raven products: the term shall commence upon first installation and validation of Flock 
+hardware. 
+For Falcon Flex products: the term shall commence upon execution of this Agreement. 
+For Advanced Search products: the term shall commence upon execution of this Agreement. 
+1 I File No. 17613 
+3. EXTENSION. This Agreement (for any and all equipment/products referenced in 
+Paragraph "2" above) may be extended for two (2) additional periods of one year each, not 
+exceeding Five (5) years from the original Agreement date, upon such terms and conditions as 
+may be agreed between the parties. 
+4. PAYMENT. As full and complete consideration for the services so rendered, the 
+County shall pay a total sum not to exceed Sixty-Four Thousand, Six Hundred Fifty and 00/100 
+($64,650.00) Dollars, pursuant to the itemization of services as set forth in Exhibit "A". The 
+Contractor shall be required to receive payments electronically by submitting an authorization 
+form to the Dutchess County Comptroller. 
+Payment of the above consideration shall be made to the Contractor upon submission of 
+statements in a form satisfactory to the County. No payment shall be made prior to audit and 
+approval by the County. 
+5. INDEPENDENT CONTRACTOR STATUS. The Contractor agrees that it is an 
+independent contractor and that it shall not hold itself out to be an employee or officer of the 
+County, and that therefore, neither Federal, State, nor local income tax nor payroll tax of any kind 
+shall be withheld or paid by the County on behalf of the Contractor or its employees; that the 
+Contractor shall not be eligible for, and shall not be entitled to participate in, any employee 
+pension, health, retirement or other fringe benefit plan of the County; that the Contractor shall have 
+no Workers' Compensation or disability coverage through the County for the Contractor or his 
+employees, and that the Contractor shall not be entitled to make any claim against the County for 
+these or any other rights or privileges of an officer or employee of the County. 
+6. DEFENSE AND INDEMNIFICATION. 
+PROFESSIONAL SERVICES: GENERAL LIABILITY: Contractor shall 
+indemnify and hold and save the County, its officers, agents and employees, harmless from liability 
+of any kind, including claims, costs (including defense) and expenses, on account of: (i) any 
+copyrighted material, patented or unpatented invention, articles, device or appliance manufactured 
+or used in the performance of this Agreement, or (ii) any claims, damage or injury to property or 
+person directly caused by Contractor's installation of Hardware on County property, except for 
+where such damage or injury was caused solely by the negligence of the County or its agents, 
+officers or employees. 
+7. INSURANCE REQUIREMENTS. At all times during the term of this 
+Agreement, the Contractor and its subcontractors, if any, shall maintain at its own cost the 
+foll owing insurance and shall provide proof thereof to the County, in the form of a Certificate of 
+Insurance, prior to commencing work under this Agreement: 
+Workers' Compensation Employer's Liability (statutory limits). In compliance with the 
+Workers' Compensation Law of the State of New York, each contractor shall provide: 
+a. a certificate of insurance on an Acord form indicating proof of coverage for Workers' 
+Compensation Employer's Liability, OR 
+2 I File No. 17613 
+b. a New York State Workers' Compensation Notice of Compliance (Form C-105, Form U-26.3, 
+Form SI-12 or Form SI-105.2P). 
+c. In the event that the Contractor is exempt from providing coverage, it must provide a properly 
+executed copy of the Certificate of Attestation of Exemption from the NYS Workers' 
+Compensation Board, Form CE-200. 
+d. A certificate of participation in a self-insurance program. The department responsible for the 
+implementation of the Agreement will obtain verification from the Director of Risk 
+Management for those municipalities participating in the Dutchess County Self-Insured Plan. 
+Commercial General Liability Insurance coverage including blanket contractual coverage for 
+the operation of the program under this Agreement with limits not less than $1,000,000 per 
+occurrence and $2,000,000 in the aggregate. This insurance shall be written on an occurrence 
+coverage form and include bodily injury and property damage liability. The County must be listed 
+as additional insured. The additional insured endorsement for the Commercial General Liability 
+insurance required above shall not contain any exclusion for bodily injury or property damage 
+arising from completed operations. 
+Cyber/N etwork Security and Data Privacy Liability Insurance ("Cyb er Policy") of $2,000,000 
+per claim and annual aggregate with a Retroactive Date as defined above that covers losses arising 
+from actual or alleged acts, errors or omissions and intentional, fraudulent or criminal acts. 
+Further, the policy will expressly provide, but not be limited to, coverage for losses arising from 
+the following: (a) unauthorized use/access of computer systems (including mobile devices), 
+servers, client's data or software; (b) defense of any regulatory action involving a breach of 
+privacy; ( c) failure to protect the confidential or proprietary information (personal and commercial 
+information) and intellectual property from unauthorized disclosure or unauthorized access; (d) 
+failure to adequately protect physical security of servers and systems including from cyber 
+terrorism; (e) the costs for: notification, whether or not required by statute, credit file or identity 
+monitoring, identity restoration, public relations or legal experts; (f) third party liability; (g) cyber 
+extortion and cyber terrorism; and (h) no exclusion for actual or alleged breaches of professional 
+services agreements associated with the above. 
+The Acord form certificate of insurance must contain the following provisions: 
+(A) The County of Dutchess must be listed as certificate holder and additional insured on the 
+commercial general, umbrella/excess, and automobile liability policies. In addition, the 
+commercial general liability policy must include the additional insured endorsement forms 
+cg 2037 July 2004 edition and the cg 2010 April 2013 edition or their equivalent. 
+(B) Commercial general and automobile liability policies are primary and noncontributory. 
+(C)Commercial general liability, automobile liability and Workers' Compensation policies 
+must contain a waiver of subrogation in favor of the County of Dutchess. 
+3 I File No. 17613 
+(D)Any umbrella/excess policy is primary and noncontributory and must contain a waiver of 
+subrogation in favor of the County of Dutchess. 
+(E)If the Workers' Compensation Notice of Compliance is used instead of the Acord 
+certificate of insurance, the Notice of Compliance must indicate that a waiver of 
+subrogation in favor of the County of Dutchess is provided. 
+All policies of insurance referred to above shall be underwritten by companies authorized to do 
+business in the State of New York with an AM. Best financial strength rating of A- or better. In 
+the alternative, the policies of insurance referred to above may be underwritten by Non-Admitted 
+companies with an AM. Best financial strength rating of A+ or higher. In addition, every policy 
+required above shall be primary and noncontributory. Any insurance carried by the County, its 
+officers, or its employees shall be excess and noncontributory insurance to that provided by the 
+Contractor. The Contractor and its sub-contractor(s), if any, shall be solely responsible for any 
+deductible losses under each of the policies required above. 
+Payment(s) to the Contractor may be suspended in the event the Contractor and its sub­
+contractor(s), if any, fails to provide the required insurance documentation in a timely manner. 
+Prior to cancellation or material change in any policy, a thirty (30) day notice shall be given to the 
+County Attorney at the address listed below: 
+Dutchess County Attorney 
+County Office Building 
+22 Market Street 
+Poughkeepsie, New York 12601 
+On receipt of such notice, the County shall have the option to cancel this Agreement without 
+further expense or liability to the County, or to require the Contractor to replace the cancelled 
+insurance policy, or rectify any material change in the policy, so that the insurance coverage 
+required by this paragraph is maintained continuously throughout the term of this Agreement in 
+form and substance acceptable to the County. Failure of the Contractor to take out or to maintain, 
+or the taking out or the maintenance of any required insurance, shall not relieve the Contractor 
+from any liability under this Agreement nor shall the insurance requirements be construed to 
+conflict with or to limit the obligations of the Contractor concerning indemnification. 
+All losses of County property shall be adjusted with and made payable directly to the County. 
+All Certificates of Insurance shall be approved by the County's Director of Risk Management or 
+designee prior to commencement of any work under this Agreement. 
+In the event that claims in excess of these amounts are filed in connection with this Agreement, 
+the excess amount or any portion thereof may be withheld from payment due or to become due the 
+Contractor until the Contractor furnishes such additional security as is determined necessary by 
+the County. 
+4 I File No. 17613 
+8. QUALIFICATIONS OF CONTRACTOR. The Contractor specifically 
+represents that it; its members, officers, employees, agents, servants, consultants, and 
+subcontractors have the experience, knowledge, and character necessary to perform their particular 
+duties under this Agreement. 
+9. DECLARATION BY CONTRACTOR. The Contractor declares that it has 
+complied with all Federal, State, and local laws regarding business permits, certificates and 
+licenses that may be required to carry out the work to be performed under this Agreement. 
+10. NON-DISCRIMINATION. No services to be rendered pursuant to, or in 
+connection with, this Agreement may be refused to any person because of age, race, color, creed, 
+sex, sexual orientation, national origin, disability or marital status. 
+The Contractor shall take all affirmative steps necessary to ensure equal employment 
+opportunities without discrimination because of age, race, creed, color, sex, sexual orientation, 
+national origin, disability, or marital status and to comply with all Federal, State, and local civil 
+rights laws including, but not limited to, the Americans with Disabilities Act. 
+11. RETENTION OF RECORDS. The Contractor agrees to maintain and have 
+available for audit such financial and other records related to the obligations of this Agreement as 
+may be required by the County, New York State or United States governmental agencies. These 
+records shall be available for inspection by properly identified personnel of the above 
+governmental agencies upon reasonable notice and shall be maintained for a minimum of ten (10) 
+years after termination of this Agreement. 
+12. NON-ASSIGNMENT. This Agreement may not be assigned by the Contractor 
+without prior written consent of the County, and the County shall be relieved of all liability and 
+obligations consistent with the New York State General Municipal Law Section 109 in the event 
+of such unauthorized assignment. 
+13. TERMINATION. (a) Without cause. The County may terminate this 
+Agreement upon ten (10) days' prior written notice to the Contractor of its intent to terminate 
+without cause. Termination for convenience by the County will result in a one-time removal fee 
+of $500 per Flock Hardware (as defined in the Government Agency Agreement). Termination for 
+convenience by Contractor will not result in any removal fees. Upon termination for convenience, 
+a refund will be provided for Flock Hardware, prorated for any fees for the remaining Term length 
+set forth previously. Wing Suite products and Advanced Search (as defined in the Government 
+Agency Agreement) are not subject to refund for early termination. Contractor will provide 
+advanced written notice and remove all Flock Hardware at Contractor's own convenience, within 
+a commercially reasonable period of time upon termination. 
+(b) With cause. The County may terminate this Agreement effective immediately, with 
+subsequent written notice to be given to the Contractor of termination with cause. 
+In the event of termination with or without cause, the Contractor shall deliver to the County 
+any or all drawings, specifications, reports and other data, records, materials and equipment in its 
+5 IFile No. 17613 
+custody or control pertaining to the Agreement Upon termination for Contractor's material breach, 
+Contractor will refund to County a pro-rata portion of the pre-paid fees for Services not received 
+due to such termination.. Such termination shall not give rise to any cause of action against the 
+County for damages, loss of profits, expenses or other remuneration of any kind. Notwithstanding 
+any other provision of this Agreement, if, in the judgment of the County, termination is made 
+necessary or desirable because of the Contractor's failure to fulfill its obligations under this 
+Agreement, or any other fault of the Contractor, the County may withhold payment of all or any 
+part of monies which otherwise may be payable to the Contractor under this Agreement and apply 
+such monies toward any damages or expenses sustained by the County as a result of such failure 
+including, without limitation, any excess costs incurred by the County in completing the services 
+under this Agreement by the use or employment of other contractors or otherwise. 
+Notwithstanding the foregoing, the Contractor shall be liable to the County for all such damages 
+and expenses without limitation to any such monies being withheld by the County, and the failure 
+of the County to withhold monies from the Contractor shall not be construed as an 
+acknowledgement by the County that no such damages or expenses exist and shall not prevent the 
+County from thereafter making any claim against the Contractor therefore. 
+14. EXECUTORY. The Dutchess County fiscal year begins on January pt and ends 
+on December 31st of any given year. Notwithstanding anything to the contrary contained herein, 
+it is understood and agreed that this Agreement shall be deemed executory only to the extent of 
+the monies available to the County for the performance of the terms hereof and that, in the event 
+that the Dutchess County Legislature fails to appropriate the necessary funds to affect payment in 
+any calendar year beyond the initial year herein, this Agreement shall automatically cease and 
+terminate on the last day of the year in which funds have been appropriated for said Agreement 
+and no liability on account thereof shall be incurred by the County beyond the funds available for 
+the performance of this Agreement. It is further understood and agreed that neither this Agreement 
+nor any representation by any public employee or officer creates any legal or moral obligation to 
+request, appropriate or make available monies for the purpose of this Agreement. 
+15. NOTICE. Except as otherwise provided in this Agreement, notice required to be 
+given pursuant to this Agreement shall be made in writing and addressed to the following or such 
+other person as the parties may designate: 
+For the County: 
+DUTCHESS COUNTY SHERIFF'S OFFICE 
+Law Enforcement Center 
+108 Parker A venue 
+Poughkeepsie, NY 12601 
+With a copy to: 
+Dutchess County Attorney's Office 
+22 Market Street, 5th Floor 
+Poughkeepsie, NY 12601 
+For the Contractor: 
+FLOCK GROUP, INC. 
+6 IFile No. 17613 
+1170 Howell Mill Road NW, STE 210 
+Atlanta, GA 30318 
+Attn.: LEGAL DEPARTMENT 
+Email: 
+16. NON-WAIVER Failure of either party to exercise any rights under this 
+Agreement for a breach thereof shall not be deemed a waiver thereof or a waiver of any subsequent 
+breach. 
+17. SEVERABILITY. If any provision of this Agreement shall be held unenforceable, 
+the rest of the Agreement shall nevertheless remain in full force and effect. 
+18. CHOICE OF LAW, VENUE. Any dispute arising directly or indirectly out of this 
+Agreement shall be determined pursuant to the laws of the State of New York. The parties hereby 
+choose the New York State Supreme Court, Dutchess County as the forum for any such dispute. 
+19. NO ARBITRATION. Disputes involving this contract, including the breach or 
+alleged breach thereof, may not be submitted to binding arbitration but must instead be heard in 
+accordance with the Paragraph above entitled "Choice of Law, Venue." 
+20. SERVICE OF PROCESS. In addition to the methods of service allowed by the 
+New York State Civil Practice Law & Rules ("CPLR"), the Contractor hereby consents to service 
+of process on it by Registered or Certified mail, return receipt requested, or by Facsimile (fax) 
+transmission. Service hereunder shall be complete when deposited in the United States mail, duly 
+addressed and with proper postage or when the fax has connected. The Contractor must promptly 
+notify the County, in writing, of each and every change of address to which service of process can 
+be made. Service by the County to the last known address shall be sufficient. Contractor will have 
+thirty (30) calendar days after service is complete in which to respond. 
+21. NOTICE OF INTENT TO SUE. (a) The Contractor agrees that at least ninety 
+(90) days prior to commencing suit against the County for any matter arising directly or indirectly 
+out of this Agreement, it shall provide to the County a sworn document listing the time, place, and 
+manner of any breach of this agreement, together with an itemized list of any damages to which 
+Contractor believes itself entitled. (b) The County shall have the right to conduct a deposition 
+upon oral questions of an officer, employee, or agent of the Contractor, of the County's choice, as 
+to any matter arising under this Agreement within the 90-day period described above. (c) Strict 
+compliance with this paragraph shall be a condition precedent to maintenance or institution of any 
+action or proceeding, whether legal or administrative. This paragraph shall not be construed to toll 
+any applicable statute of limitation. (d) Any action against the County must be commenced within 
+one year of the event which gives rise to liability. 
+22. CAPTIONS. The captions are inserted only as a matter of convenience and 
+reference, and in no way define, limit or describe the scope or intent of this Agreement nor in any 
+way affect the terms hereof 
+7 IFile No. 17613 
+23. COUNTERPARTS. This Agreement may be executed in any number of 
+counterparts, each of which shall be an original and shall constitute the same Agreement. 
+24. GENDER Words of the masculine or feminine gender in this Agreement, unless 
+the meaning of the sentence indicates otherwise, shall be deemed to refer to either male or female 
+persons. 
+25. AUDIT. The Contractor shall maintain an accounting system that enables the 
+County to readily identify assets, liabilities, revenues, expenses and disposition of County funds. 
+Records should include, but not be limited to, those kept by the Contractor, its employees, agents, 
+assigns, and subcontractors. 
+All vouchers or invoices presented for payment to be made hereunder, and the books, records and 
+accounts upon which the vouchers or invoices are based are subject to review by the responsible 
+department and audit by the County Comptroller. The Contractor shall submit any and all 
+documentation and justification in support of expenditures or fees under this Agreement as may 
+be required by the County. 
+The audits may include examination and review of the source and application of all funds from the 
+County, State, or Federal governments. The Contractor shall not be entitled to any interim or final 
+payment under this Agreement, and any overpayment may be recouped, if any audit requirements 
+and/or requests have not been satisfactorily met or if any expenditures or fees by the Contractor 
+are determined to be irregular by the auditor. This paragraph shall survive the termination of the 
+Agreement. 
+26. SEVERANCE PAY. The County Shall Not Be Charged for Severance Pay 
+Incentives. The County is aware that from time to time contract agencies engage in programs 
+such as early retirement plans which reward employees with a severance payment as an incentive 
+toward voluntary resignation. The County of Dutchess is prohibited by the New York State 
+Constitution from making a gift of public funds and such severance pay incentives amount to such 
+a gift. Therefore, notice is hereby given that County funds shall not be used for the purpose of a 
+severance pay or any such incentive. If an audit of payments made under this contract reveals that 
+such payments have been made, the Contractor shall immediately reimburse the County for the 
+full amount with interest upon receipt of a written demand from the County. In addition, the County 
+may declare this agreement null and void. 
+27. OMITTED. 
+28. REQUIRED PROVISIONS OF LAW. Each and every provision of Federal, State, 
+or local law, rule or regulation required by law to be inserted in this Agreement shall be deemed 
+to have been inserted herein. If any such provision is not inserted, through mistake or otherwise, 
+then upon the application of either party, this Agreement shall be physically amended to make 
+such insertion. 
+29. BINDING. This Agreement shall be valid and binding once it has been approved 
+by the Dutchess County Attorney's Office, executed by the County Executive and delivered to the 
+Contractor at the address indicated in the introductory paragraph of this Agreement. 
+8 IFile No. 17613 
+30. ENFORCEMENT EXPENSES. The Contractor shall pay all costs and 
+expenses, including reasonable attorney's fees (in-house or retained counsel), that the County 
+incurs in enforcing any of the terms of this Agreement including all costs and expenses and 
+reasonable attorney's fees incurred in connection with any appeals, whether the County is an 
+appellant or a respondent. 
+31. SET-OFF RIGHTS. The County shall have all of its common law, equitable and 
+statutory rights of set-off These rights shall include, but not be limited to, the County's option to 
+withhold for the purpose of set-off any monies due to Contractor under this Agreement up to any 
+amounts due and owing to the County with regard to this Agreement, any other agreement with 
+the County or any of its departments or agencies. This right of set-off includes any agreement for 
+a term commencing prior to or subsequent to the term of this Agreement. The right of set-off shall 
+include any amounts due to the County for any reason including, without limitation, tax 
+delinquencies, fee delinquencies or monetary penalties relative thereto. 
+32. RULES OF CONSTRUCTION. This Agreement shall be deemed to have been 
+mutually prepared by the parties hereto and shall not be construed against any of them solely by 
+reason of authorship. 
+33. CONFIDENTIALITY. The Contractor shall comply with applicable Federal and 
+State requirements for confidentiality of records and information and agrees not to allow 
+examination of records nor disclosures of information, except as required by the County under the 
+terms of this Agreement. 
+34. POLICIES AND PROCEDURES. All work completed under this Agreement is 
+subject to the Manual of Policies and Procedures for Contracted Services. This Manual is subject 
+to change by the County. A current version of the Manual is available at this 
+link: 
+35. COUNTERPARTS; SIGNATURES TRANSMITTED BY ELECTRONIC 
+MEANS. This Agreement may be executed in any number of counterparts, all of which taken 
+together shall constitute one agreement, and any of the parties hereto may execute this Agreement 
+by signing any such counterpart. A facsimile or signature transmitted by electronic means applied 
+hereto or to any other document shall have the same force and effect as a manually signed 
+original. This provision contemplates giving legal force and effect to copies of signatures. This 
+provision does not contemplate the use of "electronic signatures" as regulated by New York State 
+Technology Law Article 3, "Electronic Signatures and Records Act." 
+36. ENTIRE AGREEMENT. The terms of this Agreement, including its attachments 
+and exhibits, represent the final intent of the parties. Any modification, rescission, or waiver of 
+the terms of this Agreement must be in writing and executed and acknowledged by the parties with 
+the same formalities accorded this basic Agreement. 
+9 IFile No. 17613 
+DocuSign Envelope ID: EAD78551-4412-4AA4-81 CB-FA6473B02D98 
+'-1--1; IN WITNESS WHEREOF, the parties hereto have executed this Agreement made this 
+_ILL__day of~--- _, 2023. 
+APPROVED AS TO FORM ACCEPTED· 
+Acting County Executive 
+APPROVED AS TO CONTENT: 
+DUTCHESS COUNTY SHERIFF'S OFFICE FLOCK GROUP, £NC.
+GOocuSigned by: 
+B~: -~~1;}fuit-------Pnnt Name Title Gene r-a~I-C~o-u_n_se~I-
+22-- D133-Cf/24-3H 
+1o/~/202J; 
+10 I File No. 17613 
+FLOCK GROUP INC. 
+EXHIBIT A - SCOPE OF SERVICES 
+This Order Form together with the Terms (as defined herein) describe the relationship between Flock Group Inc. 
+("Flock") and the customer identified below ("Agency") (each of Flock and Customer, a "Party"). This order form 
+("Order Form") hereby incorporates and includes the "GOVERNMENT AGENCY AGREEMENT" attached (the "Terms") 
+which describe and set forth the general legal terms governing the relationship (collectively, the "Agreement"). The 
+Terms contain, among other things, warranty disclaimers, liability limitations and use limitations. 
+The Agreement will become effective when this Order Form is executed by both Parties (the "Effective Date"). 
+Agency: NY - Dutchess County Sheriffs Office 
+Contact Name: Stephen Reverri 
+Legal Entity Name: 
+Address: Phone: (845)486-3800108 Parker Ave E-Mail: sreverri@dutchessny.govPoughkeepsie, New York 12601 
+Billing Contact: Expected Payment Method: (if different than above) 
+Billing Term: Annual payment due Net 30 per terms 
+Initial Term: 24 months and conditions 
+Renewal Term: 24 months Billing Frequency: Annual Plan - First Year Invoiced at 
+Signing 
+11 #17613 
+Professional Services and One-Time Purchases 
+Name Price/Usa2e Fee QTY Subtotal 
+Professional Services - Standard Implementation Fee $18.75 8.00 $150.00 
+Hardware and Software Products 
+Annual recurring amounts over subscription term 
+Name Price/Usage Fee QTY Subtotal 
+Falcon Flex $3,000.00 4.00 $12,000.00 
+Wing Livestream $250.00 1.00 $250.00 
+Falcon $2,500.00 8.00 $20,000.00 
+Wing Livestream $0.00 4.00 $0.00 
+Subtotal Year 1: 
+Subscription Term: 
+Annual Recurring Total: 
+Estimated Sales Tax: 
+Total Contract Amount: 
+$32,400.00 
+24 Months 
+$32,250.00 
+$5,252.82 
+$64,650.00 
+21 #17613 
+GOVERNMENT AGENCY AGREEMENT 
+This Government Agency Agreement (this "Agreement") is entered into by and between Flock Group, Inc. with a 
+place of business at 1170 Howell Mill Rd NW Suite 210, Atlanta, GA 30318 ("Flock") and the police department or 
+government agency identified in the signature block of the Order Form ("Agency") (each a "Party," and together, 
+the "Parties"). 
+RECITALS 
+WHEREAS, Flock offers a software and hardware situational awareness solution for automatic license plates, video 
+and audio detection through Flock's technology platform (the "Flock Service"), and upon detection, the Flock 
+Services are capable of capturing audio, video, image, and recording data and can provide notifications to Agency 
+upon the instructions of Non-Agency End User (as defined below) ("Notifications"); 
+WHEREAS, Agency desires access to the Flock Service on existing cameras, provided by Agency, or Flock 
+provided Flock Hardware (as defined below) in order to create, view, search and archive Footage and receive 
+Notifications, including those from Non-Agency End Users of the Flock Service (where there is an investigative or 
+bona fide lawful purpose) such as schools, neighborhood homeowners associations, businesses, and individual users; 
+WHEREAS, Flock deletes all Footage on a rolling thirty (30) day basis, excluding Wing Replay which is deleted 
+after seven (7) days. Agency is responsible for extracting, downloading and archiving Footage from the Flock 
+System on its own storage devices for auditing for prosecutorial/administrative purposes; and 
+WHEREAS, Flock desires to provide Agency the Flock Service and any access thereto, subject to the terms and 
+conditions of this Agreement, solely for the awareness, prevention, and prosecution of crime, bona fide 
+investigations by police departments, and archiving for evidence gathering ("Permitted Purpose"). 
+AGREEMENT 
+1. DEFINITIONS 
+Certain capitalized terms, not otherwise defined herein, have the meanings set forth or cross-referenced in this 
+Section 1. 
+1.1 "Advanced Search" means the provision of Services, via the web interface using Flock's software applications, 
+which utilize advanced evidence delivery capabilities including convoy analysis, multi-geo search, visual search, 
+cradlepoint integration for automatic vehicle location, and common plate analysis. 
+1.2 "Agency Data" means the data, media and content provided by Agency through the Services. For the avoidance 
+of doubt, the Agency Data will include the Footage. 
+1.3 "Agency Generated Data" means the messages, text, illustrations, files, images, graphics, photos, comments, 
+sounds, music, videos, information, content, ratings, reviews, data, questions, suggestions, other information or 
+31 #17613 
+materials posted, uploaded, displayed, published, distributed, transmitted, broadcasted, or otherwise made available 
+on or submitted through the Wing Suite. 
+1.4. "Agency Hardware" means the third-party camera owned or provided by Agency and any other physical 
+elements that interact with the Embedded Software and the Web Interface to provide the Services. 
+1.5. "Aggregated Data" means information that relates to a group or category of individuals, from which any 
+potential individuals' personal identifying information has been permanently "anonymized" by commercially 
+available standards to irreversibly alter data in such a way that a data subject (i.e., individual person or impersonal 
+entity) can no longer be identified directly or indirectly. 
+1.6 "Authorized End User(s)" means any individual employees, agents, or contractors of Agency accessing or using 
+the Services through the Web Interface, under the rights granted to Agency pursuant to this Agreement. 
+1.7 "Deployment Plan" means the strategic geographic mapping of the location(s) and implementation of Flock 
+Hardware, and/or other relevant Services required under this Agreement. 
+1.8 "Documentation" means text and/or graphical documentation, whether in electronic or printed format, that 
+describe the features, functions and operation of the Services which are provided by Flock to Agency in accordance 
+with the terms of this Agreement. 
+1.9 "Embedded Software" means the software and/or firmware embedded or preinstalled on the Flock Hardware or 
+Agency Hardware. 
+1.10 "Falcon Flex" means an infrastructure-free, location-flexible license plate reader camera that enables the 
+Agency to self-install. 
+1.11 "Flock Hardware" means the Flock cameras or device, pole, clamps, solar panel, installation components, and 
+any other physical elements that interact with the Embedded Software and the Web Interface to provide the Flock 
+Services. 
+1.12 "Flock IP' means the Services, the Documentation, the Embedded Software, the Installation Services, and any 
+and all intellectual property therein or otherwise provided to Agency and/or its Authorized End Users in connection 
+with the foregoing. 
+41 #17613 
+1.13 "Flock Safety FalconTM" means an infrastructure-free license plate reader camera that utilizes Vehicle 
+Fingerprint™ teclmology to capture vehicular attributes. 
+1.14 "Flock Safety Raven™" means an audio detection device that provides real-time alerting to law enforcement 
+based on programmed audio events such as gunshots, breaking glass, and street racing. 
+1.15 "Flock Safety Sparrow™" means an infrastructure-free license plate reader camera for residential roadways 
+that utilizes Vehicle Fingerprint™ teclmology to capture vehicular attributes. 
+1.17 "Footage" means still images, video, audio and other data captured by the Flock Hardware or Agency 
+Hardware in the course of and provided via the Services. 
+1.18 "Hotlist(s)" means a digital file containing alphanumeric license plate related information pertaining to 
+vehicles of interest, which may include stolen vehicles, stolen vehicle license plates, vehicles owned or associated 
+with wanted or missing person(s), vehicles suspected of being involved with criminal or terrorist activities, and other 
+legitimate law enforcement purposes. Hotlist also includes, but is not limited to, national data (i.e. NCIC) for similar 
+categories, license plates associated with AMBER Alerts or Missing Persons/Vulnerable Adult Alerts, and includes 
+manually entered license plate information associated with crimes that have occurred in any local jurisdiction. 
+1.19 "Implementation F ee(s) " means the monetary fees associated with the Installation Services, as defined below. 
+1.20 "Installation Services" means the services provided by Flock for installation of Agency Hardware and/or 
+Flock Hardware, including any applicable installation of Embedded Software on Agency Hardware. 
+1.21 "Non-Agency End User(s)" means any individual, entity, or derivative therefrom, authorized to use the 
+Services through the Web Interface, under the rights granted to pursuant to the terms ( or to those materially similar) 
+of this Agreement. 
+1.22 "Services" or" Flock Services" means the provision, via the Web Interface, of Flock's software applications for 
+automatic license plate detection, alerts, audio detection, searching image records, video and sharing Footage. 
+1.23 "Support Services" means Monitoring Services, as defined in Section 2.10 below. 
+1.24 "Usage Fee" means the subscription fees to be paid by the Agency for ongoing access to Services. 
+1.25 "Web Interface" means the website(s) or application(s) through which Agency and its Authorized End Users 
+can access the Services, in accordance with the terms of this Agreement. 
+51 #17613 
+1.26 "Wing Suite" means the Flock interface which provides real-time access to the Flock Services, location of 
+Flock Hardware, Agency Hardware, third-party cameras, live-stream video, Wing Livestream, Wing LPR, Wing 
+Replay, alerts and other integrations. 
+1.27 "Wing Livestream" means real-time video integration with third-party cameras via the Flock interface. 
+1.28 "Wing LPR" means software integration with third-party cameras utilizing Flock's Vehicle Fingerprint 
+Technology™ for license plate capture. 
+1.29 "Wing Replay" means enhanced situational awareness encompassing Footage retention, replay ability, and 
+downloadable content from Hot Lists integrated from third-party cameras. 
+1.30 "Vehicle FingerprinffM" means the unique vehicular attributes captured through Services such as: type, make, 
+color, state registration, missing/covered plates, bumper stickers, decals, roof racks, and bike racks. 
+2. SERVICES AND SUPPORT 
+2.1 Provision of Access. Subject to the terms of this Agreement, Flock hereby grants to Agency a non-exclusive, 
+non-transferable right to access the features and functions of the Services via the Web Interface during the Term, 
+solely for the Authorized End Users. The Footage will be available for Agency's designated administrator, listed on 
+the Order Form, and any Authorized End Users to access and download via the Web Interface for thirty (30) days. 
+Authorized End Users will be required to sign up for an account and select a password and username (" User ID"). 
+Flock will also provide Agency with the Documentation to be used in accessing and using the Services. Agency 
+shall be responsible for all acts and omissions of Authorized End Users, and any act or omission by an Authorized 
+End User which, if undertaken by Agency, would constitute a breach of this Agreement, shall be deemed a breach of 
+this Agreement by Agency. Agency shall undertake reasonable efforts to make all Authorized End Users aware of 
+the provisions of this Agreement as applicable to such Authorized End User's use of the Services and shall cause 
+Authorized End Users to comply with such provisions. Flock may use the services of one or more third parties to 
+deliver any part of the Services, (such as using a third party to host the Web Interface for cloud storage or a cell 
+phone provider for wireless cellular coverage) which makes the Services available to Agency and Authorized End 
+Users. Warranties provided by said third party service providers are the agency's sole and exclusive remedy and 
+Flock's sole and exclusive liability with regard to such third-party services, including without limitation hosting the 
+Web Interface. Agency agrees to comply with any acceptable use policies and other terms of any third-party service 
+provider that are provided or otherwise made available to Agency from time to time. 
+61 #17613 
+2.2 Embedded Software License. Subject to all terms of this Agreement, Flock grants Agency a limited, non­
+exclusive, non-transferable, non-sublicensable (except to the Authorized End Users), revocable right to use the 
+Embedded Software as installed on the Flock Hardware or Agency Hardware; in each case, solely as necessary for 
+Agency to use the Services. 
+2.3 Documentation License. Subject to the terms of this Agreement, Flock hereby grants to Agency a non­
+exclusive, non-transferable right and license to use the Documentation during the Term in connection with its use of 
+the Services as contemplated herein, and under Section 2.5 below. 
+2.4 Wing Suite License. Subject to all terms of this Agreement, Flock grants Agency a limited, non-exclusive, non­
+transferable, non-sublicensable (except to the Authorized End Users), revocable right to use the Wing Suite software 
+and interface. 
+2.5 Usage Restrictions. 
+2.5.1 Flock IP. The permitted purpose for usage of the Flock Hardware, Agency Hardware, 
+Documentation, Services, support, and Flock IP are solely to facilitate gathering evidence that could be used in a 
+lawful criminal investigation by the appropriate government agency ("Permitted Purpose"). Agency will not, and 
+will not permit any Authorized End Users to, (i) copy or duplicate any of the Flock IP; (ii) decompile, disassemble, 
+reverse engineer, or otherwise attempt to obtain or perceive the source code from which any software component of 
+any of the Flock IP is compiled or interpreted, or apply any other process or procedure to derive the source code of 
+any software included in the Flock IP; (iii) attempt to modify, alter, tamper with or repair any of the Flock IP, or 
+attempt to create any derivative product from any of the foregoing; (iv) interfere or attempt to interfere in any 
+manner with the functionality or proper working of any of the Flock IP; (v) remove, obscure, or alter any notice of 
+any intellectual property or proprietary right appearing on or contained within any of the Services or Flock IP; (vi) 
+use the Services, support, Flock Hardware, Documentation, or the Flock IP for anything other than the Permitted 
+Purpose; or (vii) assign, sublicense, sell, resell, lease, rent, or otherwise transfer, convey, pledge as security, or 
+otherwise encumber, Agency's rights under Sections 2.1, 2.2, 2.3, or 2.4. 
+2.5.2. Flock Hardware. Agency understands that all Flock Hardware is owned exclusively by Flock, and 
+that title to any Flock Hardware does not pass to Agency upon execution of this Agreement. Except for Falcon Flex 
+products, which are designed for self-installation, Agency is not permitted to remove, reposition, re-install, tamper 
+with, alter, adjust or otherwise take possession or control of Flock Hardware. Notwithstanding the notice and cure 
+period set for in Section 6.3, Agency agrees and understands that in the event Agency is found to engage in any of 
+71 #17613 
+the restricted actions of this Section 2.5.2, all warranties herein shall be null and void, and this Agreement shall be 
+subject to immediate termination (without opportunity to cure) for material breach by Agency. 
+2.6 Retained Rights; Ownership. As between the Parties, subject to the rights granted in this Agreement, Flock 
+and its licensors retain all right, title and interest in and to the Flock IP and its components, and Agency 
+acknowledges that it neither owns nor acquires any additional rights in and to the foregoing not expressly granted by 
+this Agreement. Agency further acknowledges that Flock retains the right to use the foregoing for any purpose in 
+Flock's sole discretion. There are no implied rights. 
+2.7 Suspension. 
+2.7.1 Service Suspension. Notwithstanding anything to the contrary in this Agreement, Flock may temporarily 
+suspend Agency's and any Authorized End User's access to any portion or all of the Flock IP or Flock Service if 
+Flock reasonably determines that (a) there is a threat or attack on any of the Flock IP by Agency; (b) Agency's or 
+any Authorized End User's use of the Flock IP disrupts or poses a security risk to the Flock IP or any other customer 
+or vendor of Flock; (c) Agency or any Authorized End User is/are using the Flock IP for fraudulent or illegal 
+activities; ( d) Agency has violated any term of this provision, including, but not limited to, utilizing the Services for 
+anything other than the Permitted Purpose; or (e) any unauthorized access to Flock Services through Agency's 
+account ("Service Suspension"). Agency shall not be entitled to any remedy for the Service Suspension period, 
+including any reimbursement, tolling, or credit, unless Flock determines that Agency did not cause the Service 
+Suspension. 
+2.7.2 Service Interruption. Services may be interrupted in the event that: (a) Flock's provision of the Services to 
+Agency or any Authorized End User is prohibited by applicable law; (b) any third-party services required for 
+Services are interrupted; ( c) if Flock reasonably believe Services are being used for malicious, unlawful, or 
+otherwise unauthorized use; (d) there is a threat or attack on any of the Flock IP by a third party; or (e) scheduled or 
+emergency maintenance ("Service Interruption"). Flock will make commercially reasonable efforts to provide 
+written notice of any Service Interruption to Agency and to provide updates regarding resumption of access to Flock 
+Services. Flock will use commercially reasonable efforts to resume providing access to the Services as soon as 
+reasonably possible after the event giving rise to the Service Interruption is cured. Flock will have no liability for 
+any damage, liabilities, losses (including any loss of data or profits), or any other consequences that Agency or any 
+Authorized End User may incur as a result of a Service Interruption. To the extent that the Service Interruption is not 
+caused by Agency's direct actions or by the actions of parties associated with the Agency, the expiration of the Term 
+81 #17613 
+will be tolled by the duration of the Service Interruption (for any continuous suspension lasting at least one full day) 
+prorated for the proportion of cameras on the Agency's account that have been impacted. For example, in the event 
+of a Service Interruption lasting five (5) continuous days, Agency will receive a credit for five (5) free days at the 
+end of the Term. 
+2.8 Installation Services. 
+2.8.1 Designated Locations. For installation of Flock Hardware, excluding Falcon Flex products, prior to 
+performing the physical installation of the Flock Hardware, Flock shall advise Agency on the location and 
+positioning of the Flock Hardware for optimal license plate image capture, as conditions and location allow. Flock 
+may consider input from Agency regarding location, position and angle of the Flock Hardware ("Designated 
+Location") and collaborate with Agency to design the Deployment Plan confirming the Designated Locations. Flock 
+shall have final discretion on location of Flock Hardware. Flock shall have no liability to Agency resulting from any 
+poor performance, functionality or Footage resulting from or otherwise relating to the Designated Locations or delay 
+in installation due to Agency's delay in confirming Designated Locations, in ordering and/or having the Designated 
+Location ready for installation including having all electrical work preinstalled and permits ready, if necessary. After 
+installation, any subsequent changes to the Deployment Plan ("Reinstalls") will incur a charge for Flock's then­
+current list price for Reinstalls, as listed in the then-current Reinstall policy (available at 
+https://www.flocksafety.com/reinstall-fee-schedule) and any equipment fees. For clarity, Agency will receive prior 
+notice and provide approval for any such fees. These changes include but are not limited to re-positioning, adjusting 
+of the mounting, re-angling, removing foliage, replacement, changes to heights of poles, regardless of whether the 
+need for Reinstalls related to vandalism, weather, theft, lack of criminal activity in view, and the like. Flock shall 
+have full discretion on decision to reinstall Flock Hardware. 
+2.8.2 Agency Installation Obligations. Agency agrees to allow Flock and its agents reasonable access in and near 
+the Designated Locations at all reasonable times upon reasonable notice for the purpose of performing the 
+installation work. Although Flock Hardware is designed to utilize solar power, certain Designated Locations may 
+require a reliable source of 120V or 240V AC power. In the event adequate solar power is not available, Agency is 
+solely responsible for costs associated with providing a reliable source of 120V or 240V AC power to Flock 
+Hardware. Flock will provide solar options to supply power at each Designated Location. If Agency refuses 
+recommended solar options, Agency waives any reimbursement, tolling, or credit for any suspension period of Flock 
+Services due to low solar power. Additionally, Agency is solely responsible for (i) any permits or associated costs, 
+and managing the permitting process of installation of cameras or AC power; (ii) any federal, state, or local taxes 
+including property, license, privilege, sales, use, excise, gross receipts, or other similar taxes which may now or 
+hereafter become applicable to, measured by or imposed upon or with respect to the installation of the Flock 
+Hardware, its use (excluding tax exempt entities), or (iii) any other supplementary cost for services performed in 
+91 #17613 
+connection with installation of the Flock Hardware, including but not limited to contractor licensing, engineered 
+drawings, rental of specialized equipment, or vehicles, third-party personnel (i.e. Traffic Control Officers, 
+Electricians, State DOT-approved poles, etc., if necessary), such costs to be approved by the Agency ("Agency 
+Installation Obligations"). In the event that a Designated Location for Flock Hardware requires permits, Flock may 
+provide the Agency with a temporary alternate location for installation pending the permitting process. Once the 
+required permits are obtained, Flock will relocate the Flock Hardware from the temporary alternate location to the 
+permitted location at no additional cost. Without being obligated or taking any responsibility for the foregoing, 
+Flock may pay and invoice related costs to Agency if Agency did not address them prior to the execution of this 
+Agreement or a third party requires Flock to pay. Agency represents and warrants that it has, or shall lawfully 
+obtain, all necessary right title and authority and hereby authorizes Flock to install the Flock Hardware at the 
+Designated Locations and to make any necessary inspections or tests in connection with such installation. 
+2.8.3 Flock's Obligations. Installation of Flock Hardware shall be installed in a workmanlike manner in accordance 
+with Flock's standard installation procedures, and the installation will be completed within a reasonable time from 
+the time that the Designated Locations are confirmed. Upon removal of Flock Hardware, Flock shall restore the 
+location to its original condition, ordinary wear and tear excepted. Following the initial installation of the Flock 
+Hardware and any subsequent Reinstalls or maintenance operations, Flock's obligation to perform installation work 
+shall cease; however, for the sole purpose of validating installation, Flock will continue to monitor the performance 
+of Flock Hardware for the length of the Term and will receive access to the Footage for a period of seven (7) 
+business days after the initial installation for quality control and provide any necessary maintenance. Labor may be 
+provided by Flock or a third-party. Flock is not obligated to install, reinstall, or provide physical maintenance to 
+Agency Hardware. Notwithstanding anything to the contrary, Agency understands that Flock will not provide 
+installation services for Falcon Flex products. 
+2.8.4 Ownership ofHardware. Flock Hardware shall remain the personal property of Flock and will be removed 
+upon the natural expiration of this Agreement at no additional cost to Agency. Agency shall not perform any acts 
+which would interfere with the retention of title of the Flock Hardware by Flock. Should Agency default on any 
+payment of the Flock Services, Flock may remove Flock Hardware at Flock's discretion. Such removal, if made by 
+Flock, shall not be deemed a waiver of Flock's rights to any damages Flock may sustain as a result of Agency's 
+default and Flock shall have the right to enforce any other legal remedy or right. 
+2.9 Hazardous Conditions. Unless otherwise stated in the Agreement, Flock's price for its services under this 
+Agreement does not contemplate work in any areas that contain hazardous materials, or other hazardous conditions, 
+including, without limit, asbestos, lead, toxic or flammable substances. In the event any such hazardous materials 
+are discovered in the designated locations in which Flock is to perform services under this Agreement, Flock shall 
+have the right to cease work immediately in the area affected until such materials are removed or rendered harmless. 
+#17613 
+2.10 Support Services. Subject to the payment of fees, Flock shall monitor the performance and functionality of 
+Flock Services and may, from time to time, advise Agency on changes to the Flock Services, Installation Services, 
+or the Designated Locations which may improve the performance or functionality of the Services or may improve 
+the quality of the Footage. The work, its timing, and the fees payable relating to such work shall be agreed by the 
+Parties prior to any alterations to or changes of the Services or the Designated Locations ("Monitoring Services"). 
+Flock will use commercially reasonable efforts to respond to requests for support. Flock will provide Agency with 
+reasonable technical and on-site support and maintenance services ("On-Site Services") in-person or by email 
+at support@flocksafety.com, at no additional cost. Notwithstanding anything to the contrary, Agency is solely 
+responsible for installation of Falcon Flex products. Agency further understands and agrees that Flock will not 
+provide monitoring services or on-site services for Falcon Flex. 
+2.11 Special Terms. From time to time, Flock may offer certain special terms related to guarantees, service and 
+support which are indicated in the proposal and on the Order Form and will become part of this Agreement, upon 
+Agency's prior written consent ("Special Terms"). To the extent that any terms of this Agreement are inconsistent 
+or conflict with the Special Terms, the Special Terms shall control. 
+2.12 Upgrades to Platform. Flock may, in its sole discretion, make any upgrades to system or platform that it 
+deems necessary or useful to (i) maintain or enhance (a) the quality or delivery of Flock's products or services to its 
+agencies, (b) the competitive strength of, or market for, Flock's products or services, ( c) such platform or system's 
+cost efficiency or performance, or (ii) to comply with applicable law. Parties understand that such upgrades are 
+necessary from time to time and will not materially change any terms or conditions within this Agreement. 
+3. RESTRICTIONS AND RESPONSIBILITIES 
+3.1 Agency Obligations. Flock will assist Agency Authorized End Users in the creation of a User ID. Agency 
+agrees to provide Flock with accurate, complete, and updated registration information. Agency may not select as its 
+User ID a name that Agency does not have the right to use, or another person's name with the intent to impersonate 
+that person. Agency may not transfer its account to anyone else without prior written permission of Flock. Agency 
+will not share its account or password with anyone and must protect the security of its account and password. Unless 
+otherwise stated and defined in this Agreement, Agency may not designate Authorized End Users for persons who 
+are not officers, employees, or agents of Agency. Authorized End Users shall only use Agency-issued email 
+addresses for the creation of their User ID. Agency is responsible for any activity associated with its account. 
+Agency shall be responsible for obtaining and maintaining any equipment and ancillary services needed to connect 
+to, access or otherwise use the Services. Agency will, at its own expense, provide assistance to Flock, including, but 
+11 I #17613 
+not limited to, by means of access to, and use of, Agency facilities, as well as by means of assistance from Agency 
+personnel to the limited extent any of the foregoing may be reasonably necessary to enable Flock to perform its 
+obligations hereunder, including, without limitation, any obligations with respect to Support Services or any 
+Installation Services. 
+3.2 Agency Representations and Warranties. Agency represents, covenants, and warrants that Agency will use 
+the Services only in compliance with this Agreement and all applicable laws and regulations, including but not 
+limited to any laws relating to the recording or sharing of video, photo, or audio content. Although Flock has no 
+obligation to monitor Agency 's use of the Services, Flock may do so and may prohibit any use of the Services it 
+believes may be (or alleged to be) in violation of the foregoing. 
+4. CONFIDENTIALITY; AGENCY DATA 
+4.1 Confidentiality. To the extent allowable by applicable FOIA and state-specific Public Records Acts, each Party 
+(the "Receiving Party") understands that the other Party (the "Disclosing Party") has disclosed or may disclose 
+business, technical or financial information relating to the Disclosing Party's business (hereinafter referred to as 
+"Proprietary Information" of the Disclosing Party). Proprietary Information of Flock includes non-public 
+information regarding features, functionality and performance of the Services. Proprietary Information of Agency 
+includes non-public data provided by Agency to Flock or collected by Flock via the Flock Hardware or Agency 
+Hardware, to enable the provision of the Services, which includes but is not limited to geolocation information and 
+environmental data collected by sensors . The Receiving Party agrees: (i) to take the same security precautions to 
+protect against disclosure or unauthorized use of such Proprietary Information that the Party takes with its own 
+proprietary information, but in no event will a Party apply less than reasonable precautions to protect such 
+Proprietary Information, and (ii) not to use (except in performance of the Services or as otherwise permitted herein) 
+or divulge to any third person any such Proprietary Information. Flock's use of the Proprietary Information may 
+include processing the Proprietary Information to send Agency alerts, or to analyze the data collected to identify 
+motion or other events. The Disclosing Party agrees that the foregoing shall not apply with respect to any 
+information that the Receiving Party can document (a) is or becomes generally available to the public, or (b) was in 
+its possession or known by it prior to receipt from the Disclosing Party, or ( c) was rightfully disclosed to it without 
+restriction by a third party, or ( d) was independently developed without use of any Proprietary Information of the 
+Disclosing Party. Nothing in this Agreement will prevent the Receiving Party from disclosing the Proprietary 
+Information pursuant to any judicial or governmental order, provided that the Receiving Party gives the Disclosing 
+Party reasonable prior notice of such disclosure to contest such order. For clarity, Flock may access, use, preserve 
+and/or disclose the Footage to law enforcement authorities, government officials, and/or third parties, if legally 
+required to do so or if Flock has a good faith belief that such access, use, preservation or disclosure is reasonably 
+121 #17613 
+necessary to: (a) comply with a legal process or request; (b) enforce this Agreement, including investigation of any 
+potential violation thereof; ( c) detect, prevent or otherwise address security, fraud or technical issues; or ( d) protect 
+the rights, property or safety of Flock, its users, a third party, or the public as required or permitted by law, including 
+respond to an emergency situation. Flock may store deleted Footage in order to comply with certain legal 
+obligations, but such retained Footage will not be retrievable without a valid court order. 
+4.2 Agency Data. As between Flock and Agency, all right, title and interest in the Agency Data, belong to and are 
+retained solely by Agency. Agency hereby grants to Flock a limited, non-exclusive, royalty-free, worldwide license 
+to (i) use the Agency Data and perform all acts with respect to the Agency Data as may be necessary for Flock to 
+provide the Flock Services to Agency, including without limitation the Support Services set forth in Section 2.10 
+above, and a non-exclusive, perpetual, irrevocable, worldwide, royalty-free, fully paid license to use, reproduce, 
+modify, display, and distribute the Agency Data as a part of the Aggregated Data, (ii) disclose the Agency Data 
+(both inclusive of any Footage) to enable law enforcement monitoring for elected law enforcement Hotlists as well 
+as provide Footage search access to law enforcement for investigative puiposes only, and (iii) and obtain 
+Aggregated Data as set forth below in Section 4.5. As between Agency and Non-Agency End Users that have 
+prescribed access of Footage to Agency, each of Agency and Non-Agency End Users will share all right, title and 
+interest in the Non-Agency End User Data. This Agreement does not by itself make any Non-Agency End User Data 
+the sole property or the Proprietary Information of Agency. Flock will automatically delete Footage older than thirty 
+(30) days. Agency has a thirty (30) day window to view, save and/or transmit Footage to the relevant government 
+agency prior to its deletion. Notwithstanding the foregoing, Flock automatically deletes Wing Replay after seven (7) 
+days, during which time Agency may view, save and/or transmit such data to the relevant government agency prior 
+to deletion. Flock does not own and shall not sell Agency Data. 
+4.3 Agency Generated Data in Wing Suite. Parties understand that Flock does not own any right, title, or interest 
+to third-party video integrated into the Wing Suite. Flock may provide Agency with the opportunity to post, upload, 
+display, publish, distribute, transmit, broadcast, or otherwise make available on or submit through the Wing Suite, 
+messages, text, illustrations, files, images, graphics, photos, comments, sounds, music, videos, information, content, 
+ratings, reviews, data, questions, suggestions, or other information or materials produced by Agency. Agency shall 
+retain whatever legally cognizable right, title, and interest that Agency has in Agency Generated Data. Agency 
+understands and acknowledges that Flock has no obligation to monitor or enforce Agency's intellectual property 
+rights to Agency Generated Data. To the extent legally permissible, Agency grants Flock a non-exclusive, 
+perpetual, irrevocable, worldwide, royalty-free, fully paid license to use, reproduce, modify, display, and distribute 
+the Agency Generated Data for the sole purpose of providing Flock Services. Flock does not own and shall not sell 
+Agency Generated Data. 
+13 I #17613 
+4.4 Feedback. If Agency provides any suggestions, ideas, enhancement requests, feedback, recommendations or 
+other information relating to the subject matter hereunder, Agency hereby assigns (and will cause its agents and 
+representatives to assign) to Flock all right, title and interest (including intellectual property rights) with respect to or 
+resulting from any of the foregoing. 
+4.5 Aggregated Data. Flock shall have the right to collect, analyze, and anonymize Agency Data and Agency 
+Generated Data to create Aggregated Data to use and perform the Services and related systems and technologies, 
+including the training of machine learning algorithms. Agency hereby grants Flock a non-exclusive, worldwide, 
+perpetual, royalty-free right (during and after the Term hereof) to use and distribute such Aggregated Data to 
+improve and enhance the Services and for other development, diagnostic and corrective purposes, other Flock 
+offerings, and crime prevention efforts. Parties understand that the aforementioned license is required for continuity 
+of Services. No rights or licenses are granted except as expressly set forth herein. Flock does not sell Aggregated 
+Data. 
+5. PAYMENT OF FEES 
+5.1. Fees. Please refer to Exhibit A- Scope of Services. 
+6. TERM AND TERMINATION 
+6.1 Term. Omitted. 
+6.2 Termination for Convenience. Omitted. 
+6.3 Termination. Omitted. 
+6.4 No-Fee Term. Flock will provide Agency with complimentary access to Hotlist alerts, as further described in 
+Section 4.2 ("No-Fee Term"). In the event a Non-Agency End User grants Agency access to Footage and/or 
+notifications from a Non-Agency End User, Agency will have access to Non-Agency End User Footage and/or 
+notifications until deletion, subject to a thirty (30) day retention policy for all products except Wing Replay, which 
+is subject to a seven (7) day retention policy. Flock may, in their sole discretion, provide access or immediately 
+terminate the No-Fee Term. The No-Fee Term will survive the Term of this Agreement. Flock, in its sole discretion, 
+can determine to impose a price per No-Fee Term upon thirty (30) days' notice to Agency. Agency may terminate 
+any No-Fee Term or access to future No-Fee Terms upon thirty (30) days' notice. 
+14 I #17613 
+6.5 Survival. The following Sections will survive termination: 2.5, 2.6, 3, 4, 5, 6.4, 7.3, 8.3. 
+7. REMEDY; WARRANTY AND DISCLAIMER 
+7.1 Remedy. Upon a malfunction or failure of Flock Hardware or Embedded Software (a "Defect'), Agency must 
+notify Flock's technical support as described in Section 2.10 above. If Flock is unable to correct the Defect, Flock 
+shall, or shall instruct one of its contractors to repair or replace the Flock Hardware or Embedded Software suffering 
+from the Defect. Flock reserves the right in their sole discretion to refuse or delay replacement or its choice of 
+remedy for a Defect until after it has inspected and tested the affected Flock Hardware provided that such inspection 
+and test shall occur within a commercially reasonable time, but no longer than seven (7) business days after Agency 
+notifies the Flock of a known Defect. In the event of a Defect, Flock will repair or replace the defective Flock 
+Hardware at no additional cost to Agency. Absent a Defect, in the event that Flock Hardware is lost, stolen, or 
+damaged, Agency may request that Flock replace the Flock Hardware at a fee according to the then-current Reinstall 
+policy (https://www.flocksafety.com/reinstall-fee-schedule). Agency shall not be required to replace subsequently 
+lost, damaged or stolen Flock Hardware, however, Agency understands and agrees that functionality, including 
+Footage, will be materially affected due to such subsequently lost, damaged or stolen Flock Hardware and that Flock 
+will have no liability to Agency regarding such affected functionality nor shall the Usage Fee or Implementation 
+Fees owed be impacted. Flock is under no obligation to replace or repair Flock Hardware or Agency Hardware. 
+7.2 Exclusions. Flock will not provide the remedy described in Section 7.1 if Agency has misused the Flock 
+Hardware, Agency Hardware, or Service in any manner. 
+7. 3 Warranty. Flock shall use reasonable efforts consistent with prevailing industry standards to maintain the 
+Services in a manner which minimizes errors and interruptions in the Services and shall perform the Installation 
+Services in a professional and workmanlike manner. Services may be temporarily unavailable for scheduled 
+maintenance or for unscheduled emergency maintenance, either by Flock or by third-party providers, or because of 
+other causes beyond Flock's reasonable control, but Flock shall use reasonable efforts to provide advance notice in 
+writing or by e-mail of any scheduled service disruption. 
+7.5 Disclaimer. THE REMEDY DESCRIBED IN SECTION 7.1 ABOVE IS AGENCY'S SOLE REMEDY, AND 
+FLOCK'S SOLE LIABILITY, WITH RESPECT TO DEFECTIVE EMBEDDED SOFTWARE. FLOCK DOES 
+NOT WARRANT THAT THE SERVICES WILL BE UNINTERRUPTED OR ERROR FREE; NOR DOES IT 
+MAKE ANY WARRANTY AS TO THE RESULTS THAT MAY BE OBTAINED FROM USE OF THE 
+SERVICES. EXCEPT AS EXPRESSLY SET FORTH IN THIS SECTION, THE SERVICES ARE PROVIDED 
+15 I #17613 
+"AS IS" AND FLOCK DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING, BUT NOT 
+LIMITED TO, IMPLIED WARRANTIES OF MERCHANT ABILITY AND FITNESS FOR APAR TI CUL AR 
+PURPOSE AND NON-INFRINGEMENT. THIS DISCLAIMER OF SECTION 7.4 ONLY APPLIES TO THE 
+EXTENT ALLOWED BY THE GOVERNING LAW OF THE STATE MENTIONED IN SECTION 9.6 OF NEW 
+YORK. 
+7. 5 Omitted. 
+7.6 Force Majeure. Parties are not responsible or liable for any delays or failures in performance from any cause 
+beyond their control, including, but not limited to acts of God, changes to law or regulations, embargoes, war, 
+terrorist acts, acts or omissions of third-Party teclmology providers, riots, fires, earthquakes, floods, power 
+blackouts, strikes, supply chain shortages of equipment or supplies, weather conditions or acts of hackers, internet 
+service providers or any other third Party acts or omissions. Force Majeure includes the novel coronavims Covid-19 
+pandemic, and the potential spread of variants, which is ongoing as of the date of the execution of this Agreement. 
+8. LIMITATION OF LIABILITY; NO FEE TERM; INDEMNITY 
+8.1 Limitation of Liability. NOTWITHSTANDING ANYTHING TO THE CONTRARY, FLOCK AND ITS 
+SUPPLIERS (INCLUDING BUT NOT LIMITED TO ALL HARDWARE AND TECHNOLOGY SUPPLIERS), 
+OFFICERS, AFFILIATES, REPRESENTATIVES, CONTRACTORS AND EMPLOYEES SHALL NOT BE 
+RESPONSIBLE OR LIABLE WITH RESPECT TO ANY SUBJECT MATTER OF THIS AGREEMENT OR 
+TERMS AND CONDITIONS RELATED THERETO UNDER ANY CONTRACT, NEGLIGENCE, STRICT 
+LIABILITY, PRODUCT LIABILITY, OR OTHER THEORY: (A) FOR ERROR OR INTERRUPTION OF USE 
+OR FOR LOSS OR INACCURACY, INCOMPLETENESS OR CORRUPTION OF DATA OR FOOTAGE OR 
+COST OF PROCUREMENT OF SUBSTITUTE GOODS, SERVICES OR TECHNOLOGY OR LOSS OF 
+BUSINESS; (B) FOR ANY INDIRECT, EXEMPLARY, INCIDENTAL, SPECIAL OR CONSEQUENTIAL 
+DAMAGES; (C) FOR ANY MATTER BEYOND FLOCK'S ACTUAL KNOWLEDGE OR REASONABLE 
+CONTROL INCLUDING REPEAT CRIMINAL ACTIVITY OR INABILITY TO CAPTURE FOOTAGE OR 
+IDENTIFY AND/OR CORRELATE A LICENSE PLATE WITH THE FBI DATABASE; (D) FOR ANY PUBLIC 
+DISCLOSURE OF PROPRIETARY INFORMATION MADE IN GOOD FAITH; (E) FOR CRIME 
+PREVENTION; OR (F) FOR ANY AMOUNTS THAT, TOGETHER WITH AMOUNTS ASSOCIATED WITH 
+ALL OTHER CLAIMS, EXCEED THE FEES PAID AND/OR PAY ABLE BY AGENCY TO FLOCK FOR THE 
+SERVICES UNDER THIS AGREEMENT IN THE TWELVE TWENTY FOUR (24) MONTHS PRIOR TO THE 
+ACT OR OMISSION THAT GA VE RISE TO THE LIABILITY, IN EACH CASE, WHETHER OR NOT FLOCK 
+HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. THIS LIMITATION OF LIABILITY OF 
+SECTION 8 ONLY APPLIES TO THE EXTENT ALLOWED BY THE GOVERNING LAW OF THE STATE 
+MENTIONED IN SECTION 9.6 OF NEW YORK. 
+8.2 Additional No-Fee Term Requirements. IN NO EVENT SHALL FLOCK'S AGGREGATE LIABILITY, IF 
+ANY, ARISING OUT OF OR IN ANYWAY RELATED TO THE COMPLIMENT ARY NO-FEE TERM AS 
+DESCRIBED IN SECTION 6.4 EXCEED $100, WITHOUT REGARD TO WHETHER SUCH CLAIM IS BASED 
+#17613 
+IN CONTRACT, TORT (INCLUDING NEGLIGENCE), PRODUCT LIABILITY OR OTHERWISE. Parties 
+acknowledge and agree that the essential purpose of this Section 8.2 is to allocate the risks under the No-Fee Term 
+described in Section 6.4 and limit potential liability given the aforementioned complimentary service, which would 
+have been substantially higher if Flock were to assume any further liability other than as set forth herein. Flock has 
+relied on these limitations in determining whether to provide the complementary No-Fee Term. The limitations set 
+forth in this Section 8.2 shall not apply to claims or damages resulting from Flock's other obligations under this 
+Agreement. 
+8.3 Responsibility. Each Party to this Agreement shall assume the responsibility and liability for the acts and 
+omissions of its own employees, deputies, officers, or agents, in connection with the performance of their official 
+duties under this Agreement. Each Party to this Agreement shall be liable (if at all) only for the torts of its own 
+officers, agents, or employees. 
+8.4 (OMITTED) 
+MISCELLANEOUS 
+Export. Agency may not remove or export from the United States or allow the export or re-export of the Flock IP or 
+anything related thereto, or any direct product thereof in violation of any restrictions, laws or regulations of the 
+United States Department of Commerce, the United States Department of Treasury Office of Foreign Assets 
+Control, or any other United States or foreign agency or authority. As defined in Federal Acquisition Regulation 
+("FAR"), section 2. 101, the Services, the Flock Hardware and Documentation are "commercial items" and 
+according to the Department of Defense Federal Acquisition Regulation ("DF AR") section 252.22770 l 4(a)(l) and 
+are deemed to be "commercial computer software" and "commercial computer software documentation." Flock is 
+compliant with FAR Section 889 and does not contract or do business with, use any equipment, system, or service 
+that uses the enumerated banned Chinese telecommunication companies, equipment or services as a substantial or 
+essential component of any system, or as critical technology as part of any Flock system. Consistent with DF AR 
+section 227.7202 and FAR section 12.212, any use, modification, reproduction, release, performance, display, or 
+disclosure of such commercial software or commercial software documentation by the U.S. Government will be 
+governed solely by the terms of this Agreement and will be prohibited except to the extent expressly permitted by 
+the terms of this Agreement. 
+171 #17613 

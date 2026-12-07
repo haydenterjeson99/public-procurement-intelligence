@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07",
+  "names": {"saratoga": "Saratoga County", "dutchess": "Dutchess County", "monroe": "Monroe County", "oneida": "Oneida County"},
+  "models": {"discovery": "sonnet", "baseline": "sonnet", "check": "opus"},
+  "prompt_versions": {"discovery": "v2", "baseline": "baseline.md + excerpt headers", "check": "v1"},
+  "tokens": {"monroe": 118919, "dutchess": 118791, "saratoga": 84982, "oneida": 89220, "baseline": 93272, "check": 105805},
+  "minutes": {"monroe": 5.7, "dutchess": 5.9, "saratoga": 4.5, "oneida": 2.3, "baseline": 1.0, "check": 2.4},
+  "loaded": {"Saratoga County": 3, "Dutchess County": 4, "Monroe County": 0, "Oneida County": 0},
+  "new_purchases": {"Saratoga County": 2, "Dutchess County": 1, "Monroe County": 0, "Oneida County": 0},
+  "notes": {
+    "saratoga": "direct Pictometry/EagleView buyer; Resolution 294-2019 text not found",
+    "dutchess": "flies its own orthophotography; three stray Monroe log lines moved to dutchess/stray-from-monroe.jsonl",
+    "monroe": "Pictometry and Nearmap named, no amounts; older proceedings and budgets are scans (no OCR)",
+    "oneida": "nothing found; per-meeting PDFs with no index"
+  }
+}
