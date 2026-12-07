@@ -15,6 +15,14 @@ import argparse, csv, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOCAB = r"ortho|imagery|aerial|pictometry|eagle ?view|oblique|planimetric|change detection|lidar|photogramm|geospatial|GIS Program Office|Information Technology Services"
 CASED = r"\bITS\b|\bNYSOITS?\b"  # the state IT office's abbreviation; case-sensitive so "its" does not match
+# Meeting headers: minutes print the meeting date once, often pages above the resolution. The nearest
+# header above each excerpt is kept so extraction can date the resolution (batch 1 lost 5 dates).
+MONTH = r"(january|february|march|april|may|june|july|august|september|october|november|december)"
+HEADER = re.compile(r"called to order"
+                    r"|^\s*(the\s+)?" + MONTH + r"\s+\d{1,2},?\s+\d{4},?\s+(regular|special|organizational|annual|adjourned|reconvened)"
+                    r"|\b(monday|tuesday|wednesday|thursday|friday|saturday|sunday),?\s+" + MONTH + r"\s+\d{1,2},?\s+\d{4}", re.I)
+NOT_HEADER = re.compile(r"minutes of|approv", re.I)  # lines that cite an earlier meeting
+DATE_IN = re.compile(MONTH + r"\s+\d{1,2},?\s+\d{4}", re.I)
 
 
 def excerpt(text, terms=(), window=25):
@@ -24,9 +32,16 @@ def excerpt(text, terms=(), window=25):
     for i, line in enumerate(lines):
         if any(p.search(line) for p in pats):
             keep.update(range(max(0, i - window), min(len(lines), i + window + 1)))
+    headers = [i for i, line in enumerate(lines) if HEADER.search(line) and DATE_IN.search(line)
+               and not NOT_HEADER.search(line) and not (i and NOT_HEADER.search(lines[i - 1]))]
     out, last = [], -2
     for i in sorted(keep):
         if i != last + 1:
+            above = [h for h in headers if h < i]
+            if above and above[-1] not in keep:
+                h = above[-1]
+                out.append(f"\n----- [nearest meeting header above, line {h + 1}] -----")
+                out.append(lines[h])
             out.append(f"\n----- [excerpt from line {i + 1}] -----")
         out.append(lines[i])
         last = i

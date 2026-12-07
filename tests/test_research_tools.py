@@ -71,3 +71,14 @@ class TestScoreBatch(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestExcerptHeaders(unittest.TestCase):
+    def test_nearest_real_meeting_header_is_kept(self):
+        import excerpt
+        lines = ["The February 10, 2025, Regular Meeting of the County Legislature was called to order at 6:30"]
+        lines += ["RE: APPROVE THE MINUTES OF THE", "JANUARY 13, 2025 REGULAR MEETING OF THE COUNTY LEGISLATURE"]
+        lines += ["filler"] * 60 + ["WHEREAS, the cost of this orthoimagery upgrade is $49,400.00"]
+        text, _, _ = excerpt.excerpt("\n".join(lines), window=2)
+        self.assertIn("February 10, 2025, Regular Meeting", text)
+        self.assertNotIn("JANUARY 13, 2025", text)
