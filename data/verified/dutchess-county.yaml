@@ -1,0 +1,58 @@
+# Dutchess County: the county buys its own orthophotography flight about every four years (2009, 2013, 2016, 2020 per the discovery run).
+# Batch 2 of the research loop (eval/runs/2026-12-07-batch2). Checked 2026-12-07.
+
+projects:
+  - id: dut-2020-orthophotography
+    title: Dutchess County 2020 orthophotography update (capital project H0552)
+    buyer: org-dutchess-county
+    product_category: orthoimagery
+    product_description: updated countywide orthophotos flown in spring 2020, capital project H0552
+    notes: "No vendor named in any document found. The 2020-2024 capital plan estimated $150,000; the Legislature moved $100,000. The 2024 Comptroller capital review restates the $100,000 and was not loaded as a separate event. Vendor and final cost: lead L-020."
+    service_areas:
+      source: S-DUT-001
+      full: [ny-county-dutchess]
+    events:
+      - id: dut-2020-orthophotography/capital-plan
+        stage: planned
+        amount: 150000
+        amount_type: estimate
+        identifier: Dutchess County capital project H0552
+        parties: {buyer: org-dutchess-county}
+        notes: "Estimated county cost in the 2020-2024 Capital Improvement Program, shown in three tables of that document; loaded once."
+        evidence:
+          - {field: amount, source: S-DUT-002, passage: "Central & Information Services Orthophotography $150,000"}
+      - id: dut-2020-orthophotography/request
+        stage: planned
+        date: 2020-01-06
+        amount: 100000
+        amount_type: estimate
+        identifier: OCIS memo on the 2020 Aerial Photography and Orthophotography Project
+        parties: {buyer: org-dutchess-county}
+        notes: "Department request attached to Resolution 2020020; it amends a letter dated December 11, 2019."
+        evidence:
+          - {field: amount, source: S-DUT-001, passage: "OCIS is requesting $100,000to have the County's orthophotqs updated in the spring of 2020."}
+          - {field: event_date, source: S-DUT-001, passage: "DATE: January 6, 2020"}
+      - id: dut-2020-orthophotography/transfer
+        stage: budgeted
+        date: 2020-01-21
+        amount: 100000
+        amount_type: budget_amendment
+        identifier: Dutchess County Resolution 2020020
+        parties: {buyer: org-dutchess-county}
+        notes: "Transfer from the Capital Reserve to capital project H0552, account 4401.105 Professional Services Consultants. Stage corrected from approved by the check: a budget amendment is budgeted. Adoption date from the clerk's certification and the roll call sheet (the vote count is not readable in the scan's text)."
+        evidence:
+          - {field: amount, source: S-DUT-001, passage: "4401.105 Professional Services Consultants - $100,000"}
+          - {field: identifier, source: S-DUT-001, passage: "RESOLUTION NO. 2020020"}
+          - {field: event_date, source: S-DUT-001, passage: "Tuesday, January 21, 2020"}
+      - id: dut-2020-orthophotography/spent-to-date-2020-08-31
+        stage: paid
+        date: 2020-08-31
+        amount: 26000
+        amount_type: payment
+        identifier: Dutchess County capital project H0552
+        parties: {buyer: org-dutchess-county}
+        notes: "Cumulative county spending on the project as of August 31, 2020 (the Expenditures to Date column of the Capital Project Expenditure and Finance Report). A running total, not one payment; payee not named. $74,000 of the $100,000 appropriation was unspent then."
+        evidence:
+          - {field: amount, source: S-DUT-003, passage: "2020 Orthophotography H0552 100,000           100,000           26,000             -                   74,000             100%"}
+          - {field: amount_type, source: S-DUT-003, passage: "The total amount the County has spent (expended) in connection with the specific capital project."}
+          - {field: event_date, source: S-DUT-003, passage: "As of August 31, 2020"}

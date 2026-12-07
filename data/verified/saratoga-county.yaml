@@ -1,0 +1,54 @@
+# Saratoga County: direct contracts with Pictometry International Corp. (a/k/a EagleView), outside the state program.
+# Batch 2 of the research loop (eval/runs/2026-12-07-batch2). Checked 2026-12-07.
+
+projects:
+  - id: sar-2019-eagleview
+    title: Saratoga County countywide aerial imaging program with Pictometry (EagleView), six-year agreement from 2020
+    buyer: org-saratoga-county
+    product_category: other
+    product_description: countywide aerial imaging/GIS mapping program (the 2023 resolution does not say which image types)
+    notes: "Known only from Resolution 274-2023, which ended this contract early. The text of Resolution 294-2019 was not found (lead L-019). Resolution 62-2015, an earlier agreement, is cited there with no amount."
+    service_areas:
+      source: S-SAR-001
+      full: [ny-county-saratoga]
+    events:
+      - id: sar-2019-eagleview/approved
+        stage: approved
+        amount: 500000
+        amount_type: authorization_ceiling
+        identifier: Saratoga County Resolution 294-2019
+        parties: {buyer: org-saratoga-county, seller: org-eagleview}
+        notes: "Reported secondhand in a WHEREAS clause of Resolution 274-2023 (October 17, 2023). Adoption date not stated there; the resolution number puts it in 2019."
+        evidence:
+          - {field: amount, source: S-SAR-001, passage: "WHEREAS, Resolution 294-2019 authorized a six (6) year agreement at a cost not to exceed $500,000"}
+      - id: sar-2019-eagleview/contracted
+        stage: contracted
+        date: 2020-01-27
+        parties: {buyer: org-saratoga-county, seller: org-eagleview}
+        notes: "Contract execution date as given in Resolution 274-2023. No amount stated for the signed contract."
+        evidence:
+          - {field: event_date, source: S-SAR-001, passage: "the previous contract executed on January 27, 2020 between Pictometry International Corp. and Saratoga County"}
+
+  - id: sar-2023-eagleview
+    title: Saratoga County countywide aerial imaging program with Pictometry (EagleView), three-year agreement approved 2023
+    buyer: org-saratoga-county
+    product_category: other
+    product_description: countywide aerial imaging/GIS mapping program with higher image resolution and a new delivery platform (sole source)
+    notes: "The same resolution authorizes ending the January 27, 2020 contract. Signed contract and payments not found."
+    service_areas:
+      source: S-SAR-001
+      full: [ny-county-saratoga]
+    events:
+      - id: sar-2023-eagleview/approved
+        stage: approved
+        date: 2023-10-17
+        amount: 225000
+        amount_type: authorization_ceiling
+        identifier: Saratoga County Resolution 274-2023
+        parties: {buyer: org-saratoga-county, seller: org-eagleview}
+        notes: "Three-year term starting when the termination agreement for the 2020 contract is signed. Adopted 19-0 (weighted vote 208,784 ayes). The minutes of the same meeting print the resolution again; that copy was not loaded as a second event."
+        evidence:
+          - {field: amount, source: S-SAR-001, passage: "for a term of three (3) years at a cost not to exceed $225,000, to commence upon the execution of"}
+          - {field: identifier, source: S-SAR-001, passage: "RESOLUTION 274 - 2023"}
+          - {field: event_date, source: S-SAR-001, passage: "October 17, 2023 Regular Meeting"}
+          - {field: stage, source: S-SAR-001, passage: "Motion to Adopt: Supervisor Lant"}

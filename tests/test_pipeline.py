@@ -73,20 +73,22 @@ class TestRealData(Base):
         self.assertEqual(float(amend), 580000.0)
 
     def test_no_payment_without_payment_record(self):
-        # The only paid events come from Open Book "Spending to Date" pages (the state paying its
-        # vendor). No award, approval or contract has been turned into a payment.
+        # Paid events come only from spending records: Open Book "Spending to Date" pages (the state
+        # paying its vendor) and, since batch 2, the Dutchess County capital expenditure report
+        # (S-DUT-003, "Expenditures to Date"). No award, approval or contract has been turned into a
+        # payment. A new kind of payment record must be added here on purpose.
         db = shared_db()
         con = duckdb.connect(db, read_only=True)
-        paid = con.execute("""SELECT e.event_id, e.amount_type, s.title FROM events e
+        paid = con.execute("""SELECT e.event_id, e.amount_type, s.title, s.source_id FROM events e
                               JOIN evidence v USING (event_id) JOIN source_documents s USING (source_id)
-                              WHERE e.stage = 'paid'""").fetchall()
-        self.assertEqual(len(paid), 2)
-        for event_id, amount_type, title in paid:
+                              WHERE e.stage = 'paid' AND v.field = 'amount'""").fetchall()
+        self.assertEqual(len(paid), 3)
+        for event_id, amount_type, title, source_id in paid:
             self.assertEqual(amount_type, "payment")
-            self.assertIn("Spending to Date", title, event_id)
-        county_paid = con.execute("""SELECT count(*) FROM events e JOIN projects p USING (project_id)
-                                     WHERE e.stage = 'paid' AND p.buyer_org_id <> 'org-nys-its'""").fetchone()[0]
-        self.assertEqual(county_paid, 0)
+            self.assertTrue("Spending to Date" in title or source_id == "S-DUT-003", event_id)
+        county_paid = con.execute("""SELECT e.event_id FROM events e JOIN projects p USING (project_id)
+                                     WHERE e.stage = 'paid' AND p.buyer_org_id <> 'org-nys-its'""").fetchall()
+        self.assertEqual(county_paid, [("dut-2020-orthophotography/spent-to-date-2020-08-31",)])
         # spending does not change contract amounts
         self.assertEqual(float(con.execute("SELECT original_amount + amendment_amount FROM contracts WHERE contract_number='C000567'").fetchone()[0]), 7580000.0)
 

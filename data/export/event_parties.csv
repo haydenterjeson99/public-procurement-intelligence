@@ -16,6 +16,10 @@ alb-2024-ortho-upgrade/planned,org-nys-its,seller
 cor-2022-ortho-upgrade/approved,org-cortland-county,buyer
 cor-2022-ortho-upgrade/approved,org-nys-its,seller
 cor-2022-ortho-upgrade/budget-amendment,org-cortland-county,buyer
+dut-2020-orthophotography/capital-plan,org-dutchess-county,buyer
+dut-2020-orthophotography/request,org-dutchess-county,buyer
+dut-2020-orthophotography/spent-to-date-2020-08-31,org-dutchess-county,buyer
+dut-2020-orthophotography/transfer,org-dutchess-county,buyer
 erie-2026-ortho-oblique/approved,org-eagleview,vendor
 erie-2026-ortho-oblique/approved,org-erie-county,buyer
 erie-2026-ortho-oblique/carry-forward,org-erie-county,buyer
@@ -66,6 +70,12 @@ ob-x000940/contracted-1,org-chemung-county,buyer
 ob-x000940/contracted-1,org-nys-its,seller
 rck-2026-aerial-imagery/solicited,org-rockland-county,buyer
 rck-2026-street-level/solicited,org-rockland-county,buyer
+sar-2019-eagleview/approved,org-eagleview,seller
+sar-2019-eagleview/approved,org-saratoga-county,buyer
+sar-2019-eagleview/contracted,org-eagleview,seller
+sar-2019-eagleview/contracted,org-saratoga-county,buyer
+sar-2023-eagleview/approved,org-eagleview,seller
+sar-2023-eagleview/approved,org-saratoga-county,buyer
 sch-2022-ortho-upgrade/commitment,org-nys-its,seller
 sch-2022-ortho-upgrade/commitment,org-schuyler-county,buyer
 sch-2025-ortho-upgrade/approved,org-nys-its,seller

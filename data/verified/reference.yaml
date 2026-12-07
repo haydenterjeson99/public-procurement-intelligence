@@ -33,6 +33,10 @@ organizations:
   - {id: org-schuyler-county, name: Schuyler County, kind: local_government, jurisdiction: ny-county-schuyler}
   - {id: org-cortland-county, name: Cortland County, kind: local_government, jurisdiction: ny-county-cortland}
   - {id: org-greene-county, name: Greene County, kind: local_government, jurisdiction: ny-county-greene}
+  - {id: org-saratoga-county, name: Saratoga County, kind: local_government, jurisdiction: ny-county-saratoga}
+  - {id: org-dutchess-county, name: Dutchess County, kind: local_government, jurisdiction: ny-county-dutchess}
+  - {id: org-monroe-county, name: Monroe County, kind: local_government, jurisdiction: ny-county-monroe}
+  - {id: org-oneida-county, name: Oneida County, kind: local_government, jurisdiction: ny-county-oneida}
   - {id: org-eagleview, name: EagleView, kind: vendor, notes: "Named 'Eagleview' in Erie Resolution 26 of 2026; legal entity not stated there"}
 
 aliases:
@@ -64,3 +68,7 @@ coverage:
   - {jurisdiction: ny-county-cortland, source_type: legislature meeting portal (IQM2), last_success: 2026-12-06, status: blocked, gaps: "cortlandcountyny.iqm2.com robots.txt could not be read (timed out twice), so tools/fetch.py did not fetch"}
   - {jurisdiction: ny-county-greene, source_type: real property tax services reports, date_from: 2020-01-01, date_to: 2021-12-31, last_success: 2026-12-06, status: partial, gaps: "Batch 1: the 2021 report confirms a county-funded 2021 upgrade with no amount; the 2020 report mentions an EagleView presentation, no purchase"}
   - {jurisdiction: ny-county-greene, source_type: legislature agendas and minutes (IQM2), last_success: 2026-12-06, status: blocked, gaps: "greenecountyny.iqm2.com robots.txt could not be read (timed out twice), so tools/fetch.py did not fetch"}
+  - {jurisdiction: ny-county-saratoga, source_type: board of supervisors resolutions and minutes, date_from: 2019-10-01, date_to: 2023-12-31, last_success: 2026-12-07, status: partial, gaps: "Batch 2: the October 17, 2023 resolutions and minutes read; the text of Resolution 294-2019 not found (not in the October 15 or December 17, 2019 files); Nearmap, Sanborn, assessor and 911 budget lines not checked"}
+  - {jurisdiction: ny-county-dutchess, source_type: legislature minutes and capital programs, date_from: 2019-01-01, date_to: 2024-11-30, last_success: 2026-12-07, status: partial, gaps: "Batch 2: January 2020 minutes, 2020-2024 and 2021 capital programs and the November 2024 Comptroller capital review read; 2015-2016 and 2024-2025 minutes (2016 and 2025 flights) not read; vendor not found"}
+  - {jurisdiction: ny-county-monroe, source_type: legislature proceedings and county plans, date_from: 2016-01-01, date_to: 2023-12-31, last_success: 2026-12-07, status: partial, gaps: "Batch 2: 2017 and 2019 Proceedings and three 2022-2023 meeting files have no imagery terms; 2016 and 2018 Proceedings and the adopted budgets are scans with no text layer (need OCR); no amount found for the Pictometry or Nearmap contracts"}
+  - {jurisdiction: ny-county-oneida, source_type: board minutes, resolutions and budget, date_from: 2019-07-01, date_to: 2026-12-07, last_success: 2026-12-07, status: partial, gaps: "Batch 2: four sampled board minutes (2019, 2020), the August 14, 2024 resolutions and the 2027 budget read, no imagery purchase; minutes are per-meeting PDFs with no index, so most meetings not read"}
