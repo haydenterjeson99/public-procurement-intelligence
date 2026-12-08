@@ -1,0 +1,258 @@
+{
+ "checked": "2026-12-08",
+ "source": "https://www.nyscr.ny.gov/Ads/Search",
+ "user_agent": "ppi-research/0.1 (Claude Code)",
+ "searches": [
+  {
+   "status": "Open",
+   "term": "orthoimagery",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Open&Keyword=orthoimagery&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Open",
+   "term": "orthophoto",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Open&Keyword=orthophoto&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Open",
+   "term": "orthophotography",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Open&Keyword=orthophotography&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Open",
+   "term": "imagery",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Open&Keyword=imagery&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Open",
+   "term": "aerial",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Open&Keyword=aerial&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 3
+  },
+  {
+   "status": "Open",
+   "term": "lidar",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Open&Keyword=lidar&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 1
+  },
+  {
+   "status": "Open",
+   "term": "planimetric",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Open&Keyword=planimetric&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Open",
+   "term": "photogrammetry",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Open&Keyword=photogrammetry&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Open",
+   "term": "pictometry",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Open&Keyword=pictometry&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Open",
+   "term": "eagleview",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Open&Keyword=eagleview&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Open",
+   "term": "oblique",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Open&Keyword=oblique&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Open",
+   "term": "change detection",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Open&Keyword=change%20detection&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Open",
+   "term": "geospatial",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Open&Keyword=geospatial&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Closed",
+   "term": "orthoimagery",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Closed&Keyword=orthoimagery&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Closed",
+   "term": "orthophoto",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Closed&Keyword=orthophoto&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Closed",
+   "term": "orthophotography",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Closed&Keyword=orthophotography&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Closed",
+   "term": "imagery",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Closed&Keyword=imagery&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 2
+  },
+  {
+   "status": "Closed",
+   "term": "aerial",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Closed&Keyword=aerial&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 1
+  },
+  {
+   "status": "Closed",
+   "term": "lidar",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Closed&Keyword=lidar&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 1
+  },
+  {
+   "status": "Closed",
+   "term": "planimetric",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Closed&Keyword=planimetric&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Closed",
+   "term": "photogrammetry",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Closed&Keyword=photogrammetry&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Closed",
+   "term": "pictometry",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Closed&Keyword=pictometry&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Closed",
+   "term": "eagleview",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Closed&Keyword=eagleview&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Closed",
+   "term": "oblique",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Closed&Keyword=oblique&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Closed",
+   "term": "change detection",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Closed&Keyword=change%20detection&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 0
+  },
+  {
+   "status": "Closed",
+   "term": "geospatial",
+   "url": "https://www.nyscr.ny.gov/Ads/Search?Skip=0&Status=Closed&Keyword=geospatial&DateFilter=All&Top=50&Sort=-DateIssued",
+   "results": 1
+  }
+ ],
+ "ads": [
+  {
+   "cr": "2101771",
+   "title": "New York State Flexible Energy Technical Analysis",
+   "agency": "NYSERDA",
+   "division": "Contract Management",
+   "issued": "2023-09-11",
+   "due": "2026-12-31",
+   "location": "17 Columbia Circle, Albany New York 12203",
+   "category": "Utilities & Green Energies",
+   "status": "Open",
+   "likely_imagery": false,
+   "terms": [
+    "lidar"
+   ]
+  },
+  {
+   "cr": "2135675",
+   "title": "2026-2027 Request for Qualifications for Professional Services Term Consultants",
+   "agency": "NYS Olympic Regional Development Authority",
+   "division": "Office of Planning & Construction",
+   "issued": "2026-06-02",
+   "due": null,
+   "location": "Olympic Regional Development Authority, 37 Church St, Lake Placid, NY 12946",
+   "category": "Architectural, Engineering & Surveying",
+   "status": "Open",
+   "likely_imagery": false,
+   "terms": [
+    "aerial"
+   ]
+  },
+  {
+   "cr": "2139730",
+   "title": "Street Level Panoramic Imagery, LiDAR and GIS Asset Inventory Services",
+   "agency": "Rockland County",
+   "division": null,
+   "issued": "2026-10-08",
+   "due": "2026-10-29",
+   "location": "Rockland County, NY",
+   "category": "Miscellaneous",
+   "status": "Closed",
+   "likely_imagery": true,
+   "terms": [
+    "imagery",
+    "lidar"
+   ]
+  },
+  {
+   "cr": "2140294",
+   "title": "High Resolution Aerial Imagery & Geospatial Data Products",
+   "agency": "Rockland County",
+   "division": "General Services",
+   "issued": "2026-10-27",
+   "due": "2026-11-23",
+   "location": "Rockland County, New York",
+   "category": "Photography, Video, & Drone Services",
+   "status": "Closed",
+   "likely_imagery": true,
+   "terms": [
+    "imagery",
+    "aerial",
+    "geospatial"
+   ]
+  },
+  {
+   "cr": "2141245",
+   "title": "NBRC CATALYST FIBER CONSTRUCTION",
+   "agency": "Development Authority of the North Country",
+   "division": "Open Access Telecom Network (OATN)",
+   "issued": "2026-11-27",
+   "due": "2026-12-23",
+   "location": null,
+   "category": "Information Technology",
+   "status": "Open",
+   "likely_imagery": false,
+   "terms": [
+    "aerial"
+   ]
+  },
+  {
+   "cr": "2141291",
+   "title": "Bucket Truck with Articulating Telescopic Aerial Device",
+   "agency": "State University of New York (SUNY)",
+   "division": "SUNY Stony Brook West Campus",
+   "issued": "2026-12-07",
+   "due": "2027-01-06",
+   "location": "Stony Brook University",
+   "category": "Vehicles & Equipment",
+   "status": "Open",
+   "likely_imagery": false,
+   "terms": [
+    "aerial"
+   ]
+  }
+ ]
+}
