@@ -1,0 +1,41 @@
+# Every state the site knows. A state is "live" once its places and at least one purchase are loaded.
+# The others are drawn on the opening map as not started. Plan: docs/region-plan.md.
+region:
+  ny:
+    name: New York
+    full_name: New York State
+    fips: "36"
+    live: true
+    top_kind: county
+    top_label: County
+    top_plural: counties
+    places_line: counties, cities, towns and villages
+    map_box: [-80, 45.1, 8, 4.8]   # west, north, width and height in degrees
+    how_it_buys: "How New York buys imagery: the state flies about a quarter of the state each year and gives the imagery to local governments for free. A county that wants sharper imagery pays the state's IT office (ITS) for an upgrade, and ITS pays the company that flies it. Some counties also buy straight from a company."
+    no_bids: "The NYS Contract Reporter's open ads were searched for orthoimagery, imagery, aerial, LiDAR, planimetric, photogrammetry, Pictometry, oblique and change detection. None was an imagery bid. County purchasing pages and BidNet Direct have not been searched, so a bid posted only there would be missed."
+    coverage_note: The others appear only through the statewide Open Book list of agreements over $25,000.
+    unreviewed_top: Not reviewed (statewide Open Book list only)
+    next_top: County legislature or board resolutions and the county budget (orthoimagery, aerial imagery)
+    next_place: Board or council minutes and the adopted budget
+  ct:
+    name: Connecticut
+    full_name: State of Connecticut
+    fips: "09"
+    live: true
+    top_kind: planning_region
+    top_label: Planning region
+    top_plural: planning regions
+    places_line: planning regions, towns, cities and boroughs
+    how_it_buys: "How Connecticut buys imagery: the state pays one company to photograph and laser-scan the whole state (spring 2023 and spring 2026) and shares the results. A town, city or regional council that wants more can pay the same company for extras. Counties have no government here, so the map uses the nine planning regions, each run by a council of governments."
+    no_bids: "Connecticut's bid sites have not been searched yet, so an open bid would be missed."
+    coverage_note: The rest have not been searched.
+    unreviewed_top: Not reviewed
+    next_top: Council of governments board minutes, RFP page and budget
+    next_place: Town council or board of selectmen minutes and the adopted budget
+  ma: {name: Massachusetts, fips: "25", live: false}
+  nj: {name: New Jersey, fips: "34", live: false}
+  vt: {name: Vermont, fips: "50", live: false}
+  pa: {name: Pennsylvania, fips: "42", live: false}
+  ri: {name: Rhode Island, fips: "44", live: false}
+  nh: {name: New Hampshire, fips: "33", live: false}
+  me: {name: Maine, fips: "23", live: false}

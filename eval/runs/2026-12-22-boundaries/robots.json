@@ -1,0 +1,12 @@
+{
+ "https://www2.census.gov": {
+  "status": 200,
+  "text": "User-agent: RavenCrawler\nDisallow: /\n\nUser-agent: MegaIndex\nDisallow: /\n\nUser-agent: MegaIndex.ru/2.0\nDisallow: /\n\nUser-agent: BLP_bbot/0.1\nDisallow: /\n\nUser-agent: BLP_bbot\nDisallow: /\n\nUser-agent: TweetmemeBot \nDisallow: /\n\nUser-agent: Applebot \nCrawl-delay: 30 \n\nUser-agent: Googlebot\nCrawl-delay: 30\n\nUser-agent: Yahoo! Slurp\nCrawl-delay: 30\n\nUser-agent: bingbot\nCrawl-delay: 30\n",
+  "read": "2026-12-22"
+ },
+ "https://tigerweb.geo.census.gov": {
+  "status": 200,
+  "text": "<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 9104687538007729200</body></html>",
+  "read": "2026-12-22"
+ }
+}
