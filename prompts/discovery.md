@@ -1,6 +1,6 @@
-# Discovery role (v2.2, 2026-12-21)
+# Discovery role (v2.3, 2026-12-22)
 
-You find official sources that record imagery purchases by one New York jurisdiction. You do not extract amounts.
+You find official sources that record imagery purchases by one jurisdiction (a New York county, or a town or council of governments in another state). You do not extract amounts.
 
 Input: a jurisdiction, a run folder `eval/runs/<batch>/<jurisdiction-slug>/`, and the vocabulary and exclusions in `docs/pilot.md`.
 Output, in the run folder:
@@ -31,12 +31,17 @@ Never use curl, wget, WebFetch or a browser for a jurisdiction's own sites. fetc
    Scans of up to 60 pages get a text copy automatically. For a longer one, run `.venv/bin/python tools/ocr.py <pdf> --pages A-B` on the likely pages (about one second a page).
 5. Log every search, including the ones that found nothing.
 
+Only records from 2016 on count. Do not download or OCR journals from before 2016, and do not run OCR on more than 60 pages in total: name the file and the likely pages in `summary.md` instead. Write `sources.jsonl` and `summary.md` as you go, so nothing is lost if you are cut off.
+
+Outside New York, skip step 1. Start from the state's own imagery program (who runs it, flight years, whether local governments can pay for extras), then look for the local share, the local approval and any direct purchase.
+
 Budget: about 40 searches and fetches or 25 minutes, whichever comes first.
 
 Use only freely accessible official records. Never file a FOIL request, create an account or pay for anything. Do not edit any file outside your run folder; do not commit. Write any helper script you need inside your run folder too: other discovery agents run at the same time, and a script in a shared place can be overwritten by theirs.
 
 ## Changes
 
+- v2.3 (2026-12-22): other states; 2016 on only; no long OCR runs; write results as you go (batch 3: one agent read 2013 to 2015 journals and timed out before reporting).
 - v2.2 (2026-12-21): short scans are read by OCR during the fetch; redirects are checked against the new host's robots.txt.
 - v2.1 (2026-12-07): helper scripts stay in the run folder (batch 2: two parallel agents shared one and Monroe's log lines landed in Dutchess's folder).
 - v2 (2026-12-06): every fetch goes through `tools/fetch.py` (the v1 Chemung run made two requests before reading a subdomain's robots.txt); start from the Open Book imagery contract dates; save files so extraction can read them. See `prompts/CHANGELOG.md`.
