@@ -1,0 +1,28 @@
+# S-GWT-005: Annual Report, July 1, 2021 to June 30, 2022, eval/runs/2026-12-22-batch4/greenwich/raw/42746a5513bdaa51.pdf
+----- [excerpt from line 1] -----
+ANNUAL REPORT 
+July 1, 2021 – June 30, 2022 
+TOWN OF
+ GREENWICH 
+CONNECTICUT 
+     TOWN OF GREENWICH, CONNECTICUT 
+----- [excerpt from line 1635] -----
+• Continued to harden Town government cyber-defenses by training users, performing phishing tests, 
+and improving procedures. 
+• Commenced move of the IT Department's Disaster Recovery site. 
+• Delivered 2022 Town-wide aerial photo layer into the GIS system to assist the Town Assessor with 
+property assessments and revaluations; and to provide updated maps for the public; and for strategic 
+planning, public safety, zoning, public works, and parks. 
+• Continued enhancing the Town website to improve workflow. Partnered with departments to roll 
+out QR codes for content promotion. 
+• Completed the implementation of Municity system for DPW, Land Use, and Health departments. 
+----- [excerpt from line 6183] -----
+135
+  1 
+THE NATHANIEL WITHERELL 
+ANNUAL REPORT – FY 2021-2022 
+ 
+The Nathaniel Witherell  (TNW) Skilled Nursing/Rehabilitation Facility is owned by the Town of 
+Greenwich and operated as a not -for-profit facility. TNW, licensed for 202 beds as a Skilled Nursing 
+Facility by the State of Connecticut Department of Public Health, provides rehabilitation and skilled nursing 
+care. All of its beds are certified by the Medicare and Medicaid programs. Major insurance carriers also 

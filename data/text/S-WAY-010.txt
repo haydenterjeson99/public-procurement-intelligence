@@ -1,0 +1,178 @@
+# S-WAY-010: 2026 Budget detail, eval/runs/2026-12-22-batch4/wayne/raw/d3e9512326ca3489.aspx
+----- [PDF page 30, layout text] -----
+                                                                         Wayne County 2026 Budget by Department with Prior Info
+                                                                                                                               YTD thru                           Level 4                  Level
+                                                                                                                                                                                           Levels5
+                                                                          2024 Actual      2025 Original   2025 Revised     12/09/2025    Dept est   %chg
+                                                                                                                                                     %chq     Tentative   %chg
+                                                                                                                                                                          %chq                Adopted
+
+ A 1240 Geographic Information System
+43305 NYS Grants                                                                                                 -249,398
+             TOTAL REVENUES                                                                                      -249,398          0.00
+
+                                            ----- Position Count -----
+                                             B24 L1 L4 L5
+51947 GIS Manager                           0.0      1.00 1.0       1.0        83,401.92          89,020          89,020      82,537.53    94,806      6.50     94,806       6.50           94,806
+                        BU: 0               0.0      1.0    1.0     1.0
+
+51939 Geographic Info System Coord          0.0
+                                            0.0      0.00 0.0       0.0
+             TOTAL PERSONAL SERVICES                                           83,401.92          89,020          89,020      82,537.53    94,806      6.50     94,806       6.50           94,806
+
+54150 Office Supplies                                                           1,634.81             400             400        166.01       400                   400                         400
+54200 Utilities                                                                  253.00              229             229        229.00       307      34.06        307      34.06              307
+54230 Telephone                                                                  300.00              300             300        300.00       300                   300                         300
+54400 Contracted Services                                                      72,549.46          72,550         321,948      89,803.80   272,550    275.67    272,550 275.67              272,550
+54408 Copier Expense                                                                                 600             600        566.61       600                   600                        600
+54410 Conference                                                                 175.00            2,500           2,851       2,849.91     3,500     40.00      3,500      40.00            3,500
+54414 Information Technology                                                    1,600.00           1,600           1,600       2,200.00     2,200     37.50      2,200      37.50            2,200
+54438 Maintenance/Repairs                                                       1,455.00           1,725           1,725       1,725.00     1,809      4.87      1,809       4.87            1,809
+54475 Software                                                                 58,500.00          58,500          58,500      58,500.00    58,500               58,500                      58,500
+54483 Training- Seminars & Schools                                                                                                          1,500    100.00      1,500 100.00                1,500
+             TOTAL CONTRACTUAL EXPENSES                                       136,467.27         138,404         388,153    156,340.33    341,666    146.86    341,666 146.86              341,666
+
+58100 Payments to NYS Retirement Sys                                            7,168.65          10,060          10,060       1,897.33    12,136     20.64     12,136      20.64           12,136
+58200 Payments to Social Security                                               6,292.38           6,820           6,820       6,229.16     7,253      6.35      7,253       6.35            7,253
+58400 Hospitalization                                                          10,274.85          11,787          11,787      10,906.65    11,408     -3.22     13,462      14.21           13,462
+58901 Employee Assistance Program                                                  17.10              22              22          20.25        25     13.64         25      13.64               25
+             TOTAL FRINGE BENEFITS                                             23,752.98          28,689          28,689      19,053.39    30,822      7.43     32,876      14.59           32,876
+
+                  Total Appropriations                                        243,622.17         256,113         505,862    257,931.25    467,294     82.46    469,348      14.59          469,348
+
+                        Total County Cost                                     243,622.17         256,113         256,464    257,931.25    467,294
+                                                                                                                                          467,294     82.46    469,348      83.26          469,348
+
+
+
+
+                                                                                                                                                                                    Page 20 of 198
+                                                                                                                  BUD001
+                                                                                                                  BUD001
+
+----- [PDF page 263, layout text] -----
+                                                                                                                          ••
+Wayne County, NY                                                                                                                munis.
+                                                                                                                          •      a tyler erp solution
+
+
+NEXT YEAR
+     YEAR BUDGET DETAIL
+                 DETAIL REPORT
+  PROJECTION: 2026
+  PROJECTION:               2026 wayne
+                                 Wayne county
+                                       County Budget
+
+ACCOUNTS FOR:
+•CCOUNTS FOR:
+Geographic Information s
+Geo.ra.hic             System                                        VENDOR
+                                                                     VENDOR   QUANTITY
+                                                                              IUANTITY    UNIT COST
+                                                                                          UNIT COST   2026 Adocted
+                                                                                                           Adopted
+A12404
+A12404   A
+         A   -1-10-00-1240-0000-4-54200 - Utilities
+                                          utilities                                                            307.00 *
+                   Flat utilities fee
+                                  fee provided by B&G                            1.00       307.00             307.00
+                            Venesky CAP
+                   based on venesky CAP report
+
+A12404      A
+            A    -1-10-00-1240-0000-4-54230 - Telephone                                                       300.00 *
+                                                                                                                     *
+                       Landline Telephone                                        1.00       300.00            300.00
+                       Landline Telephone
+
+A12404      A
+            A                                  Contracted services
+                 -1-10-00-1240-0000-4-54400 - contracted  Services                                          72,550.00 *
+                                                                                                                      *
+                       Eagleview flyover contract                                1.00     72,550.00         72,550.00
+                       Eagleview aerial and oblique imagery
+                       used in multiple county
+                                        County Department and
+                       municipal workflows across the county.
+                                                       County.
+                       ChangeFinder instrumental in detecting
+                       changeFinder
+                       unpermitted structures.
+A12404      A
+            A    -1-10-00-1240-0000-4-54400 -GIS01  Contracted services
+                                            -Gis01 contracted   Services                                  200,000.00 *
+                                                                                                                     *
+                       Contracted GIS
+                       contracted GIS services
+                                      Services                                   1.00    200,000.00       200,000.00
+                       Funds allocated for wayne
+                                           Wayne county
+                                                  County GIS
+                                                         GIS
+                       Enterprise Management
+                                  management and pursuit of
+                              Strategic Plan (Needs
+                       5-year strategic       (Needs Assessment
+                       / Implementation Plan)
+                       /                Plan) projects; to
+                       include data development, metadata
+                       updating, application creation, and GIS
+                                                            GIS
+                       training.
+A12404      A
+            A                                 Copier Expense
+                 -1-10-00-1240-0000-4-54408 - copier                                                                 *
+                                                                                                              600.00 *
+                       Color copier
+                       color                                                     1.00       600.00            600.00
+                       Shared color copier (printing
+                       shared              (printing and
+                       scanning)    County Attorney suite.
+                       scanning) in county
+A12404      A
+            A                                 Conference
+                 -1-10-00-1240-0000-4-54410 - conference                                                    3,500.00 *
+                                                                                                                     *
+                       GIS Conference Funding
+                       GIS conference                                            1.00     3,500.00          3,500.00
+                       GIS advancement for wayne
+                                           Wayne county
+                                                 County - stay
+                       in tune with technological advancements
+                       and emerging technologies.
+                        ESRI User conference
+                        ESRI user Conference and NYS's
+                                                  NYS'S
+                       NYGeoCon.
+                       NYGeOCOn.
+A12404      A
+            A    -1-10-00-1240-0000-4-54414 - Information Technology                                        2,200.00 *
+                                                                                                                     *
+                       IT Budget
+                       IT                                                        1.00     2,200.00          2,200.00
+                       (1) Network user
+                       (1)         User
+                       (1)            / Dept. Accounts
+                       (1) Email only /
+A12404      A
+            A    -1-10-00-1240-0000-4-54438 - Maintenance/Repairs
+                                              maintenance/Repairs                                                    *
+                                                                                                            1,809.00 *
+                       Flat M&R
+                            m& fee provided by B&G based on                      1.00     1,809.00          1,809.00
+                       Venesky CAP
+                       venesky CAP report
+
+
+
+
+Report generated:
+Report  generated: 12/10/2025 09:14                                                                                            Page          39
+user:
+User:              scottk
+                   scottk1
+Program  ID:
+Program ID:        bgnyrpts
+

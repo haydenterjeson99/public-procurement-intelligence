@@ -1,0 +1,193 @@
+# S-GWT-003: Final Capital Budget, fiscal year 2022-23, eval/runs/2026-12-22-batch4/greenwich/raw/3ab58d7bf4fcda36.pdf
+----- [PDF page 1, layout text] -----
+      TOWN OF GREENWICH
+         CONNECTICUT
+
+
+
+
+         Final Capital Budget
+Fiscal Year July 1, 2022 - June 30, 2023
+
+----- [PDF page 6, layout text] -----
+Town of Greenwich Capital Plan
+2022 - 2023 Budget (in thousands)
+General Fund
+                                                    Prior 3 Years   2022-23   2023-24   2024-25    2025-26    2026-27    2027-28
+
+General Government
+   134 Information Technology Dept
+    904 Enhance Email & Doc Sharing
+    904 Network Resiliency                                 40                                50                               50
+    904 Network Storage                                                                                           160
+    904 Printer Management                                                                   50
+    904 Systems Integration & Workflow                     92                      50                                         50
+    904 Town Website Workflow Optimization                                                   25                    25
+    904 Application Upgrades/Implementation               100                      55                   55                    60
+    904 Document Mgmt & Sys Integration                    45           170                  50                    50
+    904 GIS Map Update                                    108            50        20                  110         70
+    909 IT Capital Equipment                               50            25       120        25         50         50        120
+    925 Centralized VoIP Phone System                                                        25                               25
+                                                          435           245       245       225         215       355        305
+   172 Conservation Commission
+       956 Open Space Plan Implementation                                                               85
+       960 East-West Bike Route Plan                                              100
+       973 Raise Tod's Driftway
+       973 Restore and expand tidal marsh                                                   100                   100
+       973 Tod's Driftway Coastal Resilency                                       200
+                                                            0             0       300       100          85       100          0
+                                                          435           245       545       325         300       455        305
+Fire
+   206 Fire Apparatus & Equipment
+    921 Bail out Kit Replacement                                                                                              40
+    921 Haz Mat PPE & Equipment
+    921 Rope Rescue Equipment                                                      75
+    921 SCBA Replacement                                                                               800        800
+    921 Thermal Imaging Cameras                                                    95        95
+    921 Vehicle Extrication Equipment                     260           220
+    925 Response Computer Hardware/Software               100           100                             40
+                                                          360           320       170        95         840       800         40
+   207 Fire Dept - Buildings
+       956 NW Fire Station                                                        350     2,150        200
+                                                            0             0       350      2,150        200         0          0
+                                                          360           320       520      2,245      1,040       800         40
+Police
+   212 Police-p/S Dispatch-tw Commun
+       906 Dispatch Seating
+                                                             0            0         0         0          0          0          0
+   213 Police Dept - General Services
+    909 Audio/Visual Equipment                                                     20
+    909 Public Safety Information Technology                                                                                 380
+    909 Thin Client Replacement Program                                            60                                         65
+    909 VDI Server Replacement                                                                                     70
+    909 Video Servers and NAS Storage Replacement                                                                             60
+    921 Ballistic Helmets                                                                                          55
+    921 Replace Holsters, Belts & Accessories                                                           70
+    921 Traffic RADAR Replacement Program                                          10        10         10
+    921 Weapon Replacement                                                                             105
+    921 Building Camera Upgrade & Replacement Pro                        45        60        70
+    921 Emergency Service Units (ESU)                                    20        40
+    925 Replacement of UPS System                                                            40
+    926 Dive Team PPE                                                                        20         20         20
+    926 Hydraulic Boat Cranes/Davits                                               20        20
+    926 Inboard Engines PB 124                                                                                    170
+
+
+                5-9-22                                              Capital                                     Page 4
+
+----- [PDF page 31, layout text] -----
+TOWN OF GREENWICH
+CAPITAL IMPROVEMENT PLAN 2023 - 2037
+PART I - PROJECT INFORMATION SHEET
+Project Name: GIS Map Update
+
+Department:        Information Technology Dept
+Account Code:     134                                                                             ✔ Maintenance                              New Project
+Start Year:       2023                                                                                Replacement                        ✔ Improvement/Upgrade
+End Year:         2024                                                                                Other:
+
+
+PROJECT DESCRIPTION: (clearly describe scope/schedule, identify approvals required, A&E, etc.)
+This is Part Two of the upgrade for the Town's GIS (Geographic Information System), which serves as the central source of record
+for the public to access maps, and for cross-departmental land use activities. The first part is funded in the current fiscal year, and
+will commence in the Spring of 2022 with a Town-wide fly-over to take high resolution aerial photos. The photos will then be
+integrated into the GIS as a new map layer. This follow-up project would update topographic and planimeteric information based
+on the new photos. Base map upgrade occurs every four years.
+
+
+
+STATEMENT OF NEED/ISSUES: (Provide metrics, when possible, for project need and connect with Dept. Capital Program)
+Many Town departments rely on the most up-to-date GIS data possible for planning, engineering, emergency operations and
+preparedness, and tax assessments. Departments add their information to the GIS maps, so keeping the base maps current lowers
+the occurrence of having the visual aerial photos disagree with assessment and engineering information. The topographic and
+planmeteric will comprise details such as buildings, roadways, and water features.
+
+
+
+Other Considerations:
+Alignment to the POCD, Guiding Principle:            #6: Provide the best quality infrastructure, municipal facilities, cultural instituations and health services
+
+
+
+     Reimbursement (grant, state, etc.), describe:
+
+
+     Public/Private Partnership, describe:
+
+In FY22, project was reflected in FY23         sss      for $ 70,000
+                FINANCIALS:
+
+                                Fiscal Year                                                  Project Costs                       Incremental
+                                                                                                                               Operating Costs at
+              Prior 3 Years                                                                                                      Completion
+                                 Total                                                                108,000
+              Budgeted
+
+              Current Request    2022/2023                                                             50,000
+              Projected          2023/2024                                                             20,000                                     0
+                                 2024/2025                                                                     0                                  0
+                                 2025/2026                                                           110,000                                      0
+                                 2026/2027                                                             70,000                                     0
+
+                                  Total                                                              358,000                                      0
+
+
+      4-19-22                                                      General Fund                                                                 Page 3
+
+----- [PDF page 32, layout text] -----
+TOWN OF GREENWICH
+CAPITAL IMPROVEMENT PLAN 2023 - 2037
+PART II - PROJECT COST WORKSHEET
+
+Project Name: GIS Map Update
+
+
+
+
+             Description              2022 - 2023     2023 - 2024   2024 - 2025   2025 - 2026   2026 - 2027            Total
+
+
+
+Implement Topo/Planimeteric Details       50,000           20,000                                    70,000             140,000
+
+Aquire Aerial Photos                                                                 110,000                            110,000
+
+                                                                                                                               0
+
+                                                                                                                               0
+
+                                                                                                                               0
+
+                                                                                                                               0
+
+                                                                                                                               0
+
+                                                                                                                               0
+
+                                                                                                                               0
+
+                                                                                                                               0
+
+                                                                                                                               0
+
+                                                                                                                               0
+
+                                                                                                                               0
+
+                                                                                                                               0
+
+                                                                                                                               0
+
+Total Project Costs                       50,000           20,000             0      110,000         70,000             250,000
+
+
+Contingencies                                                                                                                  0
+
+                                          50,000          20,000              0       110,000        70,000             250,000
+Total Project Costs
+
+
+
+
+ 4-19-22                                            General Fund                                              Page 4
+

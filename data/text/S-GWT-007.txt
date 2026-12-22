@@ -1,0 +1,11 @@
+# S-GWT-007: Operations Plan, fiscal year 2024-25, eval/runs/2026-12-22-batch4/greenwich/raw/81c58bf557f599d8.pdf
+----- [excerpt from line 1088] -----
+Town’s network to improve cyber-security. 
+ Upgraded network infrastructure and data center servers; and improved infrastructure 
+support capabilities. 
+ Delivered 2022 Town-wide planimetric information into the GIS system to provide the 
+public and departments details of geographic f eatures such as roads, driveways, 
+22 
+ 
+sidewalks, patios, decks, fences, retaining walls, building footprints, utility paths, catch 
+basins, manholes, street trees, and water features.  

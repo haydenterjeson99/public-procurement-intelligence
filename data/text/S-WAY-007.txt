@@ -1,0 +1,56 @@
+# S-WAY-007: 2023 Adopted Budget detail, eval/runs/2026-12-22-batch4/wayne/raw/deb639fc0aecfe98.aspx
+----- [PDF page 277, layout text] -----
+Wayne County, NY
+NEXT YEAR BUDGET DETAIL REPORT
+  PROJECTION: 2023          2023 Wayne County Budget
+
+ACCOUNTS FOR:
+General Fund                                                  VENDOR   QUANTITY   UNIT COST   2023 Adopted
+
+1240        Geographic Information System
+51          PERSONAL SERVICES
+A12401      51947 - GIS Manager                                                                     71,275.00 *
+                      Z. Hess                                              1.00   71,275.00         71,275.00
+
+
+
+     TOTAL PERSONAL SERVICES                                                                        71,275.00
+54       CONTRACTUAL EXPENSES
+A12404   54150 - Office Supplies                                                                       500.00 *
+                                                                           1.00      500.00            500.00
+
+
+A12404      54200 - Utilities                                                                          241.00 *
+                      Flat utilities fee provided by B&G                   1.00      241.00            241.00
+                      based on Venesky CAP report
+
+
+A12404      54230 - Telephone                                                                          300.00 *
+                                                                           1.00      300.00            300.00
+
+
+A12404      54400 - Contracted Services                                                             73,000.00 *
+                      Eagleview flyover                                    1.00   73,000.00         73,000.00
+
+
+A12404      54414 - Information Technology                                                           1,600.00 *
+                                                                           1.00    1,600.00          1,600.00
+                            (1) user account
+
+
+A12404      54438 - Maintenance/Repairs                                                              1,661.00 *
+                      Flat M&R fee provided by B&G based on                1.00    1,661.00          1,661.00
+                      Venesky CAP report
+
+
+A12404      54475 - Software                                                                        55,000.00 *
+                      ESRI Enterprise-wide access to GIS                   1.00   55,000.00         55,000.00
+                      annual fee
+
+
+
+
+Report generated: 12/16/2022 12:17                                                                                Page   46
+User:             samsbw
+Program ID:       bgnyrpts
+

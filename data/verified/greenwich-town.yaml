@@ -1,0 +1,96 @@
+# Town of Greenwich, Connecticut: its own aerial photos and mapping, from capital budgets.
+# Batch 4 of the research loop (eval/runs/2026-12-22-batch4).
+checked: 2026-12-22
+
+projects:
+  - id: gwt-2017-planimetrics
+    title: Greenwich mapping detail for the 2016 aerial photos
+    buyer: org-town-of-greenwich-ct
+    product_category: planimetric
+    product_description: Buildings, roads and water features added to the 2016 photo layer
+    notes: "The photos and ground elevation work were paid for through the regional council of governments. The company and any contract were not found."
+    events:
+      - id: gwt-2017-planimetrics/budgeted
+        stage: budgeted
+        date: 2017-05-09
+        amount: 68000
+        amount_type: appropriation
+        parties: {buyer: org-town-of-greenwich-ct}
+        notes: "Fiscal year 2017-18 final capital budget. The schedule prints thousands of dollars; the project page asks for $68,000."
+        evidence:
+          - {field: amount, source: S-GWT-001, passage: "904 GIS Map Update                                   68", original_value: "68 (thousands)"}
+          - {field: amount, source: S-GWT-001, passage: "asking for an additional $68,000 to complete this 2016 layer", original_value: "$68,000"}
+          - {field: event_date, source: S-GWT-001, passage: "May 9, 2017"}
+  - id: gwt-2022-aerial-photos
+    title: Greenwich aerial photos and mapping, 2022 flight
+    buyer: org-town-of-greenwich-ct
+    product_category: orthoimagery
+    product_description: Town-wide flight in 2022, then updated elevation and mapping detail from the new photos
+    notes: "Budget figures only. The company, contract and payments were not found (lead L-030)."
+    events:
+      - id: gwt-2022-aerial-photos/budgeted-fy2022
+        stage: budgeted
+        date: 2021-04-06
+        amount: 108000
+        amount_type: appropriation
+        parties: {buyer: org-town-of-greenwich-ct}
+        notes: "Aerial photos, fiscal year 2021-22 final capital budget. Dated as printed on the schedule."
+        evidence:
+          - {field: amount, source: S-GWT-002, passage: "Acquisition of areial photos        108,000", original_value: "108,000"}
+          - {field: event_date, source: S-GWT-002, passage: "4-6-21"}
+      - id: gwt-2022-aerial-photos/cut-fy2023
+        stage: budgeted
+        date: 2022-04-19
+        amount: -20000
+        amount_type: budget_amendment
+        parties: {buyer: org-town-of-greenwich-ct}
+        notes: "The Board of Estimate and Taxation cut the $70,000 planned for mapping detail to $50,000, 12-0."
+        evidence:
+          - {field: amount, source: S-GWT-004, passage: "to reduce the IT budget for a GIS software upgrade by $20,000. The Board voted 12-0-0", original_value: "$20,000"}
+          - {field: identifier, source: S-GWT-004, passage: "134 904 23302 Gen. Government – Technology GIS Map Upgrade ($20,000)"}
+      - id: gwt-2022-aerial-photos/budgeted-fy2023
+        stage: budgeted
+        date: 2022-05-09
+        amount: 50000
+        amount_type: appropriation
+        parties: {buyer: org-town-of-greenwich-ct}
+        notes: "Elevation and mapping detail from the 2022 photos, fiscal year 2022-23 final capital budget, after the cut."
+        evidence:
+          - {field: amount, source: S-GWT-003, passage: "Implement Topo/Planimeteric Details       50,000", original_value: "50,000"}
+          - {field: stage, source: S-GWT-003, passage: "will commence in the Spring of 2022 with a Town-wide fly-over to take high resolution aerial photos"}
+          - {field: event_date, source: S-GWT-003, passage: "5-9-22"}
+      - id: gwt-2022-aerial-photos/delivered
+        stage: delivered
+        date: "2022"
+        parties: {buyer: org-town-of-greenwich-ct}
+        notes: "Reported in the annual report for the year ending June 30, 2022. The mapping detail was delivered later."
+        evidence:
+          - {field: stage, source: S-GWT-005, passage: "Delivered 2022 Town-wide aerial photo layer into the GIS system"}
+          - {field: stage, source: S-GWT-007, passage: "Delivered 2022 Town-wide planimetric information into the GIS system"}
+  - id: gwt-2026-aerial-photos
+    title: Greenwich aerial photos and mapping, next flight
+    buyer: org-town-of-greenwich-ct
+    product_category: orthoimagery
+    product_description: Next flight and mapping update, planned in the fiscal 2024-25 capital budget
+    notes: "A plan, not a purchase. The final capital budgets for 2025-26 and 2026-27 do not mention a flight, so it may have been dropped or moved (lead L-030)."
+    events:
+      - id: gwt-2026-aerial-photos/planned-photos
+        stage: planned
+        date: 2024-01-23
+        amount: 110000
+        amount_type: estimate
+        parties: {buyer: org-town-of-greenwich-ct}
+        notes: "Flyover photos, planned for fiscal year 2026-27."
+        evidence:
+          - {field: amount, source: S-GWT-006, passage: "ArcGIS Flyover Photos                                         $110,000", original_value: "$110,000"}
+          - {field: event_date, source: S-GWT-006, passage: "1-23-24"}
+      - id: gwt-2026-aerial-photos/planned-mapping
+        stage: planned
+        date: 2024-01-23
+        amount: 80000
+        amount_type: estimate
+        parties: {buyer: org-town-of-greenwich-ct}
+        notes: "Mapping detail, planned for fiscal year 2027-28."
+        evidence:
+          - {field: amount, source: S-GWT-006, passage: "ArcGIS Planametrics                                                         $80,000", original_value: "$80,000"}
+          - {field: event_date, source: S-GWT-006, passage: "1-23-24"}

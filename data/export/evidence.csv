@@ -66,6 +66,35 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "erie-2026-ortho-oblique/solicited#1",erie-2026-ortho-oblique/solicited,identifier,S-ERI-001,"RFP #2025-050VF",cover page,
 "erie-2026-ortho-oblique/solicited#2",erie-2026-ortho-oblique/solicited,event_date,S-ERI-001,"RFP Issue Date: December 5, 2025",cover page,
 "erie-2026-ortho-oblique/solicited#3",erie-2026-ortho-oblique/solicited,deadline,S-ERI-001,"Due Date: December 22, 2025 at or before 3:00pm",cover page,
+"gwt-2017-planimetrics/budgeted#1",gwt-2017-planimetrics/budgeted,amount,S-GWT-001,904 GIS Map Update                                   68,,68 (thousands)
+"gwt-2017-planimetrics/budgeted#2",gwt-2017-planimetrics/budgeted,amount,S-GWT-001,"asking for an additional $68,000 to complete this 2016 layer",,"$68,000"
+"gwt-2017-planimetrics/budgeted#3",gwt-2017-planimetrics/budgeted,event_date,S-GWT-001,"May 9, 2017",,
+"gwt-2022-aerial-photos/budgeted-fy2022#1",gwt-2022-aerial-photos/budgeted-fy2022,amount,S-GWT-002,"Acquisition of areial photos        108,000",,"108,000"
+"gwt-2022-aerial-photos/budgeted-fy2022#2",gwt-2022-aerial-photos/budgeted-fy2022,event_date,S-GWT-002,4-6-21,,
+"gwt-2022-aerial-photos/budgeted-fy2023#1",gwt-2022-aerial-photos/budgeted-fy2023,amount,S-GWT-003,"Implement Topo/Planimeteric Details       50,000",,"50,000"
+"gwt-2022-aerial-photos/budgeted-fy2023#2",gwt-2022-aerial-photos/budgeted-fy2023,stage,S-GWT-003,will commence in the Spring of 2022 with a Town-wide fly-over to take high resolution aerial photos,,
+"gwt-2022-aerial-photos/budgeted-fy2023#3",gwt-2022-aerial-photos/budgeted-fy2023,event_date,S-GWT-003,5-9-22,,
+"gwt-2022-aerial-photos/cut-fy2023#1",gwt-2022-aerial-photos/cut-fy2023,amount,S-GWT-004,"to reduce the IT budget for a GIS software upgrade by $20,000. The Board voted 12-0-0",,"$20,000"
+"gwt-2022-aerial-photos/cut-fy2023#2",gwt-2022-aerial-photos/cut-fy2023,identifier,S-GWT-004,"134 904 23302 Gen. Government – Technology GIS Map Upgrade ($20,000)",,
+"gwt-2022-aerial-photos/delivered#1",gwt-2022-aerial-photos/delivered,stage,S-GWT-005,Delivered 2022 Town-wide aerial photo layer into the GIS system,,
+"gwt-2022-aerial-photos/delivered#2",gwt-2022-aerial-photos/delivered,stage,S-GWT-007,Delivered 2022 Town-wide planimetric information into the GIS system,,
+"gwt-2026-aerial-photos/planned-mapping#1",gwt-2026-aerial-photos/planned-mapping,amount,S-GWT-006,"ArcGIS Planametrics                                                         $80,000",,"$80,000"
+"gwt-2026-aerial-photos/planned-mapping#2",gwt-2026-aerial-photos/planned-mapping,event_date,S-GWT-006,1-23-24,,
+"gwt-2026-aerial-photos/planned-photos#1",gwt-2026-aerial-photos/planned-photos,amount,S-GWT-006,"ArcGIS Flyover Photos                                         $110,000",,"$110,000"
+"gwt-2026-aerial-photos/planned-photos#2",gwt-2026-aerial-photos/planned-photos,event_date,S-GWT-006,1-23-24,,
+"met-2019-pictometry/approved#1",met-2019-pictometry/approved,stage,S-MET-001,"enter into an agreement with Pictometry International Corporation, to conduct a regional photography flight",,
+"met-2019-pictometry/approved#2",met-2019-pictometry/approved,event_date,S-MET-001,"Date at Bridgeport, Connecticut, on November 21, 2019",,
+"met-2019-pictometry/contracted#1",met-2019-pictometry/contracted,stage,S-MET-002,"As of 12/17/2019, the Pictometry contract has been signed",,
+"met-2019-pictometry/requested#1",met-2019-pictometry/requested,amount,S-MET-001,"WHEREAS, the project will be funded by a combination of RSG and local funds totaling $90,634.50 with MetroCOG contributing $20,000 and the remainder divided among municipalities",,"$90,634.50"
+"met-2019-pictometry/requested#2",met-2019-pictometry/requested,event_date,S-MET-001,"Date at Bridgeport, Connecticut, on November 21, 2019",,
+"met-2023-eagleview/approved#1",met-2023-eagleview/approved,stage,S-MET-003,"extend its current agreement with Pictometry International Corporation, to conduct a regional photography flight",,
+"met-2023-eagleview/approved#2",met-2023-eagleview/approved,vendor,S-MET-004,Regional Oblique Aerial Imagery Flight – EagleView,,
+"met-2023-eagleview/approved#3",met-2023-eagleview/approved,stage,S-MET-004,another three years of funding for a new flight in 2024,,
+"met-2023-eagleview/requested#1",met-2023-eagleview/requested,amount,S-MET-003,"$69,226.92 with MetroCOG contributing $23,075.64 and the remainder divided among municipalities",,"$69,226.92"
+"met-2023-eagleview/requested#2",met-2023-eagleview/requested,event_date,S-MET-003,"Date at Bridgeport, Connecticut, on March 30, 2023",,
+"met-2027-eagleview/on-agenda#1",met-2027-eagleview/on-agenda,stage,S-MET-006,b. Regional Pictometry Flight,,
+"met-2027-eagleview/planned#1",met-2027-eagleview/planned,stage,S-MET-005,2027 Eagleview Flight (Pictometry),,
+"met-2027-eagleview/planned#2",met-2027-eagleview/planned,stage,S-MET-005,"The next flight is scheduled for next spring, and the data will be available to the towns for the following three years",,
 "nia-2024-eagleview/approved#1",nia-2024-eagleview/approved,stage,S-NIA-001,Niagara County Real Property Department is hereby authorized to purchase the flight without the need to solicit for alternate proposals or sealed bids,,
 "nia-2024-eagleview/approved#2",nia-2024-eagleview/approved,identifier,S-NIA-001,Resolution No. AD-002-24,,
 "nia-2024-eagleview/approved#3",nia-2024-eagleview/approved,event_date,S-NIA-001,"Dated: January 23, 2024",,
@@ -139,9 +168,31 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "stl-2024-ortho-upgrade/budget-modification#1",stl-2024-ortho-upgrade/budget-modification,amount,S-STL-001,"BL010104 43007  B LB Other Fees & Services $182,200",,
 "stl-2024-ortho-upgrade/budget-modification#2",stl-2024-ortho-upgrade/budget-modification,amount,S-STL-002,"BL010104 43007  B LB Other Fees & Services $182,200",,
 "stl-2024-ortho-upgrade/budget-modification#3",stl-2024-ortho-upgrade/budget-modification,event_date,S-STL-001,"Board of Legislators Monday, January 2, 2024",,
+"sul-2019-eagleview/approved#1",sul-2019-eagleview/approved,amount,S-SUL-001,"enter into a 9-year agreement with Eagleview for a 3-flight updated aerial flyover and imagery, licensed access to Pictometry Connect and ChangeFinder at a total cost not to exceed $69,000/year",,"$69,000/year"
+"sul-2019-eagleview/approved#2",sul-2019-eagleview/approved,identifier,S-SUL-001,Resolution No. 482-19,,
+"sul-2019-eagleview/approved#3",sul-2019-eagleview/approved,event_date,S-SUL-001,"declared duly adopted on motion December 19, 2019",,
+"sul-2019-eagleview/approved#4",sul-2019-eagleview/approved,vendor,S-SUL-001,Pictometry International Corp. (now known as “Eagleview”),,
 "war-2022-imagery/approved#1",war-2022-imagery/approved,amount,S-WAR-001,"to acquire new imagery for Warren County in the Spring of 2022, for a term commencing upon execution by both parties and terminating December 31, 2022, for an amount not to exceed Eighty-Six Thousand Two Hundred Dollars ($86,200)",,
 "war-2022-imagery/approved#2",war-2022-imagery/approved,event_date,S-WAR-001,"DECEMBER 17, 2021 BOARD MEETING",,
 "war-2023-imagery/approved#1",war-2023-imagery/approved,amount,S-WAR-002,"to acquire new imagery for Warren County in the Spring of 2023, for an amount not to exceed Eighty-Six Thousand Two Hundred Dollars ($86,200), for a term commencing January 1, 2023 and terminating December 31, 2023",,
 "war-2023-imagery/approved#2",war-2023-imagery/approved,event_date,S-WAR-002,"SEPTEMBER 16, 2022 BOARD MEETING",,
 "war-2026-imagery-upgrade/approved#1",war-2026-imagery-upgrade/approved,amount,S-WAR-003,"in an amount not to exceed Thirty-Two Thousand Dollars ($32,000) to provide upgrades of the image resolution of aerial imagery",,
 "war-2026-imagery-upgrade/approved#2",war-2026-imagery-upgrade/approved,event_date,S-WAR-003,"FEBRUARY 20, 2026 BOARD MEETING",,
+"way-2020-pictometry/budgeted-2020#1",way-2020-pictometry/budgeted-2020,amount,S-WAY-005,"79,267.00           79,267.00 Pictometry imagery",,"79,267.00"
+"way-2022-eagleview/amended-2024#1",way-2022-eagleview/amended-2024,amount,S-WAY-002,the cost to the County over the remaining three (3) years of the contract for access to EV Cloud is $0,,$0
+"way-2022-eagleview/amended-2024#2",way-2022-eagleview/amended-2024,identifier,S-WAY-002,RESOLUTION 179-24: AUTHORIZATION TO EXECUTE A NO-COST AMENDMENT WITH PICTOMETRY INTERNATIONAL CORP. (DBA EAGLEVIEW),,
+"way-2022-eagleview/approved#1",way-2022-eagleview/approved,amount,S-WAY-001,"Eagleview for a six (6) year period, to include two flyovers, paid for in annual payments not to exceed $72,549.45 per year",,"$72,549.45 per year"
+"way-2022-eagleview/approved#2",way-2022-eagleview/approved,identifier,S-WAY-001,RESOLUTION 41-22: AWARD RFP CONTRACT FOR OBLIQUE AND ORTHOGRAPHIC AERIAL IMAGING,,
+"way-2022-eagleview/approved#3",way-2022-eagleview/approved,vendor_choice,S-WAY-001,Nearmap does not currently have the capability to integrate with the County’s CAD software,,
+"way-2022-eagleview/budgeted-2022#1",way-2022-eagleview/budgeted-2022,amount,S-WAY-006,"Pictometry imagery                                      1.00   88,000.00         88,000.00",,
+"way-2022-eagleview/budgeted-2023#1",way-2022-eagleview/budgeted-2023,amount,S-WAY-007,"Eagleview flyover                                    1.00   73,000.00         73,000.00",,
+"way-2022-eagleview/budgeted-2024#1",way-2022-eagleview/budgeted-2024,amount,S-WAY-008,"Eagleview flyover contract                           1.00   73,000.00         73,000.00",,
+"way-2022-eagleview/budgeted-2025#1",way-2022-eagleview/budgeted-2025,amount,S-WAY-009,"Eagleview flyover contract                           1.00   72,550.00         72,550.00",,
+"way-2022-eagleview/budgeted-2026#1",way-2022-eagleview/budgeted-2026,amount,S-WAY-010,"Eagleview flyover contract                                1.00     72,550.00         72,550.00",,
+"way-2022-eagleview/first-proposal#1",way-2022-eagleview/first-proposal,amount,S-WAY-003,"sign a contract with Eagleview Inc. for the provision of aerial imaging and related services for a price of $519,459",,"$519,459"
+"way-2022-eagleview/first-proposal#2",way-2022-eagleview/first-proposal,stage,S-WAY-003,requested the Committee pull a transmittal,,
+"way-2022-eagleview/solicited#1",way-2022-eagleview/solicited,deadline,S-WAY-001,"responses to the RFP were opened on Tuesday, December 28, 2021 at 2:00 p.m.",,
+"way-2022-eagleview/solicited#2",way-2022-eagleview/solicited,competing_bids,S-WAY-001,"Nearmap US, Inc. $117,810 $121,345",,
+"way-2022-eagleview/solicited#3",way-2022-eagleview/solicited,competing_bids,S-WAY-001,"EagleView (formerly Pictometry) $198,594 $198,594",,
+"way-2022-eagleview/solicited#4",way-2022-eagleview/solicited,competing_bids,S-WAY-001,"Change Detection: Eagleview: $19,054.35 per flyover",,
+"way-2025-orthophotography/planned#1",way-2025-orthophotography/planned,amount,S-WAY-004,"2025 for $210,000",,"$210,000"

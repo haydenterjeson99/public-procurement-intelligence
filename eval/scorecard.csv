@@ -41,3 +41,22 @@ date,batch,jurisdiction,role,model,prompt_version,searches,fetches,blocked,rule_
 2026-12-21,2026-12-21-batch3,Steuben County,baseline,sonnet,baseline.md one fact per event,,,,,,,,5,0,,,,,,,
 2026-12-21,2026-12-21-batch3,all (batch total),baseline,sonnet,baseline.md one fact per event,,,,,,,,,,,,,,102855,0.5,tokens and time for the whole batch
 2026-12-21,2026-12-21-batch3,all (batch total),check,opus,v1.1,,,,,,,,,,,,,,121580,0.6,tokens and time for the whole batch
+2026-12-22,2026-12-22-batch4,State of Connecticut,discovery,sonnet,v2.3,0,16,0,0,0,0.0,0,,,,,,1,,,"main session; statewide contract and 11 payments loaded from the state ledger, not through extraction"
+2026-12-22,2026-12-22-batch4,"Town of Greenwich, Connecticut",discovery,sonnet,v2.3,13,31,1,0,11,0.25,0,,,,,,3,155034,12.1,budget figures only
+2026-12-22,2026-12-22-batch4,Jefferson County,discovery,sonnet,v2.3,6,35,1,0,0,0.0,0,,,,,,0,144700,11.2,nothing found in what was read
+2026-12-22,2026-12-22-batch4,"MetroCOG (Greater Bridgeport Planning Region), Connecticut",discovery,sonnet,v2.3,5,92,0,0,8,0.08,1,,,,,,3,154048,9.0,regional flight every three years; contributor shares and a reported $20000 payment kept in notes
+2026-12-22,2026-12-22-batch4,"Naugatuck Valley Council of Governments, Connecticut",discovery,sonnet,v2.3,6,54,0,0,2,0.03,0,,,,,,0,160732,8.9,nothing with an amount
+2026-12-22,2026-12-22-batch4,Oswego County,discovery,sonnet,v2.3,9,21,2,0,2,0.07,0,,,,,,0,131681,1.9,"documents on a host that refuses AI tools; software and flights named, no price"
+2026-12-22,2026-12-22-batch4,Putnam County,discovery,sonnet,v2.3,7,38,1,0,0,0.0,1,,,,,,0,143157,7.7,"nothing found; 2017 to 2019, 2022 and 2023 minutes not read"
+2026-12-22,2026-12-22-batch4,Sullivan County,discovery,sonnet,v2.3,2,36,1,0,4,0.11,0,,,,,,1,148491,13.5,direct EagleView purchase
+2026-12-22,2026-12-22-batch4,"Wayne County, New York",discovery,sonnet,v2.3,3,54,1,0,14,0.25,0,,,,,,3,150708,17.6,"direct EagleView purchase with competing bids; account spending names no payee, not loaded as payment"
+2026-12-22,2026-12-22-batch4,"MetroCOG (Greater Bridgeport Planning Region), Connecticut",check,opus,v1.1,,,,,,,,5,0,2,0,2,,,,
+2026-12-22,2026-12-22-batch4,"MetroCOG (Greater Bridgeport Planning Region), Connecticut",baseline,sonnet,baseline.md background-clause rule,,,,,,,,5,0,,,,,,,
+2026-12-22,2026-12-22-batch4,Sullivan County,check,opus,v1.1,,,,,,,,1,0,0,0,1,,,,
+2026-12-22,2026-12-22-batch4,Sullivan County,baseline,sonnet,baseline.md background-clause rule,,,,,,,,1,0,,,,,,,
+2026-12-22,2026-12-22-batch4,"Town of Greenwich, Connecticut",check,opus,v1.1,,,,,,,,13,5,1,0,6,,,,
+2026-12-22,2026-12-22-batch4,"Town of Greenwich, Connecticut",baseline,sonnet,baseline.md background-clause rule,,,,,,,,13,5,,,,,,,
+2026-12-22,2026-12-22-batch4,"Wayne County, New York",check,opus,v1.1,,,,,,,,17,0,2,0,10,,,,
+2026-12-22,2026-12-22-batch4,"Wayne County, New York",baseline,sonnet,baseline.md background-clause rule,,,,,,,,17,0,,,,,,,
+2026-12-22,2026-12-22-batch4,all (batch total),baseline,sonnet,baseline.md background-clause rule,,,,,,,,,,,,,,301844,2.6,tokens and time for the whole batch
+2026-12-22,2026-12-22-batch4,all (batch total),check,opus,v1.1,,,,,,,,,,,,,,167845,3.1,tokens and time for the whole batch

@@ -1,0 +1,84 @@
+# MetroCOG (Greater Bridgeport, Connecticut): a shared Pictometry/EagleView flight every three years.
+# Batch 4 of the research loop (eval/runs/2026-12-22-batch4).
+checked: 2026-12-22
+
+projects:
+  - id: met-2019-pictometry
+    title: Greater Bridgeport regional Pictometry flight, spring 2020
+    buyer: org-metrocog
+    product_category: oblique_imagery
+    product_description: Oblique aerial imagery of the region, with access for the member towns
+    notes: "MetroCOG's share was $20,000 and the towns split the rest by the council's dues formula. Committee minutes of December 18, 2019 say the $20,000 was paid up front; no payment record was found, so it is not recorded as a payment (lead L-029). The council's flights of 2013 and 2015 came earlier; the minutes say a state grant paid for 2015."
+    events:
+      - id: met-2019-pictometry/requested
+        stage: planned
+        date: 2019-11-21
+        amount: 90634.50
+        amount_type: estimate
+        parties: {buyer: org-metrocog, vendor: org-eagleview}
+        notes: "Total for the project, $20,000 of it from MetroCOG. The figure is only in the resolution's background (WHEREAS) clauses, so it is recorded as planned."
+        evidence:
+          - {field: amount, source: S-MET-001, passage: "WHEREAS, the project will be funded by a combination of RSG and local funds totaling $90,634.50 with MetroCOG contributing $20,000 and the remainder divided among municipalities", original_value: "$90,634.50"}
+          - {field: event_date, source: S-MET-001, passage: "Date at Bridgeport, Connecticut, on November 21, 2019"}
+      - id: met-2019-pictometry/approved
+        stage: approved
+        date: 2019-11-21
+        parties: {buyer: org-metrocog, vendor: org-eagleview}
+        notes: "Agreement with Pictometry International authorized. The authorizing clause gives no amount."
+        evidence:
+          - {field: stage, source: S-MET-001, passage: "enter into an agreement with Pictometry International Corporation, to conduct a regional photography flight"}
+          - {field: event_date, source: S-MET-001, passage: "Date at Bridgeport, Connecticut, on November 21, 2019"}
+      - id: met-2019-pictometry/contracted
+        stage: contracted
+        date: 2019-12-17
+        parties: {buyer: org-metrocog, vendor: org-eagleview}
+        notes: "Signed by this date. The contract itself was not found, so no contract amount is recorded."
+        evidence:
+          - {field: stage, source: S-MET-002, passage: "As of 12/17/2019, the Pictometry contract has been signed"}
+  - id: met-2023-eagleview
+    title: Greater Bridgeport regional EagleView flight, 2024
+    buyer: org-metrocog
+    product_category: oblique_imagery
+    product_description: Three more years of oblique imagery with a new flight in 2024 and web access
+    notes: "MetroCOG's share was $23,075.64 and the towns split the rest, with no town payment due until 2025. The 2019 and 2023 totals may not cover the same items, so they are not compared."
+    events:
+      - id: met-2023-eagleview/requested
+        stage: planned
+        date: 2023-03-30
+        amount: 69226.92
+        amount_type: estimate
+        parties: {buyer: org-metrocog, vendor: org-eagleview}
+        notes: "Total for the project, $23,075.64 of it from MetroCOG. The figure is only in the background (WHEREAS) clauses, so it is recorded as planned. Read from a scan and compared with the page image."
+        evidence:
+          - {field: amount, source: S-MET-003, passage: "$69,226.92 with MetroCOG contributing $23,075.64 and the remainder divided among municipalities", original_value: "$69,226.92"}
+          - {field: event_date, source: S-MET-003, passage: "Date at Bridgeport, Connecticut, on March 30, 2023"}
+      - id: met-2023-eagleview/approved
+        stage: approved
+        date: 2023-03-30
+        parties: {buyer: org-metrocog, vendor: org-eagleview}
+        notes: "Extension of the Pictometry agreement authorized, unanimous. The authorizing clause gives no amount."
+        evidence:
+          - {field: stage, source: S-MET-003, passage: "extend its current agreement with Pictometry International Corporation, to conduct a regional photography flight"}
+          - {field: vendor, source: S-MET-004, passage: "Regional Oblique Aerial Imagery Flight – EagleView"}
+          - {field: stage, source: S-MET-004, passage: "another three years of funding for a new flight in 2024"}
+  - id: met-2027-eagleview
+    title: Greater Bridgeport regional EagleView flight, spring 2027
+    buyer: org-metrocog
+    product_category: oblique_imagery
+    product_description: Next flight in the three-year cycle, with three years of access for the towns
+    notes: "On the council's agenda for December 22, 2026 as an action item. The result and the price were not posted when checked (lead L-029)."
+    events:
+      - id: met-2027-eagleview/planned
+        stage: planned
+        date: 2026-05-28
+        parties: {buyer: org-metrocog, vendor: org-eagleview}
+        notes: "MetroCOG covers the first year and the towns split the rest over the next two years, if they approve."
+        evidence:
+          - {field: stage, source: S-MET-005, passage: "2027 Eagleview Flight (Pictometry)"}
+          - {field: stage, source: S-MET-005, passage: "The next flight is scheduled for next spring, and the data will be available to the towns for the following three years"}
+      - id: met-2027-eagleview/on-agenda
+        stage: planned
+        date: 2026-12-22
+        parties: {buyer: org-metrocog}
+        evidence:
+          - {field: stage, source: S-MET-006, passage: "b. Regional Pictometry Flight"}

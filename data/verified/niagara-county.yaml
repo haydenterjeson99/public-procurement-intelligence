@@ -7,7 +7,7 @@ projects:
     title: Niagara County EagleView flight, sole source, 2024
     buyer: org-niagara-county
     product_category: other
-    product_description: EagleView flight with training, maintenance and support, plus measurement tools and analytics (image types not stated)
+    product_description: EagleView flight with training, maintenance and support, plus measurement tools and analytics (image types not stated). The amount is the most the county can pay per year.
     notes: "The ceiling is per year and the resolution does not say how many years, so no total can be worked out. The signed agreement and payments were not found (lead L-025)."
     events:
       - id: nia-2024-eagleview/requested

@@ -26,8 +26,8 @@ Steuben County,3,No imagery agreement in Open Book; look for direct purchases an
 Niagara County,3,No imagery agreement in Open Book; look for direct purchases and small ITS upgrades,allowed,done,2026-12-21-batch3
 Chautauqua County,3,No imagery agreement in Open Book; look for direct purchases and small ITS upgrades,allowed,done,2026-12-21-batch3
 Rensselaer County,3,No imagery agreement in Open Book; look for direct purchases and small ITS upgrades,allowed,done,2026-12-21-batch3
-Putnam County,4,"Small, near Dutchess and Westchester; both neighbors have imagery records or are closed to us",allowed (2026-12-21),queued,
-Oswego County,4,No imagery agreement in Open Book,allowed (2026-12-21),queued,
-Jefferson County,4,"Next to St. Lawrence, which bought a 2024 upgrade",allowed (2026-12-21),queued,
-Sullivan County,4,No imagery agreement in Open Book,allowed (2026-12-21),queued,
-Wayne County,4,"Next to Monroe, which uses Pictometry",allowed (2026-12-21),queued,
+Putnam County,4,"Small, near Dutchess and Westchester; both neighbors have imagery records or are closed to us",allowed (2026-12-21),done,2026-12-22-batch4
+Oswego County,4,No imagery agreement in Open Book,allowed (2026-12-21),done,2026-12-22-batch4
+Jefferson County,4,"Next to St. Lawrence, which bought a 2024 upgrade",allowed (2026-12-21),done,2026-12-22-batch4
+Sullivan County,4,No imagery agreement in Open Book,allowed (2026-12-21),done,2026-12-22-batch4
+Wayne County,4,"Next to Monroe, which uses Pictometry",allowed (2026-12-21),done,2026-12-22-batch4

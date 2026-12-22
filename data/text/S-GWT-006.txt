@@ -1,0 +1,102 @@
+# S-GWT-006: Final Capital Budget, fiscal year 2024-25, eval/runs/2026-12-22-batch4/greenwich/raw/e6b5710fd27e8372.pdf
+----- [PDF page 1, layout text] -----
+     TOWN OF GREENWICH
+        CONNECTICUT
+
+
+
+
+         Final Capital Budget
+Fiscal Year July 1, 2024 - June 30, 2025
+
+----- [PDF page 31, layout text] -----
+TOWN OF GREENWICH - CIP 2025 - 2039
+PART I - PROJECT INFORMATION SHEET
+Project Name:       Application Upgrades/Implementation
+Department:         Information Technology Dept
+Account Code:       134                                                        Maintenance        New Project
+Start Year:         FY25                                                        Replacement       Improvement/Upgrade
+End Year:           FY26                                                             Other:
+PROJECT DESCRIPTION: (Clearly describe scope/schedule, identify approvals required, A&E, etc.)
+Project seeks to upgrade enterprise applications such as ArcGIS, Municity, Onbase, VOIP software; and miscellaneous desktop
+software such as Microsoft and Adobe productivity tools.
+
+
+
+
+STATEMENT OF NEED/ISSUES: (Provide metrics, when possible, and connect with Dept. Capital Program)
+Enterprise upgrades typically involve new software / new modules, workflow analysis, custom training; and specialized
+consulting for software customization and data migration. Upgrades are performed as vendors add new features to their
+applications. In past years, and in future years, upgrades include new fly-over base maps for the Town's GIS maps.
+
+
+
+
+OTHER CONSIDERATIONS:
+  POCD Alignment Guiding Principle:
+
+         Reimbursement (grant, state, etc.), describe:
+        Public/Private Partnership, describe: -
+      In FY24, project was reflected in FY               for
+      FINANCIALS:
+
+                             Fiscal Year                       Project Costs                  Incremental Operating Costs at
+    Prior 3 Years                                                                                      Completion
+                                 Total                              $0
+    Budgeted
+
+    Current Request          2024 - 2025                         $45,000                                        $0
+
+    Projected                2025 - 2026                         $40,000                                        $0
+                             2026 - 2027                         $110,000                                       $0
+                             2027 - 2028                         $80,000                                        $0
+                             2028 - 2029                         $180,000                                       $0
+                            5-Year Total                         $455,000                                       $0
+
+ 1-23-24                                                 General Fund                                           Page 1
+
+----- [PDF page 32, layout text] -----
+TOWN OF GREENWICH - CIP 2025 - 2039
+PART II - PROJECT COST WORKSHEET
+
+Project Name:                 Application Upgrades/Implementation
+
+
+
+                Description    2024 - 2025     2025 - 2026   2026 - 2027   2027 - 2028   2028 - 2029            Total
+
+
+
+
+Software                        $20,000          $20,000                                                    $40,000
+Training                        $10,000           $5,000                                                    $15,000
+Consulting                      $10,000          $10,000                                                    $20,000
+Misc.                            $5,000           $5,000                                                    $10,000
+ArcGIS Flyover Photos                                         $110,000                                      $110,000
+ArcGIS Planametrics                                                         $80,000                         $80,000
+OnBase Upgrade                                                                            $180,000          $180,000
+                                                                                                                 $0
+                                                                                                                 $0
+                                                                                                                 $0
+                                                                                                                 $0
+                                                                                                                 $0
+                                                                                                                 $0
+                                                                                                                 $0
+                                                                                                                 $0
+Project Costs                   $45,000          $40,000      $110,000      $80,000       $180,000          $455,000
+
+
+Contingencies                                                                                                    $0
+
+
+Total Project Costs             $45,000          $40,000      $110,000      $80,000       $180,000          $455,000
+
+
+
+Comments:
+
+
+
+
+  1-23-24                                    General Fund                                              Page 2
+

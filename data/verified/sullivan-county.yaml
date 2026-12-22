@@ -1,0 +1,25 @@
+# Sullivan County: direct EagleView purchase, outside the state program.
+# Batch 4 of the research loop (eval/runs/2026-12-22-batch4).
+checked: 2026-12-22
+
+projects:
+  - id: sul-2019-eagleview
+    title: Sullivan County EagleView agreement, nine years and three flights
+    buyer: org-sullivan-county
+    product_category: other
+    product_description: "Three flights over nine years, with Pictometry Connect and ChangeFinder (image types not stated). The approved amount is the most the county can pay per year."
+    notes: "The ceiling is per year. The county bought single flights from Pictometry in 2006 and 2012, before the period covered here. The signed agreement, flight dates and payments were not found (lead L-031)."
+    events:
+      - id: sul-2019-eagleview/approved
+        stage: approved
+        date: 2019-12-19
+        amount: 69000
+        amount_type: authorization_ceiling
+        identifier: Sullivan County Resolution 482-19
+        parties: {buyer: org-sullivan-county, vendor: org-eagleview}
+        notes: "Up to $69,000 a year for nine years, adopted unanimously."
+        evidence:
+          - {field: amount, source: S-SUL-001, passage: "enter into a 9-year agreement with Eagleview for a 3-flight updated aerial flyover and imagery, licensed access to Pictometry Connect and ChangeFinder at a total cost not to exceed $69,000/year", original_value: "$69,000/year"}
+          - {field: identifier, source: S-SUL-001, passage: "Resolution No. 482-19"}
+          - {field: event_date, source: S-SUL-001, passage: "declared duly adopted on motion December 19, 2019"}
+          - {field: vendor, source: S-SUL-001, passage: "Pictometry International Corp. (now known as “Eagleview”)"}

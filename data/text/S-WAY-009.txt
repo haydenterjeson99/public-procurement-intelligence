@@ -1,0 +1,100 @@
+# S-WAY-009: 2025 Adopted Budget detail, eval/runs/2026-12-22-batch4/wayne/raw/9e49e806380e2bfd.aspx
+----- [PDF page 29, layout text] -----
+                                                                         Wayne County 2025 Budget by Department with Prior Info
+                                                                                                                              YTD thru                           Level 4                  Level 5
+                                                                          2023 Actual      2024 Original   2024 Revised    12/10/2024    Dept est   %chg     Tentative   %chg                Adopted
+
+ A 1240 Geographic Information System
+                                            ----- Position Count -----
+                                                    L1 L4 L5
+51947 GIS Manager                                    1.00 1.0       1.0        66,733.20          83,177          83,177     74,455.09    89,020     7.02      89,020       7.02           89,020
+                        BU: 0                        1.0    1.0     1.0
+
+51939 Geographic Info System Coord                   0.00 0.0       0.0         3,000.00
+
+             TOTAL PERSONAL SERVICES                                           69,733.20          83,177          83,177     74,455.09    89,020     7.02      89,020       7.02           89,020
+
+54150 Office Supplies                                                             300.75             500           2,250         84.25      400     -20.00        400    -20.00               400
+54200 Utilities                                                                   241.00             253             253       253.00       229      -9.49        229      -9.49              229
+54230 Telephone                                                                   300.00             300             300       300.00       300                   300                         300
+54400 Contracted Services                                                      72,549.46          73,000          73,000     72,549.46    75,000     2.74      72,550      -0.62           72,550
+54408 Copier Expense                                                                                                                                              600 100.00                  600
+54410 Conference                                                                                   2,500           2,500       175.00       500     -80.00      2,500                       2,500
+54414 Information Technology                                                    1,600.00           1,600           1,600      1,600.00     1,600                1,600                       1,600
+54438 Maintenance/Repairs                                                       1,661.00           1,455           1,455      1,455.00     1,725    18.56       1,725      18.56            1,725
+54475 Software                                                                 55,000.00          55,000          58,500     58,500.00    58,500     6.36      58,500       6.36           58,500
+             TOTAL CONTRACTUAL EXPENSES                                       131,652.21         134,608         139,858   134,916.71    138,254     2.71     138,404       2.82          138,404
+
+58100 Payments to NYS Retirement Sys                                            4,430.03           7,902           7,902                  10,060    27.31      10,060      27.31           10,060
+58200 Payments to Social Security                                               5,315.79           6,364           6,364      5,619.50     6,811     7.02       6,820       7.17            6,820
+58400 Hospitalization                                                          10,232.41          10,743          10,743      9,822.15    11,787     9.72      11,787       9.72           11,787
+58901 Employee Assistance Program                                                  19.67              22              22         17.10        22                   22                          22
+             TOTAL FRINGE BENEFITS                                             19,997.90          25,031          25,031     15,458.75    28,680    14.58      28,689      14.61           28,689
+
+                  Total Appropriations                                        221,383.31         242,816         248,066   224,830.55    255,954              256,113                     256,113
+
+                        Total County Cost                                     221,383.31         242,816         248,066   224,830.55    255,954     5.41     256,113       5.48          256,113
+
+
+
+
+                                                                                                                                                                                   Page 19 of 195
+                                                                                                                  BUD001
+
+----- [PDF page 255, layout text] -----
+Wayne County, NY
+NEXT YEAR BUDGET DETAIL REPORT
+  PROJECTION: 2025          2025 Wayne County Budget
+
+ACCOUNTS FOR:
+General Fund                                                  VENDOR   QUANTITY   UNIT COST   2025 Adopted
+A12301   58901 - Employee Assistance Program                                                            66.00 *
+                                                                           1.00       66.00             66.00
+
+
+      TOTAL FRINGE BENEFITS                                                                        151,081.00
+      TOTAL County Administration                                                                  570,361.00
+
+1240        Geographic Information System
+51          PERSONAL SERVICES
+A12401      51947 - GIS Manager                                                                     89,020.00 *
+                      Z. Hess                                              1.00   89,020.00         89,020.00
+                      $88520 Base salary
+                      $500 Long
+
+
+     TOTAL PERSONAL SERVICES                                                                        89,020.00
+54       CONTRACTUAL EXPENSES
+A12404   54150 - Office Supplies                                                                       400.00 *
+                                                                           1.00      400.00            400.00
+
+A12404      54200 - Utilities                                                                          229.00 *
+                      Flat utilities fee provided by B&G                   1.00      229.00            229.00
+                      based on Venesky CAP report
+
+A12404      54230 - Telephone                                                                          300.00 *
+                                                                           1.00      300.00            300.00
+
+A12404      54400 - Contracted Services                                                             72,550.00 *
+                      Eagleview flyover contract                           1.00   72,550.00         72,550.00
+A12404      54408 - Copier Expense                                                                     600.00 *
+                                                                           1.00      600.00            600.00
+
+A12404      54410 - Conference                                                                       2,500.00 *
+                                                                           1.00    2,500.00          2,500.00
+
+A12404      54414 - Information Technology                                                           1,600.00 *
+                                                                           1.00    1,600.00          1,600.00
+                         (1) user account
+
+A12404      54438 - Maintenance/Repairs                                                              1,725.00 *
+                      Flat M&R fee provided by B&G based on                1.00    1,725.00          1,725.00
+                      Venesky CAP report
+
+
+
+
+Report generated: 12/16/2024 09:20                                                                                Page   32
+User:             samsbw
+Program ID:       bgnyrpts
+

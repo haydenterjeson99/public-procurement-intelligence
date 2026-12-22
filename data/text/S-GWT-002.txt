@@ -1,0 +1,189 @@
+# S-GWT-002: Final Capital Budget, fiscal year 2021-22, eval/runs/2026-12-22-batch4/greenwich/raw/51995c350ea7c82f.pdf
+----- [PDF page 1, layout text] -----
+      TOWN OF GREENWICH
+         CONNECTICUT
+
+
+
+
+         Final Capital Budget
+Fiscal Year July 1, 2021 - June 30, 2022
+
+----- [PDF page 6, layout text] -----
+Town of Greenwich Capital Plan
+2021 - 2022 Budget (in thousands)
+General Fund
+                                                         Prior 3 Years     2021-22   2022-23   2023-24   2024-25   2025-26    2026-27
+
+General Government
+   134 Information Technology Dept
+    904 Printer Management                                                               30        30
+       904 Network Storage                                      160                                                    160
+       904 Town Website Workflow Optimization                   145                      25                   25                   25
+       904 Application Upgrades/Implementation                  100                                55                    55
+       904 Document Mgmt & Sys Integration                       45                      45                              50        50
+       904 Enhance Email & Doc Sharing                                                             50                              50
+       904 GIS Map Update                                                    108         70                            110         70
+       904 Systems Integration & Workflow                         47          45                              50
+       904 Network Resiliency                                                 40                              50
+       909 IT Capital Equipment                                 153                      25        25         25                   35
+       925 Centralized VoIP Phone System                          25                               25                   25
+                                                                675         193        195        185        150       400        230
+   135 Assessor
+       904 Revaluations & Inspections                         1,113                     265       420        420       260        110
+                                                              1,113                    265        420        420       260        110
+   172 Conservation Commission
+       904 Climate Change Adaptation-Sea Level Rise Pl          150                     100
+       956 Open Space Plan Implementation                                                                                85
+       960 Townwide Bicycle Plan                                                        100
+       984 Byram Cemetery Stonewall Construction                              27
+                                                                150          27        200                              85
+                                                              1,938         220        660        605        570       745        340
+Fire
+   206 Fire Apparatus & Equipment
+    921 Rope Rescue Equipment                                                                      75
+       921 Bail out Kit Replacement
+       921 Haz Mat PPE & Equipment
+       921 Thermal Imaging Cameras                                                                 95         95
+       921 SCBA Replacement                                                                                            250        250
+       921 Vehicle Extrication Equipment                                     210        220
+       921 PPE Replacement                                      269           94         94        94         94         94        94
+       921 Volunteer PPE                                                      25         25        25         25         25        25
+       925 Response Computer Hardware/Software                                          100                            110
+                                                                269         329        439        289        214       479        369
+                                                                269         329        439        289        214       479        369
+Police
+   212 Police-p/S Dispatch-tw Commun
+       906 Dispatch Seating
+
+   213 Police Dept - General Services
+       909 Audio/Visual Equipment                                 20                               20
+       909 Public Safety Information Technology
+       909 VDI Server Replacement                                 70                                                               70
+       909 Video Servers and NAS Storage Replacement                          45
+       921 Replace Holsters, Belts & Accessories                                                                         72
+       921 Ballistic Helmets                                                                                                       53
+       921 Building Camera Upgrade & Replacement Pro                                     42        63         72
+       921 Weapon Replacement                                                                                          105
+       921 Body Cameras                                                      200        200       200        200       208        208
+       921 Police Vehicle Dashboard Cameras                                   62         62        62         62         62        65
+       925 SRU Communication Upgrade - IT                                                16
+       925 Replacement of UPS System                                          36                              39
+       926 Marine Electronics & Generators                        29                     36        19         27
+       926 Marine Equip. Replacement Program                                             23        29
+
+                4-6-21                                                   Capital                                     Page 4
+
+----- [PDF page 29, layout text] -----
+TOWN OF GREENWICH
+CAPITAL IMPROVEMENT PLAN 202 - 203
+PART I - PROJECT INFORMATION SHEET
+Project Name: Upgrade the Town’s GIS (Geographic Information System)
+
+'HSDUWPHQW: Information Technology Dept
+$FFRXQW&RGH: 134                                                                          ✔ 0DLQWHQDQFH          ✔ 1HZ3URMHFW
+6WDUW<HDU:        2022                                                                    ✔ 5HSODFHPHQW          ✔ ,PSURYHPHQW8SJUDGH
+(QG<HDU:           2027                                                                       2WKHU
+
+PROJECT DESCRIPTION: FOHDUO\GHVFULEHVFRSHVFKHGXOHLGHQWLI\DSSURYDOVUHTXLUHG$ (HWF
+Upgrade the Town’s GIS (Geographic Information System), which serves as the central source of record for the public to access
+maps, and for cross-departmental land use activities. The Upgrade would involve implementing a new map layer with the latest
+series of 2021 aerial photos. A follow-up project would update topographic and planimeteric information based on the new photos.
+Future initiatives would seek to upgrade the base map every four years.
+
+
+
+STATEMENT OF NEED,668(6: 3URYLGHPHWULFVZKHQSRVVLEOHIRUSURMHFWQHHGDQGFRQQHFWZLWK'HSW&DSLWDO3URJUDP
+This two year project would begin with the acquisition of aerial photos in the spring of 2021 to update the 2016 photos. Then the
+topographic and planimeteric information would be updated as a follow-up capital project. Many Town departments rely on the
+most up-to-date GIS data possible for planning, engineering, emergency operations and preparedness, and tax assessments.
+Departments add their information to the GIS maps, so keeping the base maps current lowers the occurrence of having the visual
+aerial photos disagree with assessment and engineering information.
+
+
+
+
+2WKHU&RQVLGHUDWLRQV:
+                5HLPEXUVHPHQW JUDQWVWDWHGRQDWLRQHWF GHVFULEH
+
+     3XEOLF3ULYDWH3DUWQHUVKLSGHVFULEH
+
+,Q)<SURMHFWZDVUHIOHFWHGLQ)<                            IRU
+                                            VVV
+                FINANCIALS:
+
+                                   Fiscal Year                                           Project&RVWV        ,QFUHPHQWDO
+                                                                                                            2SHUDWLQJ&RVWVDW
+               Prior YearV                                                                                  &RPSOHWLRQ
+                                   7RWDO                                                                0
+               %XGJHWHG
+
+               &XUUHQW5HTXHVW     20/20                                                  108,000                   0
+               3URMHFWHG           202/202                                                   70,000                   0
+                                   202/202                                                            0               0
+                                   202/202                                                            0               0
+                                   202/202                                                  110,000                   0
+
+                                    Total                                                     288,000                    0
+
+
+
+    01/26/2021                                                            General Fund                                Page 1
+
+----- [PDF page 30, layout text] -----
+TOWN OF GREENWICH
+CAPITAL IMPROVEMENT PLAN 202 - 203
+PART II - PROJECT COST WORKSHEET
+
+Project Name: Upgrade the Town’s GIS (Geographic Information System)
+
+
+
+
+              Description        20 - 202     202 - 202   202 - 202   202 - 202   202 - 202            Total
+
+
+
+Acquisition of areial photos        108,000                                                                        108,000
+
+Topographics and planimeterics                        70,000                                                        70,000
+
+Future Update                                                                                 110,000              110,000
+
+                                                                                                                          0
+
+                                                                                                                          0
+
+                                                                                                                          0
+
+                                                                                                                          0
+
+                                                                                                                          0
+
+                                                                                                                          0
+
+                                                                                                                          0
+
+                                                                                                                          0
+
+                                                                                                                          0
+
+                                                                                                                          0
+
+                                                                                                                          0
+
+                                                                                                                          0
+
+Total Project Costs                 108,000           70,000             0             0      110,000              288,000
+
+
+Contingencies                                                                                                             0
+
+                                    108,000          70,000              0             0      110,000              288,000
+Total Project Costs
+
+
+
+
+ 01/26/2021                                    General Fund                                              Page 2
+

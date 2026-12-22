@@ -1,0 +1,58 @@
+# S-WAY-008: 2024 Adopted Budget detail, eval/runs/2026-12-22-batch4/wayne/raw/d36bc7b307c72251.aspx
+----- [PDF page 275, layout text] -----
+Wayne County, NY
+NEXT YEAR BUDGET DETAIL REPORT
+  PROJECTION: 2024          2024 Wayne County Budget
+
+ACCOUNTS FOR:
+General Fund                                                  VENDOR   QUANTITY   UNIT COST   2024 Adopted
+A12404   54200 - Utilities                                                                             253.00 *
+                   Flat utilities fee provided by B&G                      1.00      253.00            253.00
+                   based on Venesky CAP report
+
+
+A12404      54230 - Telephone                                                                          300.00 *
+                                                                           1.00      300.00            300.00
+
+
+A12404      54400 - Contracted Services                                                             73,000.00 *
+                      Eagleview flyover contract                           1.00   73,000.00         73,000.00
+
+
+A12404      54410 - Conference                                                                       2,500.00 *
+                                                                           1.00    2,500.00          2,500.00
+
+
+A12404      54414 - Information Technology                                                           1,600.00 *
+                                                                           1.00    1,600.00          1,600.00
+                            (1) user account
+
+
+A12404      54438 - Maintenance/Repairs                                                              1,455.00 *
+                      Flat M&R fee provided by B&G based on                1.00    1,455.00          1,455.00
+                      Venesky CAP report
+
+
+A12404      54475 - Software                                                                        55,000.00 *
+                      ESRI Enterprise-wide access to GIS                   1.00   55,000.00         55,000.00
+                      annual fee
+
+
+
+     TOTAL CONTRACTUAL EXPENSES                                                                    134,608.00
+58       FRINGE BENEFITS
+A12401   58100 - Payments to NYS Retirement Sys                                                      7,902.00 *
+                                                                           1.00    7,902.00          7,902.00
+                            Z. Hess, Tier 6
+
+
+A12401      58200 - Payments to Social Security                                                      6,364.00 *
+                                                                           1.00    6,364.00          6,364.00
+
+
+
+
+Report generated: 12/11/2023 16:27                                                                                Page   42
+User:             samsbw
+Program ID:       bgnyrpts
+

@@ -50,6 +50,10 @@ organizations:
   - {id: org-south-center-chautauqua-lake-sewer-districts, name: South & Center Chautauqua Lake Sewer Districts, kind: authority}
   - {id: org-ct-opm, name: Connecticut Office of Policy and Management, kind: state_agency, jurisdiction: ct-state}
   - {id: org-dewberry, name: Dewberry Engineers Inc, kind: vendor}
+  - {id: org-metrocog, name: "MetroCOG (Connecticut Metropolitan Council of Governments)", kind: local_government, jurisdiction: ct-region-greater-bridgeport}
+  - {id: org-town-of-greenwich-ct, name: Town of Greenwich (Connecticut), kind: local_government, jurisdiction: ct-town-greenwich}
+  - {id: org-sullivan-county, name: Sullivan County, kind: local_government, jurisdiction: ny-county-sullivan}
+  - {id: org-wayne-county, name: Wayne County, kind: local_government, jurisdiction: ny-county-wayne}
 
 aliases:
   "ALBANY COUNTY OF": org-albany-county
@@ -98,3 +102,12 @@ coverage:
   - {jurisdiction: ct-city-stamford, source_type: city website, last_success: 2026-12-22, status: blocked, gaps: "stamfordct.gov refuses AI tools"}
   - {jurisdiction: ct-city-new-haven, source_type: city website, last_success: 2026-12-22, status: blocked, gaps: "newhavenct.gov refuses AI tools"}
   - {jurisdiction: ct-city-hartford, source_type: city website, last_success: 2026-12-22, status: blocked, gaps: "hartfordct.gov refuses AI tools"}
+  - {jurisdiction: ct-region-greater-bridgeport, source_type: council of governments minutes and resolutions, date_from: 2018-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: board, GIS committee and some transportation board minutes; the signed agreements, council budgets and the towns' own payments not found"}
+  - {jurisdiction: ct-region-naugatuck-valley, source_type: "council of governments minutes, packets and work programs", date_from: 2016-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: a sample from 2016, 2022, 2023, 2025 and 2026, no purchase found; 2017 to 2021 and 2024 not read"}
+  - {jurisdiction: ct-town-greenwich, source_type: "capital budgets, budget minutes and reports", date_from: 2017-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: seven capital budgets read; the 2020-21 capital budget, contracts and payments not found"}
+  - {jurisdiction: ct-town-greenwich, source_type: town bid page, last_success: 2026-12-22, status: blocked, gaps: "The bid page refuses AI tools"}
+  - {jurisdiction: ny-county-putnam, source_type: "legislature minutes, budgets and capital plan", date_from: 2016-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: 24 sets of minutes and two budgets, no purchase found; 2017 to 2019, 2022, 2023 and most of 2016 not read"}
+  - {jurisdiction: ny-county-oswego, source_type: county documents, last_success: 2026-12-22, status: blocked, gaps: "Budgets, reports and minutes are stored at cms3.revize.com, which refuses AI tools; the county's web pages name Pictometry software and flights every few years, with no price"}
+  - {jurisdiction: ny-county-jefferson, source_type: "board minutes, budgets and capital plans", date_from: 2019-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: some months of 2019, 2020, 2022 and 2023, no purchase found; 2016 to 2018, 2021 and 2024 on not read; the 2016 and 2017 budgets are on a host that refuses AI tools"}
+  - {jurisdiction: ny-county-sullivan, source_type: "legislature minutes, resolution titles and budgets", date_from: 2015-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: resolution titles searched through the county's Legistar data; committee minutes after 2019 and payments not read; Real Property reports are on a host that refuses AI tools"}
+  - {jurisdiction: ny-county-wayne, source_type: "board proceedings, committee minutes and budgets", date_from: 2020-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: nothing from 2016 to 2019 is online; $72,549.46 a year of account spending found for 2023 and 2024 with no payee named, so no payment is recorded"}

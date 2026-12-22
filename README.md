@@ -22,13 +22,15 @@ The plan is in [docs/plan.md](docs/plan.md) (copied from the Google Doc "Public 
 
 - 2026-12-21: New York City's purchases from City Record notices; batch 3 (Steuben, Niagara, Chautauqua, Broome, Rensselaer; [review](eval/results/2026-12-21-batch3.md)); a reader for scanned PDFs (`tools/ocr.py`); a check of which county sites allow AI tools ([registry/county-sites.csv](registry/county-sites.csv)); a plan for the other northeastern states ([docs/region-plan.md](docs/region-plan.md)).
 
-Now: 37 purchases by 19 governments (the state included), 71 recorded steps, 60 source documents and 27 open leads. Live map: https://public-procurement-intelligence.pages.dev (Cloudflare Pages, free plan; see [docs/publishing.md](docs/publishing.md)). Proposed, not built: county bid pages, other states.
+- 2026-12-22: the database and map now hold more than one state. Connecticut added: its nine planning regions, 149 towns, 20 cities and 10 boroughs, the statewide imagery contract with its 11 payments, and purchases by MetroCOG and the Town of Greenwich. Batch 4 also searched Putnam, Oswego, Jefferson, Sullivan and Wayne counties ([review](eval/results/2026-12-22-batch4.md)).
+
+Now: 48 purchases by 24 governments (41 by 21 in New York, 7 by 3 in Connecticut, each state included), 111 recorded steps, 91 source documents and 34 open leads. Live map: https://public-procurement-intelligence.pages.dev (Cloudflare Pages, free plan; see [docs/publishing.md](docs/publishing.md)). Proposed, not built: county bid pages, seven more northeastern states.
 
 Details in [docs/run-log.md](docs/run-log.md).
 
 ## Coverage
 
-Reviewed in part: 18 counties (Albany, Warren, Erie, Rockland, Chemung, St. Lawrence, Schuyler, Cortland, Greene, Saratoga, Dutchess, Monroe, Oneida, Steuben, Niagara, Chautauqua, Broome, Rensselaer), New York City, City of Albany and Town of Bethlehem. The gaps for each one are in [data/export/coverage.csv](data/export/coverage.csv). Every other place is labeled "Not reviewed" on the map.
+Reviewed in part in New York: 22 counties (Albany, Warren, Erie, Rockland, Chemung, St. Lawrence, Schuyler, Cortland, Greene, Saratoga, Dutchess, Monroe, Oneida, Steuben, Niagara, Chautauqua, Broome, Rensselaer, Putnam, Jefferson, Sullivan, Wayne), New York City, City of Albany and Town of Bethlehem. Oswego County's documents are on a host that refuses AI tools. In Connecticut: the state contract, the Greater Bridgeport and Naugatuck Valley councils and the Town of Greenwich. The gaps for each one are in [data/export/coverage.csv](data/export/coverage.csv). Every other place is labeled "Not reviewed" on the map.
 
 Statewide: Open Book (ITS revenue agreements over $25,000 and the named vendors) and the NYS Contract Reporter (open ads and the closed ads it still lists). Upgrades of $25,000 or less are not in Open Book, so they turn up only in county records, as Chautauqua's did.
 

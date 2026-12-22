@@ -1,0 +1,131 @@
+# S-GWT-001: Final Capital Budget, fiscal year 2017-18, eval/runs/2026-12-22-batch4/greenwich/raw/b5a6da3ebcd5e065.pdf
+----- [PDF page 1, layout text] -----
+      TOWN OF GREENWICH
+         CONNECTICUT
+
+
+
+
+         Final Capital Budget
+Fiscal Year July 1, 2017 - June 30, 2018
+
+----- [PDF page 6, layout text] -----
+Town of Greenwich Capital Plan
+2017 - 2018 Budget (in Thousands)
+General Fund                                          2017-18     2018-19      2019-20    2020-21    2021-22        2022-23
+
+General Government
+ 105 Office Of The First Selectman
+       925 Trunked Radio System
+       956 Open Space Plan Implementation                               75                      75                         75
+       973 Coastal & Community Resiliency                                          300         300         300            300
+       973 Fire Services Study                                         100
+                                                                       175         300         375         300            375
+ 134 Information Technology Dept
+       904 Website Redesign                                            200           70         70             70             70
+       904 Printer Management                                                        65
+       904 Document Mgmt & Sys Optimization                             40                      40                            50
+       904 Application Upgrades                                         45           45         45             45             50
+       904 Enhance Email & Doc Sharing                                                                         50             50
+       904 Network Resiliency                                35                      35                                       40
+       904 Systems Integration & Workflow                    47         47           47         50             50             50
+       904 GIS Map Update                                   68                                 160
+       904 Cyber Defense Initiative                        221                                  50
+       909 Thin Client Pilot                                            60           60
+       909 Equipment                                         20         20           20         25             25             25
+       925 Centralized VoIP Phone System                                             20                        20
+                                                           391         412         362         440         260            335
+ 135 Assessor
+       904 Revaluations & Inspections                      260         428         437         159                        275
+                                                           260         428         437         159                        275
+ 171 Planning & Zoning Commission
+       904 Plan of Conservation and Development            175         175
+                                                           175          175
+                                                           826        1,190       1,099        974         560            985
+
+Fire
+ 206 Fire Apparatus & Equipment
+       921 Station 5 Breathing Air Compressor                          100
+       921 Haz Mat PPE & Equipment                                                                                            50
+       921 Thermal Imaging Cameras
+       921 SCBA Replacement
+       921 Vehicle Extrication Equipment                                                       200         200
+       921 PPE Replacement                                   82         86           89         94             99         104
+       925 Response Computer Hardware/Software                                     100
+       956 Round Hill Fire Station Renovation              100         100         200         200         200            200
+                                                           182         286         389         494         499            354
+                                                           182         286         389         494         499            354
+
+Police
+ 213 Police Dept - General Services
+       900 Weapon Replacement
+       900 Emerson Network Power System                                                         36
+       900 Body Cameras                                                 85
+       900 Replace Holsters, Belts & Accessories
+       900 Taser Replacements                                39                      41                        43
+       909 Public Safety Information Technology            272
+       921 License Plate Readers                                        22                      23
+       925 SRU Communication Upgrade                                                                                          15
+
+
+
+
+                   May 9, 2017                     Summary Capital Schedules                                            Page 4
+
+----- [PDF page 32, layout text] -----
+TOWN OF GREENWICH
+CAPITAL IMPROVEMENT PLAN 2018 - 2032
+PART I - PROJECT INFORMATION SHEET
+
+Project Name: Upgrade the Town’s GIS (Geographic Information System)
+
+
+Origination Year: 2018
+Termination Year: 2032
+Department: Information Technology
+Account Code: 134
+
+
+PROJECT DESCRIPTION:
+Upgrade the Town’s GIS (Geographic Information System), which serves as the central source of record for the public to access
+maps, and for cross-departmental land use activities. The Upgrade would involve implementing the a new map layer with the latest
+series of 2016 aerial photos along with updated topographic and planimeteric information. Future initiatives would seek to upgrade
+the base map every three years.
+
+STATEMENT OF NEED:
+The latest areial photos in the GIS system were taken in 2012. Since then, Greenwich has seen approximately 338 new dwellings
+built throughout Town, on over 300 acres of land comprising nearly $800 million in real property value. Many Town departments
+rely on the most up-to-date GIS data possible for planning, engineering, emergency operations and preparedness, and tax
+assessments. Departments add their information to the GIS maps, so keeping the base maps current lowers the occurance of having
+the visual areial photos disagree with assessment and engineering information.
+ISSUES:
+The Town has a unique opportunity to update its GIS basemap at a very nominal cost because the aerial photos and topographic
+work has already been funded through our regional council of governments, and will be delivered to the Town in early 2017. We are
+asking for an additional $68,000 to complete this 2016 layer by adding Town specific planimeteric details such as buildings,
+roadways, and water features.
+
+            Revenue Dependent
+
+
+             Operating Costs At Completion
+
+             FINANCIALS:
+                                                    Project                 Operating                     Project
+             Fiscal Year                             Costs                    Costs                      Revenues
+
+             Prior Year(s)
+
+             2017/2018                                68,000                          -                              -
+             2018/2019                                     -                          -                              -
+             2019/2020                                     -                          -                              -
+             2020/2021                               160,000                          -                              -
+             2021/2022                                     -                          -                              -
+
+
+             Total                                   228,000                          -                              -
+
+
+
+            Division Head                                                  Department Head            Date
+    January 18, 2017                                    General Fund                                              Page 4
+

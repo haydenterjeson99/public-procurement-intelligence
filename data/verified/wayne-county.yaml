@@ -1,0 +1,130 @@
+# Wayne County: direct EagleView purchases, outside the state program, with the competing bids.
+# Batch 4 of the research loop (eval/runs/2026-12-22-batch4).
+checked: 2026-12-22
+
+projects:
+  - id: way-2020-pictometry
+    title: Wayne County Pictometry imagery, 2020 budget
+    buyer: org-wayne-county
+    product_category: other
+    product_description: Pictometry imagery with no-interest financing of a flight (image types not stated)
+    notes: "The agreement behind this budget line was not found; county records online start in 2020 (lead L-032)."
+    events:
+      - id: way-2020-pictometry/budgeted-2020
+        stage: budgeted
+        date: 2019-12-10
+        amount: 79267
+        amount_type: appropriation
+        parties: {buyer: org-wayne-county, vendor: org-eagleview}
+        notes: "2020 adopted county budget, Emergency Management contracted services. Dated by the report's print date."
+        evidence:
+          - {field: amount, source: S-WAY-005, passage: "79,267.00           79,267.00 Pictometry imagery", original_value: "79,267.00"}
+  - id: way-2022-eagleview
+    title: Wayne County EagleView imagery, 2022 and 2025 flights
+    buyer: org-wayne-county
+    product_category: orthoimagery_and_oblique
+    product_description: "Six years of oblique and orthographic imagery with flights in 2022 and 2025. The approved amount is the most the county can pay per year. Bids per flight: EagleView $198,594; Nearmap $117,810 (2022) and $121,345 (2025)."
+    notes: "Two companies bid. For each flight EagleView asked $198,594 and Nearmap $117,810 (2022) and $121,345 (2025). EagleView added change detection at $19,054.35 a flight; Nearmap did not quote it. The county chose EagleView, saying Nearmap could not integrate with its 911 dispatch software. Six yearly payments of $72,549.45 would come to $435,296.70, the same as two EagleView flights with change detection. The county's budget reports show $72,549.46 spent from the account that holds this budget line in 2023 and again in 2024 (S-WAY-009, S-WAY-010). They do not name who was paid, so neither is recorded as a payment (lead L-032)."
+    events:
+      - id: way-2022-eagleview/first-proposal
+        stage: planned
+        date: 2021-01-04
+        amount: 519459
+        amount_type: estimate
+        parties: {buyer: org-wayne-county, vendor: org-eagleview}
+        notes: "A contract request pulled from the committee agenda before a vote. The county asked for proposals later that year."
+        evidence:
+          - {field: amount, source: S-WAY-003, passage: "sign a contract with Eagleview Inc. for the provision of aerial imaging and related services for a price of $519,459", original_value: "$519,459"}
+          - {field: stage, source: S-WAY-003, passage: "requested the Committee pull a transmittal"}
+      - id: way-2022-eagleview/budgeted-2022
+        stage: budgeted
+        date: 2021-12-09
+        amount: 88000
+        amount_type: appropriation
+        parties: {buyer: org-wayne-county}
+        notes: "2022 county budget. Adopted before the award. Dated by the report's print date."
+        evidence:
+          - {field: amount, source: S-WAY-006, passage: "Pictometry imagery                                      1.00   88,000.00         88,000.00"}
+      - id: way-2022-eagleview/solicited
+        stage: solicited
+        deadline: 2021-12-28
+        parties: {buyer: org-wayne-county}
+        notes: "Request for proposals for flights in 2022 and 2025. The issue date was not found."
+        evidence:
+          - {field: deadline, source: S-WAY-001, passage: "responses to the RFP were opened on Tuesday, December 28, 2021 at 2:00 p.m."}
+          - {field: competing_bids, source: S-WAY-001, passage: "Nearmap US, Inc. $117,810 $121,345"}
+          - {field: competing_bids, source: S-WAY-001, passage: "EagleView (formerly Pictometry) $198,594 $198,594"}
+          - {field: competing_bids, source: S-WAY-001, passage: "Change Detection: Eagleview: $19,054.35 per flyover"}
+      - id: way-2022-eagleview/approved
+        stage: approved
+        date: 2022-01-18
+        amount: 72549.45
+        amount_type: authorization_ceiling
+        identifier: Wayne County Resolution 41-22
+        parties: {buyer: org-wayne-county, vendor: org-eagleview}
+        notes: "Up to $72,549.45 a year for six years."
+        evidence:
+          - {field: amount, source: S-WAY-001, passage: "Eagleview for a six (6) year period, to include two flyovers, paid for in annual payments not to exceed $72,549.45 per year", original_value: "$72,549.45 per year"}
+          - {field: identifier, source: S-WAY-001, passage: "RESOLUTION 41-22: AWARD RFP CONTRACT FOR OBLIQUE AND ORTHOGRAPHIC AERIAL IMAGING"}
+          - {field: vendor_choice, source: S-WAY-001, passage: "Nearmap does not currently have the capability to integrate with the County’s CAD software"}
+      - id: way-2022-eagleview/budgeted-2023
+        stage: budgeted
+        date: 2022-12-16
+        amount: 73000
+        amount_type: appropriation
+        parties: {buyer: org-wayne-county}
+        notes: "2023 county budget. Dated by the report's print date."
+        evidence:
+          - {field: amount, source: S-WAY-007, passage: "Eagleview flyover                                    1.00   73,000.00         73,000.00"}
+      - id: way-2022-eagleview/budgeted-2024
+        stage: budgeted
+        date: 2023-12-11
+        amount: 73000
+        amount_type: appropriation
+        parties: {buyer: org-wayne-county}
+        notes: "2024 county budget. Dated by the report's print date."
+        evidence:
+          - {field: amount, source: S-WAY-008, passage: "Eagleview flyover contract                           1.00   73,000.00         73,000.00"}
+      - id: way-2022-eagleview/amended-2024
+        stage: amended
+        date: 2024-03-19
+        amount: 0
+        amount_type: amendment
+        parties: {buyer: org-wayne-county, vendor: org-eagleview}
+        notes: "Resolution 179-24 adds EagleView's newer online viewer, EV Cloud, at no cost for the remaining three years."
+        evidence:
+          - {field: amount, source: S-WAY-002, passage: "the cost to the County over the remaining three (3) years of the contract for access to EV Cloud is $0", original_value: "$0"}
+          - {field: identifier, source: S-WAY-002, passage: "RESOLUTION 179-24: AUTHORIZATION TO EXECUTE A NO-COST AMENDMENT WITH PICTOMETRY INTERNATIONAL CORP. (DBA EAGLEVIEW)"}
+      - id: way-2022-eagleview/budgeted-2025
+        stage: budgeted
+        date: 2024-12-16
+        amount: 72550
+        amount_type: appropriation
+        parties: {buyer: org-wayne-county}
+        notes: "2025 county budget. Dated by the report's print date."
+        evidence:
+          - {field: amount, source: S-WAY-009, passage: "Eagleview flyover contract                           1.00   72,550.00         72,550.00"}
+      - id: way-2022-eagleview/budgeted-2026
+        stage: budgeted
+        date: "2025"
+        amount: 72550
+        amount_type: appropriation
+        parties: {buyer: org-wayne-county}
+        notes: "2026 county budget. Dated by the report's print date."
+        evidence:
+          - {field: amount, source: S-WAY-010, passage: "Eagleview flyover contract                                1.00     72,550.00         72,550.00"}
+  - id: way-2025-orthophotography
+    title: Wayne County orthophotography in the five-year capital plan
+    buyer: org-wayne-county
+    product_category: orthoimagery
+    product_description: Certified orthophotography planned for 2025
+    notes: "A plan, not a purchase. Whether it was meant to be apart from the EagleView flight of 2025 is not stated (lead L-032)."
+    events:
+      - id: way-2025-orthophotography/planned
+        stage: planned
+        date: 2022-05-03
+        amount: 210000
+        amount_type: estimate
+        parties: {buyer: org-wayne-county}
+        evidence:
+          - {field: amount, source: S-WAY-004, passage: "2025 for $210,000", original_value: "$210,000"}

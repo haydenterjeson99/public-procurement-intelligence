@@ -164,3 +164,16 @@ What was done:
 9. Map: a contributor's share now names the contributor; a county is called blocked only when every source searched there is blocked.
 10. Northeast plan: `docs/region-plan.md`. Payment records of Connecticut, Massachusetts and New Jersey were queried for it; nothing from them is in the database.
 11. `tools/run_tests.sh` runs the 41 tests five at a time.
+
+## 2026-12-22: more than one state, Connecticut, batch 4
+
+Model: Claude Opus 5.6 (main session); discovery and extraction subagents on `sonnet`, the check on `opus`. Hayden approved the four-step batch.
+
+What was done:
+1. Extraction rule: an amount that appears only in a resolution's background clauses is planned. Retested on the 15 fixed documents and on batch 3's documents before use: `eval/results/2026-12-22-regression.md`.
+2. The database has a `state` column on places, sources and leads, and a settings file per state (`pipeline/states.yaml`). The site opens on a map of nine states; New York's 37 earlier purchases, counts and shapes were compared before and after and were identical.
+3. Connecticut: Census boundaries, the statewide contract 23OPM0266AA with Dewberry ($5,224,334, later raised to $5,732,123) and its 11 payments ($4,984,983.86). The running totals match the state's yearly contract reports for 2023 to 2026.
+4. Batch 4: Putnam, Oswego, Jefferson, Sullivan and Wayne counties; Naugatuck Valley and Greater Bridgeport councils; Town of Greenwich. Review: `eval/results/2026-12-22-batch4.md`. New leads L-028 to L-034.
+5. The Capitol and South Central councils and the cities of Stamford, New Haven and Hartford refuse AI tools, so they are recorded as blocked.
+6. Two source numbers were reused by mistake and two of Greene County's excerpt files overwritten; both were restored before any commit, and the build now checks for it.
+7. The site shows "responses due" for a bid whose issue date is unknown, and says when a ceiling is per year.

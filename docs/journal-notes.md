@@ -112,3 +112,22 @@ What failed
 Open questions worth a sentence
 - How many other counties have small upgrades the state database leaves out?
 - Connecticut publishes each payment with its contract number. Is a whole state easier than one New York county?
+
+## For 2026-12-22 (Connecticut, batch 4)
+
+What was tried
+- Rebuilt the map and database to hold several states, then added Connecticut as the second.
+- Searched five more New York counties and three Connecticut places.
+
+What the sources showed
+- Connecticut pays one company to fly the whole state. Every payment is public, with its contract number.
+- Wayne County printed both bids: EagleView $198,594 a flight, Nearmap $117,810 and $121,345. It took the higher one, for the dispatch software link and change detection.
+- Six towns around Bridgeport share one EagleView flight every three years. The 2027 flight was on the council's agenda this same day.
+
+What failed
+- Oswego County stores its documents on a host that refuses AI tools.
+- Putnam and Jefferson: nothing found in the minutes read.
+- Two source numbers got reused. Nothing was lost.
+
+Open questions worth a sentence
+- Wayne County's account spent $72,549.46 in 2023 and again in 2024, one cent over the yearly cap, but the report never says to whom. When is that enough to call a payment?

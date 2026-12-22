@@ -1,0 +1,56 @@
+# S-WAY-005: 2020 Adopted Budget detail, eval/runs/2026-12-22-batch4/wayne/raw/47d2f356d7f6acd0.aspx
+----- [PDF page 504, layout text] -----
+12/10/2019 12:40                 |Wayne County, NY                                                                  |P    253
+blakek                           |NEXT YEAR BUDGET DETAIL REPORT                                                    |bgnyrpts
+ PROJECTION: 2020    2020 Wayne County Budget
+ACCOUNTS FOR:
+General Fund                                                  VENDOR   QUANTITY   UNIT COST   2020      Adopted
+A36404   54396 - Bldg Maint - Work Orders                                                              6,500.00 *
+                                                                          1.00     6,500.00            6,500.00
+                    Training Room carpet
+                    replacement
+                      Many sections of carpet have
+                      been stained in both the
+                      Training Room and Ops Room
+                      due to the heavy usage of
+                      both rooms. Any good carpet
+                      tiles removed from the
+                      training room will be used to
+                      replace stained tiles in the
+                      Ops Room.
+
+
+A36404   54400 - Contracted Services                                                                 128,410.00 *
+                                                                          1.00       127.00              127.00
+                    Postage Meter Rental
+                      Shared cost
+                                                                          1.00     2,466.00            2,466.00
+                    Toshiba Copier Lease (including
+                    typical image charges)
+                      Paid with Nuclear Facility
+                      Support funds.
+                                                                          1.00     1,000.00            1,000.00
+                    Service Contract on HP Plotter
+                                                                          1.00    79,267.00           79,267.00
+                    Pictometry imagery
+                      Offered no-interest financing
+                      of flyover.
+                                                                           .00    75,000.00                 .00
+                    Upgrade of Emergency Operations
+                    Center Video Presentation
+                    System to current technology to
+                    accomodate HDMI
+                      Computer video technology
+                      continues to advance.
+                      Current technology is
+                      becoming outdated. This
+                      facility and equipment is
+                      used by most county
+                      departments.
+                                                                          1.00    45,550.00           45,550.00
+                    Update of Comprehensive
+                    Emergency Management Plan to
+                    integrate with Continuity of
+                    Operations Plan and Hazard
+                    Mitigation Plan
+

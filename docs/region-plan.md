@@ -1,6 +1,6 @@
 # Northeast expansion: plan
 
-Written 2026-12-21. A plan waiting for Hayden's approval. No record from another state is in the database yet.
+Written 2026-12-21. Hayden approved stages 1 and 2 on 2026-12-22, and both are built: the site opens on the region, and Connecticut is live. Stages 3 to 7 wait for approval.
 
 ## The short version
 

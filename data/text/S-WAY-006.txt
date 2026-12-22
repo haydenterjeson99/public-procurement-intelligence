@@ -1,0 +1,64 @@
+# S-WAY-006: 2022 Adopted Budget detail, eval/runs/2026-12-22-batch4/wayne/raw/81cbee8d65e18796.aspx
+----- [PDF page 423, layout text] -----
+Wayne County, NY
+NEXT YEAR BUDGET DETAIL REPORT
+  PROJECTION: 2022          2022 Wayne County Budget
+
+ACCOUNTS FOR:
+General Fund                                                        VENDOR   QUANTITY   UNIT COST   2022 Adopted
+A36404   54230 - Telephone                                                                                23,343.00 *
+                   Annual Telephone charges for 19                              19.00      249.00          4,731.00
+                   Emergency Management PBX Lines.
+                   Monthly charge for Verizon Sub-account                       12.00    1,050.00         12,600.00
+                   315 946-9721 352 with long distance
+                   charges
+                   Verizon Copper Line 315-331-6964                             12.00       43.00            516.00
+                   Brantling
+                   AT&T long distance charges for                               12.00       43.00            516.00
+                   315-331-6964 Brantling
+                   Cell phone charges for Director                              12.00       63.00            756.00
+                     315-521-2490
+
+                         Emergency Management Air Card                          12.00       43.00            516.00
+                           315-573-4382
+
+                         Satellite Phone                                        12.00       94.00          1,128.00
+                         Time Warner NY Cable charges                           12.00      215.00          2,580.00
+                           Required in New EOC for media
+                           monitoring and rumor control.
+
+
+A36404      54300 - Insurance                                                                              4,100.00 *
+                      Insurance Chargebacks                                      1.00    4,100.00          4,100.00
+
+
+A36404      54400 - Contracted Services                                                                  182,596.00 *
+                      Postage Meter Rental                                       1.00      130.00            130.00
+                        Shared cost
+
+                         Toshiba Copier Lease                                    1.00    2,466.00          2,466.00
+                           Paid with Nuclear Facility Support
+                           funds.
+                         Service Contract on HP Plotter                          1.00    1,000.00          1,000.00
+                         Pictometry imagery                                      1.00   88,000.00         88,000.00
+                           Offered no-interest financing of
+                           flyover.
+                         Upgrade of Emergency Operations Center                  1.00   75,000.00         75,000.00
+                         Video Presentation System to current
+                         technology to accomodate HDMI
+                           Computer video technology continues to
+                           advance. Current technology is
+                           becoming outdated. This facility and
+                           equipment is used by most county
+                           departments.
+                         ID Capture Devices and Software Upgrade                 1.00   16,000.00         16,000.00
+                           Current equipment and software is
+                           obsolete
+
+
+
+
+Report generated: 12/09/2021 11:17                                                                                      Page   186
+User:             samsbw
+Program ID:       bgnyrpts
+
