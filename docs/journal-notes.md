@@ -91,3 +91,24 @@ What failed
 
 Open questions
 - Is it fair to compare Erie's ceiling per square mile with the state program, when Erie's price includes a viewer and three flights?
+
+## For 2026-12-21 (scans, New York City, batch 3, the northeast plan)
+
+What was tried
+- Retested the changed extraction prompt on the 15 fixed documents before using it. It lost one $9,100 fact; one added sentence got it back.
+- Added a free scan reader. It found Chautauqua's 2016 state upgrade in a scanned journal.
+- Searched five counties with no state imagery contract over $25,000.
+
+What the sources showed
+- Three of the five had bought imagery: Steuben and Niagara from EagleView, Chautauqua through the state.
+- Chautauqua's upgrades cost $10,400 and $21,000. The state's contract database starts above $25,000, so it never showed them.
+- New York City buys Nearmap through resellers.
+
+What failed
+- Monroe County's price is still missing after four budgets and 1,797 scanned pages.
+- Broome: nothing found. Rensselaer: a Pictometry system named in the budgets, no price.
+- 13 of 41 county sites refuse AI tools.
+
+Open questions worth a sentence
+- How many other counties have small upgrades the state database leaves out?
+- Connecticut publishes each payment with its contract number. Is a whole state easier than one New York county?
