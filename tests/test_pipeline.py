@@ -83,12 +83,15 @@ class TestRealData(Base):
         paid = con.execute("""SELECT e.event_id, e.amount_type, s.title, s.source_id FROM events e
                               JOIN evidence v USING (event_id) JOIN source_documents s USING (source_id)
                               WHERE e.stage = 'paid' AND v.field = 'amount'""").fetchall()
+        single = [r for r in paid if "/payment-" in r[0]]  # ledger payments have their own test below
+        paid = [r for r in paid if r not in single]
+        self.assertEqual({r[3] for r in single}, {"S-CTS-001"})
         self.assertEqual(len(paid), 3)
         for event_id, amount_type, title, source_id in paid:
             self.assertEqual(amount_type, "payment")
             self.assertTrue("Spending to Date" in title or source_id == "S-DUT-003", event_id)
         county_paid = con.execute("""SELECT e.event_id FROM events e JOIN projects p USING (project_id)
-                                     WHERE e.stage = 'paid' AND p.buyer_org_id <> 'org-nys-its'""").fetchall()
+                                     WHERE e.stage = 'paid' AND p.buyer_org_id NOT IN ('org-nys-its', 'org-ct-opm')""").fetchall()
         self.assertEqual(county_paid, [("dut-2020-orthophotography/spent-to-date-2020-08-31",)])
         # spending does not change contract amounts
         self.assertEqual(float(con.execute("SELECT original_amount + amendment_amount FROM contracts WHERE contract_number='C000567'").fetchone()[0]), 7580000.0)
@@ -96,10 +99,40 @@ class TestRealData(Base):
     def test_every_place_comes_from_civil_boundaries(self):
         db = shared_db()
         con = duckdb.connect(db, read_only=True)
-        counts = dict(con.execute("SELECT kind, count(*) FROM jurisdictions GROUP BY kind").fetchall())
-        self.assertEqual(counts, {"state": 1, "county": 62, "city": 62, "town": 933, "village": 532})
+        counts = {}
+        for st, kind, n in con.execute("SELECT state, kind, count(*) FROM jurisdictions GROUP BY ALL").fetchall():
+            counts.setdefault(st, {})[kind] = n
+        self.assertEqual(counts["ny"], {"state": 1, "county": 62, "city": 62, "town": 933, "village": 532})
+        # 169 Connecticut towns: 149 on their own, 20 that share their limits with a city or borough
+        self.assertEqual(counts["ct"], {"state": 1, "planning_region": 9, "town": 149, "city": 20, "borough": 10})
         missing = con.execute("SELECT count(*) FROM jurisdictions WHERE kind <> 'state' AND boundary_source IS NULL").fetchone()[0]
         self.assertEqual(missing, 0)
+
+    def test_ledger_payments_match_the_contract_reports(self):
+        # The state's yearly contract reports print the total paid by each June 30. The payments
+        # copied from the ledger must add up to the same figures.
+        con = duckdb.connect(shared_db(), read_only=True)
+        for day, printed in (("2023-06-30", 1462814), ("2024-06-30", 2331778), ("2025-06-30", 2592995), ("2026-06-30", 4611414)):
+            total = con.execute("""SELECT sum(amount) FROM events WHERE identifier = '23OPM0266AA' AND stage = 'paid'
+                                   AND event_date <= CAST(? AS DATE)""", [day]).fetchone()[0]
+            self.assertAlmostEqual(float(total), printed, delta=1)
+
+    def test_states_are_never_mixed(self):
+        con = duckdb.connect(shared_db(), read_only=True)
+        self.assertEqual(con.execute("SELECT count(*) FROM project_states WHERE state IS NULL").fetchone()[0], 0)
+        self.assertEqual({r[0] for r in con.execute("SELECT DISTINCT state FROM contracts").fetchall()}, {"ny", "ct"})
+        crossed = con.execute("""SELECT count(*) FROM jurisdictions a JOIN jurisdiction_within w USING (jurisdiction_id)
+                                 JOIN jurisdictions b ON b.jurisdiction_id = w.within_id WHERE a.state <> b.state""").fetchone()[0]
+        self.assertEqual(crossed, 0)
+
+    def test_connecticut_borough_lies_in_its_town(self):
+        con = duckdb.connect(shared_db(), read_only=True)
+        got = dict(con.execute("""SELECT jurisdiction_id, contained_in_id FROM jurisdictions
+                                  WHERE state = 'ct' AND contained_in_id IS NOT NULL""").fetchall())
+        self.assertEqual(got["ct-borough-stonington"], "ct-town-stonington")
+        self.assertEqual(got["ct-city-groton"], "ct-town-groton")
+        self.assertEqual(got["ct-borough-woodmont"], "ct-city-milford")
+        self.assertEqual(len(got), 10)
 
     def test_village_spanning_two_towns(self):
         # Ballston Spa lies in the towns of Ballston and Milton (overlapping geographies).
@@ -346,8 +379,12 @@ class TestSiteData(unittest.TestCase):
         cls.out = tempfile.mkdtemp()
         cls.records = site_data.export(shared_db(), out_dir=cls.out)
         import json
-        with open(os.path.join(cls.out, "boundaries.json")) as f:
-            cls.boundaries = json.load(f)
+        cls.boundaries = {}
+        for st in ("ny", "ct"):
+            with open(os.path.join(cls.out, "boundaries", st + ".json")) as f:
+                cls.boundaries[st] = json.load(f)
+        with open(os.path.join(cls.out, "region.json")) as f:
+            cls.region = json.load(f)
 
     @classmethod
     def tearDownClass(cls):
@@ -391,6 +428,26 @@ class TestSiteData(unittest.TestCase):
         self.assertEqual(self.records["summaries"]["upcoming_deadlines"]["rows"], [])
 
     def test_boundaries_have_one_shape_per_place(self):
-        ids = [f["properties"]["id"] for f in self.boundaries["features"]]
-        self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(len(ids), 1589)
+        for st, n in (("ny", 1589), ("ct", 188)):
+            ids = [f["properties"]["id"] for f in self.boundaries[st]["features"]]
+            self.assertEqual(len(ids), len(set(ids)))
+            self.assertEqual(len(ids), n)
+            places = {pid for pid, p in self.records["places"].items() if p["state"] == st and p["kind"] != "state"}
+            self.assertEqual(set(ids), places)
+
+    def test_opening_map_shows_every_state_and_which_are_started(self):
+        self.assertEqual([f["properties"]["id"] for f in self.region["features"]], list(self.records["meta"]["states"]))
+        self.assertEqual({k for k, s in self.records["meta"]["states"].items() if s["live"]}, {"ny", "ct"})
+
+    def test_same_name_in_two_states_keeps_its_own_records(self):
+        # Greenwich is a town in both states; an open question about one must not show on the other.
+        places = self.records["places"]
+        self.assertEqual(places["ny-town-greenwich"]["name"], places["ct-town-greenwich"]["name"])
+        self.assertEqual(places["ny-town-greenwich"]["leads"], [])
+
+    def test_each_state_counts_only_its_own(self):
+        for st, s in self.records["meta"]["states"].items():
+            if s["live"]:
+                mine = [p for p in self.records["projects"].values() if p["state"] == st]
+                self.assertEqual(s["counts"]["projects"], len(mine))
+                self.assertEqual(s["counts"]["verified_events"], sum(len(p["events"]) for p in mine))

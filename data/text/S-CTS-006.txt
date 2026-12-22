@@ -1,0 +1,718 @@
+# S-CTS-006: PSA annual report fiscal 2026, eval/runs/2026-12-22-batch4/ct-state/raw/4256f3db048d5602.pdf.txt
+----- [excerpt from line 340] -----
+Agency
+Total 
+Contracts General Fund Federal Fund Other Fund₁ Total FY 2026₂
+Cumulative 
+Contract Total 
+Amount₃
+Cumulative 
+Contract Payment₄
+----- [excerpt from line 392] -----
+1. The other fund column can include non-federal grants, pass through state grants, bond funds, and restricted state grants. 
+7
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 449] -----
+TermsPayments
+8
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 504] -----
+Attorney General's Office SHIPMAN & GOODWIN LLP 22OAG2301SG DOC/Violations of Title IX E $0 $0 $11,915 $11,915 7/20/2022 6/30/2027 $39,500 $16,079 $23,422
+9
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 580] -----
+E $0 $17,200 $0 $17,200 3/13/2026 2/5/2027 $25,000 $17,200 $7,800
+10
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 724] -----
+N $0 $1,158,235 $0 $1,158,235 11/19/2025 10/31/2026 $2,006,070 $1,158,235 $847,835
+11
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 855] -----
+E $0 $0 $5,400 $5,400 9/18/2025 1/1/2026 $5,400 $5,400 $0
+12
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 963] -----
+E $800 $0 $0 $800 6/25/2025 9/30/2025 $2,000 $800 $1,200
+13
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 1086] -----
+E $0 $25,500 $0 $25,500 9/1/2025 12/31/2025 $25,500 $25,500 $0
+14
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 1212] -----
+Department of Children and Families CATALYSTCT 25DCF6521AA SFY 25 SEC Liaison E $0 $10,663 $0 $10,663 10/1/2024 9/30/2027 $37,500 $15,281 $22,219
+15
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 1351] -----
+N $0 $39,900 $0 $39,900 7/1/2024 6/30/2027 $59,850 $39,900 $19,950
+16
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 1461] -----
+Department of Children and Families MY PEOPLE COMMUNITY SERVICES 25DCF6545AA Fatherhood Engagement E $0 $0 $5,950 $5,950 4/1/2025 3/31/2026 $5,950 $5,950 $0
+17
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 1554] -----
+N $0 $28,042 $0 $28,042 10/1/2025 9/30/2026 $65,000 $28,042 $36,958
+18
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 1641] -----
+E $8,893 $0 $0 $8,893 8/29/2024 8/8/2026 $36,410 $24,332 $12,078
+19
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 1712] -----
+Department of Development Services MONGILLO & INSLER LLC 24DDS0034OTPSA01 Hearing Officer E $11,950 $0 $0 $11,950 1/1/2025 12/31/2025 $40,000 $14,950 $25,050
+20
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 1852] -----
+FORMATION 25ECD2407PSA01 PSA Consulting svs N $0 $16,000 $25,000 $41,000 11/27/2024 6/30/2025 $125,000 $125,000 $0
+21
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 2033] -----
+E $0 $0 $48 $48 2/15/2022 2/14/2030 $21,600 $3,444 $18,156
+22
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 2227] -----
+E $6,000 $5,250 $0 $11,250 7/1/2023 9/30/2026 $47,500 $31,125 $16,375
+23
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 2413] -----
+24DEP24277AA WAP Technical Desk Monitor Y $0 $374,490 $0 $374,490 9/11/2024 6/30/2028 $866,404 $509,499 $356,905
+24
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 2536] -----
+N $0 $284,403 $0 $284,403 6/2/2025 12/31/2029 $2,000,000 $372,147 $1,627,853
+25
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 2655] -----
+18DOH0001PS Homeless Prevention Response Y $0 $0 $1,344,990 $1,344,990 8/8/2018 12/31/2032 $12,006,128 $11,792,490 $213,638
+26
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 2768] -----
+E $10,000 $0 $0 $10,000 7/1/2025 6/30/2027 $20,000 $10,000 $10,000
+27
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 2929] -----
+BHCARE INC 24MHA1071A FY24 JUUL Settlement Y $0 $0 $209,000 $209,000 $45,429 $46,568 $546,000 $334,000 $212,000
+28
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 3090] -----
+N $0 $262,190 $0 $262,190 7/1/2018 6/30/2027 $1,979,424 $1,645,555 $333,869
+29
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 3282] -----
+DARREN VOLPE 24MHA1003 Neurology Clinics N $30,525 $0 $0 $30,525 7/1/2023 6/30/2027 $263,700 $121,825 $141,875
+30
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 3465] -----
+E $0 $20,000 $0 $20,000 8/1/2025 9/30/2025 $20,000 $20,000 $0
+31
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 3647] -----
+RUSHFORD CENTER INC 22MHA1022 PCC Part B Y $6,763 $125,000 $0 $131,763 7/1/2021 6/30/2026 $664,550 $664,550 $0
+32
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 3838] -----
+N $0 $0 $20,000 $20,000 2/1/2026 6/30/2027 $100,000 $20,000 $80,000
+33
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 3994] -----
+24MHA1074 FY24 JUUL Settlement N $0 $0 $209,000 $209,000 5/1/2024 6/30/2027 $721,000 $509,000 $212,000
+34
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 4146] -----
+Department of Public Health BHCARE INC DPH20250047PSA Workforce Development Y $0 $8,099 $0 $8,099 12/1/2024 12/31/2026 $190,000 $52,434 $137,566
+35
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 4215] -----
+Department of Public Health ICF MACRO INC DPH20260045PSA Behavioral Risk Factor Surveys N $7,500 $523,750 $42,750 $574,000 2/1/2026 2/28/2027 $1,434,866 $574,000 $860,866
+36
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 4290] -----
+Department of Public Health WATERBURY TOWN TREASURER DPH20260044PSA Drinking Water Program Service E $0 $24,500 $0 $24,500 1/1/2026 8/31/2026 $24,500 $24,500 $0
+37
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 4389] -----
+N $379,954 $3,001 $0 $382,955 9/1/2025 8/31/2026 $530,000 $382,955 $147,045
+38
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 4478] -----
+Y $0 $0 $274,000 $274,000 8/15/2025 8/14/2028 $1,200,000 $274,000 $926,000
+39
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 4557] -----
+Office of Early Childhood EASTCONN 26OECENDP1ECN LGP LNA Support N $0 $0 $45,333 $45,333 3/1/2026 8/31/2026 $68,000 $45,333 $22,667
+40
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 4624] -----
+Office of Early Childhood TRIBECCA SYSTEMS LLC 24OECHSCP1TSL CT HSCO TA Database N $0 $105,564 $0 $105,564 11/1/2024 1/31/2027 $368,566 $368,566 $0
+41
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 4738] -----
+N $430,000 $0 $0 $430,000 2/4/2026 6/30/2026 $430,000 $430,000 $0
+42
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 4861] -----
+E $42,919 $0 $0 $42,919 7/1/2025 6/30/2026 $50,000 $42,919 $7,081
+43
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 4989] -----
+E $0 $0 $2,400 $2,400 $45,978 $46,203 $10,000 $2,400 $7,600
+44
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 5087] -----
+E $0 $0 $10,390 $10,390 7/1/2025 6/30/2026 $21,590 $10,390 $11,200
+OHE TOTAL 84 $577,081 $6,000 $483,649 $1,066,730 $1,763,185 $1,071,900 $691,285
+Office of Policy & Management DEWBERRY ENGINEERS INC 23OPM0266AA Statewide Aerial Imagery Y $0 $2,018,419 $0 $2,018,419 2/1/2023 6/30/2027 $5,732,123 $4,611,414 $1,120,709
+Office of Policy & Management ENVIRONMENTAL PARTNERS LLC 07OPM3094AA Environmental Engineering - AL Y $3,240 $0 $10,080 $13,320 6/11/2007 4/20/2027 $531,397 $464,122 $67,275
+Office of Policy & Management FTI CONSULTING INC 25OPM0200AA OTG Healthcare System Consulti N $639,490 $0 $0 $639,490 1/24/2025 1/30/2028 $1,500,000 $1,386,246 $113,754
+Office of Policy & Management HONEST DATA LLC 24OPM0285AA P20 Data Privacy & Security N $31,650 $193,950 $0 $225,600 1/10/2025 9/24/2027 $632,000 $331,800 $300,200
+----- [excerpt from line 5099] -----
+Office of Policy & Management RICHARD GOLD LLC 20OPM0245AA P20 WIN NON_COMPETITIVE N $0 $26,400 $0 $26,400 12/18/2020 9/25/2027 $167,000 $129,700 $37,300
+45
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 5150] -----
+Office of the State Treasurer K2 D&S MANAGEMENT CO LLC 23OTT0917PFM Investment Management Y $0 $0 $3,522,897 $3,522,897 6/15/2021 12/15/2026 $13,500,000 $11,643,507 $1,856,493
+46
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 5211] -----
+Secretary of the State REBECCA DORSEY 26SOS0004RD Outreach Events Representative E $605 $0 $0 $605 5/1/2026 10/31/2026 $10,000 $605 $9,395
+47
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 5300] -----
+Y $0 $4,250 $0 $4,250 3/18/2024 2/28/2026 $135,000 $21,700 $113,300
+48
+Agency Supplier Name Contract ID # Contract Description Competitive1 General Fund Federal Fund Other Fund2 Total FY 20263
+Contract 
+Begin Date
+Contract 
+Expire Date
+Cumulative 
+Contract Total 
+Amount4
+Cumulative 
+Contract 
+----- [excerpt from line 5424] -----
+1. The other fund column can include non-federal grants, pass through state grants, bond funds, and restricted state grants.
+Cumulative 
+Contract Total 
+Amount₃
+Cumulative 
+Contract 
+----- [excerpt from line 5431] -----
+Cumulative 
+Contract Balance 
+Remaining₅General Fund Federal Fund Other Fund1 Total FY 20262
+2. The total FY 2026 column represents total payments for the combined general fund, federal fund, and other fund.
+3. The cumulative contract total amount is an estimate of what the contract will cost throughout the entirety of its term.
+50
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 
+----- [excerpt from line 5490] -----
+FY 2026 Consultant Agreement Detail by Agency
+51
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 
+----- [excerpt from line 5537] -----
+Department of Transportation ANKURA CONSULTING GROUP LLC 18DOT0153AA Agreement No. 1.17-01(19) Y $0 $0 $155,323 $155,323 2/1/2019 1/31/2034 $4,291,384 $1,185,922 $3,105,462
+52
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 
+----- [excerpt from line 5586] -----
+Department of Transportation BL COMPANIES CONNECTICUT INC 12DOT0184AA 2.07-05(12) Task Order Y $0 $0 $47 $47 4/1/2012 4/2/2026 $6,000,000 $2,524,043 $3,475,957
+53
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 
+----- [excerpt from line 5625] -----
+Department of Transportation CDR MAGUIRE INC 14DOT0196AA 3.03-01(14) T.O. Env. Y $0 $0 $36,688 $36,688 5/1/2014 12/31/2030 $10,000,000 $8,685,095 $1,314,905
+54
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 
+----- [excerpt from line 5698] -----
+Department of Transportation FUSS & O'NEILL INC 17DOT0120AA 1.27-03(17) Task Order Y $0 $0 $335,471 $335,471 3/15/2017 12/31/2030 $4,000,000 $3,351,451 $648,549
+55
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 
+----- [excerpt from line 5741] -----
+Y $0 $0 $2,530,100 $2,530,100 10/5/2021 10/5/2030 $8,432,237 $2,530,100 $5,902,137
+56
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 
+----- [excerpt from line 5794] -----
+Department of Transportation GREENMAN PEDERSEN INC 25DOT0322AA CEI 25DOT0322AA Y $0 $0 $931,233 $931,233 4/22/2025 5/25/2035 $5,278,548 $931,233 $4,347,315
+57
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 
+----- [excerpt from line 5841] -----
+Department of Transportation HNTB CORPORATION 26DOT0001AA CEI Waterbury RR 26DOT0001AA Y $0 $0 $739,645 $739,645 7/19/2025 7/18/2035 $9,838,643 $739,645 $9,098,998
+58
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 
+----- [excerpt from line 5886] -----
+Department of Transportation KEVILLE ENTERPRISES INC 25DOT0042AA 9.13-01(24) 0172-0524 Y $0 $0 $935,715 $935,715 10/1/2024 9/30/2034 $2,290,980 $1,034,324 $1,256,656
+59
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 
+----- [excerpt from line 5941] -----
+19DOT0116AA Stamford Transportation Center Y $0 $0 $102,789 $102,789 6/3/2019 12/31/2030 $21,000,000 $2,387,069 $18,612,931
+60
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 
+----- [excerpt from line 6004] -----
+Department of Transportation SLR INTERNATIONAL CORPORATION 17DOT0042AB 4.01-01(21) Y $0 $0 $295,241 $295,241 12/1/2016 11/30/2030 $3,970,834 $2,268,490 $1,702,343
+61
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 
+----- [excerpt from line 6047] -----
+Department of Transportation STV INCORPORATED 24DOT0007AA CEI Y $0 $0 $1,539,969 $1,539,969 9/20/2023 8/31/2033 $7,799,373 $4,094,921 $3,704,452
+62
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 
+----- [excerpt from line 6104] -----
+Department of Transportation TRC ENVIROMENTAL CORPORATION 24DOT0097AA TO Asbestos Enviro services Y $0 $0 $2,180,581 $2,180,581 11/1/2023 10/31/2033 $15,000,000 $4,112,335 $10,887,665
+63
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 
+----- [excerpt from line 6143] -----
+Department of Transportation VANASSE HANGEN BRUSTLIN INC 22DOT0007AB Task Order 22DOT0007AB Y $0 $0 $166,784 $166,784 9/15/2021 9/14/2031 $2,000,000 $195,639 $1,804,361
+64
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 
+----- [excerpt from line 6198] -----
+Department of Transportation WSP USA INC 18DOT0098AB Des. Svcs bridge rehab & repla Y $0 $0 $941,169 $941,169 3/1/2018 9/29/2026 $5,234,643 $2,982,956 $2,251,687
+65
+Agency Supplier Name Contract ID Contract Description Competitive General Fund Federal Fund Other Fund 1 Total FY 20262 Contract Begin Date Contract Expire Date
+Cumulative 
+Contract Total 
+Amount3
+Cumulative 
+Contract 

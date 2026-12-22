@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>New York public imagery purchases</title>
+<title>Public imagery purchases in the Northeast</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -16,7 +16,7 @@
     <div class="logo" aria-hidden="true">PI</div>
     <div>
       <div class="htitle">Public imagery purchases</div>
-      <div class="hsub">What New York governments pay for aerial imagery, from public records</div>
+      <div class="hsub" id="hsub">What Northeast governments pay for aerial imagery, from public records</div>
     </div>
   </div>
   <span class="stamp" id="last-checked"></span>
@@ -31,8 +31,8 @@
 
 <main>
   <div class="mast">
-    <p class="eyebrow">New York State · counties, cities, towns and villages</p>
-    <h1>Who buys aerial imagery in New York, and for how much.</h1>
+    <p class="eyebrow" id="place-line">New York and Connecticut started</p>
+    <h1 id="title-line">Who buys aerial imagery in the Northeast, and for how much.</h1>
     <p class="headline" id="headline">This page is a view of an open database of public records. Every amount links to the record it came from, and estimates, approvals, contracts and payments are kept apart. <a href="#view=database" data-view-go="database">Open the database</a>.</p>
   </div>
 
@@ -41,16 +41,18 @@
   <section id="view-map" class="view" aria-label="Map">
     <div class="map-col">
       <div class="controls">
-        <label for="county-select" class="eyebrow">County</label>
-        <select id="county-select"><option value="">All of New York</option></select>
+        <span class="pick"><label for="state-select" class="eyebrow">State</label>
+          <select id="state-select"><option value="">Whole region</option></select></span>
+        <span class="pick" id="county-pick" hidden><label for="county-select" class="eyebrow" id="county-label">County</label>
+          <select id="county-select"></select></span>
         <button id="back" type="button" class="ghost" hidden>Back to the state</button>
-        <fieldset id="color-mode">
+        <fieldset id="color-mode" hidden>
           <legend class="eyebrow">Color by</legend>
           <label><input type="radio" name="mode" value="records" checked> Records</label>
           <label><input type="radio" name="mode" value="coverage"> Coverage</label>
         </fieldset>
       </div>
-      <svg id="map" role="group" aria-label="Map of New York jurisdictions" preserveAspectRatio="xMidYMid meet">
+      <svg id="map" role="group" aria-label="Map of places" preserveAspectRatio="xMidYMid meet">
         <defs>
           <pattern id="hatch" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)">
             <rect width="6" height="6" class="hatch-bg"></rect>

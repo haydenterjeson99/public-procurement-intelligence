@@ -1,6 +1,6 @@
 # Places, organizations and name aliases. Hand-maintained.
-# Every jurisdiction listed here must match NYS civil boundaries (kind, county, town);
-# the build checks this. The rest of the state's 1,589 places come from data/boundaries/.
+# Every jurisdiction listed here must match the boundary files (kind, county, town);
+# the build checks this. All other places come from data/boundaries/.
 
 jurisdictions:
   - {id: ny-state, name: New York State, kind: state}
@@ -48,6 +48,8 @@ organizations:
   - {id: org-jamestown-bpu, name: City of Jamestown Board of Public Utilities, kind: city_government, jurisdiction: ny-city-jamestown}
   - {id: org-north-chautauqua-lake-sewer-district, name: North Chautauqua Lake Sewer District, kind: authority}
   - {id: org-south-center-chautauqua-lake-sewer-districts, name: South & Center Chautauqua Lake Sewer Districts, kind: authority}
+  - {id: org-ct-opm, name: Connecticut Office of Policy and Management, kind: state_agency, jurisdiction: ct-state}
+  - {id: org-dewberry, name: Dewberry Engineers Inc, kind: vendor}
 
 aliases:
   "ALBANY COUNTY OF": org-albany-county
@@ -90,3 +92,9 @@ coverage:
   - {jurisdiction: ny-county-broome, source_type: legislature journals and budget, date_from: 2020-01-01, date_to: 2026-12-21, last_success: 2026-12-21, status: partial, gaps: "Batch 3: 2020, 2021 and 2023 journals, 2025 recommended budget and 2026-2031 capital plan searched, no imagery purchase; 2016 to 2019, 2022 and 2024 to 2026 resolutions not read; the 2018 journal is a 618-page scan"}
   - {jurisdiction: ny-county-broome, source_type: county document portal, last_success: 2026-12-21, status: blocked, gaps: "pav.broomecountyny.gov robots.txt timed out, so tools/fetch.py did not fetch"}
   - {jurisdiction: ny-county-rensselaer, source_type: "legislature journals, packets and budgets", date_from: 2016-01-01, date_to: 2026-12-21, last_success: 2026-12-21, status: partial, gaps: "Batch 3: 2021 and 2026 budgets name a Pictometry system, no amount; about half of the 2016 journal is scanned pages not read; 2017 to 2020, 2022 and 2025 not read"}
+  - {jurisdiction: ct-state, source_type: "state payment ledger, contract reports and imagery program pages", date_from: 2023-02-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "One contract followed (23OPM0266AA); the bid documents, the signed contract and statewide flights before 2023 not found or not searched"}
+  - {jurisdiction: ct-region-capitol, source_type: council of governments website, last_success: 2026-12-22, status: blocked, gaps: "crcog.org refuses AI tools"}
+  - {jurisdiction: ct-region-south-central-connecticut, source_type: council of governments website, last_success: 2026-12-22, status: blocked, gaps: "scrcog.org refuses AI tools"}
+  - {jurisdiction: ct-city-stamford, source_type: city website, last_success: 2026-12-22, status: blocked, gaps: "stamfordct.gov refuses AI tools"}
+  - {jurisdiction: ct-city-new-haven, source_type: city website, last_success: 2026-12-22, status: blocked, gaps: "newhavenct.gov refuses AI tools"}
+  - {jurisdiction: ct-city-hartford, source_type: city website, last_success: 2026-12-22, status: blocked, gaps: "hartfordct.gov refuses AI tools"}

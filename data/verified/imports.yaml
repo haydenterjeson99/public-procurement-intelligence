@@ -22,6 +22,11 @@ openbook:
     product_category_rules:
       - {match: ".*", category: imagery_and_lidar}
 
+# Single payments copied from a state's public ledger. The snapshot holds every ledger row for one
+# contract number, so nothing here is guessed from a vendor's name. The count and total are checked.
+ledger_payments:
+  - {snapshot: data/snapshots/ct-ledger-23OPM0266AA-2026-12-22.json, source: S-CTS-001, checked: 2026-12-22, project: ct-2023-statewide-imagery, contract: 23OPM0266AA, payer: org-ct-opm, payee: org-dewberry, expect_payments: 11, expect_total: 4984983.86}
+
 # Cumulative state payments on ITS's own vendor contracts, read from saved Open Book result
 # pages ("Spending to Date"). Each becomes one paid event dated the day checked; it is a
 # running total, not a single payment. County revenue agreements are not listed here:

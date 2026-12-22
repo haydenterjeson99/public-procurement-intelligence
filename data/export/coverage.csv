@@ -1,4 +1,10 @@
 jurisdiction_id,source_type,date_from,date_to,last_success,status,gaps
+ct-city-hartford,city website,,,2026-12-22,blocked,hartfordct.gov refuses AI tools
+ct-city-new-haven,city website,,,2026-12-22,blocked,newhavenct.gov refuses AI tools
+ct-city-stamford,city website,,,2026-12-22,blocked,stamfordct.gov refuses AI tools
+ct-region-capitol,council of governments website,,,2026-12-22,blocked,crcog.org refuses AI tools
+ct-region-south-central-connecticut,council of governments website,,,2026-12-22,blocked,scrcog.org refuses AI tools
+ct-state,"state payment ledger, contract reports and imagery program pages",2023-02-01,2026-12-22,2026-12-22,partial,"One contract followed (23OPM0266AA); the bid documents, the signed contract and statewide flights before 2023 not found or not searched"
 ny-city-albany,council agendas (CivicPlus),2016-01-01,2026-12-06,2026-12-06,partial,Keyword search only; 'aerial' hits unread
 ny-city-new-york,Checkbook NYC payments,,,2026-12-21,blocked,"checkbooknyc.com answers 403 for robots.txt, treated as a refusal; city payments not read"
 ny-city-new-york,City Record notices (NYC Open Data),2016-01-01,2026-12-21,2026-12-21,partial,"Keyword searches for aerial imagery, Pictometry, Nearmap, lidar and planimetric, plus notice titles for orthoimagery and EagleView; small purchases are not advertised"

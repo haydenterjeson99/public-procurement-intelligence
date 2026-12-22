@@ -7,13 +7,14 @@ CREATE TABLE schema_version (version INTEGER, built_at TIMESTAMP, notes VARCHAR)
 CREATE TABLE jurisdictions (
     jurisdiction_id   VARCHAR PRIMARY KEY,      -- e.g. ny-county-albany, ny-town-bethlehem
     name              VARCHAR NOT NULL,
-    kind              VARCHAR NOT NULL CHECK (kind IN ('state','county','city','town','village','nyc_borough')),
-    county_id         VARCHAR,                  -- county the place lies in (NULL for state and counties)
-    contained_in_id   VARCHAR,                  -- town that contains a village; NULL otherwise
+    kind              VARCHAR NOT NULL CHECK (kind IN ('state','county','planning_region','city','town','village','borough')),
+    county_id         VARCHAR,                  -- county or planning region the place lies in (NULL for states and those)
+    contained_in_id   VARCHAR,                  -- town that contains a village or borough; NULL otherwise
     fips              VARCHAR,
-    boundary_source   VARCHAR,                  -- filled in Session 3 from NYS civil boundaries
+    boundary_source   VARCHAR,                  -- NYS civil boundaries, or Census boundaries for other states
     boundary_vintage  VARCHAR,
-    notes             VARCHAR
+    notes             VARCHAR,
+    state             VARCHAR NOT NULL          -- ny, ct, ... (pipeline/states.yaml)
 );
 
 -- Every town and county a place lies in, from NYS civil boundaries. A village can span
@@ -50,7 +51,8 @@ CREATE TABLE source_documents (
     format            VARCHAR,
     sha256_16         VARCHAR,                  -- first 16 hex chars of the file's SHA-256
     needs_ocr         BOOLEAN,
-    notes             VARCHAR
+    notes             VARCHAR,
+    state             VARCHAR NOT NULL          -- the state whose records it belongs to
 );
 
 -- One row per fetch. Session 1 recorded one fetch per source.
@@ -147,8 +149,13 @@ CREATE TABLE searches (
 
 CREATE TABLE leads (
     lead_id VARCHAR PRIMARY KEY, opened DATE, jurisdiction VARCHAR, question VARCHAR,
-    why_it_matters VARCHAR, next_source VARCHAR, foil_only VARCHAR, status VARCHAR
+    why_it_matters VARCHAR, next_source VARCHAR, foil_only VARCHAR, status VARCHAR, state VARCHAR NOT NULL
 );
+
+-- The state each purchase belongs to: the state its buyer governs in.
+CREATE VIEW project_states AS
+SELECT p.project_id, j.state
+FROM projects p JOIN organizations o ON o.org_id = p.buyer_org_id LEFT JOIN jurisdictions j ON j.jurisdiction_id = o.jurisdiction_id;
 
 -- Each contract counted once, however many documents mention it.
 CREATE VIEW contracts AS
@@ -160,8 +167,9 @@ SELECT e.identifier AS contract_number,
        sum(CASE WHEN e.stage = 'amended' THEN coalesce(e.amount, 0) ELSE 0 END) AS amendment_amount,
        min(e.term_start) AS term_start,
        max(e.term_end) AS term_end,
-       count(*) AS event_rows
-FROM events e JOIN projects p USING (project_id)
+       count(*) AS event_rows,
+       any_value(s.state) AS state
+FROM events e JOIN projects p USING (project_id) JOIN project_states s USING (project_id)
 WHERE e.stage IN ('contracted','amended') AND e.identifier IS NOT NULL
 GROUP BY e.identifier, p.project_id;  -- contract numbers repeat across agencies, so key on the project too
 
@@ -169,13 +177,13 @@ GROUP BY e.identifier, p.project_id;  -- contract numbers repeat across agencies
 CREATE VIEW comparable_prices AS
 SELECT p.project_id, p.title, c.contract_number, c.original_amount + c.amendment_amount AS total_amount,
        p.area_value, p.area_unit,
-       (c.original_amount + c.amendment_amount) / p.area_value AS price_per_area_unit
+       (c.original_amount + c.amendment_amount) / p.area_value AS price_per_area_unit, c.state
 FROM projects p JOIN contracts c USING (project_id)
 WHERE p.area_value IS NOT NULL AND p.area_source_id IS NOT NULL;
 
 -- Solicitations still open on the day the warehouse is queried. A bid is open only
 -- when a dated official source gives a deadline that has not passed.
 CREATE VIEW open_solicitations AS
-SELECT e.*, p.buyer_org_id, p.product_category
-FROM events e JOIN projects p USING (project_id)
+SELECT e.*, p.buyer_org_id, p.product_category, s.state
+FROM events e JOIN projects p USING (project_id) JOIN project_states s USING (project_id)
 WHERE e.stage = 'solicited' AND e.deadline IS NOT NULL AND e.deadline >= current_date;

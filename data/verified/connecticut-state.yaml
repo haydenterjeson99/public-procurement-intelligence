@@ -1,0 +1,45 @@
+# Connecticut's statewide imagery and lidar contract (flights in spring 2023 and spring 2026).
+# The 11 payments are imported from the state ledger by data/verified/imports.yaml (ledger_payments).
+checked: 2026-12-22
+
+projects:
+  - id: ct-2023-statewide-imagery
+    title: Connecticut statewide imagery and lidar, spring 2023 and spring 2026 flights
+    buyer: org-ct-opm
+    product_category: imagery_and_lidar
+    product_description: "Statewide 3-inch imagery, lidar (QL1), elevation models, building footprints and 3D buildings, flown twice"
+    service_areas: {full: [ct-state], source: S-CTS-002}
+    notes: "Each year's contract report agrees with the ledger: $1,462,814 paid by June 2023, $2,331,778 by June 2024, $2,592,995 by June 2025 and $4,611,414 by June 2026. No price per square mile is worked out, because the contract covers two flights and several products. Towns and councils can buy extras from the same company under their own agreements."
+    events:
+      - id: ct-2023-statewide-imagery/contracted
+        stage: contracted
+        date: 2023-02-01
+        amount: 5224334
+        amount_type: contract_amount
+        identifier: 23OPM0266AA
+        term_start: 2023-02-01
+        term_end: 2027-06-30
+        parties: {buyer: org-ct-opm, vendor: org-dewberry}
+        notes: "Contract total as printed in the fiscal 2023 and 2024 reports. The date is the contract's begin date. Listed as competitively bid."
+        evidence:
+          - {field: amount, source: S-CTS-003, passage: "23OPM0266AA Statewide  Aerial Imagery Services Y $0 $1,462,814 $0 $1,462,814 2/1/2023 6/30/2027 $5,224,334", original_value: "$5,224,334"}
+          - {field: term_end, source: S-CTS-004, passage: "2/1/2023     6/30/2027        $5,224,334        $2,331,778"}
+      - id: ct-2023-statewide-imagery/vendor-announced
+        stage: awarded
+        date: 2023-05-15
+        parties: {buyer: org-ct-opm, vendor: org-dewberry}
+        notes: "Public announcement of the company chosen, posted after the contract began."
+        evidence:
+          - {field: stage, source: S-CTS-002, passage: "The CT GIS Office has selected Dewberry Engineers, Inc. as the vendor that will be acquiring aerial imagery and LiDAR for the entire state"}
+          - {field: event_date, source: S-CTS-002, passage: "May 15, 2023"}
+      - id: ct-2023-statewide-imagery/amended-fy2025
+        stage: amended
+        amount: 507789
+        amount_type: amendment
+        identifier: 23OPM0266AA
+        parties: {buyer: org-ct-opm, vendor: org-dewberry}
+        notes: "Worked out by subtracting two printed contract totals: $5,732,123 in the fiscal 2025 report less $5,224,334 in the fiscal 2024 report. The change was made between July 2024 and June 2025; the amendment itself has not been found (lead L-028)."
+        evidence:
+          - {field: amount, source: S-CTS-005, passage: "Y $0 $261,217 $0 $261,217 2/1/2023 6/30/2027 $5,732,123 $2,592,995 $3,139,129", original_value: "$5,732,123"}
+          - {field: amount, source: S-CTS-004, passage: "2/1/2023     6/30/2027        $5,224,334        $2,331,778", original_value: "$5,224,334"}
+          - {field: amount, source: S-CTS-006, passage: "2/1/2023 6/30/2027 $5,732,123 $4,611,414 $1,120,709", original_value: "$5,732,123"}

@@ -5,6 +5,8 @@ org-chautauqua-county,Chautauqua County,local_government,ny-county-chautauqua,
 org-chemung-county,Chemung County,local_government,ny-county-chemung,created by import
 org-city-of-albany,City of Albany,local_government,ny-city-albany,
 org-cortland-county,Cortland County,local_government,ny-county-cortland,
+org-ct-opm,Connecticut Office of Policy and Management,state_agency,ct-state,
+org-dewberry,Dewberry Engineers Inc,vendor,,
 org-dutchess-county,Dutchess County,local_government,ny-county-dutchess,
 org-eagleview,EagleView,vendor,,Named 'Eagleview' in Erie Resolution 26 of 2026; legal entity not stated there
 org-empire-electronics,"Empire Electronics, Inc.",vendor,,Reseller; named in a 2020 NYC DOT hearing notice for Nearmap

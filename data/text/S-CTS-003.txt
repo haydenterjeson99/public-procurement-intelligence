@@ -1,0 +1,8 @@
+# S-CTS-003: PSA annual report fiscal 2023, eval/runs/2026-12-22-batch4/ct-state/raw/0c683ad71c666c63.pdf.txt
+----- [excerpt from line 3550] -----
+Office of Policy & Management CHRISTINE  GOLDRICK 21OPM0256AA Covid  Fellow N $8,833 $0 $0 $8,833 9/1/2021 6/30/2022 $86,736 $86,736 $0
+Office of Policy & Management CLAIRE  BOTNICK 21OPM0258AA Covid  Fellow N $7,593 $0 $0 $7,593 9/14/2021 6/30/2022 $72,228 $72,228 $0
+Office of Policy & Management DEWBERRY  ENGINEERS INC 23OPM0266AA Statewide  Aerial Imagery Services Y $0 $1,462,814 $0 $1,462,814 2/1/2023 6/30/2027 $5,224,334 $1,462,814 $3,761,521
+Office of Policy & Management ENVIRONMENTAL  PARTNERS LLC 07OPM3094AA Environmental  engineering & 
+environmental site assessment 
+Y $5,895 $0 $21,419 $27,314 6/11/2007 4/30/2024 $476,397 $417,187 $59,210

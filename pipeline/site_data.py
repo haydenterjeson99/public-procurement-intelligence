@@ -1,7 +1,8 @@
 """Write the map's data files from the warehouse.
 
-Output: site/data/records.json (records, coverage, summaries) and site/data/boundaries.json
-(NYS civil boundaries keyed by jurisdiction ID). Called by build.py; can also run alone:
+Output: site/data/records.json (records, coverage, summaries), site/data/region.json (outlines of
+every state on the opening map) and site/data/boundaries/<state>.json (places keyed by jurisdiction
+ID, one file per live state so a visitor downloads only the states they open). Called by build.py; can also run alone:
 .venv/bin/python pipeline/site_data.py
 """
 import datetime as dt, decimal, json, os, re, sys
@@ -15,9 +16,9 @@ import queries  # noqa: E402
 
 STATUS_LABEL = {"reviewed": "Reviewed", "partial": "Partly reviewed", "blocked": "Blocked by site rules",
                 "not_started": "Not started"}
-COUNTY_DEFAULT_NEXT = "County legislature or board resolutions and the county budget (orthoimagery, aerial imagery)"
-MUNI_DEFAULT_NEXT = "Board or council minutes and the adopted budget"
-BLOCKED_NEXT = "The county's own site blocks automated access: read it by hand, or use state records (Open Book)"
+TOP_KINDS = ("county", "planning_region")
+BLOCKED_NEXT_NY = "The county's own site blocks automated access: read it by hand, or use state records (Open Book)"
+BLOCKED_NEXT = "Its own site blocks automated access: read it by hand, or use the state's payment ledger"
 # Open Book result page for one ITS contract (agency code OFT01). Checked 2026-12-06 for X000827 and C000567.
 OPENBOOK_CONTRACT = ("https://wwe2.osc.state.ny.us/transparency/contracts/contractresults.cfm?a=OFT01&ac=&v=&vo=B&cn={}"
                      "&c=-1&selOrigDateChoiceOperator=0&txtOrigFromDate=&txtOrigToDate=&selCTDateChoice=0"
@@ -39,7 +40,7 @@ def rows(con, sql, params=()):
     return [{c: plain(v) for c, v in zip(cols, r)} for r in rel.fetchall()]
 
 
-def coverage_label(kind, cov_rows):
+def coverage_label(kind, cov_rows, unreviewed_top):
     statuses = {c["status"] for c in cov_rows}
     if "reviewed" in statuses:
         return "Reviewed"
@@ -47,15 +48,28 @@ def coverage_label(kind, cov_rows):
         return "Partly reviewed"
     if "blocked" in statuses:
         return "Blocked by site rules"
-    if kind == "county":
-        return "Not reviewed (statewide Open Book list only)"
+    if kind in TOP_KINDS:
+        return unreviewed_top
     return "Not reviewed"
+
+
+def payment_note_ledger(con, st):
+    """States whose ledger lists single payments: count and add them, per contract."""
+    paid = con.execute("""SELECT e.identifier, count(*), sum(e.amount), min(e.event_date), max(e.event_date) FROM events e
+                          JOIN project_states s USING (project_id) WHERE e.stage = 'paid' AND s.state = ?
+                          GROUP BY e.identifier ORDER BY e.identifier""", [st]).fetchall()
+    if not paid:
+        return "No payment record has been found."
+    found = "; ".join(f"contract {r[0]}: {r[1]} payments, ${float(r[2]):,.2f} in all, {r[3]} to {r[4]}" for r in paid)
+    return (f"Payment records found in the state's own ledger ({found}). Every other amount is an estimate, "
+            "authorization or contract amount, as labeled.")
 
 
 def payment_note(con):
     paid = con.execute("""SELECT e.identifier, e.amount, e.event_date, o.name FROM events e
                           JOIN projects p USING (project_id) JOIN organizations o ON o.org_id = p.buyer_org_id
-                          WHERE e.stage = 'paid' ORDER BY e.identifier""").fetchall()
+                          JOIN project_states s USING (project_id)
+                          WHERE e.stage = 'paid' AND s.state = 'ny' ORDER BY e.identifier""").fetchall()
     local = [r for r in paid if r[3] != "NYS Office of Information Technology Services"]
     if not paid:
         return "No payment record has been found. Amounts are estimates, authorizations or contract ceilings as labeled, never payments."
@@ -78,7 +92,7 @@ TABLE_NOTES = {
     "leads": "Questions the records raise that are not answered yet.",
     "searches": "Every search run, including the ones that found nothing.",
     "project_service_areas": "The places a purchase covers, kept apart from who paid.",
-    "jurisdictions": "Every county, city, town and village in New York, from the state's civil boundaries.",
+    "jurisdictions": "Every county, city, town and village in New York and every planning region, town, city and borough in Connecticut, from public boundary files.",
     "jurisdiction_within": "Which towns and counties each place lies in.",
     "merges": "Records folded into another record (the only way an ID leaves the live tables), with the reason.",
 }
@@ -132,6 +146,7 @@ def export(db_path, out_dir=None, site_yaml=None):
         raise RuntimeError(f"site.yaml hides records that are not in the database: {', '.join(unknown)}")
     events = [e for e in events if e["event_id"] not in hidden_events]
 
+    state_of = dict(con.execute("SELECT project_id, state FROM project_states").fetchall())
     projects = {}
     for pr in rows(con, "SELECT * FROM projects ORDER BY project_id"):
         if pr["project_id"] in hidden_projects:
@@ -146,8 +161,10 @@ def export(db_path, out_dir=None, site_yaml=None):
             its = any(pt["org_id"] == "org-nys-its" for pt in pts)
             ob = OPENBOOK_CONTRACT.format(e["identifier"]) if from_openbook and its and e["identifier"] \
                 and re.fullmatch(r"[A-Z]\d{6}", e["identifier"]) else None
-            evs.append(dict(e, evidence=ev, parties=pts, openbook_url=ob))
+            evs.append(dict(e, evidence=ev, parties=pts, openbook_url=ob,
+                            single_payment=e["stage"] == "paid" and "/payment-" in e["event_id"]))
         projects[pr["project_id"]] = {
+            "state": state_of[pr["project_id"]],
             "title": pr["title"], "buyer": buyer["name"], "buyer_jurisdiction": buyer["jurisdiction_id"],
             "product_category": pr["product_category"], "product_description": pr["product_description"],
             "origin": pr["origin"], "notes": pr["notes"],
@@ -164,14 +181,16 @@ def export(db_path, out_dir=None, site_yaml=None):
     for c in rows(con, "SELECT * FROM coverage ORDER BY ALL"):
         cov.setdefault(c["jurisdiction_id"], []).append(c)
     leads = rows(con, "SELECT * FROM leads ORDER BY lead_id")
-    name_to_id = {j["name"]: jid for jid, j in jur.items()}
 
     def leads_for(jid):
-        name = jur[jid]["name"]
-        return [l for l in leads if l["jurisdiction"] and (l["jurisdiction"] == name or l["jurisdiction"].startswith(name + " "))]
+        name, st = jur[jid]["name"], jur[jid]["state"]
+        return [l for l in leads if l["state"] == st and l["jurisdiction"] and (l["jurisdiction"] == name or l["jurisdiction"].startswith(name + " "))]
 
+    import build as B
+    region = B.states()
     places = {}
     for jid, j in jur.items():
+        st = region[j["state"]]
         buyer_of = [pid for pid, p in projects.items() if p["buyer_jurisdiction"] == jid]
         area_of = [pid for pid, p in projects.items() if any(a["jurisdiction"] == jid for a in p["service_areas"])]
         gov = {oid for oid, o in orgs.items() if o["jurisdiction_id"] == jid}
@@ -180,15 +199,15 @@ def export(db_path, out_dir=None, site_yaml=None):
         cr = cov.get(jid, [])
         ls = leads_for(jid)
         if cr and all(c["status"] == "blocked" for c in cr):  # one closed portal does not close the county
-            nxt = BLOCKED_NEXT
+            nxt = BLOCKED_NEXT_NY if j["state"] == "ny" else BLOCKED_NEXT
         elif ls:
             nxt = "; ".join(f"{l['lead_id']}: {l['next_source']}" for l in ls)
         else:
-            nxt = COUNTY_DEFAULT_NEXT if j["kind"] == "county" else MUNI_DEFAULT_NEXT
+            nxt = st["next_top"] if j["kind"] in TOP_KINDS else st["next_place"]
         places[jid] = {
-            "name": j["name"], "kind": j["kind"], "county": j["county_id"], "contained_in": j["contained_in_id"],
+            "state": j["state"], "name": j["name"], "kind": j["kind"], "county": j["county_id"], "contained_in": j["contained_in_id"],
             "within": within.get(jid, []), "notes": j["notes"],
-            "coverage_label": coverage_label(j["kind"], cr),
+            "coverage_label": coverage_label(j["kind"], cr, st["unreviewed_top"]),
             "coverage": [{k: c[k] for k in ("source_type", "date_from", "date_to", "last_success", "status", "gaps")} for c in cr],
             "leads": [{k: l[k] for k in ("lead_id", "question", "next_source", "foil_only", "status")} for l in ls],
             "next_source": nxt,
@@ -200,18 +219,41 @@ def export(db_path, out_dir=None, site_yaml=None):
         res["rows"] = [[plain(v) for v in r] for r in res["rows"]]
     open_solicitations = rows(con, "SELECT * FROM open_solicitations ORDER BY deadline")
     last_checked = con.execute("SELECT max(last_checked) FROM events").fetchone()[0]
-    with open(os.path.join(ROOT, "data", "boundaries", "meta.json")) as f:
-        bmeta = json.load(f)
+    meta_states, shapes = {}, {}
+    count = lambda sql, st: con.execute(sql, [st]).fetchone()[0]
+    for st, s in region.items():
+        if not s["live"]:
+            meta_states[st] = {"name": s["name"], "live": False}
+            continue
+        if st == "ny":
+            brows, _, bmeta = B.load_boundaries()
+            feats = []
+            for layer in ("counties", "cities_towns", "villages"):
+                with open(os.path.join(ROOT, "data", "boundaries", layer + ".geojson")) as f:
+                    feats += json.load(f)["features"]
+            shown = {"publisher": "NYS GIS Clearinghouse, Civil Boundaries Program", "url": bmeta["clearinghouse"]}
+        else:
+            brows, _, bmeta, feats = B.load_census_places(st)
+            shown = {"publisher": bmeta["publisher"], "url": bmeta["url"]}
+        if len(feats) != len(brows):
+            raise RuntimeError(f"{st}: boundary features and IDs are out of step")
+        shapes[st] = {"type": "FeatureCollection", "features": [
+            {"type": "Feature", "properties": {"id": r["id"], "kind": r["kind"]}, "geometry": f["geometry"]}
+            for r, f in zip(brows, feats)]}
+        mine = [p for p in projects.values() if p["state"] == st]
+        meta_states[st] = dict({k: v for k, v in s.items() if k not in ("next_top", "next_place", "unreviewed_top")},
+            boundaries=dict(shown, **{k: bmeta[k] for k in ("publication_date", "retrieved_on", "use_limitation")}),
+            payment_note=payment_note(con) if st == "ny" else payment_note_ledger(con, st),
+            counts={"projects": len(mine), "verified_events": sum(len(p["events"]) for p in mine),
+                    "contracts": count("SELECT count(*) FROM contracts WHERE state = ?", st),
+                    "sources": count("SELECT count(*) FROM source_documents WHERE state = ?", st)})
 
     records = {
         "meta": {
             "last_checked": plain(last_checked),
-            "boundaries": {"publisher": "NYS GIS Clearinghouse, Civil Boundaries Program", "url": bmeta["clearinghouse"],
-                           "publication_date": bmeta["publication_date"], "retrieved_on": bmeta["retrieved_on"],
-                           "use_limitation": bmeta["use_limitation"]},
+            "states": meta_states,
             "counts": {"projects": len(projects), "verified_events": len(events),
                        "contracts": sum(len(v) for v in contracts.values()), "sources": len(sources)},
-            "payment_note": payment_note(con),
             "database": database_meta(con, len(hidden_projects), len(hidden_events)),
         },
         "places": places, "projects": projects, "sources": sources,
@@ -220,21 +262,16 @@ def export(db_path, out_dir=None, site_yaml=None):
     with open(os.path.join(out_dir, "records.json"), "w") as f:
         json.dump(records, f, indent=None, separators=(",", ":"), sort_keys=True)
 
-    # boundaries keyed by jurisdiction ID, in the same order as the build assigns IDs
-    sys.path.insert(0, os.path.join(ROOT, "pipeline"))
-    import build as B
-    brows, _, _ = B.load_boundaries()
-    feats = []
-    for layer in ("counties", "cities_towns", "villages"):
-        with open(os.path.join(ROOT, "data", "boundaries", layer + ".geojson")) as f:
-            feats += json.load(f)["features"]
-    if len(feats) != len(brows):
-        raise RuntimeError("boundary features and IDs are out of step")
-    out = {"type": "FeatureCollection", "features": [
-        {"type": "Feature", "properties": {"id": r["id"], "kind": r["kind"]}, "geometry": f["geometry"]}
-        for r, f in zip(brows, feats)]}
-    with open(os.path.join(out_dir, "boundaries.json"), "w") as f:
-        json.dump(out, f, separators=(",", ":"))
+    os.makedirs(os.path.join(out_dir, "boundaries"), exist_ok=True)
+    for st, fc in shapes.items():
+        with open(os.path.join(out_dir, "boundaries", st + ".json"), "w") as f:
+            json.dump(fc, f, separators=(",", ":"))
+    with open(os.path.join(ROOT, "data", "boundaries", "region.geojson")) as f:
+        outline = {ft["properties"]["GEOID"]: ft["geometry"] for ft in json.load(f)["features"]}
+    with open(os.path.join(out_dir, "region.json"), "w") as f:
+        json.dump({"type": "FeatureCollection", "features": [
+            {"type": "Feature", "properties": {"id": st, "kind": "region_state"}, "geometry": outline[s["fips"]]}
+            for st, s in region.items()]}, f, separators=(",", ":"))
     con.close()
     return records
 

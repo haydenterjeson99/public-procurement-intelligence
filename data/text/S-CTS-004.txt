@@ -1,0 +1,458 @@
+# S-CTS-004: PSA annual report fiscal 2024, eval/runs/2026-12-22-batch4/ct-state/raw/12b86570505abc5e.pdf.txt
+----- [excerpt from line 499] -----
+                                                                                                                               Payments
+                                                                                                                                                                              Cumulative                          Cumulative
+                                                                            Total                                                                                            Contract Total     Cumulative      Contract Balance
+                             Agency                                       Contracts         General Fund           Federal Fund      Other Fund ₁         Total FY 2024 ₂      Amount₃       Contract Payment₄    Remaining₅
+Attorney General's Office                                                     51                    $73,065                     $0       $2,774,369             $2,847,435       $29,182,691       $10,087,050       $19,095,641
+Charter Oak State College                                                      2                         $0                     $0          $65,907                $65,907        $1,209,625           $952,530          $257,095
+Chief Medical Examiner's Office                                                1                    $17,600                     $0                $0               $17,600           $22,150            $17,600            $4,550
+----- [excerpt from line 550] -----
+                                                                                                                                                                                                                              Cumulative       Cumulative        Cumulative
+                                                                                                                                                                                                  Contract      Contract
+                Agency               Supplier Name               Contract ID #        Contract Description        Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total     Contract       Contract Balance
+                                                                                                                                                                                                 Begin Date    Expire Date
+                                                                                                                                                                                                                               Amount4         Payments5         Remaining6
+
+----- [excerpt from line 620] -----
+                                                                                                                                                                                                                                  Cumulative       Cumulative        Cumulative
+                                                                                                                                                                                                      Contract      Contract
+                Agency               Supplier Name              Contract ID #         Contract Description          Competitive1   General Fund    Federal Fund    Other Fund2      Total FY 20243                               Contract Total     Contract       Contract Balance
+                                                                                                                                                                                                     Begin Date    Expire Date
+                                                                                                                                                                                                                                   Amount4         Payments5         Remaining6
+
+----- [excerpt from line 692] -----
+                                                                                                                                                                                                                                    Cumulative        Cumulative        Cumulative
+                                                                                                                                                                                                        Contract      Contract
+                Agency                     Supplier Name            Contract ID #        Contract Description           Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract       Contract Balance
+                                                                                                                                                                                                       Begin Date    Expire Date
+                                                                                                                                                                                                                                     Amount4          Payments5         Remaining6
+
+----- [excerpt from line 771] -----
+                                                                                                                                                                                                                                       Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                           Contract      Contract
+                Agency                         Supplier Name             Contract ID #         Contract Description        Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                          Begin Date    Expire Date
+                                                                                                                                                                                                                                        Amount4         Payments5          Remaining6
+
+----- [excerpt from line 839] -----
+                                                                                                                                                                                                                                              Cumulative        Cumulative         Cumulative
+                                                                                                                                                                                                                  Contract      Contract
+               Agency                          Supplier Name                Contract ID #            Contract Description         Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract        Contract Balance
+                                                                                                                                                                                                                 Begin Date    Expire Date
+                                                                                                                                                                                                                                               Amount4          Payments5          Remaining6
+
+----- [excerpt from line 917] -----
+                                                                                                                                                                                                                                          Cumulative        Cumulative         Cumulative
+                                                                                                                                                                                                              Contract      Contract
+               Agency                           Supplier Name            Contract ID #         Contract Description           Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract        Contract Balance
+                                                                                                                                                                                                             Begin Date    Expire Date
+                                                                                                                                                                                                                                           Amount4          Payments5          Remaining6
+
+----- [excerpt from line 1009] -----
+                                                                                                                                                                                                                                       Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                           Contract      Contract
+               Agency                         Supplier Name              Contract ID #         Contract Description        Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                          Begin Date    Expire Date
+                                                                                                                                                                                                                                        Amount4         Payments5          Remaining6
+
+----- [excerpt from line 1084] -----
+                                                                                                                                                                                                                                          Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                              Contract      Contract
+               Agency                         Supplier Name              Contract ID #         Contract Description           Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                             Begin Date    Expire Date
+                                                                                                                                                                                                                                           Amount4         Payments5          Remaining6
+
+----- [excerpt from line 1165] -----
+                                                                                                                                                                                                                                          Cumulative        Cumulative        Cumulative
+                                                                                                                                                                                                              Contract      Contract
+               Agency                           Supplier Name              Contract ID #        Contract Description          Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract       Contract Balance
+                                                                                                                                                                                                             Begin Date    Expire Date
+                                                                                                                                                                                                                                           Amount4          Payments5         Remaining6
+
+----- [excerpt from line 1248] -----
+                                                                                                                                                                                                                                           Cumulative       Cumulative        Cumulative
+                                                                                                                                                                                                               Contract      Contract
+               Agency                          Supplier Name               Contract ID #         Contract Description          Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total     Contract       Contract Balance
+                                                                                                                                                                                                              Begin Date    Expire Date
+                                                                                                                                                                                                                                            Amount4         Payments5         Remaining6
+
+----- [excerpt from line 1328] -----
+                                                                                                                                                                                                                                        Cumulative        Cumulative         Cumulative
+                                                                                                                                                                                                            Contract      Contract
+               Agency                          Supplier Name            Contract ID #         Contract Description          Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract        Contract Balance
+                                                                                                                                                                                                           Begin Date    Expire Date
+                                                                                                                                                                                                                                         Amount4          Payments5          Remaining6
+
+----- [excerpt from line 1405] -----
+                                                                                                                                                                                                                                       Cumulative       Cumulative        Cumulative
+                                                                                                                                                                                                           Contract      Contract
+               Agency                          Supplier Name             Contract ID #         Contract Description        Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total     Contract       Contract Balance
+                                                                                                                                                                                                          Begin Date    Expire Date
+                                                                                                                                                                                                                                        Amount4         Payments5         Remaining6
+
+----- [excerpt from line 1477] -----
+                                                                                                                                                                                                                                          Cumulative        Cumulative        Cumulative
+                                                                                                                                                                                                              Contract      Contract
+              Agency                          Supplier Name              Contract ID #          Contract Description          Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract       Contract Balance
+                                                                                                                                                                                                             Begin Date    Expire Date
+                                                                                                                                                                                                                                           Amount4          Payments5         Remaining6
+
+----- [excerpt from line 1549] -----
+                                                                                                                                                                                                                                      Cumulative        Cumulative         Cumulative
+                                                                                                                                                                                                          Contract      Contract
+              Agency                         Supplier Name             Contract ID #         Contract Description         Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract        Contract Balance
+                                                                                                                                                                                                         Begin Date    Expire Date
+                                                                                                                                                                                                                                       Amount4          Payments5          Remaining6
+
+----- [excerpt from line 1618] -----
+                                                                                                                                                                                                                                             Cumulative        Cumulative         Cumulative
+                                                                                                                                                                                                                 Contract      Contract
+              Agency                          Supplier Name             Contract ID #         Contract Description             Competitive1   General Fund    Federal Fund    Other Fund2      Total FY 20243                               Contract Total      Contract        Contract Balance
+                                                                                                                                                                                                                Begin Date    Expire Date
+                                                                                                                                                                                                                                              Amount4          Payments5          Remaining6
+
+----- [excerpt from line 1698] -----
+                                                                                                                                                                                                                                         Cumulative        Cumulative        Cumulative
+                                                                                                                                                                                                             Contract      Contract
+              Agency                          Supplier Name           Contract ID #         Contract Description             Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract       Contract Balance
+                                                                                                                                                                                                            Begin Date    Expire Date
+                                                                                                                                                                                                                                          Amount4          Payments5         Remaining6
+
+----- [excerpt from line 1771] -----
+                                                                                                                                                                                                                                         Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                             Contract      Contract
+              Agency                        Supplier Name               Contract ID #        Contract Description          Competitive1   General Fund    Federal Fund    Other Fund2      Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                            Begin Date    Expire Date
+                                                                                                                                                                                                                                          Amount4         Payments5          Remaining6
+
+----- [excerpt from line 1844] -----
+                                                                                                                                                                                                                                          Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                              Contract      Contract
+              Agency                       Supplier Name               Contract ID #         Contract Description           Competitive1   General Fund    Federal Fund    Other Fund2      Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                             Begin Date    Expire Date
+                                                                                                                                                                                                                                           Amount4         Payments5          Remaining6
+
+----- [excerpt from line 1912] -----
+                                                                                                                                                                                                                                     Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                         Contract      Contract
+               Agency                   Supplier Name               Contract ID #         Contract Description         Competitive1   General Fund    Federal Fund    Other Fund2      Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                        Begin Date    Expire Date
+                                                                                                                                                                                                                                      Amount4         Payments5          Remaining6
+
+----- [excerpt from line 1983] -----
+                                                                                                                                                                                                                               Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                   Contract      Contract
+              Agency                        Supplier Name        Contract ID #        Contract Description         Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                  Begin Date    Expire Date
+                                                                                                                                                                                                                                Amount4         Payments5          Remaining6
+
+----- [excerpt from line 2055] -----
+                                                                                                                                                                                                                                  Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                      Contract      Contract
+              Agency                     Supplier Name              Contract ID #        Contract Description         Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                     Begin Date    Expire Date
+                                                                                                                                                                                                                                   Amount4         Payments5          Remaining6
+
+----- [excerpt from line 2126] -----
+                                                                                                                                                                                                                                   Cumulative        Cumulative         Cumulative
+                                                                                                                                                                                                       Contract      Contract
+              Agency                     Supplier Name              Contract ID #         Contract Description         Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract        Contract Balance
+                                                                                                                                                                                                      Begin Date    Expire Date
+                                                                                                                                                                                                                                    Amount4          Payments5          Remaining6
+
+----- [excerpt from line 2199] -----
+                                                                                                                                                                                                                                Cumulative        Cumulative         Cumulative
+                                                                                                                                                                                                    Contract      Contract
+              Agency                    Supplier Name            Contract ID #         Contract Description         Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract        Contract Balance
+                                                                                                                                                                                                   Begin Date    Expire Date
+                                                                                                                                                                                                                                 Amount4          Payments5          Remaining6
+
+----- [excerpt from line 2267] -----
+                                                                                                                                                                                                                                 Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                     Contract      Contract
+              Agency                    Supplier Name              Contract ID #        Contract Description         Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                    Begin Date    Expire Date
+                                                                                                                                                                                                                                  Amount4         Payments5          Remaining6
+
+----- [excerpt from line 2338] -----
+                                                                                                                                                                                                                                  Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                      Contract      Contract
+              Agency                     Supplier Name            Contract ID #          Contract Description         Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                     Begin Date    Expire Date
+                                                                                                                                                                                                                                   Amount4         Payments5          Remaining6
+
+----- [excerpt from line 2409] -----
+                                                                                                                                                                                                                                      Cumulative        Cumulative         Cumulative
+                                                                                                                                                                                                          Contract      Contract
+               Agency                    Supplier Name              Contract ID #        Contract Description           Competitive1   General Fund    Federal Fund    Other Fund2      Total FY 20243                               Contract Total      Contract        Contract Balance
+                                                                                                                                                                                                         Begin Date    Expire Date
+                                                                                                                                                                                                                                       Amount4          Payments5          Remaining6
+
+----- [excerpt from line 2477] -----
+                                                                                                                                                                                                                                Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                    Contract      Contract
+               Agency                 Supplier Name               Contract ID #        Contract Description         Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                   Begin Date    Expire Date
+                                                                                                                                                                                                                                 Amount4         Payments5          Remaining6
+
+----- [excerpt from line 2546] -----
+                                                                                                                                                                                                                                  Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                      Contract      Contract
+               Agency                  Supplier Name               Contract ID #        Contract Description          Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                     Begin Date    Expire Date
+                                                                                                                                                                                                                                   Amount4         Payments5          Remaining6
+
+----- [excerpt from line 2613] -----
+                                                                                                                                                                                                                               Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                   Contract      Contract
+               Agency                 Supplier Name              Contract ID #        Contract Description         Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                  Begin Date    Expire Date
+                                                                                                                                                                                                                                Amount4         Payments5          Remaining6
+
+----- [excerpt from line 2679] -----
+                                                                                                                                                                                                                               Cumulative        Cumulative         Cumulative
+                                                                                                                                                                                                   Contract      Contract
+               Agency                  Supplier Name             Contract ID #        Contract Description         Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract        Contract Balance
+                                                                                                                                                                                                  Begin Date    Expire Date
+                                                                                                                                                                                                                                Amount4          Payments5          Remaining6
+
+----- [excerpt from line 2745] -----
+                                                                                                                                                                                                                                       Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                           Contract      Contract
+                Agency                    Supplier Name                Contract ID #         Contract Description        Competitive1   General Fund    Federal Fund    Other Fund2      Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                          Begin Date    Expire Date
+                                                                                                                                                                                                                                        Amount4         Payments5          Remaining6
+
+----- [excerpt from line 2814] -----
+                                                                                                                                                                                                                                       Cumulative        Cumulative         Cumulative
+                                                                                                                                                                                                           Contract      Contract
+                 Agency                  Supplier Name               Contract ID #         Contract Description          Competitive1   General Fund    Federal Fund    Other Fund2      Total FY 20243                               Contract Total      Contract        Contract Balance
+                                                                                                                                                                                                          Begin Date    Expire Date
+                                                                                                                                                                                                                                        Amount4          Payments5          Remaining6
+
+----- [excerpt from line 2885] -----
+                                                                                                                                                                                                                                Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                    Contract      Contract
+                Agency              Supplier Name                Contract ID #        Contract Description          Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                   Begin Date    Expire Date
+                                                                                                                                                                                                                                 Amount4         Payments5          Remaining6
+
+----- [excerpt from line 2961] -----
+                                                                                                                                                                                                                                    Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                        Contract      Contract
+                Agency               Supplier Name               Contract ID #         Contract Description             Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                       Begin Date    Expire Date
+                                                                                                                                                                                                                                     Amount4         Payments5          Remaining6
+
+----- [excerpt from line 3037] -----
+                                                                                                                                                                                                                                  Cumulative        Cumulative         Cumulative
+                                                                                                                                                                                                      Contract      Contract
+                Agency                Supplier Name             Contract ID #         Contract Description          Competitive1   General Fund    Federal Fund    Other Fund2      Total FY 20243                               Contract Total      Contract        Contract Balance
+                                                                                                                                                                                                     Begin Date    Expire Date
+                                                                                                                                                                                                                                   Amount4          Payments5          Remaining6
+
+----- [excerpt from line 3106] -----
+                                                                                                                                                                                                                            Cumulative        Cumulative        Cumulative
+                                                                                                                                                                                                Contract      Contract
+                Agency                    Supplier Name        Contract ID #        Contract Description        Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract       Contract Balance
+                                                                                                                                                                                               Begin Date    Expire Date
+                                                                                                                                                                                                                             Amount4          Payments5         Remaining6
+
+----- [excerpt from line 3173] -----
+                                                                                                                                                                                                                            Cumulative        Cumulative        Cumulative
+                                                                                                                                                                                                Contract      Contract
+                Agency                Supplier Name           Contract ID #        Contract Description         Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract       Contract Balance
+                                                                                                                                                                                               Begin Date    Expire Date
+                                                                                                                                                                                                                             Amount4          Payments5         Remaining6
+
+----- [excerpt from line 3239] -----
+                                                                                                                                                                                                                                   Cumulative        Cumulative         Cumulative
+                                                                                                                                                                                                       Contract      Contract
+                Agency                   Supplier Name             Contract ID #        Contract Description         Competitive1   General Fund    Federal Fund    Other Fund2      Total FY 20243                               Contract Total      Contract        Contract Balance
+                                                                                                                                                                                                      Begin Date    Expire Date
+                                                                                                                                                                                                                                    Amount4          Payments5          Remaining6
+
+----- [excerpt from line 3266] -----
+Office of Policy & Management   ASEMIO LLC                    24OPM0281AA          Online Portal                          E                    $0          $7,990              $0            $7,990     5/30/2024     10/1/2024           $49,950           $7,990             $41,960
+
+Office of Policy & Management   DEWBERRY ENGINEERS INC        23OPM0266AA          Statewide Aerial Imagery               Y                    $0        $868,965              $0          $868,965      2/1/2023     6/30/2027        $5,224,334        $2,331,778         $2,892,556
+                                                                                   Services
+Office of Policy & Management   ENVIRONMENTAL PARTNERS LLC    07OPM3094AA          Environmental Engineer Assess          Y               $18,540              $0          $4,635           $23,175     6/11/2007     4/20/2027          $476,397         $440,362             $36,035
+                                                                                   Svcs
+----- [excerpt from line 3308] -----
+                                                                                                                                                                                                                                    Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                        Contract      Contract
+                Agency                   Supplier Name             Contract ID #        Contract Description          Competitive1   General Fund    Federal Fund    Other Fund2      Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                       Begin Date    Expire Date
+                                                                                                                                                                                                                                     Amount4         Payments5          Remaining6
+
+----- [excerpt from line 3377] -----
+                                                                                                                                                                                                                                    Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                        Contract      Contract
+                Agency                     Supplier Name          Contract ID #        Contract Description           Competitive1   General Fund    Federal Fund    Other Fund2      Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                       Begin Date    Expire Date
+                                                                                                                                                                                                                                     Amount4         Payments5          Remaining6
+
+----- [excerpt from line 3445] -----
+                                                                                                                                                                                                                                 Cumulative        Cumulative         Cumulative
+                                                                                                                                                                                                     Contract      Contract
+                Agency                    Supplier Name            Contract ID #        Contract Description         Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract        Contract Balance
+                                                                                                                                                                                                    Begin Date    Expire Date
+                                                                                                                                                                                                                                  Amount4          Payments5          Remaining6
+
+----- [excerpt from line 3523] -----
+                                                                                                                                                                                                                                 Cumulative        Cumulative         Cumulative
+                                                                                                                                                                                                     Contract      Contract
+               Agency                    Supplier Name              Contract ID #         Contract Description       Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract        Contract Balance
+                                                                                                                                                                                                    Begin Date    Expire Date
+                                                                                                                                                                                                                                  Amount4          Payments5          Remaining6
+
+----- [excerpt from line 3589] -----
+                                                                                                                                                                                                                                    Cumulative        Cumulative        Cumulative
+                                                                                                                                                                                                        Contract      Contract
+               Agency                    Supplier Name              Contract ID #         Contract Description          Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract       Contract Balance
+                                                                                                                                                                                                       Begin Date    Expire Date
+                                                                                                                                                                                                                                     Amount4          Payments5         Remaining6
+
+----- [excerpt from line 3655] -----
+                                                                                                                                                                                                                                     Cumulative        Cumulative        Cumulative
+                                                                                                                                                                                                         Contract      Contract
+               Agency                    Supplier Name               Contract ID #        Contract Description           Competitive1   General Fund    Federal Fund    Other Fund2    Total FY 20243                               Contract Total      Contract       Contract Balance
+                                                                                                                                                                                                        Begin Date    Expire Date
+                                                                                                                                                                                                                                      Amount4          Payments5         Remaining6
+
+----- [excerpt from line 3726] -----
+                                                                                                                                                                                                                                                                                                Cumulative       Cumulative         Cumulative
+                                                                                                                                                                                                                                                                    Contract      Contract
+                  Agency                                   Supplier Name                         Contract ID #                 Contract Description             Competitive1       General Fund         Federal Fund         Other Fund2          Total FY 20243                               Contract Total     Contract        Contract Balance
+                                                                                                                                                                                                                                                                   Begin Date    Expire Date
+                                                                                                                                                                                                                                                                                                 Amount4         Payments5          Remaining6
+
+----- [excerpt from line 3767] -----
+2. The other fund column can include non-federal grants, pass through grants, bond funds, and restricted state grants.
+
+3. The Total FY2024 Column includes payments for the combined general funds, federal funds, and other sources.
+
+4. The cumulative contract total amount is an estimate of what the contract will cost throughout the entirety of its term.
+
+----- [excerpt from line 3783] -----
+                                                                                                      Payments                                      Cumulative
+                                                                                                                      Cumulative     Cumulative       Contract
+                                                        Total                                                        Contract Total    Contract       Balance
+                Agency                                Contracts General Fund Federal Fund Other Fund1 Total FY 20242    Amount₃      Payments₄      Remaining₅
+Department of Administrative Services                     12        $703,376            $0   $5,124,713   $5,828,089   $120,431,705   $111,955,142     $8,476,563
+Department of Public Health                                1               $0           $0     $865,740     $865,740    $11,035,000     $6,474,133     $4,560,867
+Department of Transportation                             343               $0           $0 $577,216,630 $577,216,630 $4,591,334,646 $2,064,728,056 $2,526,606,590
+----- [excerpt from line 3804] -----
+                                                                                                                                                                                                                                                                      Cumulative
+                                                                                                                                                                                                                                     Cumulative       Cumulative       Contract
+                                                                                                                                                                                                         Contract      Contract     Contract Total     Contract       Remaining
+               Agency                             Supplier Name           Contract ID          Contract Description     Competitive₁   General Fund    Federal Fund     Other Fund 1  Total FY 20242    Begin Date    Expire Date     Amount3         Payments4        Balance5
+Department of Administrative Services   A I ENGINEERS INC             15DAS3038AA       Civil Survey On-Call                Y                     $0               $0         $13,073         $13,073     7/21/2015     6/30/2017          $500,000        $296,854         $203,146
+
+Department of Administrative Services   ALFRED BENESCH & COMPANY      15DAS3050AA       On Call - MDE                        Y                   $0               $0          $19,270        $19,270      8/28/2015    12/15/2020        $1,000,000        $705,846        $294,154
+----- [excerpt from line 3871] -----
+                                                                                                                                                                                                                                                              Cumulative
+                                                                                                                                                                                                                           Cumulative        Cumulative        Contract
+                                                                                                                                                                                               Contract      Contract     Contract Total      Contract        Remaining
+               Agency                  Supplier Name             Contract ID         Contract Description     Competitive₁   General Fund    Federal Fund     Other Fund 1  Total FY 20242    Begin Date    Expire Date     Amount3          Payments4         Balance5
+Department of Transportation   AECOM TECHNICAL SERVICE INC   01DOT0009AB       1.15-01(16) 1.14-01(21)            Y                     $0               $0        $389,416        $389,416     6/15/2001    12/31/2030         $4,331,947       $3,214,063       $1,117,884
+
+Department of Transportation   AECOM TECHNICAL SERVICE INC   06DOT0296AB                                           Y                   $0               $0           $7,850          $7,850     5/31/2003    12/31/2024        $2,920,310        $1,978,441        $941,869
+----- [excerpt from line 3936] -----
+                                                                                                                                                                                                                                                                Cumulative
+                                                                                                                                                                                                                              Cumulative        Cumulative       Contract
+                                                                                                                                                                                                  Contract      Contract     Contract Total      Contract       Remaining
+               Agency                   Supplier Name             Contract ID        Contract Description        Competitive₁   General Fund    Federal Fund     Other Fund 1  Total FY 20242    Begin Date    Expire Date     Amount3          Payments4        Balance5
+Department of Transportation   ARCADIS US INC                 18DOT0152AA       Agree. No. 07.12-01(18)              Y                     $0               $0         $65,283         $65,283      9/1/2018     8/31/2024         $4,125,000        $953,489       $3,171,511
+
+Department of Transportation   ARCHAEOLOGICAL & HISTORICAL    15DOT0177AA       2.09-01(15) Task Order                Y                   $0               $0          $59,945        $59,945       4/1/2015    12/31/2030        $3,000,000         $997,369       $2,002,631
+----- [excerpt from line 4001] -----
+                                                                                                                                                                                                                                                                 Cumulative
+                                                                                                                                                                                                                              Cumulative        Cumulative        Contract
+                                                                                                                                                                                                  Contract      Contract     Contract Total      Contract        Remaining
+               Agency                  Supplier Name              Contract ID         Contract Description       Competitive₁   General Fund    Federal Fund     Other Fund 1  Total FY 20242    Begin Date    Expire Date     Amount3          Payments4         Balance5
+Department of Transportation   BL COMPANIES CONNECTICUT INC   23DOT0066AA       T.O. Hwy Design 23DOT0066AA          Y                     $0               $0         $56,410         $56,410      2/1/2023     1/31/2028         $5,000,000          $56,410       $4,943,591
+
+Department of Transportation   BL COMPANIES CONNECTICUT INC   23DOT0069AA       CLE 23DOT0069AA                       Y                   $0               $0       $3,494,659      $3,494,659      4/1/2023     3/31/2028       $16,500,000        $3,494,659      $13,005,341
+----- [excerpt from line 4067] -----
+                                                                                                                                                                                                                                                                 Cumulative
+                                                                                                                                                                                                                              Cumulative        Cumulative        Contract
+                                                                                                                                                                                                  Contract      Contract     Contract Total      Contract        Remaining
+               Agency                  Supplier Name              Contract ID         Contract Description       Competitive₁   General Fund    Federal Fund     Other Fund 1  Total FY 20242    Begin Date    Expire Date     Amount3          Payments4         Balance5
+Department of Transportation   CLOUGH HARBOUR & ASSOCIATES    17DOT0116AA       1.23-02(17) Task order               Y                     $0               $0        $276,389        $276,389     2/15/2017    12/31/2030         $3,500,000       $1,567,186       $1,932,814
+                               LLP
+Department of Transportation   CLOUGH HARBOUR & ASSOCIATES    20DOT0002AB       3.11-01(20) 8.11-03(22)               Y                   $0               $0       $1,817,044      $1,817,044     10/1/2019     9/30/2023       $19,000,000        $3,794,867      $15,205,133
+----- [excerpt from line 4132] -----
+                                                                                                                                                                                                                                                                Cumulative
+                                                                                                                                                                                                                              Cumulative       Cumulative        Contract
+                                                                                                                                                                                                  Contract      Contract     Contract Total     Contract        Remaining
+               Agency                    Supplier Name            Contract ID         Contract Description       Competitive₁   General Fund    Federal Fund     Other Fund 1  Total FY 20242    Begin Date    Expire Date     Amount3         Payments4         Balance5
+Department of Transportation   FUSS & O'NEILL INC             18DOT0002AA       7.13-01(17)                          Y                     $0               $0        $766,288        $766,288     11/1/2017    12/31/2030       $10,000,000       $3,268,478       $6,731,522
+
+Department of Transportation   FUSS & O'NEILL INC             18DOT0141AA                                             Y                   $0               $0         $513,626       $513,626       7/1/2018     6/30/2023        $4,000,000        $885,972        $3,114,028
+----- [excerpt from line 4197] -----
+                                                                                                                                                                                                                                                               Cumulative
+                                                                                                                                                                                                                             Cumulative       Cumulative        Contract
+                                                                                                                                                                                                 Contract      Contract     Contract Total     Contract        Remaining
+               Agency                  Supplier Name              Contract ID         Contract Description       Competitive₁   General Fund    Federal Fund     Other Fund 1  Total FY 20242   Begin Date    Expire Date     Amount3         Payments4         Balance5
+Department of Transportation   GM2 ASSOCIATES INC             21DOT0094AA       2.26-01(21)                          Y                     $0               $0      $6,125,266     $6,125,266      4/1/2021     3/31/2026       $16,500,000      $11,763,718       $4,736,282
+
+Department of Transportation   GM2 ASSOCIATES INC             21DOT0168AB       CEI Gold Star BRG 21DOT0168AB         Y                   $0               $0        $353,047        $353,047      1/1/2022    12/31/2030        $5,600,541        $353,047        $5,247,494
+----- [excerpt from line 4262] -----
+                                                                                                                                                                                                                                                                Cumulative
+                                                                                                                                                                                                                             Cumulative        Cumulative        Contract
+                                                                                                                                                                                                 Contract      Contract     Contract Total      Contract        Remaining
+               Agency                  Supplier Name              Contract ID         Contract Description       Competitive₁   General Fund    Federal Fund     Other Fund 1  Total FY 20242   Begin Date    Expire Date     Amount3          Payments4         Balance5
+Department of Transportation   HNTB CORPORATION               23DOT0003AA       Task Or Alt Contract services        Y                     $0               $0      $2,168,409     $2,168,409     9/16/2022     9/15/2032         $8,400,000       $2,612,722       $5,787,278
+
+Department of Transportation   HNTB CORPORATION               23DOT0087AA       1stSup GStarBridge 5.14-08(24)        Y                   $0               $0       $6,989,069     $6,989,069      3/7/2023      3/6/2033       $32,000,000        $7,433,061      $24,566,939
+----- [excerpt from line 4327] -----
+                                                                                                                                                                                                                                                                  Cumulative
+                                                                                                                                                                                                                               Cumulative        Cumulative        Contract
+                                                                                                                                                                                                   Contract      Contract     Contract Total      Contract        Remaining
+               Agency                   Supplier Name              Contract ID         Contract Description       Competitive₁   General Fund    Federal Fund     Other Fund 1  Total FY 20242    Begin Date    Expire Date     Amount3          Payments4         Balance5
+Department of Transportation   KTA TATOR INC                   21DOT0156AA       8.26-01(21)                          Y                     $0               $0        $952,602        $952,602     10/1/2021    11/22/2030         $5,000,000       $1,754,570       $3,245,430
+
+Department of Transportation   LEDGE LIGHT TECHNOLOGIES INC    08DOT0178AB       9.07-01(21) 10.25-01(21)              Y                   $0               $0          $34,335        $34,335      12/1/2007    11/30/2023          $200,000         $170,310          $29,690
+----- [excerpt from line 4392] -----
+                                                                                                                                                                                                                                                                Cumulative
+                                                                                                                                                                                                                             Cumulative        Cumulative        Contract
+                                                                                                                                                                                                 Contract      Contract     Contract Total      Contract        Remaining
+               Agency                   Supplier Name            Contract ID        Contract Description        Competitive₁   General Fund    Federal Fund     Other Fund 1  Total FY 20242    Begin Date    Expire Date     Amount3          Payments4         Balance5
+Department of Transportation   MINORITY CONSTRUCTION COUNCIL 24DOT0131AA       PSA DBE services                     E                     $0               $0          $5,000          $5,000     12/1/2023    11/30/2024            $19,900           $5,000          $14,900
+                               INC
+Department of Transportation   MOTT MACDONALD NY INC         18DOT0103AA       Task Order Rehab &                    Y                   $0               $0         $697,913       $697,913       7/1/2018    12/31/2030        $6,500,000        $2,485,412       $4,014,588
+----- [excerpt from line 4457] -----
+                                                                                                                                                                                                                                                                 Cumulative
+                                                                                                                                                                                                                              Cumulative        Cumulative        Contract
+                                                                                                                                                                                                  Contract      Contract     Contract Total      Contract        Remaining
+               Agency                   Supplier Name              Contract ID         Contract Description      Competitive₁   General Fund    Federal Fund     Other Fund 1  Total FY 20242    Begin Date    Expire Date     Amount3          Payments4         Balance5
+Department of Transportation   STANTEC CONSULTING SERVICES INC 21DOT0101AA       PEL study x7-9                      Y                     $0               $0        $951,518        $951,518      5/1/2021     4/30/2030         $8,500,000       $3,091,315       $5,408,685
+
+Department of Transportation   STANTEC CONSULTING SERVICES INC 21DOT0176AA       7.01-01(21)                          Y                   $0               $0         $236,620       $236,620    10/25/2021     12/15/2030        $6,000,000         $748,812        $5,251,188
+----- [excerpt from line 4523] -----
+                                                                                                                                                                                                                                                             Cumulative
+                                                                                                                                                                                                                           Cumulative       Cumulative        Contract
+                                                                                                                                                                                               Contract      Contract     Contract Total     Contract        Remaining
+               Agency                   Supplier Name           Contract ID         Contract Description       Competitive₁   General Fund    Federal Fund     Other Fund 1  Total FY 20242   Begin Date    Expire Date     Amount3         Payments4         Balance5
+Department of Transportation   TRANSYSTEMS CORPORATION OF   20DOT0005AA       7.26-01(19) 6.24-01(21)              Y                     $0               $0      $1,270,814     $1,270,814     7/30/2019    12/31/2023       $13,762,560      $12,692,761       $1,069,799
+                               CONNECTICUT
+Department of Transportation   TRANSYSTEMS CORPORATION OF   21DOT0155AA       Task Order Bridge Inspection          Y                   $0               $0       $3,180,371     $3,180,371     10/5/2021     10/5/2030       $19,000,000       $7,985,510      $11,014,490
+----- [excerpt from line 4588] -----
+                                                                                                                                                                                                                                                              Cumulative
+                                                                                                                                                                                                                            Cumulative       Cumulative        Contract
+                                                                                                                                                                                                Contract      Contract     Contract Total     Contract        Remaining
+               Agency                   Supplier Name            Contract ID        Contract Description        Competitive₁   General Fund    Federal Fund     Other Fund 1  Total FY 20242   Begin Date    Expire Date     Amount3         Payments4         Balance5
+Department of Transportation   VANASSE HANGEN BRUSTLIN INC   18DOT0122AA       PUBIC TRANS SUPP SERV                Y                     $0               $0      $2,837,660     $2,837,660     4/15/2018     2/18/2032       $11,000,000       $7,959,941       $3,040,059
+
+Department of Transportation   VANASSE HANGEN BRUSTLIN INC   18DOT0140AA       5.24-03(18)                           Y                   $0               $0        $318,395        $318,395      8/1/2018     6/30/2023        $4,000,000        $742,308        $3,257,692
+----- [excerpt from line 4653] -----
+                                                                                                                                                                                                                                                                                                    Cumulative
+                                                                                                                                                                                                                                                                 Cumulative        Cumulative        Contract
+                                                                                                                                                                                                                                     Contract      Contract     Contract Total      Contract        Remaining
+               Agency                                   Supplier Name                        Contract ID                Contract Description        Competitive₁   General Fund    Federal Fund     Other Fund 1  Total FY 20242    Begin Date    Expire Date     Amount3          Payments4         Balance5
+Department of Transportation                   WSP USA INC                               22DOT0182AA              TO Hist/Arch 6.17-02(22)              Y                     $0               $0          $5,647          $5,647    10/13/2022     7/31/2032         $5,000,000           $5,647       $4,994,353
+
+Department of Transportation                   WSP USA INC                               22DOT0185AA              T.O. S&R 22DOT0185AA                        Y              $0               $0         $253,618       $253,618       8/1/2022     7/31/2027        $5,000,000         $253,618        $4,746,382

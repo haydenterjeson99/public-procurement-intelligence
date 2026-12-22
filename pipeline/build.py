@@ -1,7 +1,7 @@
 """Build the warehouse from committed inputs.
 
 Inputs: schema/schema.sql, registry/*.csv, data/verified/*.yaml, data/snapshots/*.csv,
-data/boundaries/*.geojson (NYS civil boundaries).
+data/boundaries/ (NYS civil boundaries; Census boundaries for other states), pipeline/states.yaml.
 Output: build/warehouse.duckdb, build/export/*.parquet and site/data/*.json (the map's data).
 
 The database is rebuilt from scratch on every run, so running twice gives the same rows.
@@ -12,7 +12,7 @@ import argparse, csv, datetime as dt, glob, hashlib, html as html_mod, json, os,
 import duckdb, yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 
 
 class BuildError(Exception):
@@ -146,7 +146,7 @@ def norm(s):
     return re.sub(r"\s+", " ", s).strip().lower()
 
 
-STRUCTURED_LOCATORS = ("histories", "Open Book", "worksheet")
+STRUCTURED_LOCATORS = ("histories", "Open Book", "worksheet", "ledger row")
 
 
 # ---------- build ----------
@@ -211,7 +211,88 @@ def load_boundaries():
         raise BuildError("boundary IDs are not unique")
     for r in rows:
         r["vintage"] = vintage
+        r["state"] = "ny"
+        r["boundary_source"] = f"NYS Civil Boundaries, {r['layer']} layer, SWIS {r['swis']}"
     return rows, within, meta
+
+
+def states():
+    """pipeline/states.yaml: every state on the opening map, in order."""
+    return load_yaml(p("pipeline", "states.yaml"))["region"]
+
+
+def inside(pt, geom):
+    """Is a point inside a GeoJSON polygon or multipolygon (even-odd rule)?"""
+    x, y, hit = pt[0], pt[1], False
+    for poly in ([geom["coordinates"]] if geom["type"] == "Polygon" else geom["coordinates"]):
+        for ring in poly:
+            for (x1, y1), (x2, y2) in zip(ring, ring[1:]):
+                if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
+                    hit = not hit
+    return hit
+
+
+def load_census_places(st):
+    """Places of a New England state from Census boundaries (tools/fetch_census_boundaries.py).
+
+    Level 1 is the planning region, level 2 the town. A town that shares its limits with a city or
+    borough (FUNCSTAT C) is listed once, under the city or borough's kind. A city or borough that is
+    only part of a town is listed inside that town, found by comparing shapes.
+    Returns (rows, within, meta, features), with rows and features in the same order.
+    """
+    bdir = p("data", "boundaries", st)
+    meta = json.loads(read_text(os.path.join(bdir, "meta.json")))
+    vintage = f"{meta['publication_date']} (retrieved {meta['retrieved_on']})"
+    layer = {k: json.loads(read_text(os.path.join(bdir, k + ".geojson")))["features"] for k in ("counties", "subdivisions", "places")}
+    rows, within, feats, region = [], [], [], {}
+
+    def add(f, jid, name, kind, county, contained):
+        pr = f["properties"]
+        rows.append({"id": jid, "name": name, "kind": kind, "county": county, "contained_in": contained, "fips": pr["GEOID"],
+                     "vintage": vintage, "state": st, "boundary_source": f"US Census Bureau generalized boundaries, GEOID {pr['GEOID']}"})
+        feats.append(f)
+
+    for f in layer["counties"]:
+        pr = f["properties"]
+        region[pr["COUNTY"]] = f"{st}-region-{slug(pr['BASENAME'])}"
+        add(f, region[pr["COUNTY"]], pr["NAME"], "planning_region", None, None)
+    base = lambda pr: pr["BASENAME"].replace(" city (balance)", "")
+    place_kind = lambda pr: "borough" if pr["NAME"].endswith("borough") else "city"
+    label = {"city": "City of {}", "borough": "Borough of {}", "town": "Town of {}"}
+    shared = {pr["BASENAME"] for pr in (f["properties"] for f in layer["subdivisions"]) if pr["FUNCSTAT"] == "C"}
+    by_base = {base(f["properties"]): place_kind(f["properties"]) for f in layer["places"]}
+    towns = []
+    for f in layer["subdivisions"]:
+        pr = f["properties"]
+        if pr["BASENAME"] in shared and pr["BASENAME"] not in by_base:
+            raise BuildError(f"{st}: {pr['NAME']} shares its limits with a city that is not in the places file")
+        kind = by_base[pr["BASENAME"]] if pr["BASENAME"] in shared else "town"
+        jid = f"{st}-{kind}-{slug(pr['BASENAME'])}"
+        add(f, jid, label[kind].format(pr["BASENAME"]), kind, region[pr["COUNTY"]], None)
+        within.append((jid, region[pr["COUNTY"]]))
+        towns.append((jid, region[pr["COUNTY"]], f["geometry"]))
+    for f in layer["places"]:
+        pr = f["properties"]
+        if base(pr) in shared:
+            continue
+        g = f["geometry"]
+        ring = (g["coordinates"] if g["type"] == "Polygon" else g["coordinates"][0])[0]
+        votes = {}
+        for pt in ring:
+            for jid, reg, geom in towns:
+                if inside(pt, geom):
+                    votes[(jid, reg)] = votes.get((jid, reg), 0) + 1
+        if not votes:
+            raise BuildError(f"{st}: no town found around {pr['NAME']}")
+        town, reg = max(votes, key=votes.get)
+        kind = place_kind(pr)
+        jid = f"{st}-{kind}-{slug(pr['BASENAME'])}"
+        add(f, jid, label[kind].format(pr["BASENAME"]), kind, reg, town)
+        within += [(jid, town), (jid, reg)]
+    ids = [r["id"] for r in rows]
+    if len(ids) != len(set(ids)):
+        raise BuildError(f"{st}: boundary IDs are not unique")
+    return rows, within, meta, feats
 
 
 LEDGER_TABLES = {  # record type -> (table, id column)
@@ -298,20 +379,27 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
             raise BuildError(f"duplicate source_id {s['source_id']}")
         source_ids.add(s["source_id"])
         needs_ocr = "OCR" in (s["format"] or "")
-        con.execute("INSERT INTO source_documents VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)", [
+        con.execute("INSERT INTO source_documents VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)", [
             s["source_id"], s["jurisdiction"], s["publisher"], s["source_type"], s["title"], s["url"],
             s["date_checked"] or None, s["access_method"], s["robots_txt"], s["format"], s["sha256_16"] or None,
-            needs_ocr, s["notes"]])
+            needs_ocr, s["notes"], s["state"]])
         con.execute("INSERT INTO retrievals VALUES (?,?,?)", [s["source_id"], s["date_checked"] or None, s["sha256_16"] or None])
     for r in read_csv(p("registry", "searches.csv")):
         con.execute("INSERT INTO searches VALUES (?,?,?,?,?,?,?)", list(r.values()))
     for r in read_csv(p("registry", "leads.csv")):
-        con.execute("INSERT INTO leads VALUES (?,?,?,?,?,?,?,?)", list(r.values()))
+        con.execute("INSERT INTO leads VALUES (?,?,?,?,?,?,?,?,?)", list(r.values()))
 
     # reference data
     ref = load_yaml(os.path.join(verified_dir, "reference.yaml"))
     jur_ids, org_ids = set(), set()
-    boundaries, within, bmeta = load_boundaries()
+    boundaries, within, _ = load_boundaries()
+    within = [(a, w, "NYS Civil Boundaries") for a, w in within]
+    live = {k: v for k, v in states().items() if v["live"]}
+    for st in live:
+        if st != "ny":
+            rows, wi, _, _ = load_census_places(st)
+            boundaries += rows
+            within += [(a, w, "US Census Bureau boundaries") for a, w in wi]
     bound = {b["id"]: b for b in boundaries}
     curated = {j["id"]: j for j in ref["jurisdictions"]}
     for jid, j in curated.items():
@@ -319,21 +407,21 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
             continue
         b = bound.get(jid)
         if b is None:
-            raise BuildError(f"jurisdiction {jid} is not in NYS civil boundaries")
+            raise BuildError(f"jurisdiction {jid} is not in the boundary files")
         if b["kind"] != j["kind"] or (j.get("county") and b["county"] != j["county"]) \
                 or (j.get("contained_in") and b["contained_in"] != j["contained_in"]):
-            raise BuildError(f"jurisdiction {jid} disagrees with NYS civil boundaries")
-    con.execute("INSERT INTO jurisdictions VALUES (?,?,?,?,?,?,?,?,?)",
-                ["ny-state", "New York State", "state", None, None, "36", None, None, curated["ny-state"].get("notes")])
-    jur_ids.add("ny-state")
+            raise BuildError(f"jurisdiction {jid} disagrees with the boundary files")
+    for st, s in live.items():
+        con.execute("INSERT INTO jurisdictions VALUES (?,?,?,?,?,?,?,?,?,?)",
+                    [f"{st}-state", s["full_name"], "state", None, None, s["fips"], None, None, curated.get(f"{st}-state", {}).get("notes"), st])
+        jur_ids.add(f"{st}-state")
     for b in boundaries:
         j = curated.get(b["id"], {})
-        con.execute("INSERT INTO jurisdictions VALUES (?,?,?,?,?,?,?,?,?)", [
+        con.execute("INSERT INTO jurisdictions VALUES (?,?,?,?,?,?,?,?,?,?)", [
             b["id"], j.get("name", b["name"]), b["kind"], b["county"], b["contained_in"], b["fips"],
-            f"NYS Civil Boundaries, {b['layer']} layer, SWIS {b['swis']}", b["vintage"], j.get("notes")])
+            b["boundary_source"], b["vintage"], j.get("notes"), b["state"]])
         jur_ids.add(b["id"])
-    con.executemany("INSERT INTO jurisdiction_within VALUES (?,?,?)",
-                    [(a, w, "NYS Civil Boundaries") for a, w in within])
+    con.executemany("INSERT INTO jurisdiction_within VALUES (?,?,?)", within)
     for o in ref["organizations"]:
         con.execute("INSERT INTO organizations VALUES (?,?,?,?,?)", [o["id"], o["name"], o["kind"], o.get("jurisdiction"), o.get("notes")])
         org_ids.add(o["id"])
@@ -361,7 +449,7 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
             aliases[name] = oid
             return oid
         if jid not in jur_ids:
-            con.execute("INSERT INTO jurisdictions VALUES (?,?,?,?,?,?,?,?,?)", [jid, jname, kind, None, None, None, None, None, "created by import"])
+            con.execute("INSERT INTO jurisdictions VALUES (?,?,?,?,?,?,?,?,?,?)", [jid, jname, kind, None, None, None, None, None, "created by import", "ny"])
             jur_ids.add(jid)
         if oid not in org_ids:
             con.execute("INSERT INTO organizations VALUES (?,?,?,?,?)", [oid, jname, "local_government", jid, "created by import"])
@@ -516,16 +604,40 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
                           "original_value": m.group(3)}]},
             "documented", "verified", parse_date(sp["checked"])[0])
 
+    # single payments from a state's own ledger: one paid event per row, tied by contract number
+    for lp in imports.get("ledger_payments", []):
+        rows = json.loads(read_text(p(lp["snapshot"])))
+        total = round(sum(float(r["amount"]) for r in rows), 2)
+        if len(rows) != lp["expect_payments"] or total != lp["expect_total"]:
+            raise BuildError(f"{lp['snapshot']}: {len(rows)} payments, {total}; expected {lp['expect_payments']}, {lp['expect_total']}")
+        if lp["project"] not in project_ids:
+            raise BuildError(f"{lp['snapshot']}: no project {lp['project']}")
+        for r in rows:
+            if r["contract_number"] != lp["contract"] or r["payment_description"] != "Paid":
+                raise BuildError(f"{lp['snapshot']}: payment {r['payment_id']} is not a paid row of {lp['contract']}")
+            insert_event(lp["project"], {
+                "id": f"{lp['project']}/payment-{r['payment_id']}", "stage": "paid", "date": r["payment_date"][:10],
+                "amount": float(r["amount"]), "amount_type": "payment", "identifier": lp["contract"],
+                "parties": {"buyer": lp["payer"], "vendor": lp["payee"]},
+                "notes": f"One payment. Payment {r['payment_id']}, state fiscal year {r['fiscal_year']}, coded {r['expense_category']} under {r['department']}.",
+                "evidence": [{"field": "amount", "source": lp["source"],
+                              "passage": " | ".join(r[k] for k in ("vendor", "department", "expense_category", "contract_number", "payment_id", "payment_date", "amount", "payment_description")),
+                              "locator": f"ledger row ({os.path.basename(lp['snapshot'])})", "original_value": r["amount"]}]},
+                "documented", "verified", parse_date(lp["checked"])[0])
+
     # integrity checks
+    homeless = con.execute("SELECT project_id FROM project_states WHERE state IS NULL").fetchall()
+    if homeless:
+        raise BuildError(f"purchases whose buyer has no state: {', '.join(r[0] for r in homeless)}")
     orphans = con.execute("""SELECT count(*) FROM events e LEFT JOIN projects p USING (project_id) WHERE p.project_id IS NULL""").fetchone()[0]
     if orphans:
         raise BuildError(f"{orphans} events without a project")
     bad_village = con.execute("""SELECT count(*) FROM jurisdictions v JOIN jurisdictions t ON v.contained_in_id = t.jurisdiction_id
-                                 WHERE v.kind='village' AND (t.kind <> 'town' OR NOT EXISTS (
+                                 WHERE v.kind IN ('village','borough') AND (t.kind NOT IN ('town', CASE WHEN v.kind = 'borough' THEN 'city' ELSE 'town' END) OR NOT EXISTS (
                                      SELECT 1 FROM jurisdiction_within w WHERE w.jurisdiction_id = v.jurisdiction_id
                                      AND w.within_id = t.county_id))""").fetchone()[0]
     if bad_village:
-        raise BuildError("a village is contained in something other than a town in its county")
+        raise BuildError("a village is contained in something other than a town in its county, or a borough in something other than a town or city in its region")
     if checks["not_found"]:
         raise BuildError("passages not found in their sources:\n  " + "\n  ".join(checks["not_found"]))
 
