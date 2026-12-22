@@ -9,7 +9,7 @@ The plan is in [docs/plan.md](docs/plan.md) (copied from the Google Doc "Public 
 ## Status
 
 - Session 1 (trace one procurement, build the source registry): done, waiting for review. Pilot: Albany County, City of Albany, Town of Bethlehem. First trace: [Albany County's 2024 orthoimagery upgrade](docs/trace-albany-county-2024-ortho-upgrade.md).
-- Session 2, pipeline half: schema, loader and tests done. The warehouse holds 37 verified events from Albany County, Warren County and Open Book.
+- Session 2, pipeline half: schema, loader and tests done. It started with 37 verified events from Albany County, Warren County and Open Book.
 - Session 2, role comparison: done, waiting for review. A single Sonnet pass and the four-role pipeline (Haiku extraction, Opus verification, Sonnet integration) both found all 33 reference amounts on 15 documents with no unsupported claims. Opus verification got every stage and buyer right; the single pass missed 4 stages for a third of the tokens. Results: [eval/results/2026-12-06.md](eval/results/2026-12-06.md).
 
 - Session 3 (the map): done, waiting for review. A local map of all 62 counties, 995 cities and towns and 532 villages from NYS civil boundaries (March 2026). Pick a county to see its municipalities, with villages drawn inside their towns. Click a place for its records, kept apart by role: buyer, contributor and service area. Also separate views for awards and upcoming opportunities, summary tables, and a table alternative to the map.
@@ -18,20 +18,31 @@ The plan is in [docs/plan.md](docs/plan.md) (copied from the Google Doc "Public 
 
 - 2026-12-06, later: side panel rebuilt, Database tab, CSV exports and a ledger so the database never loses a record ([DATABASE.md](DATABASE.md)); weekly Contract Reporter check as a GitHub Action; Discovery role tested on Chemung County ([results](eval/results/2026-12-06-discovery.md)); Vermont scoped ([docs/vermont-scope.md](docs/vermont-scope.md)).
 
-Completed: everything above. Live map: https://public-procurement-intelligence.pages.dev (Cloudflare Pages, free plan; see [docs/publishing.md](docs/publishing.md)). Proposed, not built: more counties, county bid pages, OCR for scans, a state config so a second state fits, Vermont.
+- 2026-12-06 and 2026-12-07: research loop ([docs/research-loop.md](docs/research-loop.md)). Batch 1 covered St. Lawrence, Greene, Schuyler and Cortland; batch 2 covered Saratoga, Dutchess, Monroe and Oneida.
+
+- 2026-12-21: New York City's purchases from City Record notices; batch 3 (Steuben, Niagara, Chautauqua, Broome, Rensselaer; [review](eval/results/2026-12-21-batch3.md)); a reader for scanned PDFs (`tools/ocr.py`); a check of which county sites allow AI tools ([registry/county-sites.csv](registry/county-sites.csv)); a plan for the other northeastern states ([docs/region-plan.md](docs/region-plan.md)).
+
+Now: @COUNTS@. Live map: https://public-procurement-intelligence.pages.dev (Cloudflare Pages, free plan; see [docs/publishing.md](docs/publishing.md)). Proposed, not built: county bid pages, other states.
 
 Details in [docs/run-log.md](docs/run-log.md).
 
 ## Coverage
 
-Reviewed in part: Albany County (Legistar titles 2020 to 2026), City of Albany and Town of Bethlehem (agenda keyword search), Warren County (three resolutions), Erie County (RFP and 2026 Legislature minutes), Rockland County (Contract Reporter listings only; its sites refuse scripted downloads), statewide Open Book (ITS revenue agreements over $25,000 and the named vendors) and the NYS Contract Reporter (open ads and the closed ads it still lists). Ulster County's site blocks automated access. Every other county and municipality is labeled "Not reviewed" on the map. No imagery bid was open on the Contract Reporter on 2026-12-06; county bid pages and BidNet Direct are not searched yet. The only payment records are the state's payments to Sanborn on C000567 and C000835; no county or city payment has been found.
+Reviewed in part: 17 counties (Albany, Warren, Erie, Rockland, Chemung, St. Lawrence, Schuyler, Cortland, Greene, Saratoga, Dutchess, Monroe, Oneida, Steuben, Niagara, Chautauqua, Broome), plus Rensselaer in batch 3, New York City, City of Albany and Town of Bethlehem. The gaps for each one are in [data/export/coverage.csv](data/export/coverage.csv). Every other place is labeled "Not reviewed" on the map.
+
+Statewide: Open Book (ITS revenue agreements over $25,000 and the named vendors) and the NYS Contract Reporter (open ads and the closed ads it still lists). Upgrades of $25,000 or less are not in Open Book, so they turn up only in county records, as Chautauqua's did.
+
+Of 41 county sites checked on 2026-12-21, 26 allow AI tools, 13 refuse and 2 could not be reached from this Mac. Ulster, Westchester and Suffolk also refuse. Those counties need a person to read their pages.
+
+Payments are rare: the state's payments to Sanborn on C000567 and C000835, and one Dutchess County spending total. Approvals to pay, such as Steuben's, are recorded as approvals.
 
 ## Setup and refresh
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+brew install tesseract poppler                           # only for scanned or locked PDFs
 .venv/bin/python pipeline/build.py                       # rebuild the warehouse, Parquet exports and site/data/
-.venv/bin/python -m unittest discover -s tests -v        # tests (fixtures never reach build/ or site/)
+sh tools/run_tests.sh                                    # tests, five at a time (fixtures never reach build/ or site/)
 .venv/bin/python pipeline/queries.py                     # summary queries in queries/
 .venv/bin/python tools/check_links.py                    # check every source URL still answers
 .venv/bin/python tools/fetch_boundaries.py               # refresh NYS civil boundaries (only when the state republishes)

@@ -42,6 +42,12 @@ organizations:
   - {id: org-nearmap, name: Nearmap US Inc, kind: vendor}
   - {id: org-empire-electronics, name: "Empire Electronics, Inc.", kind: vendor, notes: "Reseller; named in a 2020 NYC DOT hearing notice for Nearmap"}
   - {id: org-k-systems-solutions, name: K Systems Solutions LLC, kind: vendor, notes: "Reseller; named in a 2022 NYC Finance hearing notice for Nearmap"}
+  - {id: org-steuben-county, name: Steuben County, kind: local_government, jurisdiction: ny-county-steuben}
+  - {id: org-niagara-county, name: Niagara County, kind: local_government, jurisdiction: ny-county-niagara}
+  - {id: org-chautauqua-county, name: Chautauqua County, kind: local_government, jurisdiction: ny-county-chautauqua}
+  - {id: org-jamestown-bpu, name: City of Jamestown Board of Public Utilities, kind: city_government, jurisdiction: ny-city-jamestown}
+  - {id: org-north-chautauqua-lake-sewer-district, name: North Chautauqua Lake Sewer District, kind: authority}
+  - {id: org-south-center-chautauqua-lake-sewer-districts, name: South & Center Chautauqua Lake Sewer Districts, kind: authority}
 
 aliases:
   "ALBANY COUNTY OF": org-albany-county
@@ -78,3 +84,8 @@ coverage:
   - {jurisdiction: ny-county-oneida, source_type: board minutes, resolutions and budget, date_from: 2019-07-01, date_to: 2026-12-07, last_success: 2026-12-07, status: partial, gaps: "Batch 2: four sampled board minutes (2019, 2020), the August 14, 2024 resolutions and the 2027 budget read, no imagery purchase; minutes are per-meeting PDFs with no index, so most meetings not read"}
   - {jurisdiction: ny-city-new-york, source_type: City Record notices (NYC Open Data), date_from: 2016-01-01, date_to: 2026-12-21, last_success: 2026-12-21, status: partial, gaps: "Keyword searches for aerial imagery, Pictometry, Nearmap, lidar and planimetric, plus notice titles for orthoimagery and EagleView; small purchases are not advertised"}
   - {jurisdiction: ny-city-new-york, source_type: Checkbook NYC payments, last_success: 2026-12-21, status: blocked, gaps: "checkbooknyc.com answers 403 for robots.txt, treated as a refusal; city payments not read"}
+  - {jurisdiction: ny-county-steuben, source_type: Public Safety & Corrections Committee minutes, date_from: 2020-01-01, date_to: 2024-08-05, last_success: 2026-12-21, status: partial, gaps: "Batch 3: 2014, 2020 and 2021 volumes and August 2024 minutes read; 2015 to 2019, 2022, 2023, 2025 and 2026 and the Finance Committee not read"}
+  - {jurisdiction: ny-county-niagara, source_type: legislature minutes and budget, date_from: 2017-08-01, date_to: 2025-12-31, last_success: 2026-12-21, status: partial, gaps: "Batch 3: found by keyword; most minutes from 2016 to 2023 not read; contract and payments not found"}
+  - {jurisdiction: ny-county-chautauqua, source_type: legislature journals and minutes, date_from: 2016-01-01, date_to: 2024-01-31, last_success: 2026-12-21, status: partial, gaps: "Batch 3: 2017 to 2021 journals searched, 2016 journal partly read by OCR; 2022, 2023, 2025 and 2026 not searched"}
+  - {jurisdiction: ny-county-broome, source_type: legislature journals and budget, date_from: 2020-01-01, date_to: 2026-12-21, last_success: 2026-12-21, status: partial, gaps: "Batch 3: 2020, 2021 and 2023 journals, 2025 recommended budget and 2026-2031 capital plan searched, no imagery purchase; 2016 to 2019, 2022 and 2024 to 2026 resolutions not read; the 2018 journal is a 618-page scan"}
+  - {jurisdiction: ny-county-broome, source_type: county document portal, last_success: 2026-12-21, status: blocked, gaps: "pav.broomecountyny.gov robots.txt timed out, so tools/fetch.py did not fetch"}

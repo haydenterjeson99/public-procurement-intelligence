@@ -1,0 +1,103 @@
+# B3-10: Chautauqua County, eval/runs/2026-12-21-batch3/chautauqua/raw/64773ba87d8d52ed.pdf
+# 97 of 2012 lines kept
+----- [nearest meeting header above, line 627] -----
+Wednesday, January 27, 2016, 6:30 p.m.
+
+----- [excerpt from line 879] -----
+WHEREAS, the budgetary amounts should be amended to conform to the actual total
+project cost of 4,702,449; now therefore be it
+
+RESOLVED, That A Fund Balance is appropriated as follows:
+INCREASE THE USE OF FUND BALANCE:
+A.----.----.909.0000 Fund Balance — Unreserved Fund Balance $195,912
+
+and be it further
+
+RESOLVED, That the Director of Finance is hereby authorized and directed to make the
+
+following changes to the capital budget:
+
+===== [OCR page 27] =====
+13
+JOURNAL OF PROCEEDINGS
+INCREASE APPROPRIATION ACCOUNT:
+A.9950.9999.9 Interfund Transfers — Transfer to Capital — Misc. $195,912
+INCREASE CAPITAL APPROPRIATION ACCOUNT:
+H.1620.25787.4 | Contractual - HVAC Upgrades - MVL Complex $195,912
+INCREASE CAPITAL REVENUE ACCOUNT:
+H.1620.25787.R503.1000 Interfund Transfer—Interfund Transfers $195,912
+. Signed: Hemmer, Nazzaro, Scudder, Wilfong, Muldowney (AC failed with Chagnon voting no)
+Unanimously Adopted — January 27, 2016
+RES. NO. 15-16
+Authorize Agreement with NYS Office of Information Technology Services for Orthoimagery Data
+Enhancements
+By Public Facilities and Audit & Control Committees:
+At the Request of County Executive Vincent W. Horrigan:
+WHEREAS, the New York State Office of Information Technology Services (hereinafter
+“ITS”) conducts a Geographic Information System (hereinafter “GIS”) Coordination Program designed
+to improve and enhance various forms of spatial data related to the State of New York; and
+WHEREAS, ITS will be enhancing and improving the State’s spatial data through a
+Statewide Digital Orthoimagery program; and
+WHEREAS, ITS has contracted with a third party for Chautauqua County to be covered by
+1.0 foot ground sample distance resolution, four-band orthoimagery in the spring of 2016; and
+WHEREAS, the third party contract includes other options (hereinafter “upgrades”) for
+higher resolution and alternate imagery type, to be utilized if Chautauqua County opts to contribute
+additional funding for this purpose; and
+: WHEREAS, orthoimagery is used on a regular basis by Chautauqua County departments,
+including Planning & Economic Development, Department of Public Facilities, Real Property, North
+Chautauqua Lake Sewer District, South & Center Chautauqua Lake Sewer Districts, and Emergency
+Services; and
+WHEREAS, orthoimagery is also used on a regular basis by the private sector, including
+developers, real estate agencies, engineers, surveyors, architects, planners, land trusts, and a
+multitude of outdoor recreation users; and
+WHEREAS, the aforementioned County departments have determined and agreed that an
+orthoimagery upgrade to a resolution of .5 foot ground sample distance for the area surrounding
+Chautauqua Lake would benefit the County of Chautauqua; and
+WHEREAS, the City of Jamestown Board of Public Utilities will also benefit from an
+orthoimagery upgrade for the City of Jamestown to a resolution of .5 foot ground sample distance;
+and
+
+===== [OCR page 28] =====
+14
+REGULAR SESSIONS
+
+WHEREAS, the North Chautauqua Lake Sewer District has committed funds in the amount
+of One Thousand Three Hundred Fifty-Two and 66/100 Dollars ($1,352.66), for an orthoimagery
+upgrade over the North Chautauqua Lake Sewer District; and
+
+WHEREAS, the South & Center Chautauqua Lake Sewer Districts have committed funds in
+the amount of Four Thousand Eight Hundred Thirty-Four and 12/100 Dollars ($4,834.12), for an
+orthoimagery upgrade over the South & Center Chautauqua Lake Sewer Districts; and
+
+WHEREAS, the City of Jamestown Board of Public Utilities has committed funds in the
+amount of Four Thousand Two Hundred Thirteen and 22/100 Dollars ($4,213.22), for an
+orthoimagery upgrade over the City of Jamestown; now therefore be it
+
+RESOLVED, That Chautauqua County: pay to the State a sum not to exceed Ten Thousand
+Four Hundred and No/100 Dollars.($10,400.00) as payment for ITS’ actual costs in securing
+orthoimagery upgrades requested by the County, with the County forwarding the City of Jamestown’s
+share, and requesting the City of Jamestown’s desired upgrade, if City funds are received by the
+County in a timely fashion; and be it further
+
+RESOLVED, That the County Executive be authorized to execute any and all agreements
+and documents with the State and with the City of Jamestown which are necessary to implement the
+above-referenced upgrades.
+Signed: Hemmer, Nazzaro, Scudder, Wilfong, Chagnon, Muldowney
+Unanimously Adopted — January 27, 2016
+
+RES. NO. 16-16
+Authorizing Lease with Cornell Cooperative Extension for the Frank W. Bratt County Agricultural
+Center in the Town of Ellicott
+
+By Public Facilities and Audit & Control Committees:
+At the Request of County Executive Vincent W. Horrigan:
+
+WHEREAS, the County currently leases a portion of the Frank W. Bratt County Agricultural
+Center Building in the Town of Ellicott to the Cooperative Extension Association of Chautauqua
+County, Inc.; and
+
+WHEREAS, the current lease agreement with the Cooperative Extension Association has
+expired, and the parties wish to renew the lease for an additional one (1) year term, upon certain
+terms and conditions; therefore be it
+
+RESOLVED, That the County Executive is hereby authorized and empowered to execute a

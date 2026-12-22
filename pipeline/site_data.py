@@ -179,7 +179,7 @@ def export(db_path, out_dir=None, site_yaml=None):
                           if any(pt["role"] == "contributor" and pt["org_id"] in gov for e in p["events"] for pt in e["parties"])]
         cr = cov.get(jid, [])
         ls = leads_for(jid)
-        if any(c["status"] == "blocked" for c in cr):
+        if cr and all(c["status"] == "blocked" for c in cr):  # one closed portal does not close the county
             nxt = BLOCKED_NEXT
         elif ls:
             nxt = "; ".join(f"{l['lead_id']}: {l['next_source']}" for l in ls)

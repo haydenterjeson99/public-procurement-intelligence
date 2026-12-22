@@ -247,9 +247,11 @@ function eventItem(e) {
   const ev = e.evidence.map((v) => `<blockquote>${esc(v.passage)}<br><span class="note">${esc(label(v.field))}, ${sourceLink(v.source_id)}${v.locator ? ", " + esc(v.locator) : ""}</span></blockquote>`).join("");
   const num = e.openbook_url ? `<a href="${esc(e.openbook_url)}" target="_blank" rel="noopener">${esc(e.identifier)}</a>` : esc(e.identifier || "");
   const kind = amountLabel(e);
+  const contributors = [...new Set((e.parties || []).filter((x) => x.role === "contributor").map((x) => x.org))];
   return `<li class="ev">
     <div class="ev-top"><span class="ev-stage">${esc(STAGE[e.stage] || e.stage)}</span><span class="ev-amt">${e.amount == null ? "" : money(e.amount)}</span></div>
     <div class="ev-sub">${esc(fmtDate(e))}${kind && e.amount != null ? ` · ${esc(kind)}` : ""}${num ? ` · ${num}` : ""}</div>
+    ${contributors.length ? `<div class="ev-sub">Share from ${esc(contributors.join(", "))}</div>` : ""}
     <div class="ev-sub">Source: ${srcs || "none"} · checked ${esc(e.last_checked)}</div>
     ${e.link === "inferred" ? '<div class="ev-sub gap">Tied to this purchase by dates or context only</div>' : ""}
     ${ev ? `<details><summary>Show the quoted text</summary>${ev}</details>` : ""}

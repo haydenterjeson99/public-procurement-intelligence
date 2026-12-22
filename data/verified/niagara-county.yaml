@@ -1,0 +1,33 @@
+# Niagara County: direct EagleView purchase through Real Property Tax Services, outside the state program.
+# Batch 3 of the research loop (eval/runs/2026-12-21-batch3).
+checked: 2026-12-21
+
+projects:
+  - id: nia-2024-eagleview
+    title: Niagara County EagleView flight, sole source, 2024
+    buyer: org-niagara-county
+    product_category: other
+    product_description: EagleView flight with training, maintenance and support, plus measurement tools and analytics (image types not stated)
+    notes: "The ceiling is per year and the resolution does not say how many years, so no total can be worked out. The signed agreement and payments were not found (lead L-025)."
+    events:
+      - id: nia-2024-eagleview/requested
+        stage: planned
+        date: 2024-01-23
+        amount: 76000
+        amount_type: authorization_ceiling
+        identifier: Niagara County Resolution AD-002-24
+        parties: {buyer: org-niagara-county, seller: org-eagleview}
+        notes: "Up to $76,000 a year. The figure is in the resolution's background (WHEREAS) clauses; the clauses that authorize the purchase give no amount, so it is recorded as planned. The January 16, 2024 Administration Committee agenda (S-NIA-002) prints the same request."
+        evidence:
+          - {field: amount, source: S-NIA-001, passage: "WHEREAS, the flight, training, maintenance and support for the Eagle View system are in an amount not to annually exceed $76,000"}
+          - {field: event_date, source: S-NIA-001, passage: "Dated: January 23, 2024"}
+      - id: nia-2024-eagleview/approved
+        stage: approved
+        date: 2024-01-23
+        identifier: Niagara County Resolution AD-002-24
+        parties: {buyer: org-niagara-county, seller: org-eagleview}
+        notes: "Sole-source purchase authorized, 13-0 with 2 absent. No amount in the authorizing clauses."
+        evidence:
+          - {field: stage, source: S-NIA-001, passage: "Niagara County Real Property Department is hereby authorized to purchase the flight without the need to solicit for alternate proposals or sealed bids"}
+          - {field: identifier, source: S-NIA-001, passage: "Resolution No. AD-002-24"}
+          - {field: event_date, source: S-NIA-001, passage: "Dated: January 23, 2024"}

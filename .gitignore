@@ -18,3 +18,12 @@ eval/runs/2026-12-07-batch2/monroe/raw/14fa9314dc6b9e4b.pdf.txt
 eval/runs/2026-12-07-batch2/monroe/raw/3d3745a1a12f892f.pdf.txt
 eval/runs/2026-12-07-batch2/monroe/raw/79e9205569e25b1f.pdf.txt
 eval/runs/2026-12-07-batch2/monroe/raw/abb17f17c2f2241b.pdf.txt
+eval/runs/2026-12-21-batch3/broome/raw/*.pdf.txt
+eval/runs/2026-12-21-batch3/chautauqua/raw/*.pdf.txt
+!eval/runs/2026-12-21-batch3/chautauqua/raw/1baeef88ff1a662c.pdf.txt
+!eval/runs/2026-12-21-batch3/chautauqua/raw/64773ba87d8d52ed.pdf.txt
+!eval/runs/2026-12-21-batch3/chautauqua/raw/d5aa90bc70e45b86.pdf.txt
+eval/runs/2026-12-21-batch3/niagara/raw/*.pdf.txt
+!eval/runs/2026-12-21-batch3/niagara/raw/5ace43f08ae95d14.pdf.txt
+!eval/runs/2026-12-21-batch3/niagara/raw/9dea0b02d5613f8b.pdf.txt
+eval/runs/2026-12-21-batch3/rensselaer/raw/*.pdf.txt

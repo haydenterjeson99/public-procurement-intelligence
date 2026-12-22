@@ -1,0 +1,51 @@
+# Steuben County: direct license with Pictometry (EagleView), run by the 911 department, outside the state program.
+# Batch 3 of the research loop (eval/runs/2026-12-21-batch3).
+# A committee's permission to pay is recorded as an approval. No payment record was found.
+checked: 2026-12-21
+
+projects:
+  - id: ste-2019-eagleview
+    title: Steuben County Pictometry (EagleView) imagery license, paid in annual installments
+    buyer: org-steuben-county
+    product_category: other
+    product_description: Pictometry aerial imagery license with a re-fly every three years (image types not stated)
+    notes: "The county used to pay for each flight at once and now spreads the cost over yearly payments. The start year is inferred: the 2020 minutes call that year's payment the second. The contract and the first payment were not found (lead L-024). An earlier renewal, $251,492.14 over three years approved December 1, 2014, is before this project's 2016 start date and is not loaded."
+    events:
+      - id: ste-2019-eagleview/approved-second-payment
+        stage: approved
+        date: 2020-07-06
+        amount: 122831.13
+        amount_type: authorization_ceiling
+        parties: {buyer: org-steuben-county, seller: org-eagleview}
+        notes: "Public Safety & Corrections Committee, 5-0. Permission to pay; no record of the payment itself."
+        evidence:
+          - {field: amount, source: S-STE-001, passage: "ANNUAL LICENSE PAYMENT OF $122,831.13 FOR THE PICTOMETRY IMAGERY"}
+          - {field: event_date, source: S-STE-001, passage: "Monday, July 6, 2020"}
+      - id: ste-2019-eagleview/approved-2021-payment
+        stage: approved
+        date: 2021-06-07
+        amount: 122256.27
+        amount_type: authorization_ceiling
+        parties: {buyer: org-steuben-county, seller: org-eagleview}
+        notes: "Public Safety & Corrections Committee, 5-0. Described as part of a multi-year contract; the minutes do not number the payment. Permission to pay; no record of the payment itself. The next flight was expected in fall 2022."
+        evidence:
+          - {field: amount, source: S-STE-002, passage: "This is part of a multi -year contract and the amount is $122,256.27."}
+          - {field: event_date, source: S-STE-002, passage: "Monday, June 7, 2021"}
+
+  - id: ste-2024-eagleview
+    title: Steuben County EagleView Pictometry contract renewal, one year from 2024
+    buyer: org-steuben-county
+    product_category: other
+    product_description: one-year renewal of the EagleView Pictometry contract, no flight included
+    notes: "The committee expected to recommend a new flight in 2025. A legislator asked whether that normally costs around $350,000 and was told yes. That is a remembered figure with no quote or budget behind it, so it is kept as lead L-024."
+    events:
+      - id: ste-2024-eagleview/approved
+        stage: approved
+        date: 2024-08-05
+        amount: 8290
+        amount_type: authorization_ceiling
+        parties: {buyer: org-steuben-county, seller: org-eagleview}
+        notes: "Public Safety & Corrections Committee, 5-0. Annual cost for one year."
+        evidence:
+          - {field: amount, source: S-STE-003, passage: "PICTOMETRY CONTRACT FOR ONE YEAR FOR AN ANNUAL COST OF $8,290"}
+          - {field: event_date, source: S-STE-003, passage: "Monday, August 5, 2024"}

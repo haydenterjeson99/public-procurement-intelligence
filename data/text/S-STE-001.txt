@@ -1,0 +1,64 @@
+# B3-02: Steuben County, eval/runs/2026-12-21-batch3/steuben/raw/0912b12c70c8fdf4.pdf
+# 58 of 3979 lines kept
+----- [nearest meeting header above, line 1988] -----
+Monday, July 6, 2020 
+
+----- [excerpt from line 1995] -----
+ 
+COMMITTEE: John V. Malter, Chair  Steven P. Maio, Vice Chair  Jeffrey P. Horton 
+   Frederick G. Potter  Thomas J. Ryan 
+ 
+STAFF:  Jack K. Wheeler  Christopher Brewer   Brenda Mori 
+   Jennifer Prossick  Andy Morse    James Allard 
+   Tina Goodwin   Tim Marshall    Cheryl Crocker 
+ 
+LEGISLATORS: Scott J. Van Etten  Carol A. Ferratella   Kelly H. Fitzpatrick 
+   Hilda T. Lando   Aaron I. Mullen    Robert V. Nichols 
+   Gary B. Roush   Gary D. Swackhamer 
+ 
+OTHERS:  Mary Perham 
+ 
+I. CALL TO ORDER 
+ 
+ Mr. Malter called the meeting to order at 9:00 a.m. and asked Mr. Potter to lead the Pledge of Allegiance. 
+ 
+II. APPROVAL OF MINUTES 
+ 
+MOTION:  APPROVING THE MINUTES OF THE JUNE 1, 2020, MEETING MADE BY MR. POTTER.  
+SECONDED BY MR. HORTON.  ALL BEING IN FAVOR.  MOTION CARRIES 5-0.  
+ 
+III. DEPARTMENTAL REQUESTS 
+ A. E911 
+1. Eagleview (Pictometry) Annual License Payment  – Mrs. Goodwin requested authorization to 
+pay the 2 nd annual license payment for the Pictometry imagery.  The cost is $122,831.13 and is in the budget.  
+They h ave completed all the imagery.  Mr. Wheeler explained back ten years ago, this was not budgeted for 
+annually; every three years we paid $350,000 for the re -fly.  Now we are spreading that cost out on an annual 
+basis.   
+ 
+MOTION:  AUTHORIZING THE DIRECTOR OF  THE E911 DEPARTMENT TO MAKE THE SECOND 
+ANNUAL LICENSE PAYMENT OF $122,831.13 FOR THE PICTOMETRY IMAGERY MADE BY MR. MAIO.  
+SECONDED BY MR. POTTER.  ALL BEING IN FAVOR.  MOTION CARRIES 5-0.  
+ 
+2. Wilmac Software Maintenance Renewal – Mrs. Goodwin requested authorization to renew the 
+contract with Wilmac for software maintenance on the recorder.  The annual cost is $32,690 and is in the budget.  
+ 
+MOTION:  AUTHORIZING THE DIRECTOR OF THE E911 DEPARTMENT TO RENEW THE CONTRACT 
+WITH WILMAC FOR SOFTWARE MAINTENANC E ON THE RECORDER FOR AN ANNUAL COST OF 
+$32,690 MADE BY MR. POTTER.  SECONDED BY MR. RYAN.  ALL BEING IN FAVOR.  MOTION 
+CARRIES 5-0.  
+ 
+3. 911 Numbering – Mr. Potter asked have you done any recent renumbering in the County?  Mrs. 
+Goodwin replied not since the early 2000’s.  Mr. Potter stated that he recently went to renew his DOT permit and 
+39 
+Public Safety & Corrections Committee 
+Monday, July 6, 2020 
+ 
+when they pulled up his address, it was a quarter mile down the road.  He also ran into this with his mother -in-
+law’s address.  The numbers are not in sequence and it is causing problems.  Mrs. Goodwin stated if you contact 
+me, I will put you in touch with our GIS specialist.  Sometimes it depends on the map that is being used, but we 
+can straighten that out if you contact me. 
+ 
+ B. Emergency Management Office 
+1. Midstate C ommunications Contract  – Mr. Marshall informed the committee that the tower 
+lighting is out at a couple of our tower sites and needs to be fixed to comply with FAA requirements.  This is 
+outside of Motorola’s scope.  These tower sites are using incandescen t lights and will be upgraded to LED.  This

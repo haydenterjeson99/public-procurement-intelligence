@@ -1,0 +1,113 @@
+# Chautauqua County: orthoimagery upgrades bought through the state program (NYS ITS).
+# Both are at or under $25,000, which is why Open Book does not list them.
+# Batch 3 of the research loop (eval/runs/2026-12-21-batch3). The 2016 journal is a scan: its text was
+# read by OCR and the amounts were compared with the page image on 2026-12-21.
+checked: 2026-12-21
+
+projects:
+  - id: chq-2016-ortho-upgrade
+    title: Chautauqua County 2016 orthoimagery upgrade through NYS ITS
+    buyer: org-chautauqua-county
+    product_category: orthoimagery_upgrade
+    product_description: 0.5-ft in place of 1.0-ft orthoimagery around Chautauqua Lake and over the City of Jamestown, spring 2016 state flight
+    notes: "Three contributors cover the whole ceiling. The imagery company is not named and the signed agreement with ITS was not found (lead L-026)."
+    service_areas:
+      source: S-CHA-003
+      full: [ny-city-jamestown]
+    events:
+      - id: chq-2016-ortho-upgrade/approved
+        stage: approved
+        date: 2016-01-27
+        amount: 10400
+        amount_type: authorization_ceiling
+        identifier: Chautauqua County Resolution 15-16
+        parties: {buyer: org-chautauqua-county, seller: org-nys-its}
+        notes: "OCR put a stray period before the bracket; the page prints Dollars ($10,400.00)."
+        evidence:
+          - {field: amount, source: S-CHA-003, passage: "Four Hundred and No/100 Dollars.($10,400.00) as payment for ITS’ actual costs in securing"}
+          - {field: identifier, source: S-CHA-003, passage: "RES. NO. 15-16"}
+          - {field: event_date, source: S-CHA-003, passage: "Unanimously Adopted — January 27, 2016"}
+      - id: chq-2016-ortho-upgrade/north-lake-share
+        stage: planned
+        date: 2016-01-27
+        amount: 1352.66
+        amount_type: contribution_ceiling
+        identifier: Chautauqua County Resolution 15-16
+        parties: {buyer: org-chautauqua-county, contributor: org-north-chautauqua-lake-sewer-district}
+        notes: "Stated in the resolution's background (WHEREAS) clauses as funds already committed, so it is recorded as planned. It is part of the county total, so do not add it again. Actual payment not found."
+        evidence:
+          - {field: amount, source: S-CHA-003, passage: "of One Thousand Three Hundred Fifty-Two and 66/100 Dollars ($1,352.66)"}
+      - id: chq-2016-ortho-upgrade/south-center-share
+        stage: planned
+        date: 2016-01-27
+        amount: 4834.12
+        amount_type: contribution_ceiling
+        identifier: Chautauqua County Resolution 15-16
+        parties: {buyer: org-chautauqua-county, contributor: org-south-center-chautauqua-lake-sewer-districts}
+        notes: "Stated in the resolution's background (WHEREAS) clauses as funds already committed, so it is recorded as planned. It is part of the county total, so do not add it again. Actual payment not found."
+        evidence:
+          - {field: amount, source: S-CHA-003, passage: "the amount of Four Thousand Eight Hundred Thirty-Four and 12/100 Dollars ($4,834.12)"}
+      - id: chq-2016-ortho-upgrade/jamestown-share
+        stage: planned
+        date: 2016-01-27
+        amount: 4213.22
+        amount_type: contribution_ceiling
+        identifier: Chautauqua County Resolution 15-16
+        parties: {buyer: org-chautauqua-county, contributor: org-jamestown-bpu}
+        notes: "Stated in the resolution's background (WHEREAS) clauses as funds already committed, so it is recorded as planned. It is part of the county total, so do not add it again. Actual payment not found."
+        evidence:
+          - {field: amount, source: S-CHA-003, passage: "amount of Four Thousand Two Hundred Thirteen and 22/100 Dollars ($4,213.22)"}
+
+  - id: chq-2024-ortho-upgrade
+    title: Chautauqua County 2024 orthoimagery upgrade through NYS ITS
+    buyer: org-chautauqua-county
+    product_category: orthoimagery_upgrade
+    product_description: 0.5-ft in place of 1.0-ft orthoimagery around Chautauqua Lake and over the City of Jamestown, spring 2024 state flight
+    notes: "Three contributors cover the whole ceiling. The imagery company is not named and the signed agreement with ITS was not found (lead L-026)."
+    service_areas:
+      source: S-CHA-001
+      full: [ny-city-jamestown]
+    events:
+      - id: chq-2024-ortho-upgrade/approved
+        stage: approved
+        date: 2024-01-24
+        amount: 21000
+        amount_type: authorization_ceiling
+        identifier: Chautauqua County Resolution 31-24
+        parties: {buyer: org-chautauqua-county, seller: org-nys-its}
+        notes: "Adoption comes from the minutes of the same meeting (S-CHA-002)."
+        evidence:
+          - {field: amount, source: S-CHA-001, passage: "pay to the State a sum not to exceed Twenty-one Thousand and No/100 Dollars ($21,000.00)"}
+          - {field: identifier, source: S-CHA-001, passage: "RES. NO. 31-24"}
+          - {field: event_date, source: S-CHA-001, passage: "01/24/2024"}
+          - {field: stage, source: S-CHA-002, passage: "31-24 Authorize Agreement with NYS ITS for Orthoimagery Enhancements, by Audit & Control Committee – UNANIMOUSLY ADOPTED"}
+      - id: chq-2024-ortho-upgrade/north-lake-share
+        stage: planned
+        date: 2024-01-24
+        amount: 2500
+        amount_type: contribution_ceiling
+        identifier: Chautauqua County Resolution 31-24
+        parties: {buyer: org-chautauqua-county, contributor: org-north-chautauqua-lake-sewer-district}
+        notes: "Stated in the resolution's background (WHEREAS) clauses as funds already committed, so it is recorded as planned. It is part of the county total, so do not add it again. Actual payment not found."
+        evidence:
+          - {field: amount, source: S-CHA-001, passage: "amount of Two Thousand Five Hundred and 00/100 Dollars ($2,500.00)"}
+      - id: chq-2024-ortho-upgrade/south-center-share
+        stage: planned
+        date: 2024-01-24
+        amount: 10000
+        amount_type: contribution_ceiling
+        identifier: Chautauqua County Resolution 31-24
+        parties: {buyer: org-chautauqua-county, contributor: org-south-center-chautauqua-lake-sewer-districts}
+        notes: "Stated in the resolution's background (WHEREAS) clauses as funds already committed, so it is recorded as planned. It is part of the county total, so do not add it again. Actual payment not found."
+        evidence:
+          - {field: amount, source: S-CHA-001, passage: "in the amount of Ten Thousand and 00/100 Dollars ($10,000.00)"}
+      - id: chq-2024-ortho-upgrade/jamestown-share
+        stage: planned
+        date: 2024-01-24
+        amount: 8500
+        amount_type: contribution_ceiling
+        identifier: Chautauqua County Resolution 31-24
+        parties: {buyer: org-chautauqua-county, contributor: org-jamestown-bpu}
+        notes: "Stated in the resolution's background (WHEREAS) clauses as funds already committed, so it is recorded as planned. It is part of the county total, so do not add it again. Actual payment not found."
+        evidence:
+          - {field: amount, source: S-CHA-001, passage: "amount of Eight Thousand Five Hundred and 00/100 Dollars ($8,500.00)"}
