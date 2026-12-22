@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-21",
+  "names": {
+    "steuben": "Steuben County",
+    "niagara": "Niagara County",
+    "chautauqua": "Chautauqua County",
+    "broome": "Broome County",
+    "rensselaer": "Rensselaer County"
+  },
+  "models": {
+    "discovery": "sonnet",
+    "baseline": "sonnet",
+    "check": "opus"
+  },
+  "prompt_versions": {
+    "discovery": "v2.2",
+    "baseline": "baseline.md one fact per event",
+    "check": "v1.1"
+  },
+  "tokens": {
+    "steuben": 129793,
+    "niagara": 117754,
+    "chautauqua": 144077,
+    "broome": 121434,
+    "baseline": 102855,
+    "check": 121580
+  },
+  "minutes": {
+    "steuben": 6.1,
+    "niagara": 8.2,
+    "chautauqua": 10.3,
+    "broome": 10.4,
+    "baseline": 0.5,
+    "check": 0.6
+  },
+  "loaded": {
+    "Steuben County": 3,
+    "Niagara County": 1,
+    "Chautauqua County": 8
+  },
+  "new_purchases": {
+    "Steuben County": 2,
+    "Niagara County": 1,
+    "Chautauqua County": 2,
+    "Broome County": 0,
+    "Rensselaer County": 0
+  },
+  "notes": {
+    "steuben": "direct EagleView license; the 2014 renewal is before the 2016 start and was not loaded",
+    "niagara": "direct EagleView purchase; ceiling only in a WHEREAS clause",
+    "chautauqua": "two ITS upgrades under $25000 that Open Book does not list; 2016 one from a scan",
+    "broome": "nothing found; 2018 journal is a 618-page scan not read",
+    "rensselaer": "agent timed out; finished by the main session from its files; Pictometry named in budgets, no amount"
+  }
+}

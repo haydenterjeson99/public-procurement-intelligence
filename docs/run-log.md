@@ -147,3 +147,20 @@ What was done:
 7. Next change: extraction rule "one fact per event" (`prompts/baseline.md`, `also_in` field in `prompts/contracts.md`); discovery v2.1 keeps helper scripts in each agent's own run folder.
 
 Not done: the 15-document regression rerun for the changed extraction prompt (do it before batch 3).
+
+## 2026-12-21: New York City, scan reader, batch 3, northeast plan
+
+Model: Claude Opus 5.6 (main session); discovery and extraction subagents on `sonnet`, the check on `opus`.
+
+What was done:
+1. Retest of the changed extraction prompt on the 15 fixed documents: 33 of 33 facts found or listed after one wording fix. Results: `eval/results/2026-12-21-regression.md`.
+2. `tools/check_access.py` read robots.txt for 41 county sites (`registry/county-sites.csv`): 26 allow AI tools, 13 refuse, 2 (Fulton, Onondaga) could not be reached because this Mac's Python has an old TLS library.
+3. `tools/fetch.py` now reads the new host's robots.txt before following a redirect. Before this fix, the first run of the access check followed redirects to the new home pages of counties that had moved, one request each, without reading those hosts' rules first. The check was rerun after the fix.
+4. `tools/ocr.py` reads scanned PDFs with Tesseract and poppler (both free, installed with Homebrew). On two known scans every dollar amount matched. `pipeline/build.py` falls back to pdftotext for locked PDFs, which had been logged as scans.
+5. New York City: four purchases loaded from City Record notices, six steps: Pictometry 2016 award $464,555.52; DOT Nearmap 2016 and proposed 2020 renewal $331,294.80; Finance Nearmap 2022, up to $203,000 proposed; DEP watershed imagery $1,681,300 proposed, tied by inference to Open Book X000891. Checkbook NYC refuses AI tools (403). The commit message for this step says five purchases; it counted the two DOT buys separately.
+6. Batch 3: Steuben, Niagara, Chautauqua, Broome, Rensselaer. Review: `eval/results/2026-12-21-batch3.md`. New leads L-024 to L-027.
+7. Rockland: no award found yet for its two 2026 bids (L-013 stays open).
+8. Monroe: the 2019, 2022, 2025 and 2026 budgets were locked, not scans. Read; no price for Pictometry or Nearmap. The 2025 budget (p. 114) mentions new county-wide aerial imagery software with two flights a year. The 2018 Proceedings (834 scanned pages) were read by OCR: no imagery terms. The 2016 Proceedings (963 pages) were still being read when this was written.
+9. Map: a contributor's share now names the contributor; a county is called blocked only when every source searched there is blocked.
+10. Northeast plan: `docs/region-plan.md`. Payment records of Connecticut, Massachusetts and New Jersey were queried for it; nothing from them is in the database.
+11. `tools/run_tests.sh` runs the 41 tests five at a time.
