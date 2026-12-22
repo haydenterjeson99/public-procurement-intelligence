@@ -1,0 +1,209 @@
+# B4-17: Town of Greenwich, Connecticut, eval/runs/2026-12-22-batch4/greenwich/raw/c3780f9f8de13961.pdf
+# 208 of 7866 lines kept
+----- [excerpt from line 1145] -----
+and a back-up Internet connection at the Town’s IT disaster recovery location. Began work 
+on a Command Center in the IT Data Center for increased monitoring of key IT services. 
+Will be completed by February 2017. 
+ Conducted a Cyber Security audit through the services of a cyber defense firm. Will receive 
+findings and recommendations by the end of 2016, and will begin a multi-year risk 
+reduction effort in 2017. 
+ 
+FY 17-18 Goals  
+ 
+ Begin a multi-year cyber risk reduction project with a goal of increasing our cyber defenses 
+through operational adjustments, proactive an alysis, and the introdu ction of security 
+reviews as part of all projects involving the implementa tion of technology. Train Town 
+24
+ 
+ 
+staff about their roles and responsibilities in safeguarding sensitive data; and educate them 
+about cyber-security risks and how to deal with them. 
+ Deliver online document portal that will increase the amount of documents available to the 
+public online. The initial phase will deliver  more Planning and Zoning documents to the 
+Town web site. 
+ Participate in a leadership committee of key department heads to establish a roadmap for 
+an updated Town web site. Support efforts to establish content, process, and technology 
+governance. 
+ Work with Public Works Department and the Town Administrator to bring aspects of the 
+building permitting process online.  
+ Upgrade Town GIS information for residents by implementing the latest 2016 aerial photos 
+along with current topographic and planimeteric maps. The aerial photos and topographic 
+work has already been funded through our re gional council of governments, and will be 
+delivered to the Town in early 2017. We will then work with a vendor to add Town specific 
+planimeteric details such as buildings, roadways, and water features.    
+ Increase the level of security on the Town ’s Document Management System. Work with 
+departments to increase efficiency of document work flow. 
+ Reduce the amount of legacy Microsoft Ac cess database applications. Home-grown 
+applications for Alarm tracking, Family Clinic, Purchasing Bids, and miscellaneous Munis 
+reports are end-of-life and have significant support issues . Most functionality can be 
+replaced by the expanding the use of commercial applications we already own. 
+ Increase the level of security applied to mobile devices through the expansion of MDM 
+(Mobile Device Management) for tablets used to access Town applications. 
+ 
+Table of Organization 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+IT Director          
+Administrative 
+
+----- [excerpt from line 1343] -----
+workload evenly throughout the staff to mi nimize overtime and comp time.  There is 
+adequate staff to perform the daily workload without additional expense to the Town.  
+ Work with Finance to provide accurate details for the sewer district to be available for the 
+budget book. 
+ Processed approx. 3,000 building permits with data  changes and sketches into the ProVal 
+database.  Verified and analyzed sales transactions and 68 parcel splits and merger records.  
+Analyzed 884 filings of annual income and expense reports for commercial properties.   
+ Processed 54,054 motor vehicle accounts, and 10,790 supplemental motor vehicle part year 
+auto ownership accounts and calcu lated pro-ration adjustments to records reflecting sold 
+part year auto ownership accounts.  
+ Processed 329 state senior applications, 615 local senior credits applications, 100 additional 
+veteran’s exemption applications, and 36 volunteer firefighter credits applications.  State 
+Reports for the State Office of Policy and Management. 
+ Processed all real estate records, maintained  separate database fi les for vacant land, 
+building permits, certificates of correction, certificates of occupancy, increase notifications 
+and exempt properties. 
+ Provided new web pages, assessment maps, books containing sales and assessments by 
+neighborhood, street address a nd type of building, computer  terminals and field card 
+records to enable the public to better understand their assessments. Enhanced public access 
+to real estate records via Internet. 
+ 
+FY 17-18 Goals 
+ 
+ The Assessor’s Office shall commence an electronic comparison of the footprint sketches 
+of all buildings as drawn in the ProVal CAMA System versus the footprint of all buildings 
+as captured in the latest (2013) GIS flyover of the Town.  We anticipate that this 
+28
+ 
+ 
+comparison will efficiently lead to the discovery of previously omitted improvements and 
+the subsequent addition of their value to the Grand List.  This technology shall create very 
+accurate data upon which assessments shall be based. 
+ To commence an inspection cycle of all prope rties to comply with the requirement to 
+inspect or at minimum, measure the exterior of  all properties.  Conne cticut State Statutes 
+require that all property is to be revalued every five years and physically inspected every 
+ten years.  There are a total of 22,308 parcels in the Town of Greenwich.  Of these, 20,541 
+improved parcels must be physically inspected by October 1, 2019.  These 20,541 
+improved parcels are comprised of 16,370  residential, 2,872 condominiums, 991 
+commercial and 308 exempt.  The Town of Greenwich has th e option of spreading this 
+over a period of years to reduce the costs of  revaluations and provi de accurate data for  
+every revaluation.  By accomplishing this task in-house over the next four years, the cost 
+to the Town of Greenwich for the 2020 Revaluation shall be significantly less.   
+ To complete the 2017 Grand List, which includes review of approximately 4,000 building 
+permits.  To institute a review process to in sure all new construction is properly added to 
+the Grand List.  Review and add to th e 4,306 personal property accounts, price 54,054 
+motor vehicle accounts, and 10,790 supplemental motor vehicle accounts.    
+ The Assessor’s Office shall continue to assi st property owners in understanding the 
+assessments and how such assessments were derived.  To improve our customer service to 
+the taxpayers of the Town of Greenwich, as well as the business community, the Assessor’s 
+Office shall continue to educate all visitors of their rights and re sponsibilities in the 
+assessment of real estate, motor vehicles and personal property by implementing Customer 
+
+----- [excerpt from line 2300] -----
+b) Technical advisors on archaeological sites  
+c) Assist with the development and implemen tation of the Plan of Conservation and 
+Development. 
+ 
+5) Wildlife and Habitat Management  – Perform wildlife surveys and provide technical 
+information on key wildlife issues and habitat protection/restoration on both public and private 
+lands 
+a) Wildlife/people conflicts – deer, coyotes, geese and black bear – provide technical support 
+to First Selectman and all town departments  
+i) Geese Management program implementation  
+ii) Deer Management program implementation 
+b) Wildlife Habitat program – protection and management  
+i) Manage and operate the Mianus River Fishway  
+ii) Over wildlife conservation on town-owned lands 
+iii) Coordinate with P&R on management of open space parks including critical habitats 
+and invasive species control. 
+ 
+6) Community Resilience Planning/Emergency Preparedness 
+a) Climate Change Adaptation – assist with short and long term planning aimed at adaptation 
+to changing weather patterns and sea-level rise. 
+b) Coordinate with P&Z and other departments on planning for coastal resiliency and flood 
+plain management 
+c) Coordinate with EMOC, P&Z, and DPW on planning for emergency preparedness and 
+response. 
+d) Serve as part of the Town’s Emergency Op erations Center Team providing technical 
+support on tidal and stream gages, GIS mapping, etc. 
+e) Coordinate/facilitate outreach efforts on flood protection and management working with 
+EMOC, DPW, P&Z, and local neighborhood groups. 
+ 
+7) Sustainable Community Programs 
+a) Clean Energy Community program liaison  
+b) Leaf Recycling Program 
+ 
+8) Cultural Resource Conservation 
+a) Inventory of
+ historical and archaeological resources on public and private properties 
+b) Provide support for Certified Local Governme nt program in coordination with Historic 
+District Commission and Planning and Zoning  
+c) Adaptive reuse of historic buildings – historic preservation 
+46
+ 
+ 
+d) Liaison to State Archaeologist office 
+ 
+9) Public Outreach and Education – link between public and Town on natural and cultural 
+resource issues 
+a) Environmental Education – coordinate educ ational programs with  BOE and community 
+resources on issues of concern and serve as facilitator for CT DEEP programs 
+b) Coordinate Environmental Programming  at Innis Arden Cottage  
+i) Liaison to community groups with mission that involves town-owned resources 
+including: Bruce Museum, Fr iends of Greenwich Point, Garden Education Center, 
+
+----- [excerpt from line 3619] -----
+ 
+70
+ 
+ 
+Personnel Summary 
+ 
+ 
+ Number of 
+Full Time 
+Employees 
+Number of Part 
+Time/Temp 
+Employees 
+Total Number of 
+Part Time/Temp 
+Hours 
+FY 15-16 Budgeted  95 0 0 
+FY 16-17 Budgeted  95 0 0 
+FY 17-18 Requested  95 0 0 
+ 
+ 
+Comments on Proposed Personnel Changes 
+ 
+Upgrade 4 positions to the rank of Captain - Unquestionably the most complex, expensive and 
+versatile piece of apparatus, Tower 1, is staffed 24/7/365 by career GFD personnel. Many critical 
+decisions go into the operation of this aerial de vice, especially at times of emergency. Providing 
+supervision to the existing crew will reduce the likelihood of miscalculation and ensure this critical 
+piece of apparatus is correctly utilized. 
+ 
+The Captain will be responsible for critical ta sks on and off the fireground. Supervising crews 
+during emergencies, the Captain will be accountable  for mission critical assessments to include 
+forcible entry, roof ventilation, and lifesaving se arch and rescue. Although firefighters currently 
+complete these tasks, there is a lack of superv ision which can lead to unwanted outcomes based 
+upon a lack of defined leadership. 
+ 
+While not engaged in actual firefighting, the Captain will be responsible for certain administrative 
+functions, either currently be ing accomplished by the Deputy Ch ief, or not at all. These 
+administrative tasks will streamline operations a nd allow for a more efficient use of the Deputy 
+Chiefs’ time. These tasks will include shift sta ffing and maintenance coordination for apparatus, 
+buildings and equipment. 
+ 
+Perhaps most importantly, the Captain will fill the position of the Deputy Chief in his/her absence. 
+This will allow for a smooth transition of authority and reduce associated overtime costs.

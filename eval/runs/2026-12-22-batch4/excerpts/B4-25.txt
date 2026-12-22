@@ -1,0 +1,120 @@
+# B4-25: Town of Greenwich, Connecticut, eval/runs/2026-12-22-batch4/greenwich/raw/b5a6da3ebcd5e065.pdf
+# 115 of 6677 lines kept
+----- [excerpt from line 107] -----
+11,789           10,588           9,386             8,180             6,969           5,752           4,541           3,470            2,399             
+38,532           39,450           40,247           40,552           40,486         41,314         43,876         46,028         44,473           
+223,746         224,723         215,801         205,046         196,677         186,342         179,697         179,977         180,357         
+May 9, 2017
+Summary Capital Schedules
+Page 3
+Town of Greenwich Capital Plan
+2022-23
+2017 - 2018 Budget (in Thousands)
+General Fund 2018-19 2019-20 2020-212017-18 2021-22
+General Government
+Office Of The First Selectman 105
+925 Trunked Radio System
+956 Open Space Plan Implementation 7575 75
+973 Coastal & Community Resiliency 300 300300 300
+973 Fire Services Study 100
+300 375175 300 375
+Information Technology Dept   134
+904 Website Redesign 70 702 0 07 07 0
+904 Printer Management 65
+904 Document Mgmt & Sys Optimization 5040 40
+904 Application Upgrades 45 5045 45 45
+904 Enhance Email & Doc Sharing 50 50
+904 Network Resiliency 4035 35
+904 Systems Integration & Workflow 50 5047 47 47 50
+904 GIS Map Update 68 160
+904 Cyber Defense Initiative 221 50
+909 Thin Client Pilot 60 60
+909 Equipment 25 2520 20 20 25
+925 Centralized VoIP Phone System 2020
+260 335391 412 362 440
+Assessor                      135
+904 Revaluations & Inspections 275260 428 437 159
+275260 428 437 159
+Planning & Zoning Commission  171
+904 Plan of Conservation and Development 175 175
+175 175
+560 985826 1,190 1,099 974
+Fire
+Fire Apparatus & Equipment    206
+921 Station 5 Breathing Air Compressor 100
+921 Haz Mat PPE & Equipment 50
+921 Thermal Imaging Cameras
+921 SCBA Replacement
+921 Vehicle Extrication Equipment 200200
+921 PPE Replacement 99 10482 86 89 94
+925 Response Computer Hardware/Software 100
+956 Round Hill Fire Station Renovation 200 200100 100 200 200
+499 354182 286 389 494
+499 354182 286 389 494
+Police
+
+----- [excerpt from line 1043] -----
+TOWN OF GREENWICH 
+CAPITAL IMPROVEMENT PLAN  2018 - 2032
+PART I - PROJECT INFORMATION SHEET
+Origination Year: 2018
+Termination Year: 2032
+Department: Information Technology
+Account Code: 134
+ 
+PROJECT DESCRIPTION:
+STATEMENT OF NEED:
+ISSUES:
+Revenue Dependent
+Operating Costs At Completion
+FINANCIALS:
+Project Operating  Project
+Fiscal Year Costs  Costs Revenues
+Prior Year(s)
+2017/2018 68,000         -                 -                      
+2018/2019 -                 -                 -                      
+2019/2020 -                 -                 -                      
+2020/2021 160,000      -                 -                      
+2021/2022 -                 -                 -                      
+Total 228,000      -                 -                      
+ 
+Division Head Department Head Date
+Upgrade the Town’s GIS (Geographic Information System), which serves as the central source of record for the public to access 
+maps, and for cross-departmental land use activities. The Upgrade would involve implementing the a new map layer with the latest 
+series of 2016 aerial photos along with updated topographic and planimeteric information. Future initiatives would seek to upgrade 
+the base map every three years.
+The latest areial photos in the GIS system were taken in 2012.  Since then, Greenwich has seen approximately 338 new dwellings 
+built throughout Town, on over 300 acres of land comprising nearly $800 million in real property value.  Many Town departments 
+rely on the most up-to-date GIS data possible for planning, engineering, emergency operations and preparedness, and tax 
+assessments. Departments add their information to the GIS maps, so keeping the base maps current lowers the occurance of having 
+the visual areial photos disagree with assessment and engineering information.
+The Town has a unique opportunity to update its GIS basemap at a  very nominal cost because the aerial photos and topographic 
+work has already been funded through our regional council of governments, and will be delivered to the Town in early 2017. We are 
+asking for an additional $68,000 to complete this 2016 layer by adding Town specific planimeteric details such as buildings, 
+roadways, and water features.
+Project Name: Upgrade the Town’s GIS (Geographic Information System)    
+January 18, 2017
+General Fund
+Page 4
+TOWN OF GREENWICH 
+CAPITAL IMPROVEMENT PLAN  2018 - 2032
+PART I - PROJECT INFORMATION SHEET
+Origination Year: 2018
+Termination Year: 2032
+Department: Information Technology
+Account Code: 134
+PROJECT DESCRIPTION:
+STATEMENT OF NEED:
+ISSUES:
+Revenue Dependent
+Operating Costs At Completion
+FINANCIALS:
+Project Operating  Project
+Fiscal Year Costs  Costs Revenues
+Prior Year(s)
+2017/2018 221,000      97,000      -                       
+2018/2019 -                  98,500      -                       
+2019/2020 -                  100,000    -                       
+2020/2021 50,000        101,500    -                       
+2021/2022 -                  102,000    -                       
+Total 271,000      499,000    -

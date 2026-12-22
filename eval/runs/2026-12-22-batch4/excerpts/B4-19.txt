@@ -1,0 +1,393 @@
+# B4-19: Town of Greenwich, Connecticut, eval/runs/2026-12-22-batch4/greenwich/raw/42746a5513bdaa51.pdf
+# 362 of 10179 lines kept
+----- [nearest meeting header above, line 1385] -----
+May 2, 2022 Regular BET Meeting 
+
+----- [excerpt from line 1600] -----
+• Telephone Support provides services for approximately 1,700 office phones and other ancillary 
+telecommunications devices across the Town’s general government, three Greenwich Library 
+locations, and Nathaniel Witherell. Also provides management of cellular service accounts for 
+Town mobile devices, and 200 room telephones for Nathaniel Witherell residents. 
+• Geographic Information Services include support and maintenance of the Town’s GIS 
+(Geographic Information System), which serves as the central source of record for cross-
+departmental land use activities. IT also operates the T own’s GIS customer counter where the 
+public can purchase maps and abutters data. 
+• Website Services includes curation of the Town government website homepage; maintenance of 
+its navigation, design, and style standards; and development and technical support w ebsite 
+performance and integrity. This also includes development and support of, and training for, the 
+Content Management System enabling departments and divisions to add and maintain 
+communications, documents, schedules, and general information on the Town website.  
+• Technology Solutions  includes project management  and data integration for large cross-
+departmental technology initiatives for efficient use of enterprise applications such as Municity , 
+onBase, and Office365. 
+ 
+Key Residential Services 
+ 
+• IT Operations support s and maintains the Town’s email system, Town website, and the GIS 
+database. 
+• IT Help Desk offers business-hours Town email support for residents who volunteer their time 
+conducting Town business on boards, commissions, and the RTM. 
+• Telephone Support provides telephone services for residents at the Nath aniel Witherell Nursing 
+Center. 
+• Geographic Information Services maintains the Town’s GIS (Geographic Information System) and 
+operates a customer counter where the public can purchase maps and abutters data. 
+• Website Services  provides the technology platform and content governance of the Town’s 
+government website. 
+ 
+ 
+ 
+36
+2021-2022 ACTIVITIES AND ACCOMPLISHMENTS 
+ 
+• Continued to harden Town government cyber-defenses by training users, performing phishing tests, 
+and improving procedures. 
+• Commenced move of the IT Department's Disaster Recovery site. 
+• Delivered 2022 Town-wide aerial photo layer into the GIS system to assist the Town Assessor with 
+property assessments and revaluations; and to provide updated maps for the public; and for strategic 
+planning, public safety, zoning, public works, and parks. 
+• Continued enhancing the Town website to improve workflow. Partnered with departments to roll 
+out QR codes for content promotion. 
+• Completed the implementation of Municity system for DPW, Land Use, and Health departments. 
+• Implemented new VOIP phone system in the renovated Byram Fire House. 
+• Commenced cost savings project to identify and eliminate redundant telephone services. The effort 
+will save the Town over $100K in annual telephone service charges. 
+• Introduced an automated system to provide the public with up-to-date voter registration statistics. 
+• Commenced upgrade of OnBase document management system. 
+• Continued multi -year effort to upgrade the Town's Acti ve Directory authorization and 
+authentication environment to improve cyber-security. 
+• Created an API to assist departments with residency verification. 
+• Continued to reduce the amount of legacy Microsoft Access applications. Seeking opportunities to 
+streamline processes and replace these applications by the leveraging the use of commercial 
+applications the Town already owns. 
+• Performed server upgrades, network equipment repairs, and scheduled replacements of leased 
+workstations.  
+• Supported and maintained the Town’s IT infrastructure including the continuous operations of the 
+Municipal Area Network, the internal network, the file/application server envir onment, email, 
+website, applications, and approximately 3,601 digital devices. 
+ 
+ 
+ 
+ 
+
+----- [nearest meeting header above, line 1385] -----
+May 2, 2022 Regular BET Meeting 
+
+----- [excerpt from line 1714] -----
+Supported Traffic Light Network Nodes 72 
+General Purpose Applications 20 
+Department Specific Applications 104 
+ 
+ 
+Town website page views – January through November 2022 
+January 421,919 
+February 359,738 
+March 410,428 
+April 417,648 
+May 481,196 
+June 557,919 
+July 559,448 
+August 466,177 
+September 381,203 
+October 362,791 
+November 345,623 
+Total Page Views 4,764,090 
+ 
+ 
+Devices used to access Town website greenwichct.gov – January through November 2022 
+ 
+ 
+ 
+ 
+GIS Maps and Abutter’s Lists Printed from July 2021 – June 2022 
+ 
+Desktop
+47%
+Mobile
+51%
+Tablet
+2%
+39
+Date 
+Maps  
+Printed 
+Abutter's 
+Lists Printed Payments 
+Jul 260 57  $    1,328.50  
+Aug 251 47  $    1,278.50  
+Sep 285 58  $    1,454.00  
+Oct 282 56  $    1,438.00  
+Nov 263 57  $    1,343.50  
+Dec 212 46  $    1,083.00  
+Jan 266 45  $    1,352.50  
+Feb 310 79  $    1,589.50  
+Mar 393 62  $    1,996.00  
+Apr 411 32  $    2,084.00  
+May 348 59  $    1,769.00  
+Jun 312 61  $    1,590.00  
+     
+ 
+Supported Geographic Information Systems Layers 
+ 
+Layer Department 
+Voter Address Geocode (for update/correction of voter 
+Assembly District designation) 
+Voter Registration 
+Community Development Block Grant Projects (Annually 
+Updated) 
+Community Development 
+Green Space Mapping Planning and Zoning 
+Fire Dept Response Zone Mapping / Analysis Fire 
+Town Park Water Shutoff valves Parks and Recreation 
+Tree Stump GPS mapping Public Works, Parks and 
+Rec 
+GPS mapping of Town Park Trees Layer Parks and Recreation 
+Town-wide GIS orthophoto/topographic base map 2016, 2022 All 
+Lockboxes Fire 
+Dry Hydrants Fire 
+Regular Fire Hydrants Fire 
+Standpipes Fire 
+Utility poles Public Works 
+FEMA Flood Zones 2013 Planning and Zoning 
+FEMA Flood Zones identifying properties that have changed 
+between 2001-2013 
+Planning and Zoning 
+Parking Meters / Smartcard Kiosks Parking Services 
+Street Centerlines / Road Names (corrections) All 
+Byram River Flood Study Engineering 
+VE Flood Zone - Parcels Intersect (post-Sandy analysis) Engineering 
+Parcel Grand List Splits / Merges (Annually Updated) Assessor 
+Police Posts Police 
+40
+Town properties in Flood Zones Intersect Engineering 
+ 
+Town Buildings / Facilities (Corrections and Additions) 
+Building Construction and 
+Maintenance 
+Sewer/Storm Drains Engineering 
+Mooring Points Harbormaster 
+MS-4 Drainage mapping project DPW 
+Parks Trails Parks and Recreation 
+
+----- [nearest meeting header above, line 1385] -----
+May 2, 2022 Regular BET Meeting 
+
+----- [excerpt from line 5245] -----
+program and different locations of the sanitary sewer system are targeted for improvements every year.  We 
+continued to work on some remaining items as part of the current trenchless technology contract (cured in 
+place pipe lining, coatings systems, etc.).  The Sewer Division also worked on planning and designing the 
+next areas for sewer rehabilitation.  As part of that effort, there were areas along Greenwich Avenue that 
+require excavated point repairs.   Greenwich Avenue’s work was commenced in FY 21 22 and will be 
+completed in the Fall of 2022. As there are 185 miles of sanitary sewer in Town, sanitary sewer 
+rehabilitation continues to be part of our long-term commitment to maintaining our existing infrastructure.  
+Projects are developed and prioritized based on our CCTV inspections and field investigations.     
+  
+116
+Pump Station Rehabilitation Design – Belle Haven, Central, Hilltop and Club Road;  Design for the 
+electrical and instrumentation controls upgrades for these stations was furthered in FY 21 22.  The Town is 
+currently working with the Riverside Yacht Club to address their comments so that we can complete the 
+design and look to bid the project in 2023.  Both the Belle Haven and Club Road pump stations are in 
+FEMA flood zones, therefore their control panels will be raised to limit damage during storm events  
+ 
+Additional Initiatives:  The Sewer Division continues to receive grease trap submitt als for review for 
+compliance with CTDEEP’s Fats, Oil and Grease (FOG) Regulations.  The Sewer Division continues to 
+educate establishments on the importance of compliance and continues to work with locations on their 
+compliance requirements.  Grease interceptor submittals for restaurants and food preparation 
+establishments continue to be numerous and time consuming.  These reviews are performed by the Sewer 
+Division and copies are then forwarded to the DPW Building Division and Health Department.   
+ 
+The Sewer Division continues using and refining the computerized maintenance management system linked 
+to the GIS and has been actively using a hand-held GPS device to better locate all manhole structures and 
+make corrections to the GIS mapping.  This program supports the Division’s maintenance and planning 
+functions, as it covers all of the wastewater utility’s assets. 
+ 
+The Sewer Division continues to look for ways to minimize energy consumption.  Projects ranging from 
+energy efficient lighting to equipment right -sizing and modernization have all resulted in a reduction in 
+overall energy use for Sewer Division facilities.  The Sewer Division is currently performing a pilot study 
+that may result in energy savings and is outlined previously in this report.   
+ 
+Finally, as we continue to find sources of clear water (inflow and infiltration) in the sewer system that do 
+not belong there, and as we continue to make improvements along the system, we receive an indirect benefit.  
+By reducing this extraneous clear water sour ce, there is a reduction in the amount of energy consumed to 
+both transport the flow to the treatment plant, as well as reduced energy to treat water (groundwater and/or 
+stormwater) that should not be treated at the Grass Island WWTP.  In addition, there are reduced equipment 
+operation and maintenance costs.  Efforts by all residents to eliminate sump pumps and other sources of 
+inflow and infiltration from the Town’s sewer system are important and we thank all those who have 
+cooperated to date. 
+ 
+This time period continued to be challenging for the Division, as wastewater operations cannot shutdown 
+during pandemics.  Staff continued to show their dedication to the task of keeping things flowing and permit 
+requirements met.  We continued participation in important research tracking the virus in our plant influent, 
+as part of a nationwide effort to better understand the virus and its spread in the community.  Wastewater 
+can be used as a tool to help track public health, and we are proud to be part of such work.   
+   
+ 
+      Richard C. Feminella, Wastewater Division Manager 
+Chris Mandras, Maintenance Manager 
+
+----- [nearest meeting header above, line 1385] -----
+May 2, 2022 Regular BET Meeting 
+
+----- [excerpt from line 6044] -----
+ 
+ 
+ 
+DENTAL HEALTH PROGRAM 
+132
+[Linda Con
+ti; Jeannie Schnakenberg, Public Health Dental Hygienists] 
+ 
+The Dental Health Program strives to prevent oral disease in persons of all ages and identifies 
+those who do not appear to have enough access to adequate, quality oral health care.   
+ 
+A staff of two (2) public health dental hygienists achieves the objectives of the program by offering 
+oral health screenings for early detection of dental health problems.  Oral health education, 
+consistent with the students age is provided for all children.  The educational content includes 
+disease prevention, human growth and nutrition, good oral habits, substance abuse, oral piercing, 
+safety and accident prevention and tobacco use.  In addition, we coordinate an appropriate referral 
+mechanism for treatment, provide programs in various community settings and counsel the public 
+in the prevention of oral disease. 
+ 
+The school dental health program consists of eleven elementary schools, three middle schools and 
+school-based preschools. The goal of the program is to recognize the early stages of dental disease 
+and make necessary recommendations to treat these problems.  Dental problems in school -aged 
+children can lead to difficulty in concentrating, difficulty eating, decreased school performance 
+and poor social relationships, as well as school absenteeism. Poor dental health accounts for more 
+than 51 million school hours lost in the United States each year. The dental team works with local 
+dentists and orthodontists, school speech therapists, social workers, teachers, the school nurses and 
+the school administrators to see that every student receive the necessary treatment. 
+ 
+The School Dental Program includes four elementary based preschools, (Hamilton Avenue, North 
+Street, Old Greenwich and Parkway), eleven elementary schools Cos Cob, Glenville, Hamilton 
+Avenue, International School at Dundee, Julian Curtiss, New Lebanon, North Mianus, North 
+Street, Old Greenwich, Parkway and Riverside, and three middle schools, Central, Eastern and 
+Western. Also included are the two Head Start Programs at Armstrong Court as well as two 
+readiness classrooms, the Maternal and Child Dental Health Clinic, and the Women, Infants and 
+Children program.   
+ 
+Community based preschool programs include, Gateway School for Young Children, the Grauer 
+Preschool, the Armstrong Court Preschool School Readiness program, Cos Cob Bible Street 
+Playgroup, Saint Paul’s Preschool, the two Children’s Day School programs and Head Start.  
+ 
+During the 2021-2022 FY school year, the dental health program serviced the schools as well as 
+school- based preschools by providing in person age related oral health lessons.  As the program 
+resumed in September 2021 the pandemic was unfortunately beginning to re -surge.  As a r esult, 
+the dental health program proceeded with caution and did not perform dental health screenings on 
+the students. In addition, the fluoride rinse program was not offered in the current 2021-2022 
+school year.   Because the fluoride rinse, which is typically offered to all students in grades one 
+through five is done in a group setting, efforts were made to reduce the spread of germs in the 
+Covid-19 pandemic environment. 
+ 
+The dental staff did however, conduct age  appropriate oral health lessons to every pr eschool 
+through fifth grades classes in eleven elementary schools for a total of approximately 220 dental 
+
+----- [nearest meeting header above, line 1385] -----
+May 2, 2022 Regular BET Meeting 
+
+----- [excerpt from line 6195] -----
+TNW continues to incorporate a philosophy of providing individualized care for each resident by 1) 
+maximizing choices; 2) building relationships; 3) helping to achieve personal goals; 4) celebrating life -
+cycle events; 5) maintaining relationships with the external community; 6) providing transition support into 
+the Witherell community; and 7) collaborating with residents and their families. In nursing home parlance, 
+this philosophical approach is called “person- centered care.” Consistent with this philosophy, TNW is 
+committed to providing the highest possible quality of life and care for each of its residents based on their 
+individual needs in the areas of nursing, rehabilitation, medical care, social work, dining services, pastoral 
+care and therapeutic recreation. TNW employs support staff in Nursing, Maintenance, Housekeeping, 
+Laundry, Finance, Admissions and Administr ation, all of whom are vital members of the total Witherell 
+Care Team.  Rounding out that Team are physicians, dentists, psychologists, therapists, dieticians, nurse 
+practitioners, volunteers, and a Family Council whose members are also committed to enhancing the quality 
+of life for our residents.  
+ 
+Nathaniel Witherell staff and/or contracted personnel deliver care specific to each resident’s needs.  
+Whether residents’ stays are for short-term rehabilitation or for the treatment of chronic and/or medical  
+conditions that require long-term care, their needs are addressed by both professional and service personnel 
+with training and/or certification in areas such as:  
+ 
+SERVICES 
+ 
+Physician-ordered care with Medical Direction  Dietitian Supervised Nutritional Support 
+Medication Management    Renal Therapy 
+Inpatient and Outpatient     Enteral Feeding 
+- Medical Rehabilitation    Tracheostomy Care 
+- Cardiac Rehabilitation    Coma Care 
+- Orthopedic Rehabilitation   Palliative Care 
+Wound/Skin Management    Hospice/End of Life Care 
+Pain Management     Psycho Social/spiritual needs assessment 
+Cardio-Pulmonary Management    Chaplaincy Service 
+Alzheimer’s Disease and Dementia Care   Hairdresser/Cosmetician Services 
+IV Therapy      Community/Volunteer Services 
+ 
+STATISTICS 
+ 
+ 2021-2022 2020-2021 2019-2020 
+    
+Personnel – FTEs (F.T. + P.T.) 203.72 245 220.3 
+Admissions 467 437 485 
+Occupancy                                                                                                88.58% 80.7% 87.8% 
+Patient Days 65,742 59,493 64,692 
+Available Beds 202 202 202 
+ 
+  2 
+MAJOR ACCOMPLISHMENTS AND ACTIVITIES 
+ 
+• Nathaniel Witherell is currently exploring the development of the following programs to diversify 
+its service portfolio: 
+• On-site Dialysis 
+• On-site Hospice Care 
+• On-site Pulmonary Rehabilitation 
+ 
+
+----- [nearest meeting header above, line 1385] -----
+May 2, 2022 Regular BET Meeting 
+
+----- [excerpt from line 8148] -----
+• Replaced older gasoline powered equipment with electric when possible. 
+• Added a tow behind water tank for use a Greenwich Point to more efficiently irrigate new 
+plantings. 
+• Continuing monthly equipment inventory and inspections to manage and maintain all equipment. 
+• Continuing to follow preventative maintenance plans, in addition to seasonal maintenance on all 
+equipment limiting down time.  
+• Retain high equipment trade in values when replacement is needed. 
+• Maintenance shop was accident and injury free for 2021-2022. 
+• Worked with safety committee on different projects, including SDS inventory as well as 
+arranging training classes for staff. 
+• Assisted DPW and Tree Division working different weather events. 
+• Support Turf and Parks Operations by making repairs in the field on gates, fences, signs, posts, 
+benches etc. 
+• Sourced equipment for purchase either through contract or bids process. 
+• Worked with Fleet Dept. to schedule vehicle warranty, recall, or repairs as well as scheduling 
+annual inspections for vehicles requiring it. 
+ 
+TREES 
+[Joe Kay, Tree Operations Manager] 
+ 
+The Tree division is responsible for the care and maintenance of all trees on 265 miles of roadsides, in 
+parks, schools, and all other Town owned properties. Tree staff are trained and equipped to provide a 
+complete range of tree care services for the Town of Greenwich. Tree care services include tree removal, 
+stump grinding, safety pruning, maintenance pruning tree planting, insect & disease control, hazard tree 
+evaluation, and tree value appraisal. The Tree Division is equipped with dump trucks, crane hoists, wood 
+chippers, aerial lift trucks, high pressure tree sprayers, and stump grinder s. Staff is  Electrical Hazards 
+Awareness Program (EHAP) trained. There are CT licensed arborists on staff who assist other departments 
+in identifying risk trees. 
+ 
+The Tree division removes dead and dangerous trees along public roads promptly to  limit the Town's 
+liability and to provide for the public's safety and convenience. Tree crews are always on call and are first 
+173
+responders for trees damaged during extreme weather. There are over 100 police calls throughout the year. 
+Trees and limbs are cleared from streets and Town properties to provide access for emergency services and 
+to restore normal traffic conditions. Staff also assists with snow removal. During the warmer months, 
+nuisance insects related to public health at Greenwich beaches are managed by the Tree division. 
+ 
+Trees are systematically inspected and pruned in parks, school campuses, roadsides, parking lots, and other 
+Town facility properties to remove dead limbs for purpos es of public safety. Ornamental and shade trees 
+are also pruned to promote health and vigor as well as to enhance their aesthetic appearance. 
+ 
+Town trees are also inspected and monitored for damaging insect and disease problems. Introduced insects 
+and diseases have devastated some important native shade and street tree species. New varieties of U.  
+americana trees have been developed with tolerance to Dutch Elm Disease and are being planted in 
+appropriate locations. American Chestnut tree has been eliminated  from our streets, parks, and forests 
+because of the Chestnut Blight Disease, yet, through private and national breeding programs that focused 
+on blight resistance, there is the likelihood of Chestnut trees being re -introduced back into natural areas. 
+There are other trees succumbing to introduced pathogens and showing disease issues. 
+ 
+The causal agent for Beech Leaf Disease is believed to be the Nematode Litylenchus crenatae. Beech Leaf 
+Disease was found in the summer of 2019 and confirmed on the City of Stamford property in Mianus Park

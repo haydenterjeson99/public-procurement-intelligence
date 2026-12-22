@@ -1,0 +1,54 @@
+# B4-21: Town of Greenwich, Connecticut, eval/runs/2026-12-22-batch4/greenwich/raw/eaba8c064a16843b.pdf
+# 51 of 5655 lines kept
+----- [excerpt from line 107] -----
+38,275           40,330            38,263            33,766            32,140            32,963            30,862            27,203            572,862          
+-                  
+38,275           40,330            38,263            33,766            32,140            32,963            30,862            27,203            572,862          
+95,630           92,301            92,243            81,960            93,799            86,185            86,435            82,858            1,373,124      
+63,847           65,247            66,647            68,047            69,447            70,847            72,247            73,647            952,905          
+(31,783)          (27,054)           (25,596)           (13,913)           (24,352)           (15,338)           (14,188)           (9,211)             (420,219)        
+        
+        
+154,411         149,910          140,984          134,104          124,421          120,904          116,721          102,056          
+9,386             8,180              6,969              5,752              4,541              3,470              2,399              1,328              
+36,233           37,249            37,772            37,925            38,971            41,752            44,123           44,473           
+200,030         195,339        
+ 185,725         177,782         167,933         166,125         163,243         147,857         
+05/21/2018
+Summary Capital Schedules
+Page 3
+Town of Greenwich Capital Plan
+2022-23
+2018 - 2019 Budget (in Thousands)
+General Fund 2023-242018-19 2019-20 2020-21 2021-22
+General Government
+Information Technology Dept   134
+904 Document Mgmt & Sys Optimization 50 5004 0
+904 Printer Management 650
+904 Network Resiliency 4003 5
+904 GIS Map Update 1600 160
+904 Cyber Defense Initiative 5005 0
+904 Enhance Email & Doc Sharing 50 500
+904 Application Upgrades 55 55 5055 55 55
+904 Town Website Workflow Optimization 70 701 4 57 07 0
+904 Systems Integration & Workflow 50 50 5347 47 50
+909 Thin Client Pilot 0 60 60
+909 Equipment 25 50 301 0 32 52 5
+925 Centralized VoIP Phone System 20 2002 0
+385 365 363350 352 470
+Assessor                      135
+904 Revaluations & Inspections 108 275 459428 437 265
+108 275 459428 437 265
+Conservation Commission       172
+904 Climate Change Adaptation-Sea Level Rise Plan 75 75 100
+956 Open Space Plan Implementation 75 7507 5
+973 Coastal & Community Resiliency 300 300 3000 300 300
+375 300 37575 450 400
+868 940 1,197853 1,239 1,135
+Fire
+Fire Apparatus & Equipment    206
+921 Haz Mat PPE & Equipment 500
+921 Thermal Imaging Cameras 0
+921 SCBA Replacement 0
+921 Vehicle Extrication Equipment 200 0 200
+921 Station 5 Breathing Air Compressor 65

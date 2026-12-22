@@ -1,0 +1,398 @@
+# B4-32: Wayne County, New York, eval/runs/2026-12-22-batch4/wayne/raw/ed6676c39b71b0cd.pdf
+# 367 of 24743 lines kept
+----- [nearest meeting header above, line 1612] -----
+  Tuesday, January 18, 2022 
+
+----- [excerpt from line 1615] -----
+The regular meeting of the Board of Supervisors was held in their chambers in the Court House, Chairman Miller 
+presiding. 
+ 
+The Pledge of Allegiance was led by Supervisor Bender, followed by Chairman Miller giving the invocation. 
+ 
+Upon roll call, all Supervisors were present except for Supervisors Brady, Mettler, Robusto and Verno who were 
+absent. 
+ 
+County Administrator Richard House and County Attorney Daniel Connors were also present for this morning’s 
+session. 
+ 
+ 
+APPROVAL OF MINUTES: 
+Mr. Lasher moved, seconded by Mr. Chatfield, to waive the reading of the minutes of the December 21, 2021 and 
+January 3, 2022 meetings.  Both meetings were approved as distributed.  Upon roll call, carried. 
+ 
+33 
+ 
+ 
+COMMUNICATIONS: 
+The Sheriff's Office Cash Receipts Report dated December 15, 2021 totaling $12,862.91 was received and filed. 
+The County Auditor’s Accounts Payable Report for monthly  utilities, miscellaneous payments including the 
+January 3, 2022 warrants for accounts payable, totaling $6,111,749.06 was received and filed. 
+A letter was received from New York State Department of State announcing Wayne County’s award of $450,000 
+under the Local Government Efficiency (LGE) Grant to assist municipalities with reducing expenses and increasing 
+efficiencies.  This award has been slated for the Wayne County Geospatial Data Collaboration Project. 
+An audit report prepared by the Office of the State Comptroller (OSC) has been issued and posted to the OSC 
+website entitled Restitution Payments.  The report was prepared by the Office of the State Comptroller and is a 
+compilation of work performed at Chenango, Erie, Franklin, Jefferson, Orange, Putnam , Rensselaer, Saratoga, 
+Seneca, Suffolk, Ulster, Wayne and Wyoming counties.  This report provides recommendations on enforcing 
+restitution orders, notifying the court when a probationer violated the court order and disbursing victim restitution 
+payments promptly and appropriately.  The audit was conducted and the report prepared in accordance with Article V, 
+Section 1 of the State Constitution and the authority granted to the State Comptroller by Article 3 of the New York 
+State General Municipal Law.  
+A List of Delinquent Taxes for 2021 from the Wayne County Treasurer was received and filed. 
+ 
+Mr. Lasher moved, seconded by Mr. Chatfield, that the January, 2022 communications be received and filed. 
+Motion carried. 
+ 
+ANNUAL REPORT 
+Mr. Chatfield moved, seconded by Mr. Lasher that the County Attorney’s 2021 Annual Report be received and filed.  
+Motion carried. 
+ 
+PROCLAMATION 
+Supervisor Leonard, Vice-Chair of the Human Services Committee, presented a proclamation to Pamela Marsteiner 
+for her outstanding work and professionalism throughout her 32 years of service to the Wayne County Aging and 
+Youth Department and the residents of Wayne County. 
+ 
+PRIVILEGE OF THE FLOOR 
+ 
+Chairman Miller noted work the County and community did to develop Governor Cuomo’s Executive Order 203 Plan 
+
+----- [nearest meeting header above, line 1753] -----
+public hearing on Tuesday, February 15, 2022, at 9:05 a.m., in the Supervisors’ Chambers in the County Court 
+
+----- [excerpt from line 2398] -----
+$1,180   to 58200 Social Security 
+$493      to 58100 NYS Retirement System 
+$11.00   to 58901 Employee Assistance Program 
+$8,500   to 54114 Car Expense 
+ 
+Mr. Johnson moved the adoption of the resolution.  Seconded by Mr. Lasher.  Upon roll call, adopted. 
+ 
+RESOLUTION 40-22: AUTHORIZATION TO CONTRACT WITH WAYNE AREA TRANSPORTATION SERVICES, 
+INC. (RTS) FOR 2022 FOR VETERANS TRANSPORTATION SERVICES TO CANANDAIGUA VAMC 
+Mrs. Leonard presented the following: 
+WHEREAS, the Wayne County Veterans Service Agency (VSA) received a c ontract renewal of services from 
+Regional Transit Service (RTS) Wayne for medical appointments to the Canandaigua VA Medical Center during 2022; 
+and 
+WHEREAS, the new contract will be utilized only as a back -up in the event that the Wayne County Veterans 
+Service Agency’s full-time Motor Vehicle Operator is unable to perform their duties; and 
+WHEREAS, the new contract has a cost of $58.79 per hour for the start date of January 2022; now, therefore, be 
+it 
+RESOLVED, that the Chairman of the Wayne County Board o f Supervisors is hereby authorized to execute a 
+contract, subject to the County Attorneys approval as to form and content, with RTS for the provision of medical 
+transportation services for Wayne County Veterans to the Canandaigua VA Medical Center from 1/1 /2022 – 
+12/31/2022. 
+Mr. Eygnor moved the adoption of the resolution.  Seconded by Mr. Donalty.  Upon roll call, adopted. 
+ 
+RULE 14 RESOLUTIONS: 
+ 
+RESOLUTION 41-22: AWARD RFP CONTRACT FOR OBLIQUE AND ORTHOGRAPHIC AERIAL IMAGING OF 
+WAYNE COUNTY  
+Mr. Eygnor presented the following: 
+WHEREAS, Wayne County is desirous of updating the aerial imaging of the county; and 
+WHEREAS, In accordance with Wayne County Purchasing Policy, an RFP was issued for aerial imaging of 
+Wayne County in 2022 and 2025; and  
+WHEREAS, responses to the RFP were opened on Tuesday, December 28, 2021 at 2:00 p.m. with the following 
+base proposals received:  
+ 
+     2022 Flyover 2025 Flyover 
+EagleView (formerly Pictometry)   $198,594  $198,594 
+25 Methodist Hill Drive 
+Rochester, NY 14623 
+ 
+46 
+ 
+ 
+Nearmap US, Inc.   $117,810 $121,345 
+10897 S River Front Parkway, Suite 150 
+South Jordan, UT 84095   
+ 
+Change Detection:  Eagleview: $19,054.35 per flyover 
+Nearmap:  no quote, referred to third party 
+and; 
+   
+WHEREAS, the proposals have been reviewed by the Director of Emergency Management, Real Property Tax 
+Director, ALS Director and Emergency Management Project Coordinator and assessed against published RFP criteria 
+and the review committee recommends that EagleView’s offering is deemed to be in the best interest of the county; 
+and, 
+WHEREAS, upon evaluation, it was determined that Nearmap does not currently have the capability to integrate 
+with the County’s CAD software, they do not offer change detection software directly and access to their imagery and 
+software would be very limited; now therefore, be it     
+RESOLVED, that the Wayne County Board of Supervisors hereby accepts the proposal by EagleView; and be it 
+further  
+RESOLVED, that the Chairman of the Board is hereby authorized to execute a contract on behalf of the County of 
+Wayne, subject to the County Attorney’s approval as to form and content with Eagleview for a six (6) year period, to 
+include two flyovers, paid for in annual payments not to exceed $72,549.45 per year.  
+Mrs. Leonard moved the adoption of the resolution.  Seconded by Mrs. Bender.  Upon roll call, adopted. 
+ 
+RESOLUTION 42-22: AUTHORIZATION TO AMEND 2022 HIGHWAY BUDGET AND PURCHASE CUTTING 
+PLOTTER FOR THE SIGN DEPARTMENT 
+Mr. Chatfield presented the following: 
+WHEREAS, the Sign Department has a vinyl cutting plotter that is used to make signs which has recently stopped 
+working, and   
+WHEREAS, the plotter is 13 years old and replacement parts are no longer available for this unit, and 
+WHEREAS, a replacement plotter was not included in the 2022 budget, and 
+WHEREAS, the Superintendent of Pub lic Works proposes to utilize available funds from the D fund reserve 
+toward the purchase of a new plotter, now, therefore be it 
+RESOLVED, that the County Treasurer is hereby authorized to transfer $5,700.00 from the D fund reserve 
+and amend the 2022 Highway budget as follows: 
+ 
+D 5111 – Road Striping and Sign Maintenance 
+(Appropriations) 
+$5,700.00 to .52400 Highway & Street Equipment 
+ 
+ Mrs. Bender moved the adoption of the resolution.  Seconded by Mr. Eygnor.  Upon roll call, adopted. 
+ 
+RESOLUTION 43-22: AUTHORIZATION TO APPOINT WAYNE COUNTY FIRE COORDINATOR, SET SALARY 
+AND APPOINT FOR A THREE YEAR TERM 
+Mr. Lasher presented the following: 
+WHEREAS, Rick Bond, County Fire Coordinator has announced his retirement; and  
+WHEREAS, the Board of Super visors authorized the advertising of the vacancy and the creation of a search 
+
+----- [nearest meeting header above, line 7544] -----
+WHEREAS, the bids were opened on Friday, March 25, 2022 at 2:00 p.m. and the following bid was received: 
+
+----- [excerpt from line 7694] -----
+REMAINING BALANCE FOR THE 2018 STONEGARDEN GRANT PROGRAMMr. Verno presented the following: 
+WHEREAS, the Wayne County Sheriff’s Office is participating in a grant program from the Department of 
+Homeland Security and Emergency Services under the Operation 2018  Stonegarden Grant Program, in the amount 
+of $110,000.00 and 
+WHEREAS, a balance of $ 8,487.29 to complete the project was available as of December 31, 2021 and fell to the 
+General Fund Balance; and  
+WHEREAS, the balance of the funds will be used for overtime, equipment, management and administrative 
+expenses in conjunction with Operation Stonegarden, as previously authorized in resolution No. 354 -19; now, 
+therefore, be it 
+RESOLVED, that the Wayne County Treasurer is hereby authorized to amend the 2022 County Budget as follows: 
+ 
+A3114 – Sheriff Road Patrol 
+Amount   Object Code & Name  Project Code and Name 
+(Revenues) 
+$8,487.29  to  44302 Homeland Security STG18 Stonegarden 2018 
+(Appropriations)  
+$8,487.29 to 51904 Overtime    STG18 Stonegarden 2018 
+ 
+ Mr. Donalty moved the adoption of the resolution.  Seconded by Mr. Groat.  Upon roll call, adopted. 
+ 
+RESOLUTION 223 -22: AUTHORIZATION TO AMEND THE 2022 BUDG ET TO CARRY OVER THE 2021 
+REMAINING BALANCE FOR THE 2019 STONEGARDEN GRANT PROGRAM       
+Mr. Verno presented the following: 
+WHEREAS, the Wayne County Sheriff’s Office is participating in a grant program from the Department of 
+Homeland Security and Emergency Services under the Operation 2019  Stonegarden Grant Program, in the amount 
+of $88,000.00 and 
+WHEREAS, a balance of $27,033.65 to complete the project was available as of December 31, 2021 and fell to 
+the General Fund Balance; and  
+WHEREAS, the balance of the funds will be used for overtime, equipment, manage ment and administrative 
+expenses in conjunction with Operation Stonegarden, as previously authorized in resolution No. 301 -20; now, 
+therefore, be it 
+RESOLVED, that the Wayne County Treasurer is hereby authorized to amend the 2022 County Budget as follows: 
+ 
+A3114 – Sheriff Road Patrol 
+Amount   Object Code & Name Project Code and Name 
+(Revenues) 
+$16,000.00 to  44302 Homeland Security STG19 Stonegarden 2019 
+(Appropriations)  
+$10,000.00 to 51904 Overtime    STG19 Stonegarden 2019 
+A1990-Contingent Fund  
+(Appropriations)       
+ 
+ 
+$6,000.00 to 54000 (Management &Administrative) STG19 Stonegarden 2019 
+ 
+ Mr. Donalty moved the adoption of the resolution.  Seconded by Mr. Groat.  Upon roll call, adopted. 
+ 
+RESOLUTION 224 -22: AUTHORIZATION TO AMEND THE 2022 BUDGET TO CARRY OVER THE 2021 
+REMAINING BALANCE FOR THE 2020 STONEGARDEN GRANT PROGRAM       
+Mr. Verno presented the following: 
+WHEREAS, the Wayne County Sheriff’s Office is par ticipating in a grant program from the Department of 
+
+----- [nearest meeting header above, line 7544] -----
+WHEREAS, the bids were opened on Friday, March 25, 2022 at 2:00 p.m. and the following bid was received: 
+
+----- [excerpt from line 7803] -----
+Homeland Security and Emergency Services under the State Law Enforcement Terrorism Prevention Program, in the 
+amount of $40,571.00 
+WHEREAS, a balance of $33,507.80 to complete the project was available as of December 31, 2021 and fell to 
+the General Fund Balance; and  
+WHEREAS, the balance of the funds will be used to purchase mob ile data terminals and personal protective 
+equipment, as previously authorized in resolution No 546-20; now, therefore, be it 
+RESOLVED, that the Wayne County Treasurer is hereby authorized to amend the 2022 County Budget as follows: 
+ 
+A3114 Sheriff Road Patrol 
+Amount   Object Code & Name  Project Code and Name 
+(Revenues) 
+$33,507.80  44306 Homeland Security LET20 SLETPP20 
+(Appropriations)  
+$33,507.80  52500 Other Equipment  LET20 SLETPP20 
+ 
+Mr. Donalty moved the adoption of the resolution.  Seconded by Mr. Groat.  Upon roll call, adopted. 
+ 
+RESOLUTION 227 -22: A UTHORIZATION TO AMEND THE 2022 BUDGET TO CARRY OVER THE 2021 
+REMAINING BALANCE FOR THE 2019 STATE HOMELAND SECURITY PROGRAM (SHSP) GRANT  
+Mr. Verno presented the following: 
+WHEREAS, resolution 124-20 authorized the acceptance of the 2019 SHSP Grant in the amount of $127,462; 
+and 
+WHEREAS, $63,731 of this grant was budgeted to partially fund the salary and benefits of the Emergency 
+Management Project Coordinator; and 
+WHEREAS, the balance of the grant is to be used for the update of the Radiological Emergency Response (REP) 
+Plan, update of Public Safety Tower Security and an Unmanned Aerial Vehicle (UAV) with accessories; and 
+WHEREAS, $24,200 was expended in 2021 for the update of the REP Plan; and 
+WHEREAS, $29,780 was encumbered in 2021 for the update of Public Safety Tower security; and 
+WHEREAS, this grant is a three-year reimbursement grant and there is a need to re -appropriate unallocated 
+funds into the 2022 budget; now, therefore, be it; 
+RESOLVED, that the County Treasurer is authorized to make the budget adjustments listed below: 
+ 
+A36400 Emergency Management 
+ 
+(Revenues) 
+Amount       Object#    Project ID  Object Name   Project Name 
+$  9,751  to  44302    SHS19 Fed-Homeland Security Homeland Security Grant  
+ 
+(Appropriations) 
+Amount      Object#   Project ID  Object Name  Project Name 
+$  8,131 to  52500  SHS19 Other Equipment Homeland Security Grant 
+$  1,620 to  54400   SHS19  Contracted Services Homeland Security Grant 
+ 
+ Mr. Donalty moved the adoption of the resolution.  Seconded by Mr. Groat.  Upon roll call, adopted. 
+ 
+RESOLUTION 228 -22: A UTHORIZATION TO AMEND THE 2022 BUDGET TO CARRY OVER THE 2021 
+REMAINING BALANCE FOR THE 2020 STATE HOMELAND SECURITY PROGRAM (SHSP) GRANT  
+Mr. Verno presented the following: 
+WHEREAS, resolution 019-21 authorized the acceptance of the 2020 SHSP Grant in the amount of $121,714; 
+and 
+WHEREAS, $73,000 of this grant was budgeted to partially fund  the salary and benefits of the Emergency 
+Management Project Coordinator; and 
+WHEREAS, the balance of the grant is to be used for a Network Access Control System, COVID Personal 
+Protective Equipment, Soft Target Protection and related items; and 
+WHEREAS, $29,595 was expended in 2021 for Personal Protective Equipment; and 
+WHEREAS, this grant is a three-year reimbursement grant and there is a need to re-appropriate unspent funds 
+into the 2022 budget; now, therefore, be it;  
+RESOLVED, that the County Treasurer is authorized to make the budget adjustments listed below: 
+ 
+ 
+ 
+A36400 Emergency Management 
+ 
+(Revenues) 
+Amount   Object#  Project ID  Object Name   Project Name 
+$19,119 to 44302 SHS20 Fed-Homeland Security  Homeland Security Grant  
+ 
+(Appropriations) 
+Amount   Object#  Project ID  Object Name   Project Name 
+$19,119 to 54400  SHS20  Contracted Services  Homeland Security Grant 
+ 
+  Mr. Donalty moved the adoption of the resolution.  Seconded by Mr. Groat.  Upon roll call, adopted. 
+ 
+RESOLUTION 229 -22: A UTHORIZATION T O AMEND THE 2022 BUDGET TO CARRY OVER THE 2021 
+REMAINING BALANCE FOR THE 2021 STATE HOMELAND SECURITY PROGRAM (SHSP) GRANT  
+Mr. Verno presented the following: 
+
+----- [nearest meeting header above, line 10567] -----
+  Tuesday, June 21, 2022 
+
+----- [excerpt from line 11451] -----
+ 
+A8020 Planning Board  
+(Revenue) 
+$1,000,000 to 44091 EDP04 CDBG- Farmworker Housing Program 
+(Appropriations) 
+$1,000,000 to 54400 EDP04 Contracted Services- Farmworker Housing Program 
+ 
+Mrs. Bender moved the adoption of the resolution.  Seconded by Mr. Chatfield.  Upon roll call, adopted. 
+ 
+RESOLUTION 328 -22:  AUTHORIZATION TO CONTRACT WITH RTS BUS FOR THE AGRICULTURE 
+DEVELOPMENT BOARD TOURMr. Johnson presented the following: 
+WHEREAS, the Wayne County Agricultural Development Board, Cooperative Extension and Farm Bureau are 
+sponsoring a policy-maker breakfast and tour of farms throughout the County; and  
+WHEREAS, the Board will be using the services of an RTS bus to conduct the tour; and 
+WHEREAS, the Wayne County Agricultural Development Board has requested assistance from the County; now, 
+therefore, be it 
+RESOLVED, the Chairman of the Board is authorized to execute a Charter Service agreement with RTS, at a cost 
+up to $250.00, pending approval of the County Attorney as to form and content. 
+ Mr. Mettler moved the adoption of the resolution.  Seconded by Mrs. Bender.  Upon roll call, adopted. 
+ 
+RESOLUTION 329-22:  AUTHORIZATION TO ACCEPT LOCAL GOVERNMENT EFFICIENCY AWARD AND 
+RELEASE RFP FOR IMPLEMENTATION OF GIS SHARED SERVICES PROJECT 
+Mr. Johnson presented the following: 
+WHEREAS, Resolution 294 -21 authorizes the submission of a 2021 Local Government Efficiency program 
+application requesting $450,000 of grant funding and allocating up to $50,000 of funding as a cash match to develop a 
+unified geospatial database for use by the County, Public Authority, and participating towns; and 
+WHEREAS, the County has been awarded $450,000 to implement an inter-municipal and inter-departmental data 
+collection and sharing collaborative centered on Geographic Information Systems (GIS); and  
+WHEREAS, the County will hire a qualified consultant to collect centralize data sets, develop management and 
+administration functions, and ensure users have the needed training and ability f or continued updating and 
+maintenance of datasets; and  
+WHEREAS, such consultant will coordinate with the Wayne County GIS Coordinator; and 
+WHEREAS, the final outcome will include a centralized resource for GIS datasets, with appropriate access levels 
+for departments and staff, as well as public access to appropriate information; now, therefore be it  
+RESOLVED, that the Wayne County Board of Supervisors hereby authorizes release of an RFP to solicit 
+proposals from qualified firms to assist in the implementation of the project; and be it further   
+RESOLVED, that the Chairman of the Board of Supervisors is hereby authorized to execute a contract on behalf 
+of the County of Wayne, subject to the County Attorney’s approval as to form and content; and be it further 
+RESOLVED, that the Wayne County Treasurer is authorized to transfer $50,000 from General Fund Balance and 
+make the following budget adjustment:  
+ 
+A8020 Planning Board 
+(Revenue) 
+$450,000 to 43305 EDP06 NYS Grants- GIS Project 
+(Appropriations) 
+$500,000 to 54400 EDP06 Contracted Services – GIS Project 
+ 
+Mr. Brady moved the adoption of the resolution.  Seconded by Mr. Lasher.  Upon roll call, adopted. 
+RESOLUTION 330-22:  AUTHORIZATION TO RELEASE RFP FOR DEVELOPMENT OF AN ELECTRIC VEHICLE 
+CHARGING STATION LOCATION PLAN FOR WAYNE COUNTY 
+ 
+
+----- [nearest meeting header above, line 10567] -----
+  Tuesday, June 21, 2022 
+
+----- [excerpt from line 11586] -----
+Mr. Johnson presented the following: 
+WHEREAS, additional funds are necessary to purchase ne w office furniture for the department’s economic 
+development specialist estimated to be $1,200; now, therefore be it 
+RESOLVED that the County Board of Supervisors authorizes funding of $1,200 for the purchase of an office desk 
+in the ED&P department as approved by Building and Grounds; and be it further 
+RESOLVED, that the Wayne County Treasurer is authorized to make the following budget adjustment: 
+ 
+A1990 Contingent Fund General  
+(Appropriations)  
+$1,200 from 54000 Contractual Expenses 
+ 
+A8020 Planning Board  
+(Appropriations)  
+$1,200 to 54150 Office Supplies  
+ 
+ Mrs. Bender moved the adoption of the resolution.  Seconded by Mr. Chatfield.  Upon roll call, adopted. 
+ 
+RESOLUTION 334-22:  AUTHORIZING EASEMENT WITH NYSEG FOR NEW UTILITY POLE ON COUNTY 
+PROPERTY 
+Mr. Johnson presented the following: 
+WHEREAS, the Ontario Midland Railroad Corporation (“OMID”) has operated and maintained Wayne County 
+owned railroad property under a lease arrangement (“the Lease”) with Wayne County since 1981; AND 
+WHEREAS, NYSEG is requesting an easement to install a new pole for service to a crossing at Henkle Road 
+where a new protection gate lights require electric service, therefore be it  
+RESOLVED, that the Board of Supervisors approves the execution of an easement with NYSEG for installation of 
+the pole, anchor, and aerial conductor as described in their proposal; and be it further 
+RESOLVED, that the Board of Supervisors hereby authorizes the Chairman of the Board directed  to execute  any 
+ agreement  documents  necessary  to  implement  the  resolution on behalf of the County of Wayne, subject to the 
+County Attorney’s approval as to form and content. 
+Mr. Groat moved the adoption of the resolution.  Seconded by Mr. Lasher.  Upon roll call, adopted. 
+ 
+RESOLUTION 335-22:  AUTHORIZATION TO APPOINT MEMBER TO THE WAYNE COUNTY PLANNING BOARD  
+Mr. Johnson presented the following: 
+WHEREAS, the Town of Walworth has recommended the appointment of Patricia Marini, 4117 Cream Ridge Rd., 
+Macedon 14502 to fill the empty seat from the Town on the County Planning Board; therefore, be it 
+RESOLVED, that Patricia Marini is hereby appointed to the County Planning Board to a three-year term of office 
+effective immediately and expiring June 30, 2024.  
+Mr. Mettler moved the adoption of the resolution.  Seconded by Mr. Lasher.  Upon roll call, adopted. 
+ 
+ RESOLUTION 336-22: AUTHORIZATION TO DECLARE VEHICLES SURPLUS IN THE PUBLIC WORKS 
+DEPARTMENT 
+ 
+ 
+Mr. Chatfield presented the following: 
+WHEREAS, the Highway Department has the vehicles listed below that should be disposed of as noted: 
+  
+ 1995 Chevrolet Pickup  VIN 1GCGC24K7SE213112  Auction 
+ 1995 International Dump   VIN 1HTSCAAN6SH633870  Auction 
+  
+ Now, therefore be it 
+RESOLVED, that the vehicles listed above be sold at an upcoming public auction, in accordance with the

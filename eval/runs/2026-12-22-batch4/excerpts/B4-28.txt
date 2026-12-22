@@ -1,0 +1,54 @@
+# B4-28: Town of Greenwich, Connecticut, eval/runs/2026-12-22-batch4/greenwich/raw/2ac9ba25d57fcd81.pdf
+# 51 of 11328 lines kept
+----- [excerpt from line 162] -----
+
+     10,027            8,778           7,524           6,265           5,002             3,743          2,624           1,505           391
+
+     39,495         40,010            40,409          40,321          39,867            40,596         41,373          41,990         42,713
+
+    348,217        380,881           408,391         405,633         381,244           381,477        423,285         497,990        528,770                  -
+
+
+
+
+           5-13-2019                                                        Capital                                                         Page 3
+
+Town of Greenwich Capital Plan
+2019 - 2020 Budget (in thousands)
+General Fund                                          Prior 3 Years   2019-20   2020-21   2021-22   2022-23   2023-24    2024-25
+
+General Government
+   109 Human Resources
+    904 HRIS Review and Migration                                         150       300
+                                                                          150       300
+   134 Information Technology Dept
+    904 Enhance Email & Doc Sharing                                         0                  50       50
+       904 Document Mgmt & Sys Optimization                                 0        25                 25                    25
+       904 Printer Management                                               0                  65
+       904 Network Resiliency                                               0                           40
+       904 GIS Map Update                                                   0       150                          160
+       904 Town Website Workflow Optimization                               0        25        25       25
+       904 Systems Integration & Workflow                                   0                  50                             50
+       904 Cyber Defense Initiative                                       135                  50                 50
+       904 Application Upgrades/Implementation               100          100                  55                 55
+       909 Thin Client Pilot                                                0       120
+       909 Equipment                                         143           25        25        25       25        30          50
+       925 Centralized VoIP Phone System                                   25        25        25       25                    25
+                                                             243          285       370       345      190       295         150
+   135 Assessor
+    904 Revaluations & Inspections                           795          420       265       110      265       420         420
+                                                             795          420       265       110      265       420         420
+   172 Conservation Commission
+    904 Climate Change Adaptation-Sea Level Rise Pl            75          75       100
+       956 Open Space Plan Implementation                                   0        75                 75                    80
+       973 Coastal & Community Resiliency                                   0       300       300      300       300         300
+                                                               75          75       475       300      375       300         380
+                                                            1,113         930     1,410       755      830      1,015        950
+
+Fire
+   206 Fire Apparatus & Equipment
+    921 Vehicle Extrication Equipment                                       0       200       200
+       921 Thermal Imaging Cameras                                          0
+       921 Haz Mat PPE & Equipment                                          0        50
+       921 SCBA Replacement                                                60
+       921 PPE Replacement                                   238           89        94        99      104       109         115

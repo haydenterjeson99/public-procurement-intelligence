@@ -1,0 +1,193 @@
+# B4-14: Town of Greenwich, Connecticut, eval/runs/2026-12-22-batch4/greenwich/raw/51995c350ea7c82f.pdf
+# 186 of 8096 lines kept
+----- [excerpt from line 111] -----
+138,674)       (96,977)         (88,533)         (75,581)         (137,411)       (40,918)         (31,576)         (1,167,816)    
+Problem Problem Problem Problem   Problem Problem Problem
+8,130             12,448           18,232           8,230               11,609           8,461             9,770             
+276,445         259,428         249,014         285,104         338,600         365,743         370,248         389,317         385,553         -                 
+7,524             6,265             5,002             3,743             2,624             1,505             391                293                193
+31,777           33,189            34,097            34,944            37,014            39,341            40,834            42,542            44,829            
+315,746         298,882         288,113         323,791         378,238         406,589         411,473         432,152         430,575         -                 
+-9.9% -10.1% -5.0% -0.3% 10.0% 12.2% 0.3% -18.7% -38.2%
+0.63% 0.59% 0.56% 0.63% 0.73% 0.78% 0.78% 0.82% 0.81%
+13.11% 13.67% 13.69% 12.69% 11.12% 11.17% 12.86% 14.00% 14.36%
+13.932 14.313 14.701 15.096 15.498 15.750 16.163 16.583 17.012
+5-17-21
+Capital
+Page 3
+Town of Greenwich Capital Plan
+2021 - 2022 Budget (in thousands)
+General Fund Prior 3 Years 2021-22 2022-23 2023-24 2024-25 2025-26 2026-27
+General Government
+134 Information Technology Dept   
+904 30 30Printer Management
+904 160 160Network Storage
+904 145 25 25 25Town Website Workflow Optimization
+904 100 55 55Application Upgrades/Implementation
+904 45 45 50 50Document Mgmt & Sys Integration
+904 50 50Enhance Email & Doc Sharing
+904 108 70 110 70GIS Map Update
+904 47 45 50Systems Integration & Workflow
+904 40 50Network Resiliency
+909 153 25 25 25 35IT Capital Equipment
+925 25 25 25Centralized VoIP Phone System
+           675            193           195           185             150            400            230
+135 Assessor                      
+904 1,113 265 420 420 260 110Revaluations & Inspections
+        1,113           265           420             420            260            110
+172 Conservation Commission       
+904 150 100Climate Change Adaptation-Sea Level Rise Pl
+956 85Open Space Plan Implementation
+960 100Townwide Bicycle Plan
+984 27Byram Cemetery Stonewall Construction
+           150              27           200              85
+        1,938            220           660           605             570            745            340
+Fire
+206 Fire Apparatus & Equipment    
+921 75Rope Rescue Equipment
+921 Bail out Kit Replacement
+921 Haz Mat PPE & Equipment
+921 95 95Thermal Imaging Cameras
+921 250 250SCBA Replacement
+921 210 220Vehicle Extrication Equipment
+921 269 94 94 94 94 94 94PPE Replacement
+921 25 25 25 25 25 25Volunteer PPE
+
+----- [excerpt from line 1018] -----
+Project&RVWVFiscal Year
+Prior YearV
+%XGJHWHG
+20/20
+202/202
+202/202
+202/202
+202/202
+Total
+TOWN OF GREENWICH 
+CAPITAL IMPROVEMENT PLAN  202 - 203
+PART I - PROJECT INFORMATION SHEET
+Project Name:
+&XUUHQW5HTXHVW
+3URMHFWHG
+3XEOLF3ULYDWH3DUWQHUVKLSGHVFULEH
+
+,Q)<SURMHFWZDVUHIOHFWHGLQ)< VVV IRU
+1HZ3URMHFW
+,PSURYHPHQW8SJUDGH
+0DLQWHQDQFH
+5HSODFHPHQW
+2WKHU
+
+7RWDO
+Upgrade the Town’s GIS (Geographic Information System)
+Information Technology Dept
+134 ✔ ✔
+2022 ✔ ✔
+2027
+Upgrade the Town’s GIS (Geographic Information System), which serves as the central source of record for the public to access 
+maps, and for cross-departmental land use activities. The Upgrade would involve implementing a new map layer with the latest 
+series of 2021 aerial photos. A follow-up project would update topographic and planimeteric information based on the new photos. 
+Future initiatives would seek to upgrade the base map every four years.
+This two year project would begin with the acquisition of aerial photos in the spring of 2021 to update the 2016 photos. Then the 
+topographic and planimeteric information would be updated as a follow-up capital project. Many Town departments rely on the 
+most up-to-date GIS data possible for planning, engineering, emergency operations and preparedness, and tax assessments. 
+Departments add their information to the GIS maps, so keeping the base maps current lowers the occurrence of having the visual 
+aerial photos disagree with assessment and engineering information.
+0
+108,000 0
+70,000 0
+0 0
+0 0
+110,000 0
+288,000 0
+01/26/2021
+General Fund
+Page 1
+TOWN OF GREENWICH 
+CAPITAL IMPROVEMENT PLAN  202 - 203
+PART II - PROJECT COST WORKSHEET
+Description 20 - 202 202 - 202 202 - 202 202 - 202 202 - 202 Total
+Total Project Costs
+Contingencies
+Total Project Costs
+Project Name: Upgrade the Town’s GIS (Geographic Information System)
+Acquisition of areial photos 108,000 108,000
+Topographics and planimeterics 70,000 70,000
+Future Update 110,000 110,000
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+108,000 70,000 0 0 110,000 288,000
+0
+108,000 70,000 0 0 110,000 288,000
+01/26/2021
+General Fund
+Page 2
+'HSDUWPHQW:
+$FFRXQW&RGH:
+6WDUW<HDU:
+(QG<HDU:
+PROJECT DESCRIPTION:
+FOHDUO\GHVFULEHVFRSHVFKHGXOHLGHQWLI\DSSURYDOVUHTXLUHG $	(HWF
+
+----- [excerpt from line 1121] -----
+202/202
+202/202
+Total
+TOWN OF GREENWICH 
+CAPITAL IMPROVEMENT PLAN  202 - 203
+PART I - PROJECT INFORMATION SHEET
+Project Name:
+&XUUHQW5HTXHVW
+3URMHFWHG
+3XEOLF3ULYDWH3DUWQHUVKLSGHVFULEH
+
+,Q)<SURMHFWZDVUHIOHFWHGLQ)< VVV IRU
+1HZ3URMHFW
+,PSURYHPHQW8SJUDGH
+0DLQWHQDQFH
+5HSODFHPHQW
+2WKHU
+
+7RWDO
+Systems Integration & Workflow
+Select Department
+134 ✔
+2022 ✔
+2027
+This is multi-year project that will focus on integrating the Town’s GIS system with multiple applications throughout the Town so 
+that tree work, road work, first response efforts, and citizen requests will share the same geospatial information; and Town 
+management will have new insight into the activities that are occurring across Town departments, and in real time. This will 
+improve management of routine Town repairs and typical improvement efforts. But most importantly, it will increase overall 
+coordination of response during emergencies by providing a centralized map to monitor, in real time, downed trees, downed wires, 
+blocked roads, etc.
+There is a need for a centralized map-of-record in emergencies to enable emergency leadership to better coordinate efforts with 
+first responders. This requires the permanent establishment of software, hardware, and integration with other systems. The 
+approach will be to build this system for everyday use to provide dashboards and maps for departmental management, and then 
+provide a centralized map for the emergency dispatch center so they can gain new insight into the events throughout the Town. 
+This system will then be ready for emergency use so that centralized maps of real-time activity would be available to the 
+Emergency Operations Center whenever it is established in response to a storm or other widespread Town emergency.
+47,000
+45,000 0
+0 0
+0 0
+50,000 0
+0 0
+142,000 0
+01/26/2021
+General Fund
+Page 3
+TOWN OF GREENWICH 
+CAPITAL IMPROVEMENT PLAN  202 - 203
+PART II - PROJECT COST WORKSHEET
+Description 20 - 202 202 - 202 202 - 202 202 - 202 202 - 202 Total
+Total Project Costs

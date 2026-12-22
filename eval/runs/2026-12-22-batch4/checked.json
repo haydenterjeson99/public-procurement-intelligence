@@ -1,0 +1,776 @@
+[
+ {
+  "doc_id": "B4-01",
+  "stage": "planned",
+  "buyer": "MetroCOG",
+  "seller": null,
+  "vendor": "Pictometry International Corporation",
+  "contributor": null,
+  "product": "regional Pictometry oblique aerial imagery flight",
+  "amount": 90634.5,
+  "amount_type": "estimate",
+  "date": "2019-11-21",
+  "date_type": "meeting",
+  "identifier": null,
+  "passage": "totaling \n$90,634.50",
+  "status": "verified",
+  "verdict": "supported: $90,634.50 is only in a WHEREAS clause; the RESOLVED clause authorizes a Pictometry agreement with no amount, so planned stands",
+  "group": "metrocog-2019-pictometry-flight",
+  "notes": "Amount only in a WHEREAS clause; the RESOLVED clause authorizes an agreement with Pictometry without an amount."
+ },
+ {
+  "doc_id": "B4-01",
+  "stage": "planned",
+  "buyer": "MetroCOG",
+  "seller": null,
+  "vendor": "Pictometry International Corporation",
+  "contributor": null,
+  "product": "MetroCOG share of regional Pictometry flight",
+  "amount": 20000,
+  "amount_type": "estimate",
+  "date": "2019-11-21",
+  "date_type": "meeting",
+  "identifier": null,
+  "passage": "MetroCOG contributing $20,000",
+  "status": "verified",
+  "verdict": "amount_type estimate, was contribution_ceiling: the text says 'contributing $20,000', with no 'up to' or 'not to exceed'; WHEREAS only, and part of the $90,634.50, not additional to it",
+  "group": "metrocog-2019-pictometry-flight",
+  "notes": "WHEREAS only. MetroCOG's share of the $90,634.50; payment recorded separately in B4-04."
+ },
+ {
+  "doc_id": "B4-04",
+  "stage": "paid",
+  "buyer": "MetroCOG",
+  "seller": null,
+  "vendor": "Pictometry",
+  "contributor": null,
+  "product": "up-front payment for Pictometry flight",
+  "amount": 20000,
+  "amount_type": "payment",
+  "date": "2019-12-18",
+  "date_type": "meeting",
+  "identifier": null,
+  "passage": "$20,000 was paid by MetroCOG \nup front",
+  "status": "verified",
+  "verdict": "supported as a reported payment: committee minutes of 2019-12-18 say $20,000 'was paid by MetroCOG up front' under the Pictometry Flight item, one day after the contract was reported signed. It is a staff statement, not a warrant, invoice or ledger; the payee is implied by the heading, and no payment date is given (the date here is the meeting's). The sentence also describes the cost split, so confirm with a financial record",
+  "group": "metrocog-2019-pictometry-flight"
+ },
+ {
+  "doc_id": "B4-07",
+  "stage": "planned",
+  "buyer": "MetroCOG",
+  "seller": null,
+  "vendor": "Pictometry International Corporation",
+  "contributor": null,
+  "product": "regional Pictometry oblique aerial imagery flight (agreement extension)",
+  "amount": 69226.92,
+  "amount_type": "estimate",
+  "date": "2023-03-30",
+  "date_type": "meeting",
+  "identifier": null,
+  "passage": "totaling\n$69,226.92",
+  "status": "verified",
+  "verdict": "supported: page image 1 read, $69,226.92 and March 30, 2023 confirmed; WHEREAS only, the RESOLVED clause extends the Pictometry agreement with no amount",
+  "group": "metrocog-2023-pictometry-flight",
+  "notes": "WHEREAS only; the RESOLVED clause authorizes extending the Pictometry agreement without an amount. OCR text."
+ },
+ {
+  "doc_id": "B4-07",
+  "stage": "planned",
+  "buyer": "MetroCOG",
+  "seller": null,
+  "vendor": "Pictometry International Corporation",
+  "contributor": null,
+  "product": "MetroCOG share of regional Pictometry flight",
+  "amount": 23075.64,
+  "amount_type": "estimate",
+  "date": "2023-03-30",
+  "date_type": "meeting",
+  "identifier": null,
+  "passage": "MetroCOG contributing $23,075.64",
+  "status": "verified",
+  "verdict": "amount_type estimate, was contribution_ceiling: the text says 'contributing', with no ceiling wording; page image 1 read, $23,075.64 and March 30, 2023 confirmed; WHEREAS only, and part of the $69,226.92",
+  "group": "metrocog-2023-pictometry-flight",
+  "notes": "WHEREAS only. MetroCOG's share of the $69,226.92."
+ },
+ {
+  "doc_id": "B4-25",
+  "stage": "budgeted",
+  "buyer": "Town of Greenwich",
+  "seller": null,
+  "vendor": null,
+  "contributor": null,
+  "product": "GIS planimetric details for the 2016 aerial photo layer (FY2017-18)",
+  "amount": 68000,
+  "amount_type": "appropriation",
+  "date": "2017-05-09",
+  "date_type": "other",
+  "identifier": null,
+  "passage": "We are \nasking for an additional $68,000 to complete this 2016 layer by adding Town specific planimeteric details such as buildings, ",
+  "status": "verified",
+  "verdict": "supported: 68 (thousands) is in the 2017-18 column of the final capital plan and $68,000 is the 2017/2018 request on the project sheet",
+  "group": "greenwich-2016-basemap-update",
+  "also_in": [
+   {
+    "doc_id": "B4-25",
+    "passage_start": "904 GIS Map Update 68 160"
+   }
+  ],
+  "notes": "Summary schedule dated 5-9-17; project sheet dated 1-18-17."
+ },
+ {
+  "doc_id": "B4-25",
+  "stage": "planned",
+  "buyer": "Town of Greenwich",
+  "seller": null,
+  "vendor": null,
+  "contributor": null,
+  "product": "GIS map update planned for FY2020-21",
+  "amount": 160000,
+  "amount_type": "estimate",
+  "date": "2017-05-09",
+  "date_type": "other",
+  "identifier": null,
+  "passage": "2020/2021 160,000",
+  "status": "verified",
+  "verdict": "supported: 160,000 is the 2020/2021 projection; the layout of B4-21 also puts a 160 in its 2020-21 column",
+  "group": "greenwich-2021-basemap-update",
+  "also_in": [
+   {
+    "doc_id": "B4-21",
+    "passage_start": "904 GIS Map Update 1600 160"
+   }
+  ],
+  "notes": "FY2020-21 per the project sheet. B4-21 prints two 160 figures without showing their years; one is likely this one."
+ },
+ {
+  "doc_id": "B4-28",
+  "stage": "planned",
+  "buyer": "Town of Greenwich",
+  "seller": null,
+  "vendor": null,
+  "contributor": null,
+  "product": "GIS map update planned for FY2020-21",
+  "amount": 150000,
+  "amount_type": "estimate",
+  "date": "2019-05-13",
+  "date_type": "other",
+  "identifier": null,
+  "passage": "904 GIS Map Update                                                   0       150                          160",
+  "status": "verified",
+  "verdict": "supported: 150 (thousands) is in the 2020-21 column of the layout text",
+  "group": "greenwich-2021-basemap-update",
+  "also_in": [
+   {
+    "doc_id": "B4-15",
+    "passage_start": "904 01 6 0GIS Map Update 150"
+   }
+  ],
+  "notes": "Amount in thousands. Column read from character alignment and column totals: 2020-21."
+ },
+ {
+  "doc_id": "B4-28",
+  "stage": "planned",
+  "buyer": "Town of Greenwich",
+  "seller": null,
+  "vendor": null,
+  "contributor": null,
+  "product": "GIS map update planned for FY2023-24",
+  "amount": 160000,
+  "amount_type": "estimate",
+  "date": "2019-05-13",
+  "date_type": "other",
+  "identifier": null,
+  "passage": "904 GIS Map Update                                                   0       150                          160",
+  "status": "verified",
+  "verdict": "supported: 160 (thousands) is in the 2023-24 column; B4-21 also has a 160 in its 2023-24 column",
+  "group": "greenwich-2023-24-basemap-update",
+  "also_in": [
+   {
+    "doc_id": "B4-15",
+    "passage_start": "904 01 6 0GIS Map Update 150"
+   },
+   {
+    "doc_id": "B4-21",
+    "passage_start": "904 GIS Map Update 1600 160"
+   }
+  ],
+  "notes": "Amount in thousands. Column read from alignment and totals: 2023-24. B4-15 is the 12/11/2018 draft of the same schedule; its columns are not shown. B4-21 may also carry this figure."
+ },
+ {
+  "doc_id": "B4-14",
+  "stage": "budgeted",
+  "buyer": "Town of Greenwich",
+  "seller": null,
+  "vendor": null,
+  "contributor": null,
+  "product": "acquisition of aerial photos (FY2021-22)",
+  "amount": 108000,
+  "amount_type": "appropriation",
+  "date": "2021-05-17",
+  "date_type": "other",
+  "identifier": null,
+  "passage": "Acquisition of areial photos 108,000 108,000",
+  "status": "verified",
+  "verdict": "supported: 108 (thousands) is in the 2021-22 column of the capital plan and first-year column of the worksheet; budget line",
+  "group": "greenwich-2021-basemap-update",
+  "also_in": [
+   {
+    "doc_id": "B4-14",
+    "passage_start": "904 108 70 110 70GIS Map Update"
+   },
+   {
+    "doc_id": "B4-26",
+    "passage_start": "904 108 50 20 110 70GIS Map Update"
+   }
+  ],
+  "notes": "Year from the project sheet's first-year figure and B4-26's prior-years column."
+ },
+ {
+  "doc_id": "B4-14",
+  "stage": "planned",
+  "buyer": "Town of Greenwich",
+  "seller": null,
+  "vendor": null,
+  "contributor": null,
+  "product": "topographic and planimetric update (FY2022-23)",
+  "amount": 70000,
+  "amount_type": "estimate",
+  "date": "2021-05-17",
+  "date_type": "other",
+  "identifier": null,
+  "passage": "Topographics and planimeterics 70,000 70,000",
+  "status": "verified",
+  "verdict": "supported: 70 (thousands) is in the 2022-23 column and the worksheet's second year",
+  "group": "greenwich-2021-basemap-update",
+  "also_in": [
+   {
+    "doc_id": "B4-14",
+    "passage_start": "904 108 70 110 70GIS Map Update"
+   }
+  ],
+  "notes": "Year from the project sheet; excerpt headers are partly garbled."
+ },
+ {
+  "doc_id": "B4-14",
+  "stage": "planned",
+  "buyer": "Town of Greenwich",
+  "seller": null,
+  "vendor": null,
+  "contributor": null,
+  "product": "future aerial photo update (FY2025-26)",
+  "amount": 110000,
+  "amount_type": "estimate",
+  "date": "2021-05-17",
+  "date_type": "other",
+  "identifier": null,
+  "passage": "Future Update 110,000 110,000",
+  "status": "verified",
+  "verdict": "supported: 110 (thousands) is in the 2025-26 column and the worksheet's fifth year",
+  "group": "greenwich-2025-26-basemap-update",
+  "also_in": [
+   {
+    "doc_id": "B4-14",
+    "passage_start": "904 108 70 110 70GIS Map Update"
+   },
+   {
+    "doc_id": "B4-26",
+    "passage_start": "Aquire Aerial Photos\n110,000"
+   }
+  ],
+  "notes": "Year inferred from the five-column worksheet (fifth column)."
+ },
+ {
+  "doc_id": "B4-14",
+  "stage": "planned",
+  "buyer": "Town of Greenwich",
+  "seller": null,
+  "vendor": null,
+  "contributor": null,
+  "product": "GIS map update, later out-year (FY2026-27)",
+  "amount": 70000,
+  "amount_type": "estimate",
+  "date": "2021-05-17",
+  "date_type": "other",
+  "identifier": null,
+  "passage": "904 108 70 110 70GIS Map Update",
+  "status": "verified",
+  "verdict": "supported; product year now FY2026-27 without 'likely': the second 70 (thousands) is in the 2026-27 column, and B4-26's project sheet shows 70,000 for 2026/2027",
+  "group": "greenwich-2025-26-basemap-update",
+  "also_in": [
+   {
+    "doc_id": "B4-26",
+    "passage_start": "904 108 50 20 110 70GIS Map Update"
+   }
+  ],
+  "notes": "The fourth figure (70) is only in the summary line; the excerpt does not show its column. Assumed FY2026-27. Amount in thousands."
+ },
+ {
+  "doc_id": "B4-20",
+  "stage": "budgeted",
+  "buyer": "Town of Greenwich",
+  "seller": null,
+  "vendor": null,
+  "contributor": null,
+  "product": "reduction of the FY2022-23 GIS map upgrade capital request",
+  "amount": 20000,
+  "amount_type": "budget_amendment",
+  "date": "2022-04-19",
+  "date_type": "meeting",
+  "identifier": "134 904 23302",
+  "passage": "to reduce the IT budget \nfor a GIS software upgrade by $20,000",
+  "status": "verified",
+  "verdict": "stage budgeted, was amended: this is a 12-0 vote cutting the proposed FY2022-23 capital budget, not a contract amendment. The $20,000 is a reduction (70,000 to 50,000), already reflected in B4-26's 50,000; never add it to spending",
+  "group": "greenwich-2021-basemap-update",
+  "notes": "A reduction. Minutes appear twice in the excerpt (draft and approved copies)."
+ },
+ {
+  "doc_id": "B4-26",
+  "stage": "budgeted",
+  "buyer": "Town of Greenwich",
+  "seller": null,
+  "vendor": null,
+  "contributor": null,
+  "product": "topographic and planimetric details (FY2022-23)",
+  "amount": 50000,
+  "amount_type": "appropriation",
+  "date": "2022-05-09",
+  "date_type": "other",
+  "identifier": null,
+  "passage": "904 108 50 20 110 70GIS Map Update",
+  "status": "verified",
+  "verdict": "supported: 50 (thousands) is in the 2022-23 column and 50,000 is the current request on the project sheet",
+  "group": "greenwich-2021-basemap-update",
+  "notes": "Amount in thousands. Column assignment from the project cost worksheet; reflects the BET's $20,000 reduction."
+ },
+ {
+  "doc_id": "B4-26",
+  "stage": "planned",
+  "buyer": "Town of Greenwich",
+  "seller": null,
+  "vendor": null,
+  "contributor": null,
+  "product": "topographic and planimetric details (FY2023-24)",
+  "amount": 20000,
+  "amount_type": "estimate",
+  "date": "2022-05-09",
+  "date_type": "other",
+  "identifier": null,
+  "passage": "904 108 50 20 110 70GIS Map Update",
+  "status": "verified",
+  "verdict": "supported: 20 (thousands) is in the 2023-24 column and the worksheet shows 20,000 for 2023-2024",
+  "group": "greenwich-2021-basemap-update",
+  "notes": "Amount in thousands. Year from the project cost worksheet, whose column positions are not preserved."
+ },
+ {
+  "doc_id": "B4-27",
+  "stage": "planned",
+  "buyer": "Town of Greenwich",
+  "seller": null,
+  "vendor": null,
+  "contributor": null,
+  "product": "ArcGIS flyover photos (FY2026-27)",
+  "amount": 110000,
+  "amount_type": "estimate",
+  "date": "2024-01-23",
+  "date_type": "other",
+  "identifier": null,
+  "passage": "ArcGIS Flyover Photos $110,000 $110,000",
+  "status": "verified",
+  "verdict": "supported; product year now FY2026-27 without 'likely': $110,000 is in the 2026-2027 column of the worksheet",
+  "group": "greenwich-2025-26-basemap-update",
+  "notes": "Column not shown; FY2026-27 inferred from the yearly project totals."
+ },
+ {
+  "doc_id": "B4-27",
+  "stage": "planned",
+  "buyer": "Town of Greenwich",
+  "seller": null,
+  "vendor": null,
+  "contributor": null,
+  "product": "ArcGIS planimetrics (FY2027-28)",
+  "amount": 80000,
+  "amount_type": "estimate",
+  "date": "2024-01-23",
+  "date_type": "other",
+  "identifier": null,
+  "passage": "ArcGIS Planametrics $80,000 $80,000",
+  "status": "verified",
+  "verdict": "supported; product year now FY2027-28 without 'likely': $80,000 is in the 2027-2028 column of the worksheet",
+  "group": "greenwich-2025-26-basemap-update",
+  "notes": "Column not shown; FY2027-28 inferred from the yearly project totals."
+ },
+ {
+  "doc_id": "B4-30",
+  "stage": "approved",
+  "buyer": "Sullivan County",
+  "vendor": "EagleView",
+  "product": "3-flight aerial flyover and imagery, Pictometry Connect and ChangeFinder",
+  "amount": 69000,
+  "amount_type": "authorization_ceiling",
+  "date": "2019-12-19",
+  "date_type": "adopted",
+  "identifier": "Resolution 482-19",
+  "passage": "BE IT RESOLVED, that the County Manager is authorized to \nenter into a 9-year agreement with Eagleview for a 3-flight updated aerial flyover and imagery, \nlicensed access to Pictometry Connect and ChangeFinder at a total cost not to exceed \n$69,000/year",
+  "status": "verified",
+  "group": "sullivan-county-2019-eagleview-aerial-imagery",
+  "notes": "Ceiling is per year, 9-year agreement; not multiplied out.",
+  "also_in": [
+   {
+    "doc_id": "B4-31",
+    "passage_start": "NOW, THEREFORE, BE IT RESOLVED, that the County Manager is authorized to \nenter into a 9-year"
+   }
+  ],
+  "verdict": "supported: the RESOLVED clause authorizes a 9-year agreement not to exceed $69,000 per year; adopted unanimously 2019-12-19"
+ },
+ {
+  "doc_id": "B4-36",
+  "stage": "planned",
+  "buyer": "Wayne County, New York",
+  "vendor": "EagleView",
+  "product": "aerial imaging and related services",
+  "amount": 519459,
+  "amount_type": "contract_amount",
+  "date": "2021-01-04",
+  "date_type": "meeting",
+  "passage": "the Chairman of the Board to sign a contract with Eagleview Inc. for the provision of aerial imaging and \nrelated services for a price of $519,459",
+  "status": "verified",
+  "group": "wayne-county-2022-eagleview-aerial-imaging",
+  "notes": "Proposed contract; the transmittal was pulled from the committee agenda, so not approved.",
+  "verdict": "supported as a proposed price only: the committee was asked to pull the transmittal, so nothing was approved or signed"
+ },
+ {
+  "doc_id": "B4-33",
+  "stage": "solicited",
+  "buyer": "Wayne County, New York",
+  "vendor": "EagleView",
+  "product": "2022 flyover, base proposal",
+  "amount": 198594,
+  "amount_type": "other",
+  "date": "2021-12-28",
+  "date_type": "bids opened",
+  "identifier": "Resolution 41-22",
+  "passage": "EagleView (formerly Pictometry)  $198,594",
+  "status": "verified",
+  "group": "wayne-county-2022-eagleview-aerial-imaging",
+  "notes": "Bid price from the RFP responses, not a purchase.",
+  "also_in": [
+   {
+    "doc_id": "B4-32",
+    "passage_start": "EagleView (formerly Pictometry)   $198,594"
+   }
+  ],
+  "verdict": "supported: EagleView base proposal, 2022 Flyover column; a bid, not a purchase"
+ },
+ {
+  "doc_id": "B4-33",
+  "stage": "solicited",
+  "buyer": "Wayne County, New York",
+  "vendor": "EagleView",
+  "product": "2025 flyover, base proposal",
+  "amount": 198594,
+  "amount_type": "other",
+  "date": "2021-12-28",
+  "date_type": "bids opened",
+  "identifier": "Resolution 41-22",
+  "passage": "EagleView (formerly Pictometry)  $198,594  $198,594",
+  "status": "verified",
+  "group": "wayne-county-2022-eagleview-aerial-imaging",
+  "notes": "Bid price from the RFP responses, not a purchase.",
+  "also_in": [
+   {
+    "doc_id": "B4-32",
+    "passage_start": "EagleView (formerly Pictometry)   $198,594  $198,594"
+   }
+  ],
+  "verdict": "supported: EagleView base proposal, 2025 Flyover column (same figure as 2022, a separate flyover); a bid, not a purchase"
+ },
+ {
+  "doc_id": "B4-33",
+  "stage": "solicited",
+  "buyer": "Wayne County, New York",
+  "vendor": "Nearmap US, Inc.",
+  "product": "2022 flyover, base proposal",
+  "amount": 117810,
+  "amount_type": "other",
+  "date": "2021-12-28",
+  "date_type": "bids opened",
+  "identifier": "Resolution 41-22",
+  "passage": "Nearmap US, Inc.   $117,810",
+  "status": "verified",
+  "group": "wayne-county-2022-eagleview-aerial-imaging",
+  "notes": "Bid price from the RFP responses, not a purchase.",
+  "also_in": [
+   {
+    "doc_id": "B4-32",
+    "passage_start": "Nearmap US, Inc.   $117,810"
+   }
+  ],
+  "verdict": "supported: Nearmap base proposal, 2022 Flyover column; losing bid"
+ },
+ {
+  "doc_id": "B4-33",
+  "stage": "solicited",
+  "buyer": "Wayne County, New York",
+  "vendor": "Nearmap US, Inc.",
+  "product": "2025 flyover, base proposal",
+  "amount": 121345,
+  "amount_type": "other",
+  "date": "2021-12-28",
+  "date_type": "bids opened",
+  "identifier": "Resolution 41-22",
+  "passage": "Nearmap US, Inc.   $117,810  $121,345",
+  "status": "verified",
+  "group": "wayne-county-2022-eagleview-aerial-imaging",
+  "notes": "Bid price from the RFP responses, not a purchase.",
+  "also_in": [
+   {
+    "doc_id": "B4-32",
+    "passage_start": "Nearmap US, Inc.   $117,810 $121,345"
+   }
+  ],
+  "verdict": "supported: Nearmap base proposal, 2025 Flyover column; losing bid"
+ },
+ {
+  "doc_id": "B4-33",
+  "stage": "solicited",
+  "buyer": "Wayne County, New York",
+  "vendor": "EagleView",
+  "product": "change detection, per flyover",
+  "amount": 19054.35,
+  "amount_type": "other",
+  "date": "2021-12-28",
+  "date_type": "bids opened",
+  "identifier": "Resolution 41-22",
+  "passage": "Change Detection:  Eagleview: $19,054.35 per flyover",
+  "status": "verified",
+  "group": "wayne-county-2022-eagleview-aerial-imaging",
+  "notes": "Bid price from the RFP responses, not a purchase.",
+  "also_in": [
+   {
+    "doc_id": "B4-32",
+    "passage_start": "Change Detection:  Eagleview: $19,054.35 per flyover"
+   }
+  ],
+  "verdict": "supported: EagleView's change detection quote per flyover; Nearmap gave no quote"
+ },
+ {
+  "doc_id": "B4-33",
+  "stage": "approved",
+  "buyer": "Wayne County, New York",
+  "vendor": "EagleView",
+  "product": "oblique and orthographic aerial imaging, two flyovers",
+  "amount": 72549.45,
+  "amount_type": "authorization_ceiling",
+  "date": "2022-01-18",
+  "date_type": "adopted",
+  "identifier": "Resolution 41-22",
+  "passage": "RESOLVED, that the Chairman of the Board is hereby authorized to execute a contract on \nbehalf of the County of Wayne, subject to the County Attorney’s approval as to form and \ncontent with Eagleview for a six (6) year period , to include two flyovers, paid for in annual \npayments not to exceed $72,549.45 per year",
+  "status": "verified",
+  "group": "wayne-county-2022-eagleview-aerial-imaging",
+  "notes": "Annual payment ceiling, six-year contract.",
+  "also_in": [
+   {
+    "doc_id": "B4-32",
+    "passage_start": "RESOLVED, that the Chairman of the Board is hereby authorized to execute a contract"
+   }
+  ],
+  "verdict": "supported: the RESOLVED clause caps annual payments at $72,549.45 for six years; adopted 2022-01-18. Two flyovers plus two change detection quotes divided by six equals this figure"
+ },
+ {
+  "doc_id": "B4-34",
+  "stage": "approved",
+  "buyer": "Wayne County, New York",
+  "vendor": "Pictometry International Corp. (dba EagleView)",
+  "product": "no-cost amendment for EagleView Cloud access",
+  "amount": 0,
+  "amount_type": "amendment",
+  "identifier": "Resolution 179-24",
+  "passage": "WHEREAS, the cost to the County over the remaining three (3) years of the contract for access to EV Cloud \nis $0",
+  "status": "verified",
+  "group": "wayne-county-2022-eagleview-aerial-imaging",
+  "notes": "Zero-dollar amendment; the RESOLVED clause authorizes execution, the $0 is in the WHEREAS.",
+  "also_in": [
+   {
+    "doc_id": "B4-35",
+    "passage_start": "WHEREAS, the cost to the County over the remai"
+   }
+  ],
+  "date": "2024-03-19",
+  "date_type": "adopted",
+  "verdict": "supported; date 2024-03-19 (adopted) added from the meeting date in B4-35. The $0 is in a WHEREAS, but the resolution's title says 'no-cost amendment' and the RESOLVED clause authorizes signing, so approved stands"
+ },
+ {
+  "doc_id": "B4-39",
+  "stage": "planned",
+  "buyer": "Wayne County, New York",
+  "product": "certified orthophotography (county capital plan, 2025)",
+  "amount": 210000,
+  "amount_type": "estimate",
+  "date": "2022-05-03",
+  "date_type": "meeting",
+  "passage": "Certified Orthophotogray: (Aerial photograph that has been geometrically corrected) in \n2025 for $210,000",
+  "status": "verified",
+  "group": "wayne-county-2025-orthophoto-capital-plan",
+  "notes": "2023-2027 capital plan item for 2025.",
+  "verdict": "supported: a 2023-2027 capital plan item for 2025, no vendor named"
+ },
+ {
+  "doc_id": "B4-46",
+  "stage": "budgeted",
+  "buyer": "Wayne County, New York",
+  "vendor": "Pictometry",
+  "product": "Pictometry imagery",
+  "amount": 79267,
+  "amount_type": "appropriation",
+  "identifier": "2020 Adopted Budget",
+  "passage": "1.00    79,267.00           79,267.00\n                    Pictometry imagery",
+  "status": "verified",
+  "group": "wayne-county-pictometry-prior-cycle",
+  "notes": "Emergency Management contracted services line.",
+  "verdict": "supported: $79,267 detail item under A3640 54400 in the 2020 adopted budget; the offered financing note is not a payment"
+ },
+ {
+  "doc_id": "B4-47",
+  "stage": "budgeted",
+  "buyer": "Wayne County, New York",
+  "vendor": "Pictometry",
+  "product": "Pictometry imagery",
+  "amount": 88000,
+  "amount_type": "appropriation",
+  "identifier": "2022 Adopted Budget",
+  "passage": "Pictometry imagery                                      1.00   88,000.00         88,000.00",
+  "status": "verified",
+  "group": "wayne-county-2022-eagleview-aerial-imaging",
+  "notes": "Emergency Management line adopted before the 2022 award; grouped with the new cycle by year.",
+  "verdict": "supported: $88,000 detail item under A3640 54400 in the 2022 adopted budget"
+ },
+ {
+  "doc_id": "B4-48",
+  "stage": "budgeted",
+  "buyer": "Wayne County, New York",
+  "vendor": "EagleView",
+  "product": "Eagleview flyover",
+  "amount": 73000,
+  "amount_type": "appropriation",
+  "identifier": "2023 Adopted Budget",
+  "passage": "Eagleview flyover                                    1.00   73,000.00         73,000.00",
+  "status": "verified",
+  "group": "wayne-county-2022-eagleview-aerial-imaging",
+  "notes": "GIS A1240-54400.",
+  "also_in": [
+   {
+    "doc_id": "B4-49",
+    "passage_start": "54400 Contracted Services"
+   }
+  ],
+  "verdict": "supported: the only item under GIS A1240 54400 in the 2023 adopted budget"
+ },
+ {
+  "doc_id": "B4-49",
+  "stage": "budgeted",
+  "buyer": "Wayne County, New York",
+  "vendor": "EagleView",
+  "product": "Eagleview flyover contract",
+  "amount": 73000,
+  "amount_type": "appropriation",
+  "identifier": "2024 Adopted Budget",
+  "passage": "Eagleview flyover contract                           1.00   73,000.00         73,000.00",
+  "status": "verified",
+  "group": "wayne-county-2022-eagleview-aerial-imaging",
+  "notes": "GIS A1240-54400. B4-40 later cites \"roughly $75,000\" for the same budget.",
+  "also_in": [
+   {
+    "doc_id": "B4-40",
+    "passage_start": "roughly $75,000 is designated"
+   },
+   {
+    "doc_id": "B4-50",
+    "passage_start": "54400 Contracted Services"
+   }
+  ],
+  "verdict": "supported: the only item under GIS A1240 54400 in the 2024 adopted budget; B4-40's 'roughly $75,000' is a spoken approximation, not a second amount"
+ },
+ {
+  "doc_id": "B4-50",
+  "stage": "budgeted",
+  "buyer": "Wayne County, New York",
+  "vendor": "EagleView",
+  "product": "Eagleview flyover contract",
+  "amount": 72550,
+  "amount_type": "appropriation",
+  "identifier": "2025 Adopted Budget",
+  "passage": "Eagleview flyover contract                           1.00   72,550.00         72,550.00",
+  "status": "verified",
+  "group": "wayne-county-2022-eagleview-aerial-imaging",
+  "notes": "GIS A1240-54400.",
+  "also_in": [
+   {
+    "doc_id": "B4-51",
+    "passage_start": "54400 Contracted Services"
+   }
+  ],
+  "verdict": "supported: the only item under GIS A1240 54400 in the 2025 adopted budget"
+ },
+ {
+  "doc_id": "B4-51",
+  "stage": "budgeted",
+  "buyer": "Wayne County, New York",
+  "vendor": "EagleView",
+  "product": "Eagleview aerial and oblique imagery, ChangeFinder",
+  "amount": 72550,
+  "amount_type": "appropriation",
+  "identifier": "2026 Adopted Budget",
+  "passage": "Eagleview flyover contract                                1.00     72,550.00         72,550.00",
+  "status": "verified",
+  "group": "wayne-county-2022-eagleview-aerial-imaging",
+  "notes": "GIS A1240-54400.",
+  "verdict": "supported: page image 263 read, $72,550.00 confirmed; the separate $200,000 GIS services item on the same account is not imagery"
+ },
+ {
+  "doc_id": "B4-49",
+  "stage": "paid",
+  "buyer": "Wayne County, New York",
+  "vendor": null,
+  "product": "GIS contracted services (line budgeted for the Eagleview flyover contract)",
+  "amount": 72549.46,
+  "amount_type": "payment",
+  "date": "2023-12-11",
+  "date_type": "year to date",
+  "identifier": "FY2023 A1240-54400",
+  "passage": "54400 Contracted Services                                                                         73,000          73,000     72,549.46",
+  "status": "verified",
+  "group": "wayne-county-2022-eagleview-aerial-imaging",
+  "notes": "Actual spending on GIS A1240-54400 Contracted Services. The table names no vendor; EagleView is inferred from the budget detail for that line. Fiscal year 2023.",
+  "also_in": [
+   {
+    "doc_id": "B4-50",
+    "passage_start": "54400 Contracted Services"
+   }
+  ],
+  "verdict": "vendor null, was EagleView: the actuals row names no payee. The amount is in the YTD column for FY2023 and B4-50 repeats it as the 2023 Actual, so it is recorded spending on GIS account A1240-54400, not a warrant or invoice. The tie to EagleView is a strong inference: B4-48 budgets that line for the Eagleview flyover alone, and the amount is one cent above the $72,549.45 annual cap in Resolution 41-22. The date is the report's cutoff, not a payment date"
+ },
+ {
+  "doc_id": "B4-50",
+  "stage": "paid",
+  "buyer": "Wayne County, New York",
+  "vendor": null,
+  "product": "GIS contracted services (line budgeted for the Eagleview flyover contract)",
+  "amount": 72549.46,
+  "amount_type": "payment",
+  "date": "2024-12-10",
+  "date_type": "year to date",
+  "identifier": "FY2024 A1240-54400",
+  "passage": "54400 Contracted Services                                                      72,549.46          73,000          73,000     72,549.46",
+  "status": "verified",
+  "group": "wayne-county-2022-eagleview-aerial-imaging",
+  "notes": "Actual spending on GIS A1240-54400 Contracted Services. The table names no vendor; EagleView is inferred from the budget detail for that line. Fiscal year 2024.",
+  "also_in": [
+   {
+    "doc_id": "B4-51",
+    "passage_start": "54400 Contracted Services"
+   }
+  ],
+  "verdict": "vendor null, was EagleView: the actuals row names no payee. The amount is in the YTD column for FY2024 and B4-51 (page image 30 read) repeats it as the 2024 Actual, so it is recorded spending on GIS account A1240-54400, not a warrant or invoice. The tie to EagleView is a strong inference: B4-49 budgets that line for the Eagleview flyover alone, and the amount is one cent above the $72,549.45 annual cap in Resolution 41-22. The date is the report's cutoff, not a payment date"
+ }
+]

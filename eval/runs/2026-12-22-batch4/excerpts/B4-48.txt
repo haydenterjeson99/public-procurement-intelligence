@@ -1,0 +1,214 @@
+# B4-48: Wayne County, New York, eval/runs/2026-12-22-batch4/wayne/raw/deb639fc0aecfe98.aspx
+# 205 of 30300 lines kept
+----- [excerpt from line 1133] -----
+                  Total Appropriations                                        476,337.12         487,971         487,971   369,682.51    476,048              580,289                     580,289
+
+                         Total County Cost                                    476,337.12         487,971         487,971   369,682.51    476,048     -2.44    580,289      18.92          580,289    18.92
+                                                                                                                                                                                   Page 17 of 203
+ 12/12/22   11:32:15AM                                                                                            BUD001
+
+                                                                         Wayne County 2023 Budget by Department with Prior Info
+                                                                                                                            YTD thru                           Level 4               Level 5
+                                                                           2021 Actual   2022 Original   2022 Revised    12/12/2022    Dept est   %chg     Tentative   %chg             Adopted
+
+ A 1240 Geographic Information System
+                                            ----- Position Count -----
+                                             B22 L1 L4 L5
+51947 GIS Manager                                    0.00 1.0       1.0                                                                                      71,275 100.00            71,275
+                        BU: 0                        0.0    1.0     1.0
+
+51939 Geographic Info System Coord                   1.00 0.0       0.0                                         58,896     44,339.47    66,197    100.00
+                        BU: 1                        1.0    0.0     0.0
+
+             TOTAL PERSONAL SERVICES                                                                            58,896     44,339.47    66,197               71,275                   71,275
+
+54116 Computer Supplies                                                                                          1,000
+54150 Office Supplies                                                                                            1,000       254.27       500     100.00        500 100.00               500
+54200 Utilities                                                                                                                           241     100.00        241 100.00               241
+54230 Telephone                                                                                                    500                    300     100.00        300 100.00               300
+54400 Contracted Services                                                                                                               73,000    100.00     73,000 100.00            73,000
+54414 Information Technology                                                                                     1,600                   1,600    100.00      1,600 100.00             1,600
+54438 Maintenance/Repairs                                                                                                                1,661    100.00      1,661 100.00             1,661
+54475 Software                                                                                                                          55,000    100.00     55,000 100.00            55,000
+             TOTAL CONTRACTUAL EXPENSES                                                                          4,100       254.27    132,302              132,302                  132,302
+
+58100 Payments to NYS Retirement Sys                                                                             6,302                   5,429    100.00      5,845 100.00             5,845
+58200 Payments to Social Security                                                                                4,506      3,330.25     5,065    100.00      5,453 100.00             5,453
+58400 Hospitalization                                                                                            9,670      7,275.96    10,154    100.00     10,154 100.00            10,154
+58901 Employee Assistance Program                                                                                   22                      22    100.00         22 100.00                22
+             TOTAL FRINGE BENEFITS                                                                              20,500     10,606.21    20,670               21,474                   21,474
+
+                  Total Appropriations                                                                          83,496     55,199.95   219,169              225,051                  225,051
+
+                        Total County Cost                                                                       83,496     55,199.95   219,169              225,051                  225,051
+
+
+
+
+                                                                                                                                                                              Page 18 of 203
+ 12/12/22   11:32:15AM                                                                                          BUD001
+
+                                                                         Wayne County 2023 Budget by Department with Prior Info
+                                                                                                                             YTD thru                            Level 4                  Level 5
+                                                                           2021 Actual    2022 Original   2022 Revised    12/12/2022    Dept est   %chg      Tentative   %chg                Adopted
+
+
+----- [excerpt from line 3823] -----
+54166 Postage                                     1,704.64           2,000           2,000       1,804.86      3,000     50.00       3,000      50.00            3,000    50.00
+54200 Utilities                                   2,425.00           2,281           2,281       2,281.00      2,532     11.00       2,532      11.00            2,532    11.00
+54230 Telephone                                   7,944.17           9,000           9,000       7,860.93      9,000                 9,000                       9,000
+54300 Insurance                                   1,561.00           1,878           1,878       1,365.00      1,365     -27.32      1,365     -27.32            1,365    -27.32
+54402 Advertising                                                      100             100          45.79        100                   100                         100
+54408 Copier Expense                              2,619.13           2,400           2,400       2,275.32      2,500      4.17       2,500       4.17            2,500      4.17
+54410 Conference                                                       200             200                       200                   200                         200
+54414 Information Technology                     11,200.00          11,200          11,200      11,200.00     11,200                11,200                      11,200
+54424 Equipment - Maint Contract                  1,551.00           1,600           1,600       1,292.50      1,600                 1,600                       1,600
+54438 Maintenance/Repairs                         9,603.00          11,947          11,947      11,947.00     12,860      7.64      12,860       7.64           12,860      7.64
+54456 Printing                                      233.52             400             400        257.57         400                   400                         400
+54475 Software                                   12,088.36          14,226          14,226      15,755.11     19,992     40.53      20,448      43.74           20,448    43.74
+54483 Training- Seminars & Schools                                     100             100                       100                   100                         100
+54485 Travel                                                           300             300                       300                   300                         300
+54511 Other Purchased Services                   82,770.00         351,000         351,000      44,501.00    351,000               351,000                     351,000
+54521 Record Storage                                810.00             810             810                       810                   810                         810
+54525 Lease-Health Service Building              10,527.19          12,852          12,852      13,127.85     13,036      1.43      15,990      24.42           15,990    24.42
+54600 Misc                                                           1,595           1,595        534.05       1,595                 1,595                       1,595
+54645 PHCE - 0-3 Tuition                        266,934.55         590,000         590,000    251,572.51     590,000               590,000                     590,000
+54648 PHCE - 0-5 Transportation                   2,444.68         125,000         125,000        272.70     100,000     -20.00     25,000     -80.00           25,000    -80.00
+54919 Mileage                                                        1,000           1,000                     1,000                 1,000                       1,000
+             TOTAL CONTRACTUAL EXPENSES         418,716.48       1,152,839        1,152,839   375,425.06    1,134,440     -1.60   1,062,850     -7.81        1,062,850     -7.81
+
+58100 Payments to NYS Retirement Sys             46,930.03          50,702          50,702                    41,364     -18.42     41,364     -18.42           41,364    -18.42
+58200 Payments to Social Security                26,377.05          26,994          26,994      24,353.82     29,651      9.84      29,651       9.84           29,651      9.84
+58400 Hospitalization                            66,553.44          72,549          72,549      78,685.98     90,747     25.08      90,747      25.08           90,747    25.08
+58901 Employee Assistance Program                   147.06             154             154        141.36         154                   154                         154
+             TOTAL FRINGE BENEFITS              140,007.58         150,399         150,399    103,181.16     161,916      7.66     161,916      7.66           161,916      7.66
+
+                  Total Appropriations          917,052.46       1,656,105        1,656,105   813,304.93    1,683,951             1,612,361                  1,612,361
+
+                        Total County Cost       348,862.02         971,204         971,204    632,742.40     974,988      0.39     920,272      -5.24          920,272     -5.24
+
+
+
+
+                                                                                                                                                        Page 94 of 203
+ 12/12/22    11:32:15AM                                                             BUD001
+
+                                                                    Wayne County 2023 Budget by Department with Prior Info
+                                                                                                                           YTD thru                               Level 4                  Level 5
+                                                                      2021 Actual     2022 Original   2022 Revised      12/12/2022       Dept est   %chg      Tentative   %chg                Adopted
+
+ A 4017 PH - Child w/Spec Needs 3-5
+42770 Miscellaneous Revenues                                              -2,526.32
+43277 Physically Handi Ed-State Aid                                   -4,695,481.68      -3,650,125       -3,650,125   -2,774,648.98   -4,108,275   12.55    -4,257,025     16.63       -4,257,025   16.63
+43515 3-5 Administration                                               -225,160.37         -186,250         -186,250    -225,765.92     -186,250              -186,250                    -186,250
+43516 3-5 Medicaid                                                     -740,806.58         -500,000         -500,000    -163,839.19     -500,000              -500,000                    -500,000
+             TOTAL REVENUES                                           -5,663,974.95      -4,336,375       -4,336,375   -3,164,254.09   -4,794,525   10.57    -4,943,275     14.00       -4,943,275   14.00
+
+                                       ----- Position Count -----
+
+----- [excerpt from line 6903] -----
+54830 Over the counter drugs                72,752.25          65,000          65,000     50,254.60    50,000    -23.08     50,000    -23.08            50,000    -23.08
+54836 5107 Nourishments                                                                   18,921.04    10,000    100.00     10,000 100.00               10,000
+54838 5110 Dietary Recovery - Jail         -38,244.84
+54844 5300 Linen & Bedding                                                                19,427.79    20,000    100.00     20,000 100.00               20,000
+54849 5404 Janitorial Supplies              96,085.55          91,000          91,000     57,604.78    86,000     -5.49     86,000      -5.49           86,000     -5.49
+54850 5405 HSKG Supplies Recovery             -134.00
+54855 5505 Office Supplies                     199.83             250             250       158.17       250                   250                         250
+54856 5502 Printing                          4,169.28           3,950           3,950      4,274.40     3,950                3,950                       3,950
+54857 5512 Office Supplies                  16,558.11          20,900          20,900     15,233.48    19,500     -6.70     19,500      -6.70           19,500     -6.70
+54858 2806 Audiologist                                            500             500                    500                   500                         500
+54862 5902 Household Furnishings               690.12          10,000          10,000      7,634.08    10,000               10,000                      10,000
+
+
+                                                                                                                                                Page 196 of 203
+ 12/12/22   11:32:15AM                                                         BUD001
+
+                                       Wayne County 2023 Budget by Department with Prior Info
+                                                                                            YTD thru                             Level 4                   Level 5
+                                         2021 Actual    2022 Original   2022 Revised     12/12/2022      Dept est   %chg     Tentative   %chg                Adopted
+
+ E 6000 NH Combined
+54865 5910 Laundry Supplies                  8,181.08           7,000           7,000        5,510.60      7,000                7,000                       7,000
+54866 5916 Bldg Repair & Maintenance        50,203.28          65,000          65,000      81,099.42      60,000     -7.69     60,000      -7.69           60,000     -7.69
+54868 5917 Equip Repair & Maint             53,129.75          68,000          68,000      66,163.36      69,000      1.47     69,000       1.47           69,000      1.47
+54869 5109 Food                            697,185.26         800,000         800,000     368,184.28     800,000              800,000                     800,000
+54873 5940 Disposable Paper                 88,548.19          88,000          88,000      42,319.40      83,000     -5.68     83,000      -5.68           83,000     -5.68
+54874 8900 Books & Periodicals                 514.83           1,400           1,400         808.48       1,400                1,400                       1,400
+54877 5952 Fire Inservice                    5,250.62           5,305           5,305                      5,650      6.50      5,650       6.50            5,650      6.50
+54880 5951 Inservice                         2,410.00           9,000           9,000        1,840.00      9,000                9,000                       9,000
+54883 5965 Activity Supplies                 4,772.44           7,000           7,000        3,289.80      7,000                7,000                       7,000
+54884 5967 Newspapers                          420.53             750             750         166.30         750                  750                         750
+54887 5980 Misc. Expense                    48,400.61          48,500          48,500      34,145.00      51,000      5.15     51,000       5.15           51,000      5.15
+54890 6300 Main Purchase Services          183,426.40         230,000         230,000     142,582.56     190,000    -17.39    190,000    -17.39           190,000    -17.39
+54892 6302 Elevator Service Contract        28,896.89          15,000          15,000        9,301.99     15,000               15,000                      15,000
+54893 6303 Vehicle Maintenance               6,166.06          13,000          13,000      10,716.76      11,000    -15.38     11,000    -15.38            11,000    -15.38
+54894 6304 Refuse Removal                   26,394.90          33,000          33,000      16,600.05      33,000               33,000                      33,000
+54896 6306 Music Services                                       2,000           2,000         400.00       2,000                2,000                       2,000
+54897 6305 Contracted Labor              2,306,251.05       2,380,000        2,380,000   2,093,955.29   2,327,170    -2.22   2,327,170     -2.22        2,327,170     -2.22
+54898 6312 Service Contract                                       360             360                        360                  360                         360
+54908 6703 Data Processing                  18,487.36          17,150          17,150      24,062.13      25,750     50.15     25,750      50.15           25,750    50.15
+54909 0000 Depreciation                    244,053.00         790,000         790,000                    350,000    -55.70    350,000    -55.70           350,000    -55.70
+54910 7300 Dietary Equip Rental             10,557.60          10,560          10,560        7,918.20     10,560               10,560                      10,560
+54917 7701 Oil - NH                          1,520.93             500             500                      1,000    100.00      1,000 100.00                1,000 100.00
+54918 8400 Telephone                        40,175.57          45,800          45,800      44,421.35      41,875     -8.57     41,875      -8.57           41,875     -8.57
+54919 8800 Mileage/Travel                    2,076.46           5,600           5,600       -1,963.37      4,700    -16.07      4,700    -16.07             4,700    -16.07
+54920 9100 Postage                           7,083.58          10,750          10,750        5,364.09      9,750     -9.30      9,750      -9.30            9,750     -9.30
+54921 9101 Advertising - Bids                  164.98             500             500         712.60         500                  500                         500
+54922 9102 Advertising - Help Wanted         7,662.42          10,000          10,000        3,391.20      8,000    -20.00      8,000    -20.00             8,000    -20.00
+54923 9103 Advertising - Public Rela         9,179.41          10,000          10,000        8,476.77     10,000               10,000                      10,000
+54924 9104 Employees Physicals                                    500             500                        500                  500                         500
+54925 9105 Notary Fees                                            200             200         291.00         200                  200                         200
+
+----- [excerpt from line 10047] -----
+ACCOUNTS FOR:
+General Fund                                                  VENDOR   QUANTITY   UNIT COST   2023 Adopted
+
+1240        Geographic Information System
+51          PERSONAL SERVICES
+A12401      51947 - GIS Manager                                                                     71,275.00 *
+                      Z. Hess                                              1.00   71,275.00         71,275.00
+
+
+
+     TOTAL PERSONAL SERVICES                                                                        71,275.00
+54       CONTRACTUAL EXPENSES
+A12404   54150 - Office Supplies                                                                       500.00 *
+                                                                           1.00      500.00            500.00
+
+
+A12404      54200 - Utilities                                                                          241.00 *
+                      Flat utilities fee provided by B&G                   1.00      241.00            241.00
+                      based on Venesky CAP report
+
+
+A12404      54230 - Telephone                                                                          300.00 *
+                                                                           1.00      300.00            300.00
+
+
+A12404      54400 - Contracted Services                                                             73,000.00 *
+                      Eagleview flyover                                    1.00   73,000.00         73,000.00
+
+
+A12404      54414 - Information Technology                                                           1,600.00 *
+                                                                           1.00    1,600.00          1,600.00
+                            (1) user account
+
+
+A12404      54438 - Maintenance/Repairs                                                              1,661.00 *
+                      Flat M&R fee provided by B&G based on                1.00    1,661.00          1,661.00
+                      Venesky CAP report
+
+
+A12404      54475 - Software                                                                        55,000.00 *
+                      ESRI Enterprise-wide access to GIS                   1.00   55,000.00         55,000.00
+                      annual fee
+
+
+
+
+Report generated: 12/16/2022 12:17                                                                                Page   46
+User:             samsbw
+Program ID:       bgnyrpts
+
+Wayne County, NY
+NEXT YEAR BUDGET DETAIL REPORT

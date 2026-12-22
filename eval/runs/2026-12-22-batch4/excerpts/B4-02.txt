@@ -1,0 +1,56 @@
+# B4-02: MetroCOG (Greater Bridgeport Planning Region), Connecticut, eval/runs/2026-12-22-batch4/metrocog/raw/59b0329343f346b8.pdf
+# 51 of 135 lines kept
+----- [nearest meeting header above, line 5] -----
+Thursday, November 21, 2019 at 10:00am 
+
+----- [excerpt from line 48] -----
+ 
+II. Public Participation 
+There was no public participation  
+ 
+III. Approval of Meeting Minutes 
+a. November 7th, 2019  
+A motion to approve the November 7th minutes was made by Mr. Flatto and 
+seconded by First Selectman Kellogg. First Selectman Tetreau and First 
+Selectman Bindelglass abstained from voting. 
+ 
+IV. Action Items:  
+b. MetroCOG FY2019 Audit of Financial Statements  
+Mr. Fulda reminded the boards of the findings presented at the November 7th 
+meeting. 
+ 
+Mr. Flatto reiterated that there was a surplus of about $68,000, but that would 
+have been higher had a reimbursement to CTDOT been taken into consideration. 
+ 
+Mr. Fulda noted that MetroCOG wanted to use the new indirect rate right away 
+but CTDOT requires the audit to be approved prior to using the new rate. 
+ 
+A motion to accept the financials as presented was made by First Selectman 
+Tesoro and seconded by First Selectman Kellogg. The motion carried 
+unanimously. 
+ 
+c. Regional Pictometry Flight 
+Mr. Fulda explained that there would be a flight in the spring of 2020 and the 
+town payments can be stretched over a 3-year period. Mr. Fulda noted that he 
+would be looking into a long-term plan for regular flights. 
+ 
+First Selectman Bindelglass inquired if the flights were done before. 
+ 
+Mr. Fulda responded that the last flight was done in 2015 but was paid for with 
+an OPM grant, this would be the first time the flight was not fully grant funded. 
+ 
+A motion to accept the resolution was made by First Selectman Tesoro and 
+seconded by First Selectman Bindelglass. 
+3 
+ 
+ 
+First Selectman Tetreau requested amending the resolution to state that 
+payments would be spread over 3 years, not to be paid before July 1, 2020. 
+ 
+First Selectman Kellogg verified First Selectman Tetreau’s point, he would like to 
+see a program with payments spread out. 
+ 
+Mr. Fulda explained the pricing structure for regular flights. 
+ 
+First Selectman Tetreau noted the value of the GIS program to residents for real 
+estate purposes.

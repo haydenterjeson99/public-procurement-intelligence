@@ -1,0 +1,107 @@
+# B4-52: Wayne County, New York, eval/runs/2026-12-22-batch4/wayne/raw/4b74f905828e3ffd.aspx
+# 102 of 7933 lines kept
+----- [excerpt from line 7416] -----
+
+ E 6000 NH Combined
+54939 7300 Office Equipment Rental                95,534.26         187,588         187,588      170,810.49      204,860       9.21      204,860        9.21          204,860
+54940 4908 Oxygen                                 10,526.46          22,000          22,000         9,872.00      15,000      -31.82      15,000     -31.82            15,000
+54942 4909 Skin Care Program                      42,775.23          45,000          45,000       61,568.60       50,000      11.11       50,000       11.11           50,000
+54944 5925 Grounds Supplies                        5,679.20          25,500           9,000         6,545.66      17,500      -31.37      17,500     -31.37            17,500
+54945 9201 Dues & Assessments                     13,243.80          15,150          15,150       16,542.56       15,000       -0.99      15,000       -0.99           15,000
+54946 3400 RN Nursing Fees                       157,293.06         150,000          79,000       32,200.75       50,000      -66.67      50,000     -66.67            50,000
+54947 3500 LPN Nursing Fees                      329,144.63         325,000         325,000       64,722.83      200,000      -38.46     200,000     -38.46           200,000
+54950 0000 Settlements/Arbitration                50,255.56          50,000          60,000         9,314.14      60,000      20.00       60,000       20.00           60,000
+54951 91xx Cablevision                            16,420.09          17,000          17,000       15,600.05       17,000                  17,000                       17,000
+54954 3700 CNA Nursing Fees                      633,524.62         625,000         625,000      162,452.63      300,000      -52.00     300,000     -52.00           300,000
+54956 Investment Fees                             44,207.51                                       39,626.33
+55519 MEDICAID C/A PRIOR YRS                      18,582.68
+55529 Medicare B Contractual Allowan            -124,113.64                                       49,758.85
+
+             TOTAL CONTRACTUAL EXPENSES       10,335,447.98      11,679,789      11,156,893     8,229,884.19   10,148,927    -13.11    10,148,927   -13.11         10,148,927
+
+19944 Amort Exp Lease                             71,630.00
+
+             TOTAL INTEREST                       71,630.00                                             0.00
+
+58100 Payments to NYS Retirement Sys             559,255.22       1,344,948        1,344,948      98,683.62     1,598,234     18.83     1,598,234      18.83        1,598,234
+58200 Payments to Social Security                645,787.08         626,531         626,531      728,368.69      816,412      30.31      816,412       30.31          816,412
+58300 Workers' Compensation                      193,324.00         291,874         291,874      291,874.00      191,845      -34.27     191,845     -34.27           191,845
+58400 Hospitalization                          1,349,562.34       1,688,000        1,688,000    1,989,059.51    2,155,580     27.70     2,155,580      27.70        2,155,580
+58401 1800 BS/BC                              -1,235,323.19         200,000         200,000      172,107.30                  -100.00                -100.00
+58500 Unemployment                                24,283.00          40,000          40,000       11,931.00                  -100.00                -100.00
+58600 Disability                                                                                                    9,000    100.00         9,000 100.00                9,000
+58901 Employee Assistance Program                  4,141.05           4,500           4,500         3,731.35        4,088      -9.16        4,088      -9.16            4,088
+
+             TOTAL FRINGE BENEFITS             1,541,029.50       4,195,853        4,195,853    3,295,755.47    4,775,159     13.81     4,775,159      13.81        4,775,159
+
+                   Total Appropriations       27,968,565.85      30,446,812      31,061,530    28,842,360.57   31,114,138      2.19    31,114,138      13.81       31,114,138
+
+
+                        Total County Cost     -6,055,852.76         110,912         725,630      -227,126.94    1,966,638 1,673.15      1,966,6381,673.15           1,966,638
+
+
+
+
+                                                                                                                                                               Page 200 of 203
+                                                                                     BUD001
+
+                                            Wayne County 2027 Budget by Department with Prior Info
+                                                                                                  YTD thru                           Level 4                   Level 5
+                                             2025 Actual      2026 Original   2026 Revised     12/10/2026    Dept est   %chg     Tentative   %chg                 Adopted
+
+MD 9055 Disability
+42709 Employees Contributions                    -16,628.00         -18,000          -18,000    -18,202.00   -17,000     -5.56    -17,000      -5.56           -17,000
+42801 Interfund Reimb of Expenses                                                                            -41,000    100.00    -41,000 100.00               -41,000
+
+----- [excerpt from line 7747] -----
+2300 MOTOR VEHICLES                                                           43,000
+       VAN                                                      43,000
+
+A7110 PARKS                                                                                 205,000
+2000 EQUIPMENT & OTHER CAP OUTLAY                                             200000
+       Blue Cut Boardwalk and observation deck                  200000
+
+
+                                                  Page 207
+
+                                  2027 WAYNE COUNTY BUDGET
+                                     EQUIPMENT ADDENDUM
+
+
+                                                                           LINE ITEM       TOTAL DEPT
+DEPARTMENT EQUIPMENT LIST                                      COST          COST             COST
+2500 OTHER EQUIPMENT                                                               5,000
+       Freestanding drinking fountain - Foreman Park               5,000
+
+DM5130 ROAD MACHINERY                                                                           744,300
+2400 HIGHWAY & STREET EQUIPMENT                                                 744,300
+        Pick up trucks                                           340,000
+        Tractor and mower                                        189,000
+        Mulching mowing attachment                                58,000
+        Forklift with attachment                                  51,000
+        F450 Service truck                                        88,000
+        16' Snow pusher                                            7,800
+        16" Plate tamp (2)                                        10,500
+
+E6000 NURSING HOME                                                                             1,426,300
+2000 EQUIPMENT & OTHER CAP OUTLAY                                             1,417,600
+       Bariatric shower chair                                     15,000
+       Recliners (6)                                              15,000
+       Tractor                                                    54,000
+       Tool replacement                                            2,500
+       Oven with stand                                            30,000
+       Double fryer replacement                                    7,000
+       Office chairs (10)                                          3,500
+       Desks (4)                                                   8,000
+       Plumbing and electric retrofit                             30,000
+       Equipment- various medical                                 50,000
+       Blinds and window treatment replacement                   250,000
+       Plyfold chair system                                       68,000
+       Dining room updates                                       300,000
+       Commercial UV sanitation lights (2)                        18,000
+       Furniture replacement                                     100,000
+       Bariatric patient lift with scale                           6,000
+       Vital signs monitors (3)                                   21,000
+       Patient lifts (5)                                          20,000
+       Geriatric simulator manequin with coverage                 65,600
+       Geri-chairs                                                 6,000

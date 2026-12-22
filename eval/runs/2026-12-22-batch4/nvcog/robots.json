@@ -1,0 +1,32 @@
+{
+ "https://nvcogct.gov": {
+  "status": 200,
+  "text": "User-agent: Dotbot\nCrawl-delay: 30\n\nUser-agent: YandexBot\nCrawl-delay: 30\n\nUser-agent: AhrefsBot\nCrawl-delay: 30\n\nUser-agent: PetalBot\nCrawl-delay: 30\n\nUser-agent: SemrushBot \nCrawl-delay: 30\n\nUser-agent: BLEXBot\nCrawl-delay: 30\n\n\nUser-agent: MJ12bot\nCrawl-delay: 30\n\nUser-agent: MegaIndex.ru\nCrawl-delay: 30\n\nUser-agent: Bingbot\nCrawl-delay: 30\n\nUser-agent:Barkrowler\nCrawl-delay: 30\n\n",
+  "read": "2026-12-22"
+ },
+ "https://biznet.ct.gov": {
+  "status": 200,
+  "text": "# Rule 1\r\nUser-agent: *\r\nDisallow: /lawexam/\r\nDisallow: /FuelMaintenance/",
+  "read": "2026-12-22"
+ },
+ "https://ctgis.uconn.edu": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /*?s=\nDisallow: /*?*&s=",
+  "read": "2026-12-22"
+ },
+ "https://cmsarchive.civicplus.com": {
+  "status": 404,
+  "text": "",
+  "read": "2026-12-22"
+ },
+ "https://media.clear.uconn.edu": {
+  "status": 200,
+  "text": "User-agent: *\rDisallow: /_mm/\rDisallow: /_notes/\rDisallow: /_baks/\rDisallow: /MMWIP/\r\rUser-agent: googlebot\rDisallow: *.csi\r",
+  "read": "2026-12-22"
+ },
+ "https://maps.cteco.uconn.edu": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /*?s=\nDisallow: /*?*&s=",
+  "read": "2026-12-22"
+ }
+}

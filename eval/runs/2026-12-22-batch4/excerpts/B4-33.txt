@@ -1,0 +1,148 @@
+# B4-33: Wayne County, New York, eval/runs/2026-12-22-batch4/wayne/raw/c5a38fa99d573cdd.pdf
+# 137 of 1161 lines kept
+----- [nearest meeting header above, line 5] -----
+  Tuesday, January 18, 2022 
+
+----- [excerpt from line 10] -----
+ 
+The Pledge of Allegiance was led by Supervisor Bender, followed by Chairman Miller giving 
+the invocation. 
+ 
+Upon roll call, all Supervisors were present except for Supervisors Brady, Mettler, Robusto 
+and Verno who were absent. 
+ 
+County Administrator Richard House and County Attorney Daniel Connors were also present 
+for this morning’s session. 
+ 
+ 
+APPROVAL OF MINUTES: 
+Mr. Lasher moved, seconded b y Mr. Chatfield, to waive the reading of the minutes of the 
+December 21, 2021 and January 3, 2022 meetings.  Both meetings were approved as 
+distributed.  Upon roll call, carried. 
+ 
+COMMUNICATIONS: 
+The Sheriff's Office Cash Receipts Report dated December 15, 2021 totaling $12,862.91 
+was received and filed. 
+The County Auditor’s Accounts Payable Report for monthly utilities, miscellaneous 
+payments including the January 3, 2022 warrants for accounts payable, totaling $6,111,749.06 
+was received and filed. 
+A letter was received from New York State Department of S tate announcing Wayne 
+County’s award of $450,000 under the Local Government Efficiency (LGE) Grant to assist 
+municipalities with reducing expenses and increasing efficiencies.  This award has been slated 
+for the Wayne County Geospatial Data Collaboration Project. 
+An audit report prepared by the Office of the State Comptroller (OSC) has been issued 
+and posted to the OSC website entitled Restitution Payments.  The report was prepared by the 
+Office of the State Comptroller and is a compilation of work performe d at Chenango, Erie, 
+Franklin, Jefferson, Orange, Putnam, Rensselaer, Saratoga, Seneca, Suffolk, Ulster, Wayne 
+and Wyoming counties.  This report provides recommendations on enforcing restitution orders, 
+notifying the court when a probationer violated the court order and disbursing victim restitution 
+payments promptly and appropriately.  The audit was conducted and the report prepared in 
+accordance with Article V, Section 1 of the State Constitution and the authority granted to the 
+State Comptroller by Article 3 of the New York State General Municipal Law.  
+A List of Delinquent Taxes for 2021 from the Wayne County Treasurer was received and 
+filed. 
+ 
+Mr. Lasher moved, seconded by Mr. Chatfield, that the January, 2022 communications be 
+received and filed. Motion carried. 
+ 
+  ANNUAL REPORT 
+Mr. Chatfield moved, seconded by Mr. Lasher that the County Attorney’s 2021 Annual Report 
+be received and filed.  Motion carried. 
+ 
+PROCLAMATION 
+Supervisor Leonard, Vice-Chair of the Human Services Committee, presented a proclamation 
+to Pamela Marsteiner for her outstanding work and professionalism throughout her 32 years of 
+service to the Wayne County Aging and Youth Department and the residents of Wayne County. 
+ 
+ 
+
+----- [nearest meeting header above, line 166] -----
+Supervisors shall hold a public hearing on Tuesday, February 15, 2022, at 9:05 a.m., in the 
+
+----- [excerpt from line 924] -----
+Mr. Johnson moved the adoption of the resolution.  Seconded by Mr. Lasher.  Upon roll 
+call, adopted. 
+ 
+RESOLUTION 40-22: AUTHORIZATION TO CONTRACT WITH WAYNE AREA 
+TRANSPORTATION SERVICES, INC. (RTS) FOR 2022 FOR VETERANS 
+TRANSPORTATION SERVICES TO CANANDAIGUA VAMC 
+Mrs. Leonard presented the following: 
+WHEREAS, the Wayne County Veterans Service Agency  (VSA) received a contract 
+renewal of services from Regional Transit Service (RTS) Wayne for medical appointments to 
+the Canandaigua VA Medical Center during 2022; and 
+WHEREAS, the new contract will be utilized only as a back-up in the event that the Wayne 
+County Veterans Service Agency’s full-time Motor Vehicle Operator is unable to perform their 
+duties; and 
+WHEREAS, the new contract has a cost of $58.79 per hour for the start date of January 
+2022; now, therefore, be it 
+RESOLVED, that the Chairman of the Wayne County Board of Supervisors is hereby 
+authorized to execute a contract, subject to the County Attorneys approval as to form and 
+content, with RTS for the provision of medical transportation services for Wayne Cou nty 
+Veterans to the Canandaigua VA Medical Center from 1/1/2022 – 12/31/2022. 
+Mr. Eygnor moved the adoption of the resolution.  Seconded by Mr. Donalty.  Upon roll 
+call, adopted. 
+ 
+15 
+ 
+ 
+RESOLUTION 41-22: AWARD RFP CONTRACT FOR OBLIQUE AND ORTHOGRAPHIC 
+AERIAL IMAGING OF WAYNE COUNTY  
+Mr. Eygnor presented the following: 
+WHEREAS, Wayne County is desirous of updating the aerial imaging of the county; and 
+WHEREAS, In accordance with Wayne County Purchasing Policy, an RFP was issued for 
+aerial imaging of Wayne County in 2022 and 2025; and  
+WHEREAS, responses to the RFP were opened on Tuesday, December 28, 2021 at 2:00 
+p.m. with the following base proposals received:  
+ 
+    2022 Flyover 2025 Flyover 
+EagleView (formerly Pictometry)  $198,594  $198,594 
+25 Methodist Hill Drive 
+Rochester, NY 14623 
+ 
+Nearmap US, Inc.   $117,810  $121,345 
+10897 S River Front Parkway, Suite 150 
+South Jordan, UT 84095   
+ 
+Change Detection:  Eagleview: $19,054.35 per flyover 
+Nearmap:  no quote, referred to third party 
+and; 
+   
+WHEREAS, the proposals have been reviewed by the Director of Emergency 
+Management, Real Property Tax Director, ALS Director and Emergency Management Project 
+Coordinator and assessed against published RFP criteria  and the review committee 
+recommends that EagleView’s offering is deemed to be in the best interest of the county; and, 
+WHEREAS, upon evaluation, it was determined that Nearmap does not currently have the 
+capability to integrate with the County’s CAD software, they do not offer change detection 
+software directly and access to their imagery and software would be very limited; now therefore, 
+be it     
+RESOLVED, that the Wayne County Board of Supervisors hereby accepts the proposal by 
+EagleView; and be it further  
+RESOLVED, that the Chairman of the Board is hereby authorized to execute a contract on 
+behalf of the County of Wayne, subject to the County Attorney’s approval as to form and 
+content with Eagleview for a six (6) year period , to include two flyovers, paid for in annual 
+payments not to exceed $72,549.45 per year.  
+Mrs. Leonard moved the adoption of the resolution.  Seconded by Mrs. Bender.  Upon roll 
+call, adopted. 
+ 
+RESOLUTION 42-22: AUTHORIZATION TO AMEND 2022 HIGHWAY BUDGET AND 
+PURCHASE CUTTING PLOTTER FOR THE SIGN DEPARTMENT 
+Mr. Chatfield presented the following: 
+WHEREAS, the Sign Department has a vinyl cutting plotter t hat is used to make signs 
+which has recently stopped working, and   
+WHEREAS, the plotter is 13 years old and replacement parts are no longer available for 
+this unit, and 
+WHEREAS, a replacement plotter was not included in the 2022 budget, and 
+WHEREAS, the Superintendent of Public Works proposes to utilize available funds from 
+the D fund reserve toward the purchase of a new plotter, now, therefore be it 
+RESOLVED, that the County Treasurer is hereby authorized to transfer $5,700.00 from 
+the D fund reserve and amend the 2022 Highway budget as follows: 
+ 
+ 
+16 
+ 
+ 
+D 5111 – Road Striping and Sign Maintenance 
+(Appropriations) 
+$5,700.00 to .52400 Highway & Street Equipment 
+ 
+ Mrs. Bender moved the adoption of the resolution.  Seconded by Mr. Eygnor.  Upon roll

@@ -1,0 +1,56 @@
+# B4-41: Wayne County, New York, eval/runs/2026-12-22-batch4/wayne/raw/ab047b5576300020.pdf
+# 50 of 104 lines kept
+----- [nearest meeting header above, line 5] -----
+Thursday, March 7, 2024   9:00 a.m. 
+
+----- [excerpt from line 55] -----
+ 
+Mr. Connors presented the County Attorney's report, stating a total of 54 contracts underwent drafting 
+or review processes. Furthermore, the department dealt with four accident reports and addressed one 
+filed grievance. The workload included managing 81 FOIL requests, resulting in the collection of $16 in 
+FOIL fees. Legal proceedings involved handling two new Juvenile Delinquent petitions and one Habeas 
+Corpus petition, alongside processing six Poor Person Applications. Financially, the office disbursed 
+$1,257 to settle bills and allocated $2,062 towards a single claim. Additionally, $14,958 was paid out for 
+four automobile accidents. 
+ 
+Mr. Hess delivered a report regarding the GIS Department, highlighting the successful completion of the 
+Real Property project. Furthermore, he mentioned the growth of the Planning Department through the 
+recruitment of two new Planners, emphasizing his involvement in their onboarding process. Noteworthy 
+is Mr. Hess' announcement of the recent launch of the enterprise site to the public, accessible through 
+the County website. Subsequently, he provided a demonstration of the Parcel Viewer and encouraged 
+Committee members to explore it at their convenience, welcoming any inquiries or feedback. 
+ 
+The following transmittals were presented for the GIS Department: 
+ 
+--Authorization to Execute a Three-year Renewal Contract with Environmental Systems Research 
+Institute, Inc (ESRI) for Enterprise Geographic Information System (GIS) Software Licensing and Support. 
+Approved 5-0. 
+ 
+--Authorization to Contract with Geographic Technologies Group (GTG) for As-needed Enterprise GIS 
+Software. Approved 5-0. 
+ 
+--Authorization to Execute a No-cost Amendment with Pictometry International Corp. (DBA Eagleview) 
+for Access to Eagleview (EV) Cloud Online Interface. Approved 5-0. 
+ 
+The following transmittal was presented for the County Clerk’s Office: 
+ 
+--Authorization to Carry Over the 2023 Remaining Balance for the Hoffman Foundation Grant and 
+Amend the 2024 Budget. Approved 5-0. 
+ 
+Ms. Kalinski provided a brief overview of the Human Resources Department, reporting 16 full-time hires 
+and three part-time substitutes for the month of February. Additionally, there were 12 resignations and 
+four retirements. She then presented the following transmittals: 
+ 
+--Authorization to Amend and Restate the 457 Deferred Compensation Plan. Approved 5-0. 
+ 
+--Authorization of Adoption of Managerial/Confidential Position Pay Grade for Budget Analyst. Approved 
+5-0. 
+ 
+--Memorandum of Agreement Between County of Wayne and Professional Service Workers Local 81382 
+(IUE-CWA), Civil Service Employee Association, Inc. CSEA Local 859 General and Supervisory Units, 
+Teamsters Local 118 Corrections and Road Patrol Units, Wayne County Sheriff’s Court Officers’ 
+Association, Wayne County Sheriff’s Lieutenant Association, Managerial/Confidential Employees. 
+Approved 5-0. 
+ 
+The meeting adjourned at 9:55 a.m. The next meeting of the Government Operations Committee is 
+scheduled for Thursday, April 4th at 9:00 a.m.

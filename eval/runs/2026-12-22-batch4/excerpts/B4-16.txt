@@ -1,0 +1,107 @@
+# B4-16: Town of Greenwich, Connecticut, eval/runs/2026-12-22-batch4/greenwich/raw/81c58bf557f599d8.pdf
+# 102 of 6490 lines kept
+----- [excerpt from line 1066] -----
+ Telephone Support provides services for approximately 1,700 office phones and other 
+ancillary devices across the Town’s general government, three Greenwich Library 
+locations, and Nathaniel Witherell. Also provides management of cellular service accounts 
+for Town mobile devices, and 200 room telephones for Nathaniel Witherell residents. 
+ Geographic Information Services include support and maintenance of the Town’s GIS 
+(Geographic Information System), which serves as the central source of record for cross-
+departmental land use activities. IT also operates the Town’s GIS customer counter where 
+the public can purchase maps and abutters data. 
+ Website Services includes curation of the Town website homepage; maintenance of its 
+navigation, design, and style standards, and development and technical support for 
+website performance and integrity. This also includes development and support of, and 
+training for, the Content Management System enabling departments and divisions to add 
+and maintain communications, documents, schedules, and general information on the 
+Town website.  
+ Technology Solutions  includes project management, business analysis, workflow 
+architecture, and data integration for large cross-departmental technology initiatives for 
+efficient use of enterprise applications such as CityView, Municity, and OnBase. 
+ 
+FY 23-24 Major Accomplishments 
+ Continued to harden Town government cyber-defenses by training users, performing 
+phishing tests, and improving operating procedures. 
+ Continued multi-year effort to upgrade the authorization and authentication process of the 
+Town’s network to improve cyber-security. 
+ Upgraded network infrastructure and data center servers; and improved infrastructure 
+support capabilities. 
+ Delivered 2022 Town-wide planimetric information into the GIS system to provide the 
+public and departments details of geographic f eatures such as roads, driveways, 
+22 
+ 
+sidewalks, patios, decks, fences, retaining walls, building footprints, utility paths, catch 
+basins, manholes, street trees, and water features.  
+ After significant delays associated with supply chain shortages, completed the move to 
+the Town’s new disaster recovery site. 
+ Delivered a Residency Verification Tool to aggregate Town records and help streamline 
+the residency verification process for the Parks and Recreation Department. 
+ Created an AccessGreenwich dashboard to improve the management of public requests 
+and to surface and escalate priority issues. 
+ Eliminated the Town’s legacy telephone conference bridge and replaced it with secure 
+communication channels (Zoom and Teams).  
+ Added monitoring tools to track quality of the Town's data and voice network, ensure 
+quality of voice calls, and provide an early warning system for potential network issues. 
+ Improved voter registration statistics to incl ude more historic trends, new voter analytics, 
+and absentee ballot statistics. 
+ Assisted the Department of Public Works to upgrade traffic light management for 
+emergency vehicles. 
+ Completed a major upgrade of the Town’s OnBase document management system. 
+ Worked with the Assessor Department to upgrade their ProVal system. 
+ Assisted the Finance Department to upgrade their Munis system. 
+ Upgraded the Town Hall Calendar application to increase functionality and reliability. 
+ Upgraded the GIS kiosk application to provide faster service for departments and the 
+public. 
+
+----- [excerpt from line 2113] -----
+o Promote Dark Skies initiatives to support nocturnal pollinators and migrators.  
+ 
+Community Sustainability/Resilience Planning 
+ Greenwich Sustainability Committee co-chair  
+o Supports each sector through available town resources and liaison.  
+ Sustainable Greenwich Initiative – lead department. 
+o Re-certify Greenwich every three years through Sustainable CT. 
+o Water Conservation Initiative. 
+o Provide support and assistance to EMAC. 
+o Leaf and Yard Waste Recycling Program and education on composting and mulch 
+mow. 
+ Climate Change Adaptation 
+o Assist with short- and long-term planning aimed at adaptation to changing 
+weather patterns and sea-level rise. 
+o Coordinate with P&Z, DPW and other departments on long term planning 
+for coastal resiliency and flood plain management. 
+o Assist community in utilizing Greenwich Coastal Resiliency Assessment report. 
+o Coordinating and producing Executive Summary of the Sustainability and 
+Climate Resiliency Plan using survey results  
+42 
+ 
+ Emergency Preparedness and Response 
+o Coordinate with EMOC, P&Z, and DPW on planning for emergency 
+preparedness and response. 
+o Serve as part of the Town’s Emergen cy Operations Center team providing 
+technical support on tidal and stream gages, GIS mapping, etc. 
+o Assist EMOC with outreach and education program for community 
+flood preparedness.  
+ 
+Cultural Resource Conservation 
+ Inventory of historical and archaeological resources on public and private properties. 
+ Provide support for Certified Local Government program in coordination with 
+Historic District Commission and Planning and Zoning.
+ Adaptive reuse of historic buildings – historic preservation. 
+ Liaison to State Archaeologist office. 
+ 
+Public Outreach and Education – link between public and Town on natural and cultural 
+resource issues. 
+ Environmental Education – coordinate educational programs with BOE and 
+community resources on issues of concern and serve as facilitator for CT DEEP 
+programs.
+ Coordinate Earth Month programs in schools and community partners. 
+ Coordinate Environmental Programming at Innis Arden Cott age.
+ Liaison to community groups with mission that involves town-owned resources 
+including Bruce Museum, Friends of Greenwich Point, Greenwich Community 
+Gardens, Greenwich Green and Clean, Greenw ich Point Conservancy, Greenwich 
+Tree Conservancy, and other local organizations.
+ Liaison to key community partners including but not limited to: Greenwich Land Trust, 
+Waste Free Greenwich, Greenwich Botanical Center, Greenwich Audubon, Mianus 
+River Watershed Council, garden clubs, Calf Island Conservancy, Greenwich 
+Historic Preservation Trust, Sound.

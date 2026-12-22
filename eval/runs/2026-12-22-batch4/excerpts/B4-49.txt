@@ -1,0 +1,428 @@
+# B4-49: Wayne County, New York, eval/runs/2026-12-22-batch4/wayne/raw/d36bc7b307c72251.aspx
+# 411 of 30012 lines kept
+----- [excerpt from line 1287] -----
+
+                         Total County Cost                                     451,009.36         580,289         610,728   451,763.66    575,184      -0.88    580,584      0.05           580,584      0.05
+
+
+                                                                                                                                                                                     Page 18 of 206
+                                                                                                                   BUD001
+
+                                                                         Wayne County 2024 Budget by Department with Prior Info
+                                                                                                                              YTD thru                           Level 4                  Level 5
+                                                                          2022 Actual      2023 Original   2023 Revised    12/11/2023    Dept est   %chg     Tentative   %chg                Adopted
+
+ A 1240 Geographic Information System
+                                            ----- Position Count -----
+                                                    L1 L4 L5
+51947 GIS Manager                                    1.00 1.0       1.0                           71,275          71,275     58,917.60    83,177     16.70     83,177      16.70           83,177   16.70
+
+                        BU: 0                        1.0    1.0     1.0
+
+51939 Geographic Info System Coord                   0.00 0.0       0.0        50,428.99                                      1,500.00
+
+             TOTAL PERSONAL SERVICES                                           50,428.99          71,275          71,275     60,417.60    83,177    16.70      83,177      16.70           83,177   16.70
+
+54150 Office Supplies                                                             254.27             500             500       300.75       500                   500                         500
+54200 Utilities                                                                                      241             241       241.00       253       4.98        253       4.98              253      4.98
+54230 Telephone                                                                                      300             300       300.00       300                   300                         300
+54400 Contracted Services                                                                         73,000          73,000     72,549.46    73,000               73,000                      73,000
+54410 Conference                                                                                                                           2,500    100.00      2,500 100.00                2,500
+54414 Information Technology                                                                       1,600           1,600      1,600.00     1,600                1,600                       1,600
+54438 Maintenance/Repairs                                                                          1,661           1,661      1,661.00     1,455    -12.40      1,455    -12.40             1,455   -12.40
+54475 Software                                                                                    55,000          55,000     55,000.00    55,000               55,000                      55,000
+
+             TOTAL CONTRACTUAL EXPENSES                                           254.27         132,302         132,302   131,652.21    134,608     1.74     134,608       1.74          134,608      1.74
+
+58100 Payments to NYS Retirement Sys                                                               5,845           5,845                   7,902     35.19      7,902      35.19            7,902   35.19
+58200 Payments to Social Security                                               3,788.86           5,453           5,453      4,549.53     6,364     16.71      6,364      16.71            6,364   16.71
+58400 Hospitalization                                                           6,849.64          10,154          10,154      9,805.36    10,743      5.80     10,743       5.80           10,743      5.80
+58901 Employee Assistance Program                                                                     22              22         19.67        22                   22                          22
+
+             TOTAL FRINGE BENEFITS                                             10,638.50          21,474          21,474     14,374.56    25,031    16.56      25,031      16.56           25,031   16.56
+
+                  Total Appropriations                                         61,321.76         225,051         225,051   206,444.37    242,816              242,816                     242,816
+
+
+                        Total County Cost                                      61,321.76         225,051         225,051   206,444.37    242,816     7.89     242,816       7.89          242,816      7.89
+
+
+
+
+                                                                                                                                                                                   Page 19 of 206
+                                                                                                                  BUD001
+
+
+----- [excerpt from line 4537] -----
+
+                                                                                                                                                                                  Page 101 of 206
+                                                                                                        BUD001
+
+                                                                    Wayne County 2024 Budget by Department with Prior Info
+                                                                                                                          YTD thru                            Level 4                   Level 5
+                                                                     2022 Actual      2023 Original   2023 Revised     12/11/2023    Dept est   %chg      Tentative   %chg                Adopted
+
+ A 4300 Behavioral Health
+                                       ----- Position Count -----
+                                               L1 L4 L5
+51904 Overtime                                                           193,664.02         100,000         100,000      42,224.47    60,000     -40.00     60,000     -40.00           60,000     -40.00
+51999 Vacancy Factor                            0.00 1.0       1.0                                                                                        -500,000 100.00             -500,000
+
+51086 Director of Mental Health                 1.00 1.0       1.0       134,796.87         140,333         140,333    128,881.58    146,028      4.06     146,028       4.06          146,028      4.06
+51384 Staff Development Coordinator             1.00 1.0       1.0        53,798.53          58,484          58,484      56,986.12    61,880      5.81      61,880       5.81           61,880      5.81
+51396 Psychologist Supervisor                   1.00 1.0       1.0       109,812.33         106,711         106,711    105,737.45    128,000     19.95     128,000      19.95          128,000     19.95
+51397 Social Worker Supervisor                  1.00 1.0       1.0        71,656.18          78,612          78,612      75,050.63    83,662      6.42      83,662       6.42           83,662      6.42
+51405 Program Supervisor                        3.00 3.0       3.0       200,319.45         246,542         246,542    231,150.57    264,431      7.26     264,431       7.26          264,431      7.26
+51496 Staff Psychiatrist                        3.00 3.0       3.0       730,057.22         722,079         722,079    743,674.47    850,220     17.75     850,220      17.75          850,220     17.75
+51518 Psychiatric Nurse Practitioner            5.00 5.0       5.0       350,067.17         528,365         528,365    323,078.57    618,000     16.96     498,000      -5.75          498,000      -5.75
+51529 Nurse Practitioner                                                                                     -35,000      5,760.00
+51571 Sr Program Supvr                          1.00 1.0       1.0        89,670.08          98,688          98,688      89,709.24   101,156      2.50     101,156       2.50          101,156      2.50
+51581 Physician                                 1.00 1.0       1.0       116,995.00         157,935          57,935      21,390.00   118,800     -24.78    118,800     -24.78          118,800     -24.78
+51583 PT Staff Psychiatrists                    2.00 2.0       2.0        28,210.00         142,600         113,600                  285,060     99.90     285,060      99.90          285,060     99.90
+51598 PT Psychiatric NP                         0.00 1.0       1.0        80,890.00                          -73,000                                       120,000 100.00              120,000
+51692 Deputy Director Mental Health             1.00 1.0       1.0        91,716.97          95,555          95,555      86,595.49    99,864      4.51      99,864       4.51           99,864      4.51
+51932 Community School Coordinator              1.00 1.0       1.0        57,693.96          69,518          69,518      37,109.70    70,921      2.02      70,921       2.02           70,921      2.02
+
+                      BU: 0                    21.0 22.0      22.0
+
+51104 Clerk Typist (7hr)                        8.00 8.0       8.0       236,871.46         242,870         271,870    253,807.47    331,162     36.35     331,162      36.35          331,162     36.35
+51134 Activity Aide                             4.00 4.0       4.0       103,044.52         143,216         143,216      95,589.24   140,388      -1.97    140,388      -1.97          140,388      -1.97
+51135 Activity Aide Part Time                   1.00 1.0       1.0         5,009.25          15,018          15,018       6,782.27    18,727     24.70      18,727      24.70           18,727     24.70
+51140 Senior Typist                             1.00 1.0       1.0        42,339.84          43,043          43,043      42,114.71    45,340      5.34      45,340       5.34           45,340      5.34
+51154 Senior Account Clerk (7hr)                3.00 3.0       3.0       125,644.45         132,480         132,480    106,371.98    134,907      1.83     134,907       1.83          134,907      1.83
+51184 Mental Health Aide                        5.00 5.0       5.0       214,112.06         223,702         223,702    207,264.18    237,339      6.10     237,339       6.10          237,339      6.10
+51210 LPNurse                                   1.00 1.0       1.0        52,296.86          51,190          51,190      49,133.49    53,439      4.39      53,439       4.39           53,439      4.39
+51258 Assistant Social Worker                   4.00 4.0       4.0       198,236.72         215,354         215,354    207,831.99    231,883      7.68     231,883       7.68          231,883      7.68
+51259 Assistant Social Worker PT                1.00 1.0       1.0        27,394.35          24,363          24,363      12,832.20    32,469     33.27      32,469      33.27           32,469     33.27
+51282 RPNurse                                   4.00 4.0       4.0       227,543.30         273,180         273,180    237,980.87    288,777      5.71     288,777       5.71          288,777      5.71
+51309 Mental Health Nurse                       1.00 1.0       1.0        45,826.31          68,158          68,158      61,829.52    72,059      5.72      72,059       5.72           72,059      5.72
+51322 Staff Social Worker                       0.00 0.0       0.0     1,386,789.68       1,657,877         398,816    446,109.27               -100.00               -100.00                     -100.00
+51323 SSW PT                                    0.00 0.0       0.0                           27,097                                             -100.00               -100.00                     -100.00
+51325 CMHP                                      0.00 0.0       0.0       375,703.66         552,661                      86,312.70              -100.00               -100.00                     -100.00
+51497 Substance Abuse Counselor                12.00 12.0     12.0       612,818.83         713,209         713,209    631,129.07    771,146      8.12     771,146       8.12          771,146      8.12
+51634 Quality Improvemnt Coordinator            1.00 1.0       1.0        54,981.58          56,635          56,635      48,833.40    62,466     10.30      62,466      10.30           62,466     10.30
+
+                                                                                                                                                                                Page 102 of 206
+                                                                                                             BUD001
+
+
+----- [excerpt from line 4823] -----
+51234 Principal Audit Clerk                     2.00 2.0       2.0        74,467.40         103,564         103,564      97,303.12     110,288      6.49    110,288       6.49          110,288      6.49
+
+                                                                                                                                                                                 Page 109 of 206
+                                                                                                             BUD001
+
+                                                                Wayne County 2024 Budget by Department with Prior Info
+                                                                                                                         YTD thru                             Level 4                   Level 5
+                                                                    2022 Actual      2023 Original   2023 Revised     12/11/2023      Dept est   %chg     Tentative   %chg                Adopted
+
+ A 6010 Administration
+                                       ----- Position Count -----
+                                               L1 L4 L5
+51242 Senior Social Welfare Exam               10.00 10.0 10.0          487,870.69         525,906         571,706     497,594.76     613,600     16.67    613,600      16.67          613,600    16.67
+51243 Employment Coordinator                    0.00 0.0     0.0
+51248 Senior Support Investigator               1.00 1.0     1.0         36,356.94          57,774          57,774      53,064.36      61,111      5.78     61,111       5.78           61,111      5.78
+51301 Supervising Support Investigat            1.00 1.0     1.0         60,053.01          64,943          64,943      60,231.38      68,972      6.20     68,972       6.20           68,972      6.20
+51305 Principal Soc Welfare Examiner            4.00 4.0     4.0        212,202.21         260,208         260,208     241,108.95     271,236      4.24    271,236       4.24          271,236      4.24
+51307 Accounting Supervisor                     1.00 1.0     1.0         58,847.48          62,200          62,200      57,653.10      66,292      6.58     66,292       6.58           66,292      6.58
+
+                       BU: 4                  20.0 20.0     20.0
+
+             TOTAL PERSONAL SERVICES                                  6,783,068.83       7,645,286        7,815,986   6,876,800.06   8,211,760     7.41   8,211,760     7.41         8,211,760      7.41
+
+52200 Office Equipment                                                   69,934.56           2,500           2,500        1,813.59      7,800    212.00      7,800 212.00                7,800 212.00
+52201 Computer Equipment                                                                                                                3,000    100.00      3,000 100.00                3,000
+52300 Motor Vehicles                                                                        28,000          97,684      97,683.65      88,000    214.29     88,000 214.29               88,000 214.29
+
+             TOTAL EQUIPMENT                                             69,934.56          30,500         100,184      99,497.24      98,800    223.93     98,800 223.93               98,800 223.93
+
+
+
+
+                                                                                                                                                                                Page 110 of 206
+                                                                                                            BUD001
+
+                                       Wayne County 2024 Budget by Department with Prior Info
+                                                                                             YTD thru                            Level 4                   Level 5
+                                        2022 Actual      2023 Original   2023 Revised     12/11/2023     Dept est   %chg     Tentative   %chg                Adopted
+
+ A 6010 Administration
+54110 Building Supplies & Materials           4,267.62          12,000          12,000      10,550.68     12,000               12,000                      12,000
+54116 Computer Supplies                      92,623.53          70,575          70,575      35,572.27     45,625    -35.35     45,625    -35.35            45,625    -35.35
+54150 Office Supplies                        74,584.60         176,900         201,199    162,819.14     133,100    -24.76    133,100    -24.76           133,100    -24.76
+54166 Postage                                43,771.67          62,500          62,500      44,410.19     62,500               62,500                      62,500
+54185 Transcripts                             2,220.00           7,500           7,500        678.00       7,500                7,500                       7,500
+54200 Utilities                              39,592.00          38,808          38,808      35,574.00     41,944      8.08     41,944       8.08           41,944      8.08
+54230 Telephone                              98,791.42          98,100          98,100      79,299.27     97,500     -0.61     97,500      -0.61           97,500     -0.61
+54250 Refuse                                  1,895.00           2,500           2,500       2,925.75      6,300    152.00      6,300 152.00                6,300 152.00
+54300 Insurance                              20,019.00          22,021          22,021      28,102.00     30,912     40.38     30,912      40.38           30,912    40.38
+54396 Bldg Maint - Work Orders               86,821.27          46,000          46,000                   101,900    121.52    101,900 121.52              101,900 121.52
+54407 Building Maintenance & Repair                             12,000          12,000        830.00      12,000               12,000                      12,000
+
+----- [excerpt from line 7513] -----
+
+                     Total County Cost                        100,000          21,551          0.00   100,000            100,000                  100,000
+
+
+
+
+                                                                                                                                           Page 195 of 206
+                                                                               BUD001
+
+                                                                    Wayne County 2024 Budget by Department with Prior Info
+                                                                                                                             YTD thru                                  Level 4                   Level 5
+                                                                     2022 Actual      2023 Original    2023 Revised       12/11/2023        Dept est   %chg        Tentative   %chg                 Adopted
+
+ E 6000 NH Combined
+40000 Miscellaneous Receipts                                              70,635.46
+41892 Nursing Home- Cafe/GST Meals                                        -3,877.81         -25,000           -25,000       -27,229.49       -25,000                 -25,000                     -25,000
+41893 Jail Meals                                                        -119,930.63        -154,000          -154,000     -117,600.61      -142,300      -7.60     -142,300      -7.60         -142,300      -7.60
+41895 Catering                                                              -204.96           -7,000           -7,000        -2,927.94        -7,000                           -100.00                     -100.00
+41897 Sales Tax Income                                                       -94.76                                          -1,857.85
+41898 Cash Rec - Assessment Tax Rev                                     -752,679.40        -801,550          -801,550     -431,732.40      -890,000     11.03      -890,000      11.03         -890,000     11.03
+42705 GIFTS AND DONATION                                                                                                     -5,000.00
+42770 Miscellaneous Revenues                                            -530,703.73        -190,000          -190,000     -480,250.55      -190,000                -190,000                    -190,000
+43002 Medicaid Revenue                                               -15,258,904.00      -9,363,984        -9,363,984    -9,975,840.00    -6,619,000    -29.31    -7,238,000    -22.70        -7,238,000    -22.70
+43003 Private Pay Revenue                                             -3,133,870.00      -3,999,375        -3,999,375    -2,468,695.00    -5,163,000    29.10     -5,163,000     29.10        -5,163,000    29.10
+43004 Part A Co-Insurance Revenue                                        -27,600.00         -46,350           -46,350        -6,000.00       -38,350    -17.26       -38,350    -17.26           -38,350    -17.26
+43007 Medicare A                                                        -542,590.00        -820,300          -820,300     -577,515.00     -2,088,000   154.54     -2,088,000 154.54           -2,088,000 154.54
+43012 Hospice Revenue                                                   -706,160.00        -440,510          -440,510     -870,465.00      -456,400      3.61      -490,000      11.23         -490,000     11.23
+43013 3rd Party - VA Revenue                                            -248,010.00        -194,910          -194,910     -114,105.00      -121,000     -37.92     -121,000     -37.92         -121,000     -37.92
+43015 3rd Party iCircle/VNA/Elderone                                     -73,620.00
+43017 Optum Capitated Rate Revenue                                      -368,500.40        -360,000          -360,000     -331,920.00      -381,600      6.00      -381,600       6.00         -381,600       6.00
+43018 HCRA Grants                                                       -316,810.00      -1,056,900        -1,056,900     -194,640.00                  -100.00                 -100.00                     -100.00
+43020 Medicare B Therapy Revenue                                        -193,486.45        -300,000          -300,000     -137,014.29      -192,000     -36.00     -192,000     -36.00         -192,000     -36.00
+43021 Outpatient Revenue                                                                    -10,000           -10,000                        -10,000                           -100.00                     -100.00
+43716 State Aid                                                           -2,320.00           -2,000           -2,000        -1,360.00        -2,000                  -2,000                      -2,000
+45096 Misc. Income- IGT                                               -1,534,353.50      -3,200,000        -3,200,000    -5,773,381.00    -3,000,000     -6.25    -3,000,000     -6.25        -3,000,000     -6.25
+49030 Non-Operating Revenue                                              -13,090.00                                         -13,260.00
+49051 Income From Investments                                           -268,680.72        -200,000          -200,000     -917,518.58      -480,000    140.00      -480,000 140.00             -480,000 140.00
+
+             TOTAL REVENUES                                          -24,024,850.90     -21,171,879       -21,171,879   -22,448,312.71   -19,805,650     -6.45   -20,441,250     -3.45       -20,441,250     -3.45
+
+                                       ----- Position Count -----
+                                               L1 L4 L5
+54299 Gain/Loss on Bond Termination                                      119,565.56
+
+             TOTAL                                                       119,565.56                                               0.00
+
+55520 0000 Medicaid Contractual Allo                                   6,915,903.60                                      4,467,737.13
+55521 Medicare Contractual Allowance                                    -330,067.08                                       -306,857.52
+55523 TPHI Contractual Allowance                                             879.40
+55525 Prior Year Revenue Adjustment                                     -348,327.67
+55530 TPHI VA Contractual Allowance                                      406,706.96                                        343,561.95
+
+----- [excerpt from line 8199] -----
+       SUV (1)                                                       74,840
+
+A3642 E911 COMMUNICATIONS                                                                        2,750
+2200 OFFICE EQUIPMENT                                                               2,750
+       Dispatch chair                                                 2,750
+
+A3643 PUBLIC SAFETY COMMUNICATIONS                                                             277,224
+2201 COMPUTER EQUIPMENT                                                           150,000
+       MDT's, includes dock, power supply, warranty                 150,000
+2500 OTHER EQUIPMENT                                                              127,224
+       Motorola APX 4000 portable radios (12)                        27,120
+       Motorola APX 8000 portable radios (3)                         24,105
+       Motorola APX 4500 portable radios (12)                        31,944
+       Motorola APX 8500 portable radios (5)                         41,055
+       Rack-mount KVM console and accessories                         3,000
+
+A4018 PUBLIC HEALTH EDUCATION                                                                   43,000
+2300 MOTOR VEHICLES                                                                43,000
+       SUV (1)                                                       43,000
+
+A6010 ADMINISTRATION                                                                            98,800
+2200 OFFICE EQUIPMENT                                                               7,800
+       Storage hutch (3)                                              7,800
+2201 COMPUTER EQUIPMENT                                                             3,000
+       Smart board                                                    3,000
+2300 MOTOR VEHICLES                                                                88,000
+       Minivan (2)                                                   88,000
+
+
+
+
+                                                       Page 212
+
+                                    2024 WAYNE COUNTY BUDGET
+                                       EQUIPMENT ADDENDUM
+
+                                                                            LINE ITEM     TOTAL
+DEPARTMENT EQUIPMENT LIST                                     COST            COST         COST
+
+A7110 PARKS                                                                                  119,000
+2000 EQUIPMENT & OTHER CAP OUTLAY                                                50,000
+       Sewer pump station                                        50,000
+2500 OTHER EQUIPMENT                                                             69,000
+       Zero-turn mower                                           69,000
+
+DM5130 ROAD MACHINERY                                                                        540,550
+2400 HIGHWAY & STREET EQUIPMENT                                                 540,550
+        Patrol trucks (2)                                       210,000
+        Lowboy trailer                                           90,000
+        80 Series track excavator                               170,000
+        Brushound flail mower                                    19,750
+        Sweepster broom                                          12,300
+
+----- [excerpt from line 10723] -----
+A12404   54150 - Office Supplies                                                                     500.00 *
+                                                                         1.00      500.00            500.00
+
+
+
+
+Report generated: 12/11/2023 16:27                                                                              Page   41
+User:             samsbw
+Program ID:       bgnyrpts
+
+Wayne County, NY
+NEXT YEAR BUDGET DETAIL REPORT
+  PROJECTION: 2024          2024 Wayne County Budget
+
+ACCOUNTS FOR:
+General Fund                                                  VENDOR   QUANTITY   UNIT COST   2024 Adopted
+A12404   54200 - Utilities                                                                             253.00 *
+                   Flat utilities fee provided by B&G                      1.00      253.00            253.00
+                   based on Venesky CAP report
+
+
+A12404      54230 - Telephone                                                                          300.00 *
+                                                                           1.00      300.00            300.00
+
+
+A12404      54400 - Contracted Services                                                             73,000.00 *
+                      Eagleview flyover contract                           1.00   73,000.00         73,000.00
+
+
+A12404      54410 - Conference                                                                       2,500.00 *
+                                                                           1.00    2,500.00          2,500.00
+
+
+A12404      54414 - Information Technology                                                           1,600.00 *
+                                                                           1.00    1,600.00          1,600.00
+                            (1) user account
+
+
+A12404      54438 - Maintenance/Repairs                                                              1,455.00 *
+                      Flat M&R fee provided by B&G based on                1.00    1,455.00          1,455.00
+                      Venesky CAP report
+
+
+A12404      54475 - Software                                                                        55,000.00 *
+                      ESRI Enterprise-wide access to GIS                   1.00   55,000.00         55,000.00
+                      annual fee
+
+
+
+     TOTAL CONTRACTUAL EXPENSES                                                                    134,608.00
+58       FRINGE BENEFITS
+A12401   58100 - Payments to NYS Retirement Sys                                                      7,902.00 *
+
+----- [excerpt from line 22345] -----
+
+A60101      51949 - Social Welfare Examiner PT                                                          20,000.00 *
+                      Part-time, temporary assistance to help                 1.00    20,000.00         20,000.00
+                      offset OT during high demand season,
+                      i.e. HEAP
+                        New in 2023 per res#52-23; would like
+                        to continue in 2024.
+
+
+
+     TOTAL PERSONAL SERVICES                                                                         8,211,760.00
+52       EQUIPMENT
+A60102   52200 - Office Equipment                                                                        7,800.00 *
+                   Replacement storage hutch for DC, DAS                      3.00     2,600.00          7,800.00
+                   and Comm Assistant.
+
+
+A60102      52201 - Computer Equipment                                                                   3,000.00 *
+                      Smart Board for Large Conference Room -                 1.00     3,000.00          3,000.00
+                      2nd Floor at Water Street. ~75 inch
+                      depending upon availability/cost.
+                        Shift fair hearing equipment to small
+                        conference room.
+
+
+A60102      52300 - Motor Vehicles                                                                      88,000.00 *
+                      2024 Minivan to Replace 2018 Dodge                      1.00    44,000.00         44,000.00
+                      Caravan (91-102) -per Kevin Rooney
+                        Replacing necessary transport vehicles
+                        with high mileage.
+                      2024 Minivan to Replace 2016 Dodge                      1.00    44,000.00         44,000.00
+                      Caravan (91-22) -per Kevin Rooney
+
+
+
+
+Report generated: 12/11/2023 16:27                                                                                    Page   236
+User:             samsbw
+Program ID:       bgnyrpts
+
+Wayne County, NY
+NEXT YEAR BUDGET DETAIL REPORT
+  PROJECTION: 2024          2024 Wayne County Budget
+
+ACCOUNTS FOR:
+General Fund                                                      VENDOR   QUANTITY   UNIT COST   2024 Adopted
+
+     TOTAL EQUIPMENT                                                                                    98,800.00
+54       CONTRACTUAL EXPENSES
+A60104   54110 - Building Supplies & Materials                                                          12,000.00 *
+                   Supplies for day-to-day building                            1.00   12,000.00         12,000.00
+
+----- [excerpt from line 28066] -----
+                        Medicaid occupancy of 62.6%,
+                        35,090 resident days projected for 2024
+
+                            Based on 80% Facility Occupancy,
+                            rounded
+
+
+E60000      43003 - E3020 Private Pay Revenue                                                           -5,163,000.00 *
+                      Private pay                                               1.00   5,163,000.00     -5,163,000.00
+                        Based on 80% facility occupancy
+
+                            12,907 patient days @ $400 (23% of
+                            total days), based on 2023 case mix.
+
+                            R&B 2024: Semi Private:    $400,
+                            Private: $430
+
+
+E60000      43004 - E3020 Part A Co-Insurance Revenue                                                      -38,350.00 *
+                      Medicare A Coinsurance                                    1.00      38,350.00        -38,350.00
+                        $188-195.50 after day 20 of Med A Stay
+                        Varies based on census and needs of Med
+                        A residents.200 days at avg. rate.
+
+
+E60000      43007 - E3020 Medicare Part A Revenue                                                       -2,088,000.00 *
+                      Medicare Part A Revenue                                   1.00   2,088,000.00     -2,088,000.00
+                        Based on 80% occupancy and actual
+                        census June 2023
+                        3630 days (6.5%) at $575/day
+
+
+E60000      43012 - E3020 Hospice Revenue                                                                 -490,000.00 *
+                      Hospice Revenue 2,420 Days at the                         1.00     490,000.00       -490,000.00
+                      Medicaid rate.
+                        4.3% resident days at $206.27 per day,
+                        rounded
+
+
+
+
+Report generated: 12/11/2023 16:27                                                                                        Page   335
+User:             samsbw
+Program ID:       bgnyrpts
+
+Wayne County, NY
+NEXT YEAR BUDGET DETAIL REPORT
+  PROJECTION: 2024          2024 Wayne County Budget
+
+ACCOUNTS FOR:
+Enterprise (Nursing Home)                                            VENDOR   QUANTITY      UNIT COST   2024 Adopted
+E60000   43013 - E3020 3rd Party - VA Revenue                                                               -121,000.00 *

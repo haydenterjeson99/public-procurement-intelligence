@@ -1,0 +1,69 @@
+# B4-40: Wayne County, New York, eval/runs/2026-12-22-batch4/wayne/raw/166a32de7cbd98bd.pdf
+# 63 of 111 lines kept
+----- [nearest meeting header above, line 5] -----
+Thursday, January 4, 2024    9:00 a.m. 
+
+----- [excerpt from line 18] -----
+ 
+--Authorization to create and fill EMS Supervisor positions for Wayne County EMS and amend the 2024 
+County Budget. Approved 5-0. 
+ 
+Mr. House updated the Committee on his schedule, mentioning that he has walkthroughs planned for 
+the Department of Social Services (DSS) and the Nursing Home. He expressed his intention to meet with 
+department heads bimonthly, emphasizing a proactive approach to communication and collaboration 
+within the organization. Mr. House reported that the tentative budget has been submitted and duly 
+adopted by the board, acknowledging and thanking all of those involved for their dedicated efforts. Mr. 
+House continued by briefly discussing employee appreciation events; positive feedback received thus far 
+has promoted ongoing efforts to foster a productive and welcoming work environment. As part of 
+upcoming events, he encouraged anyone interested to attend the Annual NYSAC Legislative Conference 
+next month, emphasizing the value of participation in such gatherings for the benefit of oneself and the 
+organization. 
+ 
+Mr. Hunt presented the following transmittal to the Committee: 
+ 
+--Authorization to reappoint member to the Wayne County Board of Ethics. Approved 5-0. 
+ 
+Mr. Hunt then reminded the group that compliance training is coming up and must be completed by all 
+County employees as well as Committee members. 
+ 
+Mr. Hess provided the Committee with an overview of the basic functions of GIS and highlighted its 
+significance for the County. He characterized GIS as a sophisticated digital representation of the actual 
+world. He then touched based on the department's budget, stating that roughly $75,000 is designated 
+for Eagleview/Pictometry Aerial Imagery and approximately $55,000 is allocated for Environmental 
+Systems Research Institute GIS Software License. This budget breakdown suggests a commitment to  
+PAGE 2 
+ 
+both acquiring aerial imagery data and investing in GIS software tools to support the County's geospatial 
+efforts. Mr. Hess also updated the Committee on ongoing projects within the GIS department. One 
+notable initiative is the Real Property Tax Parcel Conversion project, which is funded by the American 
+Rescue Plan Act (ARPA) and is anticipated to conclude by February 1st. This project involves the 
+transition of real property tax parcel data into a digital format, streamlining the assessment and 
+management of property taxes. Another significant undertaking is the GIS Needs Assessment and 
+Implementation Plan, which is currently in the advanced stages, with completion estimated to be at 90-
+95%. This project suggests that the GIS department is actively evaluating its requirements, and 
+strategizing the implementation of new geospatial technologies or processes. A few notable 
+accomplishments for 2023 include the Countywide Broadband Project, the Wayne County Business Park 
+Study, and Digitization of Election Districts and Polling Places. At this time, Mr. Hess is actively involved 
+in publishing a parcel viewer, a valuable resource for visualizing land parcels and their associated 
+information. This tool enhances accessibility and understanding of geographic data for various 
+stakeholders. Moreover, Mr. Hess is diligently working towards the development of an online portal, a 
+platform that promises to streamline the dissemination of spatial information, providing users with an 
+accessible interface to extract pertinent data. 
+ 
+Mr. Clingerman and Ms. Robinson communicated their need for additional personnel. The department, 
+currently staffed with four employees, aims to establish six full-time positions. Ms. Kalinski proposed the 
+hiring of a part-time clerk to provide assistance on an as-needed basis. Mr. Rose suggested considering a 
+part-time hire with the potential to transition into a full-time role. Ultimately, Ms. Kalinski and the 
+Committee reached a consensus that a study conducted by the Human Resources Department is 
+necessary to assess the actual extent of the need and determine the appropriate number of positions. 
+Additionally, Ms. Robinson informed the Committee about the switch of Town/County elected positions 
+to even years, clarifying that individuals elected in 2023 will serve until 2027 and then again until 2030. 
+She also mentioned the elimination of the requirement for excuses in absentee ballots. 
+ 
+The following transmittal was presented for the Board of Elections: 
+ 
+--Authorization to create and fill two full-time Commissioner positions and abolish two part-time 
+Commissioner positions in the Board of Elections Office. Approved 5-0. 
+ 
+Mr. Connors presented his monthly report, stating there was one accident involving a sheriff’s vehicle 
+and 51 contracts drafted. It was also noted that $2,375 was spent on judgment and claims. He then

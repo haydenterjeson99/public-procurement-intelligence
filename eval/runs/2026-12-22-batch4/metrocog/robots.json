@@ -1,0 +1,17 @@
+{
+ "https://ctmetro.org": {
+  "status": 200,
+  "text": "# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://metrocogct.gov/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+  "read": "2026-12-22"
+ },
+ "https://metrocogct.gov": {
+  "status": 200,
+  "text": "# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://metrocogct.gov/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+  "read": "2026-12-22"
+ },
+ "https://ctgis.uconn.edu": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /*?s=\nDisallow: /*?*&s=",
+  "read": "2026-12-22"
+ }
+}

@@ -1,0 +1,291 @@
+# B4-34: Wayne County, New York, eval/runs/2026-12-22-batch4/wayne/raw/2f23a3e71edfa3d9.pdf
+# 265 of 24230 lines kept
+----- [nearest meeting header above, line 5945] -----
+• Full-Time Essential Staff scheduled to work on Monday, April 8, 2024  (Shifts A,B,C, or 1st 2nd 3rd ) will 
+
+----- [excerpt from line 6000] -----
+ 
+ 
+RESOLUTION 178-24: AUTHORIZATION TO CONTRACT WITH GEOGRAPHIC TECHNOLOGIES GROUP 
+(GTG) FOR AS-NEEDED ENTERPRISE GIS SERVICES 
+Mr. Chatfield presented the following: 
+WHEREAS, Wayne County, with the assistance of Geographic Technologies Group (GTG), installed and 
+configured an ESRI Enterprise Environment in August of 2023; and 
+WHEREAS, Wayne County GIS and Wayne County IT work together to maintain and improve this 
+environment for day-to-day GIS operations; and 
+WHEREAS, it is in the best interest of the County to have Subject Matter Expert (SME) advisement of the 
+Enterprise Environment; and 
+WHEREAS, a request for quotes for As-Needed Enterprise GIS Services of up to 100 hours, not to exceed 
+$17,000 was requested; and 
+WHEREAS; Geographic Technologies Group's quote for services consists of: 
+ 
+GIS Project Manager (5% of work) at a rate of $175.00 per hour 
+GIS Systems Architect (95% of work) at a rate of $152.00 per hour 
+*Which equates to a blended rate of $153.15, is the best value for these services; 
+  
+now, therefore, be it 
+RESOLVED, that the Chairman of the Wayne County Board of Supervisors is hereby authorized and 
+directed to execute a contract on behalf of the County of Wayne, subject to the County Attorney's approval as to 
+form and content.  
+Mrs. Johnson moved the adoption of the resolution.  Seconded by Mr. Brady.  Upon roll call, adopted. 
+ 
+RESOLUTION 179-24: AUTHORIZATION TO EXECUTE A NO-COST AMENDMENT WITH PICTOMETRY 
+INTERNATIONAL CORP. (DBA EAGLEVIEW) FOR ACCESS TO EAGLEVIEW (EV) CLOUD ONLINE 
+INTERFACE 
+Mr. Chatfield presented the following: 
+WHEREAS, Wayne County entered into a six-year agreement with Eagleview for Aerial Imagery acquisition 
+and access to online interface, Connect Explorer in 2022; and 
+WHEREAS, various County Departments, Towns, and Villages use these resources for important day-to-day 
+operations; and 
+WHEREAS, Eagleview will continue to provide access to Connect Explorer; and 
+WHEREAS, Eagleview will provide access to their newer online viewer, EV Cloud; and 
+WHEREAS, the cost to the County over the remaining three (3) years of the contract for access to EV Cloud 
+is $0; now, therefore, be it 
+RESOLVED, that the Chairman of the Wayne County Board of Supervisors is hereby authorized and 
+directed to execute a contract on behalf of the County of Wayne, subject to the County Attorney's approval as to 
+form and content. 
+Mr. Donalty moved the adoption of the resolution.  Seconded by Mrs. Pisciotti.  Upon roll call, adopted. 
+ 
+RESOLUTION 180-24: AUTHORIZATION TO ADOPT LOCAL LAW PROVIDING FOR THE CLOSURE OF CERTAIN 
+COUNTY OFFICES ON THE DAY AFTER THANKSGIVING 
+Mr. Chatfield presented the following:  
+WHEREAS, a proposed local law to provide for the closure of certain county offices on the day after 
+Thanksgiving, was presented to the Board of Supervisors on January 16 th, 2024; and 
+WHEREAS, a public hearing on the proposed local law was held on Thursday, February 22, 2024 at 9:05 a.m. in 
+the Supervisors Chambers in the County Court House, 26 Church St., Lyons, New York, in accordance with the 
+notice of hearing duly posted and published in the manner prescribed by law; now, therefore be it  
+RESOLVED, that said local law is hereby adopted as follows:  
+ 
+COUNTY OF WAYNE – STATE OF NEW YORK 
+LOCAL LAW NO. 2 FOR THE YEAR 2024 
+ 
+A Local Law To Provide For The Closure Of Certain County Offices On The Day After Thanksgiving. 
+ 
+BE IT ENACTED BY THE BOARD OF SUPERVISORS OF THE COUNTY OF WAYNE, as follows: 
+ 
+SECTION 1:  LEGISLATIVE INTENT 
+
+----- [nearest meeting header above, line 7291] -----
+paving project for the Highway Department and the bids were opened on Wednesday, February 28, 2024 at 2:00 
+
+----- [excerpt from line 7524] -----
+155 Pool Street 
+Rochesterm, NY 14606 
+ 
+DiPasquale Construction Inc $2,875,000.00   $1,500.00     $75.00    $75.00  
+120 Marina Drive. Suite 201 
+Rochester, NY 14626 
+ 
+Bayside Paving Contractor, Inc  $1,938,000.00     $1,500.00       $75.00      $50.00    
+3553 Outlet Road 
+Shortsville, NY 14548 
+ 
+Shawn Malone Excavating Inc     $2,497,000.00     $1,500.00       $100.00       $60.00  
+481 Peat Bed Rd 
+Hannibal, NY 13074 
+ 
+Contract B: General Construction  BASE BID Allowance Unit Price #1 Unit Price #2 
+ 
+DiPasquale Construction Inc $7,175,000.00   $20,000.00   $75.00   $75.00  
+120 Marina Drive, Suite 201 
+Rochester, NY 14626 
+ 
+Nicoletta Building Contractors Inc $5,238,000.00     $20,000.00    $300.00    $200.00  
+108 Davis Parkway 
+Clyde, NY 14433 
+ 
+Holdsworth Klimowski Construction $7,573,000.00   $20,000.00     $110.00     $85.00 
+ 
+ 
+   
+ 
+101 Victor Heights Parkway 
+Victor, NY 14564 
+ 
+LeChase Construction   $7,210,000.00   $20,000.00       N/A                    N/A  
+205 Indigo Creek Drive 
+Rochester, NY 14626 
+ 
+Javen Construction    $7,345,000.00    $20,000.00        N/A        N/A 
+2575 Baird Rd 
+Penfield, NY 14526 
+ 
+ Contract C: Plumbing    BASE BID  
+ 
+Landry Mechanical Contractors  $680,000.00  
+164 Flint Hill Road 
+Le Roy, NY 14482 
+ 
+Nairy Mechanical LLC  $979,700.00  
+105 Commercial St. 
+Webster, NY 14580 
+ 
+
+----- [nearest meeting header above, line 7291] -----
+paving project for the Highway Department and the bids were opened on Wednesday, February 28, 2024 at 2:00 
+
+----- [excerpt from line 7694] -----
+Contract C – PLUMBING   BASE BID 
+Lloyd Mechanical Co. LLC   $629,000.00 
+10 Eisenhauer Drive 
+Brockport, NY 14420  
+ 
+Contract D – MECHANICAL    BASE BID 
+Lloyd Mechanical Co. LLC    $1,652,000.00  
+10 Eisenhauer Drive 
+Brockport, NY 14420 
+ 
+Contract E – ELECTRICAL  BASE BID  Allowance 
+Kaplan-Schmidt Electric, Inc   $1,495,000.00    $5,000.00  
+50 Saginaw Drive 
+Rochester, NY 14623 
+ 
+and be it further  
+RESOLVED, that the Chairman of the Wayne County Board of Supervisors is h ereby authorized and 
+directed to execute the project contracts on behalf of the County of Wayne, subject to the County Attorney's 
+approval as to form and content; and be it further 
+RESOLVED, that the Wayne County Board of Supervisors authorizes the use of subcontractors if needed on 
+this project; and be it further 
+RESOLVED, that the County Treasurer is authorized to make the following budget adjustments: 
+ 
+H1930 New Buildings  
+(Appropriations) 
+$13,988,000 from    52000      Equipment & Other Cap Outlay (EMS2 – EMS Phase 2) 
+$150,000 to          52100      Furniture & Furnishings (EMS2 – EMS Phase 2) 
+$100,000 to          52549      Utilities (EMS2 – EMS Phase 2) 
+$1,938,000 to 52560      Site Work (EMS2 – EMS Phase 2) 
+$520,000 to          52571      Construction Management (EMS2 – EMS Phase 2) 
+$272,125 to          52573      Architect/Engineer (EMS2 – EMS Phase 2) 
+$225,000 to          52576      Miscellaneous (EMS2 – EMS Phase 2) 
+$1,269,875 to          52583      Contingencies (EMS2 – EMS Phase 2) 
+$50,000 to 52808      Owner’s Insurance   
+$5,238,000 to          52813      General Trades (EMS2 – EMS Phase 2) 
+$1,652,000 to          52814      HVAC (EMS2 – EMS Phase 2) 
+$1,839,000 to          52815      Electrical (EMS2 – EMS Phase 2) 
+$629,000 to         52816      Plumbing (EMS2 – EMS Phase 2) 
+$30,000 to        52826      Building Permits (EMS2 – EMS Phase 2) 
+$75,000 to         54240      Consultants  (EMS2 – EMS Phase 2) 
+ 
+Mr. Paddock moved the adoption of the resolution.  Seconded by Mr. Donalty.  Upon roll call, adopted. 
+ 
+ 
+   
+ 
+ 
+RESOLUTION 236-24: AUTHORIZATION TO EXECUTE A RENEWAL OF A THREE-YEAR CONTRACT WITH 
+THOMSON REUTER’S, WEST COMPANY, FOR ENHANCED SUBJECT INFORMATION AND SEARCH 
+ACCESS 
+Mr. Donalty presented the following: 
+
+----- [nearest meeting header above, line 10596] -----
+Tuesday April 30, 2024 at 2:30 p.m. and the following bids were received:   
+
+----- [excerpt from line 11901] -----
+Mr. Chatfield moved the adoption of the resolution.  Seconded by Mr. Mettler.  Upon roll call, adopted. 
+ 
+RESOLUTION 337-24: AUTHORIZATION TO AWARD RFP FOR THE AGGREGATION AND DIGITIZATION 
+OF ZONING DATA FOR WAYNE COUNTY MUNICIPALITIES   
+Mr. Chatfield presented the following: 
+WHEREAS, resolution 329-22 authorized the acceptance of a Local Government Efficiency grant and the 
+issuance of a Request for Proposals (RFP) for the implementation of a Geographic Information System (GIS) 
+shared services project in the amount of $450,000 with a $50,000 local match; and   
+WHEREAS, with utilization of these funds, Wayne County GIS developed an RFP seeking a vendor for the 
+digitization of zoning data for all twenty-two (22) municipalities; and 
+WHEREAS, seven proposals were received from the following firms:  
+  
+Airosmith, Inc.   Innovative Contracting Services (ICS) 
+318 West Ave.  1250 Scottsville Rd., Suite 5A 
+Saratoga Springs, NY 12866 Rochester, NY  14624 
+Cost: $128,000  Cost: $159,500 
+Score: 2897/5750  Score: 2067/5750 
+ 
+Timmons Group  MRB Group Engineering, Architecture 
+1001 Bolders Pkwy Suite 300 & Surveying, D.PC. 
+Richmond, VA 23225  145 Culver Rd. #160 
+Cost: $129,300  Rochester, NY  14620 
+Score: 3006/5750  Cost: $186,186 
+    Score: 3092/5750 
+ 
+Colliers Engineering & Design, SAM-NY Geospatial, Inc. 
+Architecture, Landscape Architecture  DBA: GdB Geospatial 
+Surveying, CT P.C.  88 Duryea Rd. 
+280 E. Broad St., #200   Melville, NY 11747 
+Rochester, NY  14604   Cost: $30,000 
+Cost: $148,500   Score: 3170/5750 
+Score: 3050/5750 
+   
+Geographic Technologies Group (GTG) 
+1299 Parkway Dr. Suite B 
+Goldsboro, NC  27534 
+Cost: $79,925 
+Score: 3975/5750 
+ 
+; and 
+WHEREAS, the proposals were individually evaluated using the eval uation criteria outlined in the RFP 
+document by all members of the Evaluation Team. Evaluation criteria consisted of the following: cost, approach, 
+and methodology for project completion, background and experience with GIS, timely implementation and 
+creation of a task-based timeline, and MWBE/ SDVOB status; and  
+WHEREAS, the Evaluation Team conducted interviews with three proposers and resubmitted evaluations 
+ 
+ 
+   
+ 
+post-interview; and 
+WHEREAS, based on the evaluations, the cumulative results score the proposal fr om Geographic 
+Technologies Group highest, making it the Evaluation Team’s recommendation to award a contract to 
+
+----- [nearest meeting header above, line 18599] -----
+public hearing on Tuesday, November 19, 2024, at 9:05 a.m., in the Supervisors’ Chambers in the County Court 
+
+----- [excerpt from line 18780] -----
+; and 
+WHEREAS, based on the results, Bruckner Tillett Rossi Cahill & Associates has been selected to provide 
+informal opinions of value for Complex Commercial/Industrial appraisal requests; now, therefore, be it 
+RESOLVED, that the Chairman of the Wayne County Board of Supervisors is authorized to sign an 
+agreement with Bruckner Tillett Rossi Cahill & Associates subject to the County Attorney's approval as to form 
+and content; and be it further 
+RESOLVED, that the term of the agreement will be for a period of one year with the option to renew for two 
+additional years commencing January 1, 2025.  
+Mr. Chatfield moved the adoption of the resolution.  Seconded by Mr. Fantuzzo.  Upon roll call, adopted. 
+ 
+RESOLUTION 596-24: AUTHORIZATION TO CREATE AND APPOINT A TEMPORARY PRINCIPAL TAX 
+CLERK AND SET SALARY WITHIN THE COUNTY TREASURER'S OFFICE  
+Mr. Rose presented the following: 
+WHEREAS, the Principal Tax Clerk has announced that she will be retiring effective October 24, 2024; and 
+WHEREAS, the County Treasurer is desirous of having her assist with the transition and training of the new 
+Prinicpal Tax Clerk through April 30, 2025 on an as needed basis; and 
+ WHEREAS, the Principal Tax Clerk has agreed to provide training and assistance during the settlings with 
+the Schools, Villages and Towns; now, therefore be it, 
+RESOLVED, that the Temporary Principal Tax Clerk will be paid based on hire rate outlined within the CSEA 
+Supervisory contract, Grade 3, on an as needed basis.  
+Mr. Chatfiel d moved the adoption of the resolution.  Seconded by Mr. Johnson.  Upon roll call, all 
+supervisors voted yes except Supervisor Pisciotti who was absent.  The Chairman declared the resolution 
+adopted. 
+ 
+RESOLUTION 597-24: AUTHORIZATION FOR WAYNE COUNTY TREASURER TO ADOPT ADOBE E-SIGN 
+AS ITS OFFICIAL E-SIGNATURE SOFTWARE  
+Mr. Rose presented the following:  
+WHEREAS, the Treasurer's Office offers payment/installment plans to County tax payers which requires the 
+home owner to sign a contract; and 
+WHEREAS, the Treasurer's Office has had numerous requests from tax payers to be able to sign these 
+contracts electronically and it would also be more time efficient for both taxpayers and the Treasurer's Office; 
+and 
+WHEREAS, after discussions with the IT Director, the County Treasurer is desirous of adopting Adobe E-sign 
+as the offical electronic signing system within the Treasurer's Office; now, therefore be it 
+RESOLVED, that Adobe E-Sign is the official E-Signature Software of the Wayne County Treasurer's Office. 
+   
+Mr. Fantuzzo moved the adoption of the resolution.  Seconded by Mr. Chatfield.  Upon roll call, adopted. 
+ 
+RESOLUTION 598-24: AUTHORIZATION TO CONTINUE SHARED SERVICES AGREEMENT WITH 
+SODUS CENTRAL SCHOOL DISTRICT FOR GRANT MANAGEMENT SERVICES 
+Mr. Rose presented the following: 
+WHEREAS, Since 2020 Wayne County has had a contract under the New York State County-Wide Shared 
+Services Initiative (CWSSI) with the Sodus Central School District for the shared grant management services of 
+Jay Roscup; and  
+WHEREAS, since 2020, Jay Roscup has assisted Wayne County Departments in securing over $10 million 
+in grant funds; and  
+WHEREAS, the County Administrator is desirous of continuing the CWSSI agreement with the Sodus Central 
+School District for grant management services of Jay Roscup, for the amount of $35,000 for the time period of 
+January 1, 2025 through December 31, 2025; now therefore be it  
+RESOLVED, that the Chairman of the Board of Supervisors is hereby authorized to sign an agreement with 
+Sodus Central School District for the sharing of the grant management services of Jay Roscup, for the time

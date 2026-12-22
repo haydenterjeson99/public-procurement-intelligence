@@ -1,0 +1,57 @@
+# B4-43: Wayne County, New York, eval/runs/2026-12-22-batch4/wayne/raw/75356fd739bc76ac.pdf
+# 51 of 91 lines kept
+----- [nearest meeting header above, line 5] -----
+Wednesday, July 3, 2024   11:00 a.m. 
+
+----- [excerpt from line 32] -----
+--Requirement of Monthly Professional Licensure Validation. Approved 4-0. 
+ 
+--Authorization to Modify the Wayne County Compliance Plan. Approved 4-0. 
+ 
+--Authorization to Modify the Wayne County Ethics Policy. Approved 4-0. 
+ 
+Ms. Robinson from the Board of Elections provided a recap of the June 25th Primary Election, noting 
+that unofficial results were posted at 10:30 p.m., with 203 absentee votes received. Eight Deputy 
+Sheriffs served as couriers. Common issues included mismatched digital and handwritten signatures, 
+which led to signature challenges and voter frustration. Minor issues such as paper jams and running out 
+of receipt tape were also reported. Polling station setup was completed the day before the election, and 
+equipment was delivered to polling sites the preceding Wednesday, leading to complaints from some 
+stations about the equipment being on-site for too long. Mr. Donalty concurred that polling equipment 
+should not have been delivered six days in advance, as it impeded regular business operations at certain 
+sites. He emphasized the need for a solution, and Ms. Robinson indicated that the Department is open 
+to suggestions. 
+ 
+Mr. Connors presented the monthly report for the County Attorney's Office, detailing the drafting 
+and/or review of 75 contracts, the reporting of seven accidents, and the handling of one subpoena. The 
+office processed 44 FOIL requests, collecting $14 in FOIL fees. Additionally, six new juvenile delinquency 
+(JD) cases and one person in need of supervision (PINS) case were reported, along with six poor person 
+applications received. Financially, the office paid approximately $551 in bills, around $601 in judgments 
+and claims, and about $4,780 in liability and casualty expenses. 
+ 
+GIS Manager Mr. Hess presented his monthly report, highlighting his recent work on creating and 
+publishing mosaics of Eagleview imagery for integration into public-facing applications. He has been 
+collaborating with Ms. Robinson from the Board of Elections to update their registered voter database; a 
+formalized process has been established, and they will conduct a how-to session with the rest of the 
+BOE staff next week. Additionally, a new GPS unit has been ordered and received, intended for 
+documenting and mapping parks, trails, and recreational amenities in Wayne County, in collaboration 
+with Trailworks and the Genesee Land Trust. Lastly, the zoning project resolution that Mr. Hess 
+presented at the June Committee meeting has been Board approved, with work set to commence with 
+the contractor and all 22 municipalities this month. 
+ 
+Ms. Kalinski gave a brief update on the Human Resources Department, noting six new hires and ten 
+resignations, including one retirement, in the month of June. She then presented the following 
+transmittals: 
+ 
+--Authorization to Modify Managerial Confidential Pay Plan, Adjust Pay Grades as Specified, Set Salaries, 
+and Create Pay Grade 14. Approved 4-1. 
+ 
+--Establishing Salary Plan for Members and Chairman of the Wayne County Board of Supervisors 2025-
+2026. Approved 5-0. 
+ 
+--Setting Date for Public Hearing on Local Law Amending the Longevity Payment Schedule for Non-
+elected County Officers and Managerial and Confidential Employees not Subject to Collective Bargaining 
+Agreements in Year 2024. Approved 5-0. 
+ 
+Mr. Sams delivered a year-end financial review to the Committee, highlighting a $30 million increase in 
+the fund balance, with approximately $1.4 million attributed from the Government Operations 
+Committee, representing a minor impact. He commended the Committee for their effective budget

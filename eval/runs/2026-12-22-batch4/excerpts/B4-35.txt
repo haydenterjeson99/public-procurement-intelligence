@@ -1,0 +1,64 @@
+# B4-35: Wayne County, New York, eval/runs/2026-12-22-batch4/wayne/raw/0cd5633f897801ad.pdf
+# 59 of 1405 lines kept
+----- [nearest meeting header above, line 903] -----
+ Full-Time Essential Staff scheduled to work on Monday, April 8, 2024  (Shifts A,B,C, or 1st 2nd 3rd ) 
+
+----- [excerpt from line 959] -----
+ 
+RESOLUTION 178-24: AUTHORIZATION TO CONTRACT WITH GEOGRAPHIC TECHNOLOGIES 
+GROUP (GTG) FOR AS-NEEDED ENTERPRISE GIS SERVICES 
+Mr. Chatfield presented the following: 
+WHEREAS, Wayne County, with the assistance of Geographic Technologies Group (GTG), installed 
+and configured an ESRI Enterprise Environment in August of 2023; and 
+WHEREAS, Wayne County GIS and Wayne County IT work together to maintain and improve this 
+environment for day-to-day GIS operations; and 
+WHEREAS, it is in the best interest of the County to have Subject Matter Expert (SME) advisement of 
+the Enterprise Environment; and 
+WHEREAS, a request for quotes for As -Needed Enterprise GIS Services of up to 100 h ours, not to 
+exceed $17,000 was requested; and 
+WHEREAS; Geographic Technologies Group's quote for services consists of:  
+ 
+GIS Project Manager (5% of work) at a rate of $175.00 per hour 
+GIS Systems Architect (95% of work) at a rate of $152.00 per hour 
+*Which equates to a blended rate of $153.15, is the best value for these services;  
+  
+now, therefore, be it 
+RESOLVED, that the Chairman of the Wayne County Board of Supervisors is hereby authorized and 
+directed to execute a contract on behalf of the County of Wayne, subject to the County Attorney's approval 
+as to form and content.  
+Mrs. Johnson moved the adoption of the resolution.  Seconded by Mr. Brady.  Upon roll call, adopted.  
+ 
+RESOLUTION 179-24: AUTHORIZATION TO EXECUTE A NO -COST AMENDMENT WITH 
+PICTOMETRY INTERNATIONAL CORP. (DBA EAGLEVIEW) FOR ACCESS TO EAGLEVIEW (EV) 
+CLOUD ONLINE INTERFACE 
+Mr. Chatfield presented the following: 
+WHEREAS, Wayne County entered into a six -year agreement with Eagleview for Aerial Imagery 
+acquisition and access to online interface, Connect Explorer in 2022; and  
+WHEREAS, various County Departments, Towns, and Villages use these resources for important day-
+to-day operations; and 
+WHEREAS, Eagleview will continue to provide access to Connect Explorer; and  
+WHEREAS, Eagleview will provide access to their newer online viewer, EV Cloud; and  
+WHEREAS, the cost to the County over the remai ning three (3) years of the contract for access to EV 
+Cloud is $0; now, therefore, be it 
+RESOLVED, that the Chairman of the Wayne County Board of Supervisors is hereby authorized and 
+directed to execute a contract on behalf of the County of Wayne, subject to the County Attorney's approval 
+as to form and content. 
+Mr. Donalty moved the adoption of the resolution.  Seconded by Mrs. Pisciotti.  Upon roll call, adopted. 
+ 
+RESOLUTION 180-24: AUTHORIZATION TO ADOPT LOCAL LAW PROVIDING FOR THE CLOSURE OF 
+CERTAIN COUNTY OFFICES ON THE DAY AFTER THANKSGIVING 
+Mr. Chatfield presented the following: 
+WHEREAS, a proposed local law to provide for the closure of certain county offices on the day after 
+ 
+18 
+ 
+Thanksgiving, was presented to the Board of Supervisors on January 16th, 2024; and 
+WHEREAS, a public hearing on the proposed local law was held on Thursday, February 22, 2024 at 9:05 
+a.m. in the Supervisors Chambers in the County Court House, 26 Church St., Lyons, New York, in accordance 
+with the notice of hearing duly posted and published in the manner prescribed by law; now, therefore be it  
+RESOLVED, that said local law is hereby adopted as follows: 
+ 
+COUNTY OF WAYNE – STATE OF NEW YORK 
+LOCAL LAW NO. 2 FOR THE YEAR 2024 
+ 
+A Local Law To Provide For The Closure Of Certain County Offices On The Day After Thanksgiving.

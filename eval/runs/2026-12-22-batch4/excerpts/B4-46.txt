@@ -1,0 +1,162 @@
+# B4-46: Wayne County, New York, eval/runs/2026-12-22-batch4/wayne/raw/47d2f356d7f6acd0.aspx
+# 155 of 33564 lines kept
+----- [excerpt from line 7164] -----
+55521 Medicare Contractual Allowance      -387,328.74                                        -149,874.29
+55525 Prior Year Revenue Adjustment        145,536.06
+55530 TPHI VA Contractual Allowance      1,880,759.51                                       1,459,749.99
+             TOTAL REVENUES              5,797,334.78                                       4,527,410.04
+
+
+
+
+                                                                                                                                                            Page 198 of 212
+ 12/10/19   12:33:01PM                                                           BUD001
+
+                                                                    Wayne County 2020 Budget by Department with Prior Info
+                                                                                                                         YTD thru                             Level 4                   Level 5
+                                                                      2018 Actual    2019 Original   2019 Revised     12/10/2019      Dept est   %chg     Tentative   %chg                Adopted
+
+ E 6000 NH Combined
+                                       ----- Position Count -----
+                                        B19 L1 L4 L5
+51904 Overtime                                                              510.19                                          13.11
+51907 RETRO-PAY                                                                                            228,374
+
+51101 Nursing Home Administrator        1.0     1.00 1.0       1.0      101,595.63          96,876          96,876      93,030.59     103,849     7.20     103,849       7.20          103,849
+51113 Director of Nursing (NH)          1.0     1.00 1.0       1.0       85,165.73          85,072          85,072      79,514.88      87,376     2.71      87,376       2.71           87,376
+51150 Assistant Director Nurse Serv     1.0     1.00 1.0       1.0       73,865.97          70,752          70,752      67,519.50      74,004     4.60      74,004       4.60           74,004
+51155 Coordinator of Nursing Trainin    1.0     1.00 1.0       1.0       69,463.01          67,281          67,281      64,212.65      69,251     2.93      69,251       2.93           69,251
+51182 Comptroller (NH)                  1.0     1.00 1.0       1.0       58,475.67          65,645          65,645      67,276.12      73,000    11.20      73,000      11.20           73,000
+51600 Administrative Secretary (NH)     1.0     1.00 1.0       1.0       46,514.02          45,061          45,061      43,513.20      47,478     5.36      47,478       5.36           47,478
+51632 Resident Attendant                3.0     3.00 3.0       3.0       20,217.60          30,529          30,529        2,464.20     32,718     7.17      32,718       7.17           32,718
+51660 Compliance Officer                1.0     1.00 1.0       1.0       43,358.15          65,000          65,000                     65,000               65,000                      65,000
+51741 Residential Services Director     1.0     1.00 1.0       1.0       64,358.29          63,491          63,491      60,365.40      67,129     5.73      67,129       5.73           67,129
+                      BU: 0            11.0    11.0 11.0      11.0
+
+51105 Clerk Typist - Part Time          1.0     1.00 1.0       1.0       20,828.74          15,111          15,111        3,038.41     15,110     -0.01     15,110      -0.01           15,110
+51171 Medical Billing Clerk             1.0     1.00 1.0       1.0       35,760.19          35,944          35,944      34,337.84      37,981     5.67      37,981       5.67           37,981
+51264 Social Work Assistant             3.0     3.00 3.0       3.0      142,817.09         138,572         138,572     137,769.76     148,468     7.14     148,468       7.14          148,468
+51280 Admissions Coordinator            1.0     1.00 1.0       1.0       65,074.67          60,033          60,033      60,294.61      64,770     7.89      64,770       7.89           64,770
+51303 RPNurse Nursing Home              7.0     7.00 7.0       7.0      234,447.38         404,927         404,927     254,019.04     432,607     6.84     432,607       6.84          432,607
+51400 L P N (Nursing Home)             37.0    37.00 37.0     37.0    1,476,768.16       1,578,871        1,578,871   1,385,899.80   1,665,000    5.46    1,665,000      5.46        1,665,000
+51401 L P N- Part Time (NursingHome)    2.0     2.00 2.0       2.0       37,463.11          41,355          41,355      54,447.85      42,440     2.62      42,440       2.62           42,440
+51402 L P N- Sub (Nursing Home)         7.0     7.00 7.0       7.0      178,396.70         152,572         152,572     118,006.49     148,785     -2.48    148,785      -2.48          148,785
+51500 Nursing Assistant                66.0    61.00 61.0     61.0    2,467,404.31       2,436,335        2,436,335   2,320,761.39   2,377,841    -2.40   2,377,841     -2.40        2,377,841
+51502 Nursing Assistant- Substitute     2.0     1.00 1.0       1.0       19,876.63          33,857          33,857        5,486.19     17,780    -47.48     17,780    -47.48            17,780
+51510 Activity Aide                     4.0     4.00 4.0       4.0      154,548.07         144,229         144,229     148,279.82     154,646     7.22     154,646       7.22          154,646
+51553 Activity Aide PT (NH)             2.0     2.00 2.0       2.0       33,721.61          28,674          28,674      26,403.13      30,102     4.98      30,102       4.98           30,102
+51605 Senior Clerk-Typist (NH)          1.0     1.00 1.0       1.0       38,532.46          36,717          36,717      37,882.27      39,270     6.95      39,270       6.95           39,270
+51610 Account Clerk (NH)                2.0     2.00 2.0       2.0       29,420.75          62,913          62,913      31,299.09      65,592     4.26      65,592       4.26           65,592
+51620 Telephone Operator (NH)           1.0     1.00 1.0       1.0       36,800.99          36,373          36,373      34,944.09      38,138     4.85      38,138       4.85           38,138
+51621 Receptionist- PT (NH)             3.0     3.00 3.0       3.0       41,047.49          45,333          45,333      35,356.32      47,592     4.98      47,592       4.98           47,592
+51622 Clerk-Typist (NH)                 5.0     5.00 5.0       5.0      180,114.55         173,530         173,530     163,070.57     185,720     7.02     185,720       7.02          185,720
+51624 Purchasing Clerk                  1.0     1.00 1.0       1.0       32,838.08          32,866          32,866      21,805.14      32,730     -0.41     32,730      -0.41           32,730
+51650 Medical Records Clerk (NH)        1.0     1.00 1.0       1.0       33,216.49          40,051          40,051      29,344.33      36,269     -9.44     36,269      -9.44           36,269
+
+----- [excerpt from line 19360] -----
+                                                                          1.00     6,500.00            6,500.00
+                    Training Room carpet
+                    replacement
+                      Many sections of carpet have
+                      been stained in both the
+                      Training Room and Ops Room
+                      due to the heavy usage of
+                      both rooms. Any good carpet
+                      tiles removed from the
+                      training room will be used to
+                      replace stained tiles in the
+                      Ops Room.
+
+
+A36404   54400 - Contracted Services                                                                 128,410.00 *
+                                                                          1.00       127.00              127.00
+                    Postage Meter Rental
+                      Shared cost
+                                                                          1.00     2,466.00            2,466.00
+                    Toshiba Copier Lease (including
+                    typical image charges)
+                      Paid with Nuclear Facility
+                      Support funds.
+                                                                          1.00     1,000.00            1,000.00
+                    Service Contract on HP Plotter
+                                                                          1.00    79,267.00           79,267.00
+                    Pictometry imagery
+                      Offered no-interest financing
+                      of flyover.
+                                                                           .00    75,000.00                 .00
+                    Upgrade of Emergency Operations
+                    Center Video Presentation
+                    System to current technology to
+                    accomodate HDMI
+                      Computer video technology
+                      continues to advance.
+                      Current technology is
+                      becoming outdated. This
+                      facility and equipment is
+                      used by most county
+                      departments.
+                                                                          1.00    45,550.00           45,550.00
+                    Update of Comprehensive
+                    Emergency Management Plan to
+                    integrate with Continuity of
+                    Operations Plan and Hazard
+                    Mitigation Plan
+
+12/10/2019 12:40                  |Wayne County, NY                                                                 |P    254
+blakek                            |NEXT YEAR BUDGET DETAIL REPORT                                                   |bgnyrpts
+ PROJECTION: 2020    2020 Wayne County Budget
+ACCOUNTS FOR:
+
+----- [excerpt from line 32325] -----
+
+
+E60001   51113 - E6010 Director of Nursing (NH)                                                      87,376.00 *
+                                                                           1.00     87,376.00        87,376.00
+
+
+
+E60001   51150 - E6010 Assistant Director Nurse Serv                                                 74,004.00 *
+                                                                           1.00     74,004.00        74,004.00
+
+E60001   51155 - E6010 Coordinator of Nursing Trainin                                                69,251.00 *
+                                                                           1.00     69,251.00        69,251.00
+
+E60001   51164 - E6020 Supervising RN (NH)                                                          720,520.00 *
+                                                                          10.00     72,052.00       720,520.00
+
+E60001   51171 - E8310 Medical Billing Clerk                                                         37,981.00 *
+                                                                           1.00     37,981.00        37,981.00
+                      DAYS
+
+12/10/2019 12:40                |Wayne County, NY                                                                  |P    557
+blakek                          |NEXT YEAR BUDGET DETAIL REPORT                                                    |bgnyrpts
+ PROJECTION: 2020   2020 Wayne County Budget
+ACCOUNTS FOR:
+Enterprise (Nursing Home)                                    VENDOR   QUANTITY   UNIT COST   2020      Adopted
+E60001   51182 - E8310 Comptroller (NH)                                                              73,000.00 *
+                                                                         1.00    73,000.00           73,000.00
+                    DAYS
+
+
+E60001   51264 - E7380 Social Work Assistant                                                        148,468.02 *
+                                                                         3.00    49,489.34          148,468.02
+                    DAYS
+
+
+E60001   51280 - E8321 Admissions Coordinator                                                        64,770.00 *
+                                                                         1.00    64,770.00           64,770.00
+                    DAYS
+
+
+E60001   51303 - E6020 RPNurse Nursing Home                                                         432,607.00 *
+                                                                         7.00    61,801.00          432,607.00
+
+
+
+
+E60001   51400 - E6020 L P N (Nursing Home)                                                    1,665,000.00 *
+                                                                        37.00    45,000.00     1,665,000.00
+
+
+
+E60001   51401 - E6020 L P N- Part Time (NursingHome)                                                42,440.00 *

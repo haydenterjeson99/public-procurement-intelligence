@@ -1,0 +1,153 @@
+# B4-29: Town of Greenwich, Connecticut, eval/runs/2026-12-22-batch4/greenwich/raw/0f3d1369c8801881.pdf
+# 148 of 6096 lines kept
+----- [excerpt from line 973] -----
+ 
+Mission 
+ 
+The mission of the Information Technology Department is to deliver and support technology tools 
+and capabilities that help improve the quality of life for Town residents. It does this directly through 
+the operation of a GIS Office for the public, support of the Town Hall website, support of resident 
+telephones at Nathaniel Witherell, and support of e-mail services for residents who volunteer their 
+time conducting Town business on boards, commissions, and the RTM. Information Technology 
+also serves the residents indirectly through partnerships with other departments in the Town’s 
+general government by provi ding five key services: IT Operations, Telephone Support, 
+Geographic Information Services, Website Services, and Technology Solutions. 
+ 
+Primary Services Provided 
+ 
+• IT Operations includes support and maintenance of the Town’s data and voice networks, 
+data center, and related data services (refer to the IT Data Services section for a detailed 
+and prioritized list of supported applications and services). IT Operations also maintains a 
+business-hours technical help desk for the support of more than 1,900 devices, an e-mail 
+system, and 106 applications utilized by employees of the Town’s general government. 
+• Telephone Support provides services for approximately 1,700 office phones and 
+other ancillary devices across the Town’s general government, three Greenwich 
+Library locations, and Nathaniel Witherell. Also provides management of cellular 
+service accounts for Town mobile devices, and 200 room telephones for Nathaniel 
+Witherell residents. 
+• Geographic Information Services  include support and maintenance of the 
+Town’s GIS (Geographic Information System), which serves as the central source 
+of record for cross -departmental land use activities.  IT also operates the Town’s 
+GIS customer counter where the public can purchase maps and abutters data. 
+• Website Services includes curation of the Town website homepage; maintenance 
+of its navigation, design, and style standards, and development and technical 
+support for website performance and integrity. This also includes development and 
+support of, and training for, the Content Management System enabling 
+departments and divisions to add and maintain communications, documents, 
+schedules, and general information on the Town website.  
+• Technology Solutions  includes project management, business analysis, 
+workflow architecture, and data integration for large cross -departmental 
+technology initiatives for efficient use of enterprise applications such as CityView, 
+Municity, and OnBase. 
+ 
+FY 22-23 Major Accomplishments 
+• Continued to harden Town government cyber -defenses by training users, performing 
+phishing tests, and improving procedures. 
+• Updated backup firewall located at TNW disaster recovery site. 
+• Replaced backup storage system located at TNW disaster recovery site. 
+• Continued enhancing the Town website to improve workflow. 
+ 
+• Continued to harden Town government cyber -defenses by training users, performing 
+phishing tests, and improving procedures. 
+• Completed move of the IT Department's Disaster Recovery site. 
+• Delivered 2022 Town- wide aerial photo layer into the GIS system to assist the Town 
+Assessor with property assessments and revaluations; and to provide updated maps for 
+the public; and for strategic planning, public safety, zoning, public works, and parks. 
+• Completed implementation of Municity system for DPW, Land Use, and Health 
+departments. 
+• Implemented new VOIP phone system in the renovated Byram Fire House. 
+• Commenced cost savings project to identify and eliminate redundant telephone services. 
+The effort will save the Town over $100K in annual telephone service charges. 
+• Introduced an automated system to provide the public with up- to-date voter registration 
+statistics. 
+• Commenced upgrade of OnBase document management system. 
+• Continued enhancing the Town website to improve workflow. Partnered with departments 
+to roll out QR codes for content promotion. 
+• Continued multi -year effort to upgrade the Town's Active Directory authorization and 
+authentication environment to improve cyber-security. 
+• Created an API to assist departments with residency verification. 
+• Complete email backup system. 
+ 
+FY 23-24 Goals  
+ 
+• Continue multi -year effort to upgrade the Town's Active Directory authorization and 
+authentication environment to improve cyber-security. 
+• Deliver 2022 Town-wide planimetric information into the GIS system to provide the public 
+and departments details of geographic features such as roads, driveways, sidewalks, 
+patios, decks, fences, retaining walls, building footprints, utility paths, catch basins, 
+manholes, street trees, and water features.  
+• Work with Parks and Recreation Department to improve the residency verification 
+process. 
+• Complete upgrade of OnBase document management system. 
+• Complete next phase of testing and verification of the IT Department's Disaster Recovery 
+Plan. 
+• Upgrade network infrastructure and data center servers; and improve infrastructure 
+support capabilities. 
+• Identify and realize more opportunities for cost savings. 
+ 
+  
+ 
+Table of Organization 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+----- [excerpt from line 2023] -----
+to First Selectman and all town departments. 
+o Geese Management program implementation. 
+o Deer Management program implementation. 
+• Wildlife Habitat program – protection and management. 
+o Manage and operate the Mianus River Fish-way. 
+o Over wildlife conservation on town-owned lands. 
+o Coordinate with P&R on management of open space parks including critical habitats 
+and invasive species control. 
+ 
+ 
+Community Sustainability/Resilience Planning 
+• Sustainable Greenwich Initiative – lead department. 
+o Water Conservation Initiative. 
+o Clean Energy Community/Strategic Energy Planning. 
+o Leaf and Yard Waste Recycling Program. 
+• Climate Change Adaptation. 
+o assist with short and long term planning aimed at adaptation to changing weather 
+patterns and sea-level rise. 
+o Coordinate with P&Z and other departments on long term planning for coastal 
+resiliency and flood plain management. 
+o Assist community in utilizing Greenwich Coastal Resiliency Assessment report 
+• Emergency Preparedness and Response. 
+o Coordinate with EMOC, P&Z, and DPW on planning for emergency preparedness and 
+response. 
+o Serve as part of the Town’s Emergency Operations Center Team providing technical 
+support on tidal and stream gages, GIS mapping, etc. 
+o Assist EMOC with outreach and education program for community flood 
+preparedness. 
+Cultural Resource Conservation 
+• Inventory of historical and archaeological resources on public and private properties 
+• Provide support for Certified Local Government program in coordination with Historic 
+District Commission and Planning and Zoning 
+• Adaptive reuse of historic buildings – historic preservation 
+• Liaison to State Archaeologist office 
+ 
+Public Outreach and Education – link between public and Town on natural and cultural resource 
+issues. 
+• Environmental Education – coordinate educational programs with BOE and community 
+resources on issues of concern and serve as facilitator for CT DEEP programs. 
+• Coordinate Environmental Programming at Innis Arden Cottage. 
+• Liaison to community groups with mission that involves town-owned resources including: 
+Bruce Museum, Friends of Greenwich Point, Garden Education Center, Greenwich 
+Community Gardens, Greenwich Green and Clean, Greenwich Point Conservancy, and 
+Greenwich Tree Conservancy. 
+• Liaison to key community partners including but not limited  to: Greenwich Land Trust, 
+Waste Free Greenwich, Greenwich Botanical Center, Greenwich Audubon, Mianus River 
+Watershed Council, garden clubs, Calf Island Conservancy, Greenwich Historic 
+Preservation Trust, Sound Waters, and other state organizations. 
+• Public speaker on myriad of issues to local groups. 
+ 
+Primary Services Provided: Inland Wetlands and Watercourses Agency

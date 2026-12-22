@@ -1,0 +1,54 @@
+# B4-15: Town of Greenwich, Connecticut, eval/runs/2026-12-22-batch4/greenwich/raw/e561738f229c7b9a.pdf
+# 51 of 9371 lines kept
+----- [excerpt from line 47] -----
+45.1 90.1 100.2 102.5 77.9 181.8 156.1 106.1 145.6 137.4 136.9 167.0 134.2 224.7 55.8 2,134.2 317.8
+12/11/2018
+Summary Capital Schedules
+Page 1
+DRAFT
+12/11/2018
+Summary Capital Schedules
+Page 2
+DRAFT
+12/11/2018
+Summary Capital Schedules
+Page 3
+DRAFT
+Town of Greenwich Capital Plan
+2019 - 2020 Budget (in thousands)
+General Fund Prior 3 Years 2019-20 2020-21 2021-22 2022-23 2023-24 2024-25
+General Government
+109 Human Resources               
+904 150HRIS Review and Migration 300
+           150            300
+134 Information Technology Dept   
+904 05 0 5 0Enhance Email & Doc Sharing
+904 02 5 2 5Document Mgmt & Sys Optimization 25
+904 06 5Printer Management
+904 04 0Network Resiliency
+904 01 6 0GIS Map Update 150
+904 02 5 2 5Town Website Workflow Optimization 25
+904 05 0 5 0Systems Integration & Workflow
+904 135 50 50Cyber Defense Initiative
+904 100 100 55 55Application Upgrades/Implementation
+909 0Thin Client Pilot 120
+909 143 25 25 25 30 50Equipment 25
+925 25 25 25 25Centralized VoIP Phone System 25
+           243            285            345            190            295             150           370
+135 Assessor                      
+904 798 420 110 260 420 420Revaluations & Inspections 260
+           798            420            110            260            420             420           260
+172 Conservation Commission       
+904 75 75Climate Change Adaptation-Sea Level Rise Pla 100
+956 07 5 8 0Open Space Plan Implementation 75
+973 0 300 300 300 300Coastal & Community Resiliency 300
+             75              75            300            375            300             380           475
+        1,116            930            755            825         1,015             950        1,405
+Fire
+206 Fire Apparatus & Equipment    
+921 0Haz Mat PPE & Equipment 50
+921 0Thermal Imaging Cameras
+921 0 200Vehicle Extrication Equipment 200
+921 60SCBA Replacement
+921 238 89 99 104 109 115PPE Replacement 94
+925 100 100Response Computer Hardware/Software

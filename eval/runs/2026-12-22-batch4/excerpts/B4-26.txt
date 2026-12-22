@@ -1,0 +1,157 @@
+# B4-26: Town of Greenwich, Connecticut, eval/runs/2026-12-22-batch4/greenwich/raw/3ab58d7bf4fcda36.pdf
+# 152 of 11340 lines kept
+----- [excerpt from line 111] -----
+25,981          30,914          34,339          26,189          6,393             5,081            7,994            1,307            
+346,092        327,195        316,062        311,384        334,648        362,327        340,418        288,416        238,203        -                
+6,265            5,002            3,743            2,624            1,505            391               293               193               95                 
+32,555          33,998          35,477          36,686          38,799          40,881          42,135          43,993          46,043          
+384,912        366,195        355,282        350,694        374,952        403,599        382,846        332,602        284,341        -                
+-38.60% -39.16% -69.97% -17.74% 0.69% 6.66% -8.38% -25.16% -5.73%
+0.72% 0.68% 0.66% 0.65% 0.69% 0.73% 0.69% 0.59% 0.51%
+16.84% 17.11% 18.07% 15.62% 12.67% 12.47% 13.41% 14.03% 13.19%
+13.491 13.859 14.233 14.613 15.001 15.244 15.642 16.048 16.462
+5-9-22
+Capital
+Page 3
+Town of Greenwich Capital Plan
+2022 - 2023 Budget (in thousands)
+General Fund Prior 3 Years 2022-23 2023-24 2024-25 2025-26 2026-27 2027-28
+General Government
+134 Information Technology Dept 
+904 Enhance Email & Doc Sharing
+904 40 50 50Network Resiliency
+904 160Network Storage
+904 50Printer Management
+904 92 50 50Systems Integration & Workflow
+904 25 25Town Website Workflow Optimization
+904 100 55 55 60Application Upgrades/Implementation
+904 45 170 50 50Document Mgmt & Sys Integration
+904 108 50 20 110 70GIS Map Update
+909 50 25 120 25 50 50 120IT Capital Equipment
+925 25 25Centralized VoIP Phone System
+ 435  245  245  225  215  355  305
+172 Conservation Commission 
+956 85Open Space Plan Implementation
+960 100East-West Bike Route Plan
+973 Raise Tod's Driftway
+973 100 100Restore and expand tidal marsh
+973 200Tod's Driftway Coastal Resilency
+0 0  300  100  85  100 0
+ 435  245  545  325  300  455  305
+Fire
+206 Fire Apparatus & Equipment 
+921 40Bail out Kit Replacement
+921 Haz Mat PPE & Equipment
+921 75Rope Rescue Equipment
+921 800 800SCBA Replacement
+921 95 95Thermal Imaging Cameras
+921 260 220Vehicle Extrication Equipment
+925 100 100 40Response Computer Hardware/Software
+ 360  320  170  95  840  800  40
+207 Fire Dept - Buildings 
+956 350 2,150 200NW Fire Station
+0 0  350  2,150  200 0 0
+ 360  320  520  2,245  1,040  800  40
+
+----- [excerpt from line 1153] -----
+2023/2024
+2024/2025
+2025/2026
+2026/2027
+Total
+TOWN OF GREENWICH 
+CAPITAL IMPROVEMENT PLAN  2023 - 2037 
+PART I - PROJECT INFORMATION SHEET
+Project Name:
+Current Request
+Projected
+             Public/Private Partnership, describe: 
+In FY22, project was reflected in FY            sss             for $
+New Project
+Improvement/Upgrade
+Maintenance
+Replacement
+Other:
+Total
+PROJECT DESCRIPTION: (clearly describe scope/schedule, identify approvals required, A&E, etc.)
+Start Year: 
+End Year:
+Reimbursement (grant, state, etc.), describe:
+Other Considerations:
+Alignment to the POCD, Guiding Principle:
+GIS Map Update
+Information Technology Dept
+134
+✔
+2023
+✔
+2024
+This is Part Two of the upgrade for the Town's GIS (Geographic Information System), which serves as the central source of record 
+for the public to access maps, and for cross-departmental land use activities. The first part is funded in the current fiscal year, and 
+will commence in the Spring of 2022 with a Town-wide fly-over to take high resolution aerial photos. The photos will then be 
+integrated into the GIS as a new map layer. This follow-up project would update topographic and planimeteric information based 
+on the new photos. Base map upgrade occurs every four years.
+Many Town departments rely on the most up-to-date GIS data possible for planning, engineering, emergency operations and 
+preparedness, and tax assessments. Departments add their information to the GIS maps, so keeping the base maps current lowers 
+the occurrence of having the visual aerial photos disagree with assessment and engineering information. The topographic and 
+planmeteric will comprise details such as buildings, roadways, and water features.
+#6: Provide the best quality infrastructure, municipal facilities, cultural instituations and health services
+#6: Provide the best quality infrastructure, municipal facilities, cultural instituations and health services
+#6: Provide the best quality infrastructure, municipal facilities, cultural instituations and health services
+23
+70,000
+108,000
+50,000
+20,000
+0
+0
+0
+110,000
+0
+70,000
+0
+358,000
+0
+4-19-22
+General Fund
+Page 3
+TOWN OF GREENWICH 
+CAPITAL IMPROVEMENT PLAN  2023 - 2037 
+PART II - PROJECT COST WORKSHEET
+Description 2022 - 2023 2023 - 2024 2024 - 2025 2025 - 2026 2026 - 2027 Total
+Total Project Costs
+Contingencies
+Total Project Costs
+Project Name: 
+GIS Map Update
+Implement Topo/Planimeteric Details
+50,000
+20,000
+70,000
+140,000
+Aquire Aerial Photos
+110,000
+110,000
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+50,000
+20,000
+0
+110,000
+70,000
+250,000
+0
+50,000
+20,000
+0

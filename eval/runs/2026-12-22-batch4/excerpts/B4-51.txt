@@ -1,0 +1,326 @@
+# B4-51: Wayne County, New York, eval/runs/2026-12-22-batch4/wayne/raw/d3e9512326ca3489.aspx
+# 313 of 58734 lines kept
+----- [excerpt from line 2095] -----
+                                                             BUD001
+
+                                                                         Wayne County 2026 Budget by Department with Prior Info
+                                                                                                                               YTD thru                           Level 4                  Level
+                                                                                                                                                                                           Levels5
+                                                                          2024 Actual      2025 Original   2025 Revised     12/09/2025    Dept est   %chg
+                                                                                                                                                     %chq     Tentative   %chg
+                                                                                                                                                                          %chq                Adopted
+
+ A 1240 Geographic Information System
+43305 NYS Grants                                                                                                 -249,398
+             TOTAL REVENUES                                                                                      -249,398          0.00
+
+                                            ----- Position Count -----
+                                             B24 L1 L4 L5
+51947 GIS Manager                           0.0      1.00 1.0       1.0        83,401.92          89,020          89,020      82,537.53    94,806      6.50     94,806       6.50           94,806
+                        BU: 0               0.0      1.0    1.0     1.0
+
+51939 Geographic Info System Coord          0.0
+                                            0.0      0.00 0.0       0.0
+             TOTAL PERSONAL SERVICES                                           83,401.92          89,020          89,020      82,537.53    94,806      6.50     94,806       6.50           94,806
+
+54150 Office Supplies                                                           1,634.81             400             400        166.01       400                   400                         400
+54200 Utilities                                                                  253.00              229             229        229.00       307      34.06        307      34.06              307
+54230 Telephone                                                                  300.00              300             300        300.00       300                   300                         300
+54400 Contracted Services                                                      72,549.46          72,550         321,948      89,803.80   272,550    275.67    272,550 275.67              272,550
+54408 Copier Expense                                                                                 600             600        566.61       600                   600                        600
+54410 Conference                                                                 175.00            2,500           2,851       2,849.91     3,500     40.00      3,500      40.00            3,500
+54414 Information Technology                                                    1,600.00           1,600           1,600       2,200.00     2,200     37.50      2,200      37.50            2,200
+54438 Maintenance/Repairs                                                       1,455.00           1,725           1,725       1,725.00     1,809      4.87      1,809       4.87            1,809
+54475 Software                                                                 58,500.00          58,500          58,500      58,500.00    58,500               58,500                      58,500
+54483 Training- Seminars & Schools                                                                                                          1,500    100.00      1,500 100.00                1,500
+             TOTAL CONTRACTUAL EXPENSES                                       136,467.27         138,404         388,153    156,340.33    341,666    146.86    341,666 146.86              341,666
+
+58100 Payments to NYS Retirement Sys                                            7,168.65          10,060          10,060       1,897.33    12,136     20.64     12,136      20.64           12,136
+58200 Payments to Social Security                                               6,292.38           6,820           6,820       6,229.16     7,253      6.35      7,253       6.35            7,253
+58400 Hospitalization                                                          10,274.85          11,787          11,787      10,906.65    11,408     -3.22     13,462      14.21           13,462
+58901 Employee Assistance Program                                                  17.10              22              22          20.25        25     13.64         25      13.64               25
+             TOTAL FRINGE BENEFITS                                             23,752.98          28,689          28,689      19,053.39    30,822      7.43     32,876      14.59           32,876
+
+                  Total Appropriations                                        243,622.17         256,113         505,862    257,931.25    467,294     82.46    469,348      14.59          469,348
+
+                        Total County Cost                                     243,622.17         256,113         256,464    257,931.25    467,294
+                                                                                                                                          467,294     82.46    469,348      83.26          469,348
+
+
+
+
+                                                                                                                                                                                    Page 20 of 198
+                                                                                                                  BUD001
+                                                                                                                  BUD001
+
+----- [excerpt from line 5591] -----
+                                                                       2024 Actual      2025 Original   2025 Revised     12/09/2025    Dept est   %chg
+                                                                                                                                                  %chq     Tentative   %chg
+                                                                                                                                                                       %chq                Adopted
+
+ A 3112 Sheriff
+        Sheriff - Civil Office
+41510 Sheriff Fees                                                        -179,375.44        -185,000         -185,000   -187,161.05   -183,000    -1.08   -183,000      -1.08         -183,000
+             TOTAL REVENUES                                               -179,375.44        -185,000         -185,000   -187,161.05   -183,000    -1.08   -183,000      -1.08         -183,000
+
+                                         ----- Position Count -----
+                                          B24 L1 L4 L5
+51904 Overtime                                                              14,624.05          12,500          12,500      13,783.78    12,500               12,500                      12,500
+
+51697 Senior Account Clerk (8hr)         0.0      2.00 2.0
+                                                       2.0       2.0       102,226.44         105,970         105,970      98,821.54   110,218      4.01    110,218       4.01          110,218
+51942 Part Time Senior Account Clerk
+                        BU: 4            0.0      2.0    2.0     2.0
+
+51080 Deputy Sheriff Lieutent            0.0      0.00 0.0       0.0
+
+51370 Deputy Sheriff Sergeant            0.0      1.00 1.0       1.0        38,296.85          96,886          96,886                   96,886               96,886                      96,886
+51376 Deputy Sheriff                     0.0      2.00 2.0
+                                                       2.0       2.0       143,980.74         175,486         175,486    160,395.06    175,486              175,486                     175,486
+                        BU: 6            0.0      3.0    3.0     3.0
+
+             TOTAL PERSONAL SERVICES                                       299,128.08         390,842         390,842    273,000.38    395,090     1.09     395,090       1.09          395,090
+
+52300 Motor Vehicles                                                                                                                    74,950    100.00     74,950 100.00               74,950
+             TOTAL EQUIPMENT                                                                                                    0.00    74,950               74,950                      74,950
+
+54114 Car Expense                                                            8,020.85          10,285          10,285      10,285.00    10,800      5.01     10,800       5.01           10,800
+54116 Computer Supplies                                                      1,926.00           2,080           2,080       1,416.00       840    -59.62        840    -59.62              840
+54126 Field Supplies                                                         1,076.48
+54187 Uniforms                                                               1,874.07           2,156           2,156       2,156.00     2,264      5.01      2,264       5.01            2,264
+54408 Copier Expense                                                          755.65            1,427           1,427       1,117.62     1,499      5.05      1,499       5.05            1,499
+54475 Software                                                               5,830.24           6,930           6,930       6,121.75     6,430     -7.22      6,430      -7.22            6,430
+54483 Training- Seminars & Schools                                           1,182.08           3,000           3,000        150.00      3,330     11.00      3,330      11.00            3,330
+54485 Travel                                                                 1,108.87           2,000           2,000                    2,000                2,000                       2,000
+             TOTAL CONTRACTUAL EXPENSES                                     21,774.24          27,878          27,878      21,246.37    27,163     -2.56     27,163      -2.56           27,163
+
+58100 Payments to NYS Retirement Sys                                        60,612.75          75,335          75,335      16,325.64    86,425     14.72     86,425      14.72           86,425
+58200 Payments to Social Security                                           16,357.07          29,900          29,900      14,069.01    30,225      1.09     30,225       1.09           30,225
+58400 Hospitalization                                                       50,737.52          71,274          71,274      43,410.00    90,297     26.69    106,551      49.49          106,551
+58901 Employee Assistance Program                                               85.51             110             110        101.23        125     13.64        125      13.64             125
+58903 HRA Plan Cost                                                          1,500.00             500             500                    1,000    100.00      1,000 100.00                1,000
+             TOTAL FRINGE BENEFITS                                         129,292.85         177,119         177,119      73,905.88   208,072    17.48     224,326      26.65          224,326
+
+                  Total Appropriations                                     450,195.17         595,839         595,839    368,152.63    705,275    18.37     721,529      26.65          721,529
+
+                                                                                                                                                                                 Page 59 of 198
+                                                                                                               BUD001
+
+----- [excerpt from line 13986] -----
+                                                                                                                            YTD thru                                  Level 4                   Level 5
+                                                                     2024 Actual      2025 Original   2025 Revised       12/09/2025        Dept est   %chg
+                                                                                                                                                      %chq        Tentative   %chg
+                                                                                                                                                                              %chq                Adopted
+
+ E 6000 NH Combined
+40000 Miscellaneous Receipts                                               3,124.18
+41892 Nursing Home- Cafe/GST Meals                                       -38,279.94         -40,000          -40,000       -41,104.73       -50,000    25.00        -50,000     25.00           -50,000
+41893 Jail Meals                                                        -150,733.56        -165,100         -165,100     -177,065.66      -214,000     29.62      -214,000      29.62         -214,000
+41895 Catering                                                            -4,725.98         -10,000          -10,000        -5,098.93       -10,000                -10,000                      -10,000
+41897 Sales Tax Income                                                      -754.35                                         1,476.45
+41898 Cash Rec - Assessment Tax Rev                                     -950,093.28        -895,000         -895,000    -1,077,321.69    -1,077,900    20.44     -1,077,900     20.44        -1,077,900
+42401 Interest Earnings                                                                                                 -1,113,065.83    -1,500,000   100.00     -1,500,000 100.00           -1,500,000
+42675 Gain/Loss on Asset Disposal                                             35.00
+42705 GIFTS AND DONATION                                                  -8,900.00                                          -846.00
+42770 Miscellaneous Revenues                                            -288,014.07                         -132,930     -401,701.14      -130,000    100.00      -130,000 100.00             -130,000
+43002 Medicaid Revenue                                               -14,023,261.49      -7,239,500       -7,239,500   -11,606,878.03    -8,264,000    14.15     -8,264,000     14.15        -8,264,000
+43003 Private Pay Revenue                                             -3,860,957.15      -5,583,975       -5,583,975    -3,810,305.13    -6,730,000    20.52     -6,730,000     20.52        -6,730,000
+43004 Part A Co-Insurance Revenue                                        -18,490.00         -40,800          -40,800                        -42,000     2.94        -42,000      2.94           -42,000
+43007 Medicare A                                                        -810,120.00      -1,996,000       -1,996,000     -364,260.00     -1,680,000    -15.83    -1,680,000    -15.83        -1,680,000
+43011 Flu SHots Revenue                                                  -37,201.60                                        -37,674.18       -30,000   100.00        -30,000 100.00              -30,000
+43012 Hospice Revenue                                                   -784,680.00        -499,300         -499,300     -684,420.00      -570,000     14.16      -570,000      14.16         -570,000
+43013 3rd Party - VA Revenue                                            -301,430.00         -94,500          -94,500     -147,240.00      -106,000     12.17      -106,000      12.17         -106,000
+43015 3rd Party iCircle/VNA/Elderone                                    -165,890.00                                      -317,940.00      -304,000    100.00      -304,000 100.00             -304,000
+43016 Outpatient PT Revenue                                                                                                     3.00
+43017 Optum Capitated Rate Revenue                                      -296,055.84        -288,000         -288,000     -315,198.60      -420,000     45.83      -420,000      45.83         -420,000
+43018 HCRA Grants                                                       -734,460.00        -887,300         -887,300    -1,374,601.81    -1,506,000    69.73     -1,506,000     69.73        -1,506,000
+43020 Medicare B Therapy Revenue                                        -220,253.90        -195,000         -195,000      528,551.28      -200,000      2.56      -200,000       2.56         -200,000
+43021 Outpatient Revenue                                                  -1,726.64                                         -5,337.32
+43716 State Aid                                                           -1,960.00          -2,000           -2,000        -1,080.00        -2,000                  -2,000                      -2,000
+45096 Misc. Income- IGT                                               -7,427,572.00      -5,000,000       -5,000,000    -8,925,629.00    -7,500,000    50.00     -7,500,000     50.00        -7,500,000
+49030 Non-Operating Revenue                                               -3,536.00                                         -4,658.00
+49051 Income From Investments                                         -1,169,769.47      -1,512,501       -1,512,501       -30,494.69                 -100.00                 -100.00
+49053 Unrealized Gain/Loss on Invest                                     -83,677.72                                      -568,324.46
+             TOTAL REVENUES                                          -31,379,383.81     -24,448,976      -24,581,906   -30,480,214.47   -30,335,900    24.08    -30,335,900     24.08       -30,335,900
+
+                                       ----- Position Count -----
+                                        B24 L1 L4 L5
+97817 SBITA Interest                                                      11,961.00
+             TOTAL                                                        11,961.00                                             0.00
+
+
+
+
+                                                                                                                                                                                        Page 189 of 198
+                                                                                                             BUD001
+                                                                                                             BUD001
+
+                                       Wayne County 2026 Budget by Department with Prior Info
+                                                                                            YTD thru                          Level 4                Level
+                                                                                                                                                     Levels5
+
+----- [excerpt from line 14530] -----
+                                                                                                                            %chq      Tentative   %chg
+                                                                                                                                                  %chq                Adopted
+
+ E 6000 NH Combined
+54940 4908 Oxygen                                 13,679.50          22,000          22,000         9,378.56      22,000                22,000                      22,000
+54942 4909 Skin Care Program                      37,025.35          40,000          40,000       36,550.78       45,000     12.50      45,000      12.50           45,000
+54944 5925 Grounds Supplies                       10,450.05          12,500          12,500         3,970.24      25,500    104.00      25,500 104.00               25,500
+54945 9201 Dues & Assessments                     14,352.78          15,850          15,850       13,243.80       15,150     -4.42      15,150      -4.42           15,150
+54946 3400 RN Nursing Fees                        70,971.25         100,000         200,000      137,649.93      150,000     50.00     150,000      50.00          150,000
+54947 3500 LPN Nursing Fees                       81,236.31         200,000         400,000      304,287.05      325,000     62.50     325,000      62.50          325,000
+54950 0000 Settlements/Arbitration                47,600.37          50,000          50,000       22,164.06       50,000                50,000                      50,000
+54951 91xx Cablevision                            16,326.64          16,700          16,700       13,653.60       17,000      1.80      17,000       1.80           17,000
+54954 3700 CNA Nursing Fees                      358,679.35         500,000         700,000      575,126.26      625,000     25.00     625,000      25.00          625,000
+54956 Investment Fees                             34,432.08                                       36,892.48
+55519 MEDICAID C/A PRIOR YRS                      29,655.00                                        -6,973.87
+55529 Medicare B Contractual Allowan                  71.68                                      -115,162.85
+97887 Lease Interest Exp                           2,019.00
+             TOTAL CONTRACTUAL EXPENSES        9,898,903.85       9,681,530      10,389,636     8,807,433.76   11,660,186   20.44    11,679,789     20.64       11,679,789
+
+19944 Amort Exp Lease                             20,347.00
+             TOTAL INTEREST                       20,347.00                                             0.00
+
+58100 Payments to NYS Retirement Sys           1,841,996.64       1,010,000        1,010,000                    1,200,000    18.81    1,344,948     33.16        1,344,948
+58200 Payments to Social Security                580,371.27         580,000         580,000      589,151.16      610,000      5.17     626,531       8.02          626,531
+58300 Workers' Compensation                      123,684.37         256,346         256,346                      291,874     13.86     291,874      13.86          291,874
+58400 Hospitalization                          1,285,328.89       1,500,000        1,500,000    1,349,562.34    1,400,000    -6.67    1,688,000     12.53        1,688,000
+58401 1800 BS/BC                                 879,866.26         200,000         200,000      150,648.81      200,000               200,000                     200,000
+58500 Unemployment                                31,483.04          50,000          50,000       15,524.00       40,000    -20.00      40,000    -20.00            40,000
+58901 Employee Assistance Program                  3,498.13           4,500           4,500         4,141.05        4,500                 4,500                      4,500
+             TOTAL FRINGE BENEFITS             4,746,228.60       3,600,846        3,600,846    2,109,027.36    3,746,374     4.04    4,195,853     16.52        4,195,853
+
+                  Total Appropriations        27,610,069.45      24,298,976      24,616,592    25,796,841.05   31,814,570   30.93    30,135,900     16.52       30,135,900
+
+                        Total County Cost     -3,769,314.36        -150,000          34,686    -4,683,373.42    1,478,670
+                                                                                                                1,478,670-1,085.78     -200,000     33.33         -200,000
+
+
+
+
+                                                                                                                                                            Page 195 of 198
+                                                                                     BUD001
+                                                                                     BUD001
+
+                                            Wayne County 2026 Budget by Department with Prior Info
+                                                                                                  YTD thru                          Level 4                  Level 5
+                                             2024 Actual      2025 Original   2025 Revised     12/09/2025    Dept est   %chg
+                                                                                                                        %chq    Tentative   %chg
+                                                                                                                                            %chq               Adopted
+
+MD 9055 Disability
+42709 Employees Contributions                    -17,413.00         -18,000          -18,000    -15,925.00   -18,000             -18,000                     -18,000
+
+----- [excerpt from line 20233] -----
+Geographic Information s
+Geo.ra.hic             System                                        VENDOR
+                                                                     VENDOR   QUANTITY
+                                                                              IUANTITY    UNIT COST
+                                                                                          UNIT COST   2026 Adocted
+                                                                                                           Adopted
+A12404
+A12404   A
+         A   -1-10-00-1240-0000-4-54200 - Utilities
+                                          utilities                                                            307.00 *
+                   Flat utilities fee
+                                  fee provided by B&G                            1.00       307.00             307.00
+                            Venesky CAP
+                   based on venesky CAP report
+
+A12404      A
+            A    -1-10-00-1240-0000-4-54230 - Telephone                                                       300.00 *
+                                                                                                                     *
+                       Landline Telephone                                        1.00       300.00            300.00
+                       Landline Telephone
+
+A12404      A
+            A                                  Contracted services
+                 -1-10-00-1240-0000-4-54400 - contracted  Services                                          72,550.00 *
+                                                                                                                      *
+                       Eagleview flyover contract                                1.00     72,550.00         72,550.00
+                       Eagleview aerial and oblique imagery
+                       used in multiple county
+                                        County Department and
+                       municipal workflows across the county.
+                                                       County.
+                       ChangeFinder instrumental in detecting
+                       changeFinder
+                       unpermitted structures.
+A12404      A
+            A    -1-10-00-1240-0000-4-54400 -GIS01  Contracted services
+                                            -Gis01 contracted   Services                                  200,000.00 *
+                                                                                                                     *
+                       Contracted GIS
+                       contracted GIS services
+                                      Services                                   1.00    200,000.00       200,000.00
+                       Funds allocated for wayne
+                                           Wayne county
+                                                  County GIS
+                                                         GIS
+                       Enterprise Management
+                                  management and pursuit of
+                              Strategic Plan (Needs
+                       5-year strategic       (Needs Assessment
+                       / Implementation Plan)
+                       /                Plan) projects; to
+                       include data development, metadata
+                       updating, application creation, and GIS
+                                                            GIS
+                       training.
+A12404      A
+            A                                 Copier Expense
+                 -1-10-00-1240-0000-4-54408 - copier                                                                 *
+
+----- [excerpt from line 55480] -----
+                       Will need to increase if additional
+                       will
+                       positions are filled.
+                       PER RESOLUTION
+                       PER  RESOLUTION OCTOBER
+                                       OCTOBER 2025 TO  ADD
+                                                     TO ADD                        1.00     16,531.00         16,531.00
+                       THREE
+                       THREE PT  AND THREE
+                              PT AND THREE FT  RA POSITIONS
+                                            FT RA POSITIONS
+
+
+E60001
+E60001      E
+            E    -6-00-00-6000-0000-1-58300 -E8460 Workers'  Compensation
+                                                    workers' compensation                                    291,874.00 *
+                                                                                                                        *
+                       Workers  Compensation allocation
+                       workers compensation                                        1.00    291,874.00        291,874.00
+                           B. sams
+                       Per B.  Sams on 8/20/2025 via email
+
+E60001
+E60001      E
+            E    -6-00-00-6000-0000-1-58400 -E8460 Hospitalization                                         1,688,000.00 *
+                                                                                                                        *
+                       2025 Employee Health Insurance                              1.00   1,400,000.00     1,400,000.00
+                       Based on labor budget calculator and
+                       current employee plans, rounded.
+                       Will increase with staff onboarding
+                       will
+                       Value 25 single: 13
+                       value
+                       Value 25 2-person: 6
+                       value               6
+                       Value 25 Family: 4
+                       value
+                       DHP
+                       DHP 15 single: 39
+                       DHP
+                       DHP 15 2-person: 12
+                       DHP
+                       DHP 15 family: 15 -
+                       additional dental only: 11
+                       Increase for 10/2025 new rates                              1.00    252,000.00        252,000.00
+                       Calculated by Kristen @ 18% for the
+                       calculated
+                       weighted average of increase
+                       FOR
+                       FOR 3 FT RA POSITIONS
