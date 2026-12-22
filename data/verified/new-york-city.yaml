@@ -1,0 +1,106 @@
+# New York City: imagery bought by city agencies, from City Record notices (NYC Open Data dataset dg92-zbpx).
+# Checked 2026-12-21. A public hearing notice describes a proposed contract, so its amount is planned, not signed.
+checked: 2026-12-21
+
+projects:
+  - id: nyc-2016-pictometry
+    title: "New York City (DoITT): Pictometry imagery software and services, 2016"
+    buyer: org-new-york-city
+    product_category: other
+    product_description: Pictometry imagery software and related services (the notice does not list image types)
+    notes: "Buying agency: Department of Information Technology and Telecommunications. Intergovernmental purchase, single source. An earlier award to Pictometry (2010, $482,729.31) is in the same dataset but falls before the project's 2016 start date."
+    events:
+      - id: nyc-2016-pictometry/awarded
+        stage: awarded
+        date: 2016-04-20
+        amount: 464555.52
+        amount_type: contract_amount
+        identifier: PIN 85816O0023001
+        parties: {buyer: org-new-york-city, vendor: org-eagleview}
+        notes: "Date is the day the award notice ran. Term and payments not stated."
+        evidence:
+          - {field: amount, source: S-NYC-001, passage: "AMT: $464,555.52 - TO: Pictometry International Corp."}
+          - {field: identifier, source: S-NYC-001, passage: "PIN# 85816O0023001"}
+          - {field: event_date, source: S-NYC-001, passage: "start_date: 2016-04-20"}
+          - {field: stage, source: S-NYC-001, passage: "type_of_notice_description: Award"}
+
+  - id: nyc-dot-nearmap
+    title: "New York City (DOT): Nearmap aerial imagery subscription, 2016 and 2020 renewal"
+    buyer: org-new-york-city
+    product_category: other
+    product_description: Nearmap aerial imagery subscription, first bought to check street pavement markings
+    notes: "Buying agency: Department of Transportation. The 2020 renewal was to be bought through a reseller, Empire Electronics, Inc. Signed contracts and other years' renewals not found (lead L-023)."
+    events:
+      - id: nyc-dot-nearmap/intent-2016
+        stage: planned
+        date: 2016-07-18
+        identifier: PIN 84117S0001
+        parties: {buyer: org-new-york-city, vendor: org-nearmap}
+        notes: "Notice of intent to sign a sole source agreement. No amount in the notice."
+        evidence:
+          - {field: stage, source: S-NYC-002, passage: "intends to enter into a sole source agreement with Nearmap US Inc."}
+          - {field: event_date, source: S-NYC-002, passage: "start_date: 2016-07-18"}
+      - id: nyc-dot-nearmap/renewal-2020
+        stage: planned
+        date: 2020-05-15
+        amount: 331294.80
+        amount_type: estimate
+        identifier: PIN 84120PO502TPM
+        term_start: 2020-06-28
+        term_end: 2021-06-27
+        parties: {buyer: org-new-york-city, vendor: org-empire-electronics}
+        notes: "Proposed one-year contract amount in the hearing notice; the hearing was set for 2020-05-28. The signed contract was not found."
+        evidence:
+          - {field: amount, source: S-NYC-003, passage: "The amount of this Purchase Order/Contract shall be $331,294.80."}
+          - {field: term_start, source: S-NYC-003, passage: "The term will be from June 28, 2020 until June 27, 2021."}
+          - {field: event_date, source: S-NYC-003, passage: "start_date: 2020-05-15"}
+
+  - id: nyc-dof-nearmap-2022
+    title: "New York City (Finance): Nearmap services, 2022"
+    buyer: org-new-york-city
+    product_category: other
+    product_description: Nearmap services citywide for one year
+    notes: "Buying agency: Department of Finance, which values property for the city. To be bought through a reseller, K Systems Solutions LLC. Signed contract and payments not found (lead L-023)."
+    events:
+      - id: nyc-dof-nearmap-2022/proposed
+        stage: planned
+        date: 2022-06-17
+        amount: 203000
+        amount_type: authorization_ceiling
+        identifier: E-PIN 83622W0016001
+        parties: {buyer: org-new-york-city, vendor: org-k-systems-solutions}
+        notes: "Proposed ceiling in the hearing notice; the hearing was set for 2022-06-30. Term: one year from the notice to proceed."
+        evidence:
+          - {field: amount, source: S-NYC-004, passage: "to provide NearMap Services, Citywide. The Purchase Order/Contract amount is not to exceed $203,000.00."}
+          - {field: identifier, source: S-NYC-004, passage: "83622W0016001"}
+          - {field: event_date, source: S-NYC-004, passage: "start_date: 2022-06-17"}
+
+  - id: nyc-dep-watershed-2025
+    title: "New York City (DEP): orthoimagery and lidar of the water supply watershed through NYS ITS (SWP-123)"
+    buyer: org-new-york-city
+    product_category: imagery_and_lidar
+    product_description: Updated high-resolution orthoimagery and lidar elevation data for the city's water supply watershed, upstate
+    notes: "Buying agency: Department of Environmental Protection. The area flown is the upstate watershed, not the city. Open Book X000891 is attached because the buyer, seller, subject and exact amount match; the notices do not give the state contract number."
+    link_contracts: {X000891: inferred}
+    events:
+      - id: nyc-dep-watershed-2025/intent
+        stage: planned
+        date: 2025-02-18
+        identifier: PIN 82625WS00009
+        parties: {buyer: org-new-york-city, seller: org-nys-its}
+        notes: "Notice of intent to sign a government-to-government agreement. No amount in the notice."
+        evidence:
+          - {field: stage, source: S-NYC-005, passage: "to collect updated high-resolution aircraft-based orthoimagery and LiDAR-based elevation data for the water supply watershed"}
+          - {field: event_date, source: S-NYC-005, passage: "start_date: 2025-02-18"}
+      - id: nyc-dep-watershed-2025/hearing
+        stage: planned
+        date: 2025-03-06
+        amount: 1681300
+        amount_type: estimate
+        identifier: PIN 82625WS00009
+        parties: {buyer: org-new-york-city, seller: org-nys-its}
+        notes: "Proposed contract amount in the hearing notice; the hearing was set for 2025-03-20. Term: 1,825 days from the notice to proceed."
+        evidence:
+          - {field: amount, source: S-NYC-006, passage: "The Contract amount shall be $1,681,300.00."}
+          - {field: identifier, source: S-NYC-006, passage: "EPIN 82625WS00009"}
+          - {field: event_date, source: S-NYC-006, passage: "start_date: 2025-03-06"}

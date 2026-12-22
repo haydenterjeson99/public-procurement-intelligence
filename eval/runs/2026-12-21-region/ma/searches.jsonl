@@ -1,0 +1,2 @@
+{"at": "2026-12-21T20:11:46", "tool": "robots.txt", "url": "https://cthru.data.socrata.com/robots.txt", "status": 200}
+{"at": "2026-12-21T20:11:47", "tool": "fetch", "url": "https://cthru.data.socrata.com/api/catalog/v1?domains=cthru.data.socrata.com&search_context=cthru.data.socrata.com&q=spending&limit=15", "status": 200, "bytes": 76621, "robots": "allowed", "note": "find MA spending datasets", "saved": "eval/runs/2026-12-21-region/ma/raw/8caa093f370c3781.json", "sha256_16": "8caa093f370c3781"}

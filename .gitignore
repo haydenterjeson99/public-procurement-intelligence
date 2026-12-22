@@ -13,3 +13,8 @@ build/
 eval/runs/**/raw/*
 !eval/runs/**/raw/*.txt
 eval/runs/**/last_request.json
+# year-long budgets and scanned proceedings: 2 MB of text each; the excerpt a record quotes is in data/text/
+eval/runs/2026-12-07-batch2/monroe/raw/14fa9314dc6b9e4b.pdf.txt
+eval/runs/2026-12-07-batch2/monroe/raw/3d3745a1a12f892f.pdf.txt
+eval/runs/2026-12-07-batch2/monroe/raw/79e9205569e25b1f.pdf.txt
+eval/runs/2026-12-07-batch2/monroe/raw/abb17f17c2f2241b.pdf.txt

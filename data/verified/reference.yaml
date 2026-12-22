@@ -38,6 +38,10 @@ organizations:
   - {id: org-monroe-county, name: Monroe County, kind: local_government, jurisdiction: ny-county-monroe}
   - {id: org-oneida-county, name: Oneida County, kind: local_government, jurisdiction: ny-county-oneida}
   - {id: org-eagleview, name: EagleView, kind: vendor, notes: "Named 'Eagleview' in Erie Resolution 26 of 2026; legal entity not stated there"}
+  - {id: org-new-york-city, name: New York City, kind: local_government, jurisdiction: ny-city-new-york}
+  - {id: org-nearmap, name: Nearmap US Inc, kind: vendor}
+  - {id: org-empire-electronics, name: "Empire Electronics, Inc.", kind: vendor, notes: "Reseller; named in a 2020 NYC DOT hearing notice for Nearmap"}
+  - {id: org-k-systems-solutions, name: K Systems Solutions LLC, kind: vendor, notes: "Reseller; named in a 2022 NYC Finance hearing notice for Nearmap"}
 
 aliases:
   "ALBANY COUNTY OF": org-albany-county
@@ -72,3 +76,5 @@ coverage:
   - {jurisdiction: ny-county-dutchess, source_type: legislature minutes and capital programs, date_from: 2019-01-01, date_to: 2024-11-30, last_success: 2026-12-07, status: partial, gaps: "Batch 2: January 2020 minutes, 2020-2024 and 2021 capital programs and the November 2024 Comptroller capital review read; 2015-2016 and 2024-2025 minutes (2016 and 2025 flights) not read; vendor not found"}
   - {jurisdiction: ny-county-monroe, source_type: legislature proceedings and county plans, date_from: 2016-01-01, date_to: 2023-12-31, last_success: 2026-12-07, status: partial, gaps: "Batch 2: 2017 and 2019 Proceedings and three 2022-2023 meeting files have no imagery terms; 2016 and 2018 Proceedings and the adopted budgets are scans with no text layer (need OCR); no amount found for the Pictometry or Nearmap contracts"}
   - {jurisdiction: ny-county-oneida, source_type: board minutes, resolutions and budget, date_from: 2019-07-01, date_to: 2026-12-07, last_success: 2026-12-07, status: partial, gaps: "Batch 2: four sampled board minutes (2019, 2020), the August 14, 2024 resolutions and the 2027 budget read, no imagery purchase; minutes are per-meeting PDFs with no index, so most meetings not read"}
+  - {jurisdiction: ny-city-new-york, source_type: City Record notices (NYC Open Data), date_from: 2016-01-01, date_to: 2026-12-21, last_success: 2026-12-21, status: partial, gaps: "Keyword searches for aerial imagery, Pictometry, Nearmap, lidar and planimetric, plus notice titles for orthoimagery and EagleView; small purchases are not advertised"}
+  - {jurisdiction: ny-city-new-york, source_type: Checkbook NYC payments, last_success: 2026-12-21, status: blocked, gaps: "checkbooknyc.com answers 403 for robots.txt, treated as a refusal; city payments not read"}

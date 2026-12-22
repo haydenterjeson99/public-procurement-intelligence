@@ -1,0 +1,7 @@
+{
+ "https://cthrupayroll.mass.gov": {
+  "status": 200,
+  "text": "\nUser-agent: Twitterbot\nAllow: *\nUser-agent: Facebot\nAllow: *\nUser-agent: facebookexternalhit/1.1\nAllow: *\n\nUser-agent: *\nAllow: *\nSitemap: https://cthrupayroll.mass.gov/sitemapindex.xml\"\n",
+  "read": "2026-12-21"
+ }
+}

@@ -1,0 +1,16 @@
+request_id: 20160413013
+start_date: 2016-04-20T00:00:00.000
+end_date: 2016-04-20T00:00:00.000
+agency_name: Information Technology and Telecommunications
+type_of_notice_description: Award
+category_description: Goods and Services
+short_title: PICTOMETRY IMAGERY SOFTWARE AND RELATED SERVICES
+selection_method_description: Intergovernmental Purchase
+section_name: Procurement
+special_case_reason_description: Available only from a single source
+pin: 85816O0023001
+contact_phone: 2127886276
+contract_amount: 464555.52
+vendor_name: Pictometry International Corp.
+vendor_address: 25 Methodist Hill Dr., Rochester, NY 14625
+printout_1: PICTOMETRY IMAGERY SOFTWARE AND RELATED SERVICES - Intergovernmental Purchase - Available only from a single source - PIN# 85816O0023001 - AMT: $464,555.52 - TO: Pictometry International Corp., 25 Methodist Hill Dr., Rochester, NY 14625.

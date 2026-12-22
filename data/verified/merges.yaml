@@ -9,3 +9,4 @@ merges:
   - {from: project ob-x000737, to: project cor-2022-ortho-upgrade, date: 2026-12-06, reason: "Open Book X000737 attached to Cortland Resolution 61-22 (link inferred: term and county match)"}
   - {from: project ob-x000829, to: project stl-2024-ortho-upgrade, date: 2026-12-06, reason: "Open Book X000829 attached to St. Lawrence Resolution 25-2024 (link inferred: term and county match)"}
   - {from: project ob-x000939, to: project sch-2025-ortho-upgrade, date: 2026-12-06, reason: "Open Book X000939 attached to Schuyler Resolution 25 of 2026 (link inferred: same amount and end date)"}
+  - {from: project ob-x000891, to: project nyc-dep-watershed-2025, date: 2026-12-21, reason: "Open Book X000891 attached to the NYC DEP watershed purchase SWP-123 (link inferred: same buyer, seller, subject and amount, $1,681,300)"}

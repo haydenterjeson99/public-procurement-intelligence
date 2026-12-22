@@ -1,5 +1,7 @@
 jurisdiction_id,source_type,date_from,date_to,last_success,status,gaps
 ny-city-albany,council agendas (CivicPlus),2016-01-01,2026-12-06,2026-12-06,partial,Keyword search only; 'aerial' hits unread
+ny-city-new-york,Checkbook NYC payments,,,2026-12-21,blocked,"checkbooknyc.com answers 403 for robots.txt, treated as a refusal; city payments not read"
+ny-city-new-york,City Record notices (NYC Open Data),2016-01-01,2026-12-21,2026-12-21,partial,"Keyword searches for aerial imagery, Pictometry, Nearmap, lidar and planimetric, plus notice titles for orthoimagery and EagleView; small purchases are not advertised"
 ny-county-albany,legislature (Legistar),2020-01-01,2026-12-06,2026-12-06,partial,Title search only; matters before 2020 not checked; purchasing and bid pages not checked
 ny-county-albany,payments,,,,not_started,No public check register found
 ny-county-chemung,county website and budgets,2016-01-01,2026-12-06,2026-12-06,partial,Discovery test run (eval/results/2026-12-06-discovery.md). Budgets 2016 to 2023 are scans with no text layer; bids page disallowed for AI agents

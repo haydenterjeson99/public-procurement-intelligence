@@ -1,4 +1,4 @@
-# Check role (v1, 2026-12-06)
+# Check role (v1.1, 2026-12-21)
 
 You are a second reader. Extraction (one Sonnet pass) has proposed facts. You reopen each fact's document and check only the judgment calls, where the 2026-12-06 comparison showed a single pass goes wrong. You do not search for new amounts unless one is plainly part of the same passage.
 
@@ -13,5 +13,7 @@ Check, for each fact:
 3. Parties. The government that pays is the buyer. For upgrades through the state program, the seller is NYS ITS and the imagery company is not named unless the document names it.
 4. Duplicates. The same money stated twice in one document (a WHEREAS restating the RESOLVED amount, the revenue and expense lines of one budget amendment) is one fact: keep the more operative one, reject the other with "duplicate of <passage start>".
 5. Scope. Reject amounts that are not for imagery or mapping, and thresholds or legal limits.
+
+Text with `[OCR page N]` markers came from a scan. For every fact from it, render the page (`.venv/bin/python tools/ocr.py <pdf> --image N`), read the image, and confirm the amount and date digit by digit. Say "page image N read" in the verdict. Reject the fact if the image does not settle it.
 
 Never add a payment. Never change a passage's wording; if the passage is wrong, reject the fact.

@@ -4,6 +4,7 @@ Every research agent uses this instead of curl, so the rules are enforced by cod
 - robots.txt is read for every host (including api. and file subdomains) before the first request,
   and cached per run. If it disallows any Claude or Anthropic agent for that path, the fetch is
   refused and logged as blocked.
+- A redirect to another address is checked the same way before it is followed (added 2026-12-21).
 - Crawl-delay is honored per host.
 - Every request, refused or not, is appended to <run>/searches.jsonl.
 - The file is saved under <run>/raw/ with its SHA-256; PDFs and Word files get a text copy and a
@@ -76,6 +77,29 @@ def robots(url, run):
     return True, note, float(delay)
 
 
+class RobotsRefused(Exception):
+    pass
+
+
+class CheckedRedirect(urllib.request.HTTPRedirectHandler):
+    """Read the target's robots.txt before following a redirect; stop if it refuses."""
+
+    def __init__(self, run):
+        self.run = run
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        ok, reason, _ = robots(newurl, self.run)
+        if not ok:
+            raise RobotsRefused(f"redirects to {newurl}: {reason}")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def open_checked(url, run, timeout=90):
+    """Open a URL whose robots.txt was already checked, checking every redirect on the way."""
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    return urllib.request.build_opener(CheckedRedirect(run)).open(req, timeout=timeout)
+
+
 def get(url, run, note=None):
     ok, reason, delay = robots(url, run)
     if not ok:
@@ -89,9 +113,12 @@ def get(url, run, note=None):
     if wait > 0:
         time.sleep(wait)
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=90) as r:
+        with open_checked(url, run) as r:
             body, status, ctype = r.read(), r.status, r.headers.get("Content-Type", "")
+    except RobotsRefused as e:
+        log(run, {"tool": "fetch", "url": url, "blocked": True, "reason": str(e), "note": note})
+        print(f"BLOCKED: {url}\n  {e}")
+        return None
     except urllib.error.HTTPError as e:
         body, status, ctype = b"", e.code, ""
     except (urllib.error.URLError, TimeoutError, OSError) as e:
@@ -115,7 +142,7 @@ def get(url, run, note=None):
     entry.update({"saved": os.path.relpath(out, ROOT), "sha256_16": sha[:16]})
     text_note = ""
     if ext in (".pdf", ".doc", ".docx", ".xls", ".xlsx"):
-        sys.path.insert(0, os.path.join(ROOT, "pipeline"))
+        sys.path[:0] = [os.path.join(ROOT, "pipeline"), os.path.join(ROOT, "tools")]
         import build
         try:
             text = build.extract_text(out)
@@ -128,7 +155,15 @@ def get(url, run, note=None):
             entry["text"] = os.path.relpath(out + ".txt", ROOT)
         else:
             entry["scan"] = True
-            text_note = text_note or "no text layer (scan): needs OCR or reading the page images"
+            text_note = text_note or "no text layer (scan)"
+            if ext == ".pdf":
+                import ocr
+                if ocr.available() and ocr.page_count(out) <= ocr.AUTO_PAGES:
+                    ocr.run(out)
+                    entry["text"], entry["ocr"] = os.path.relpath(out + ".txt", ROOT), True
+                    text_note = "scan read by OCR: check any quote against the page image (tools/ocr.py <pdf> --image N)"
+                else:
+                    text_note += f"; {ocr.page_count(out)} pages: run tools/ocr.py on it (--pages to limit)"
     log(run, entry)
     print(f"OK {status}: {url}\n  saved {entry['saved']}" + (f"\n  text {entry['text']}" if "text" in entry else "")
           + (f"\n  NOTE {text_note}" if text_note else ""))

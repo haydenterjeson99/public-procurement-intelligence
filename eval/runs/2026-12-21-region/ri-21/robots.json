@@ -1,0 +1,7 @@
+{
+ "https://www.rigis.org": {
+  "status": 200,
+  "text": "User-agent: *\nCrawl-delay: 60\nDisallow: /sites/\nDisallow: /admin/\nDisallow: /sessions/\nDisallow: /groups/\nDisallow: /people/\nDisallow: /workspace/\nSitemap: https://www.rigis.org/sitemap.xml\n",
+  "read": "2026-12-21"
+ }
+}

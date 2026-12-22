@@ -1,0 +1,10 @@
+request_id: 20200507113
+start_date: 2020-05-15T00:00:00.000
+end_date: 2020-05-15T00:00:00.000
+agency_name: Transportation
+type_of_notice_description: Public Hearings
+short_title: ONE DOT NOTICE FOR CONTRACT PUBLIC HEARING
+section_name: Contract Award Hearings
+additional_description_1: NOTICE IS HEREBY GIVEN that a Contract Public Hearing will be held on Thursday, May 28, 2020, at 10:00 AM. The Public Hearing will be held via Conference Call. Call-in #: 1-646-992-2010, Access Code: 715 951 139. IN THE MATTER of a proposed Purchase Order/Contract between the Department of Transportation of the City of New York and Empire Electronics, Inc., located at 103 Fort Salonga Road, Northport, NY 11768, for Nearmap Aerial Photography Data Renewal Software License. The amount of this Purchase Order/Contract shall be $331,294.80. The term will be from June 28, 2020 until June 27, 2021. PIN #: 84120PO502TPM. The Vendor has been selected pursuant to Section 3-08 (c)(1)(iv) of the Procurement Policy Board Rules. In order to access the Public Hearing and testify, please call 1-646-992-2010, Access Code: 715 951 139 no later than 9:55 AM. If you need further accommodations, please let us know at least five business days in advance of the Public Hearing via e-mail at DisabilityAffairs@mocs.nyc.gov or via phone at 1-646-872-0231.
+event_date: 2020-05-28T10:00:00.000
+street_address_1: Address Not Listed In The Dropdown

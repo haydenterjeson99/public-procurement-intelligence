@@ -91,6 +91,20 @@ def score(run_path, key, texts):
             matched.append((f, cands[0]))
         elif not f.get("optional"):
             missed.append(f)
+    # Since 2026-12-07 a repeat is listed in `also_in` instead of being its own fact. A missed key fact
+    # counts as listed when a fact with the same amount names that document and the words it cites are there.
+    def listed(f):
+        for q in preds:
+            if q.get("amount") is None or abs(float(q["amount"]) - f["amount"]) >= 0.01:
+                continue
+            for a in q.get("also_in") or []:
+                start, t = B.norm(a.get("passage_start") or ""), B.norm(texts.get(f["doc_id"], ""))
+                if a.get("doc_id") == f["doc_id"] and start and start in t and amount_in(t, f["amount"]):
+                    return True
+        return False
+
+    as_repeat = [f for f in missed if listed(f)]
+    missed = [f for f in missed if not listed(f)]
     extras = [p for p in preds if p["_i"] not in used]
     required = [f for f in key["facts"] if not f.get("optional")]
     matched_required = [m for m in matched if not m[0].get("optional")]
@@ -120,6 +134,8 @@ def score(run_path, key, texts):
         "run": os.path.relpath(run_path, ROOT),
         "facts_output": len(preds),
         "reference_found": f"{len(matched_required)}/{len(required)}",
+        "listed_as_repeat": len(as_repeat),
+        "found_or_listed": f"{len(matched_required) + len(as_repeat)}/{len(required)}",
         "recall": round(len(matched_required) / len(required), 3),
         "extras": len(extras),
         "unsupported": len(unsupported),

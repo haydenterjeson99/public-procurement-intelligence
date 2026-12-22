@@ -1,0 +1,42 @@
+jurisdiction,site,site_access,home_page,date_checked
+Broome County,https://broomecountyny.gov/,allowed: allowed,200 https://broomecountyny.gov/ | broome county - broome county,2026-12-21
+Cattaraugus County,https://www.cattco.gov/,allowed: allowed,200 https://www.cattco.gov/ | what is happening in cattaraugus county | cattaraugus county website,2026-12-21
+Cayuga County,https://www.cayugacounty.us,blocked: robots.txt returned 403; treated as a refusal,,2026-12-21
+Chautauqua County,https://chautauquacountyny.gov/,allowed: allowed,"200 https://chautauquacountyny.gov/ | welcome to chautauqua county | chautauqua county, ny",2026-12-21
+Chenango County,https://www.chenangocountyny.gov,blocked: robots.txt returned 403; treated as a refusal,,2026-12-21
+Clinton County,https://www.clintoncountyny.gov/,allowed: allowed,"200 https://www.clintoncountyny.gov/ | welcome to clinton county, new york | clinton county new york",2026-12-21
+Columbia County,https://www.columbiacountyny.com,blocked: robots.txt returned 403; treated as a refusal,,2026-12-21
+Delaware County,https://www.co.delaware.ny.us,allowed: no robots.txt (404),200 https://www.co.delaware.ny.us | index of /,2026-12-21
+Essex County,https://essexcountyny.gov/,allowed: allowed,"200 https://essexcountyny.gov/ | welcome to the essex county home page - essex county, new york",2026-12-21
+Franklin County,https://www.franklincountyny.gov,allowed: no robots.txt (404),"200 https://www.franklincountyny.gov | welcome to franklin county, ny",2026-12-21
+Fulton County,https://www.fultoncountyny.gov,unreachable: robots.txt could not be read (<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>); not fetching,,2026-12-21
+Genesee County,https://www.co.genesee.ny.us,blocked: robots.txt returned 403; treated as a refusal,,2026-12-21
+Hamilton County,https://www.hamiltoncountyny.gov/,allowed: allowed,200 https://www.hamiltoncountyny.gov/ | welcome | hamilton county new york,2026-12-21
+Herkimer County,https://www.herkimercountyny.gov/,allowed: allowed,200 https://www.herkimercountyny.gov/ | welcome to herkimer county ny!,2026-12-21
+Jefferson County,https://www.jeffersoncountyny.gov/,allowed: allowed,"200 https://www.jeffersoncountyny.gov/ | welcome to jefferson county, new york - jefferson county new york home page",2026-12-21
+Lewis County,https://www.lewiscountyny.gov,allowed: allowed,"200 https://lewiscountyny.gov/ | the official website for lewis county, new york government",2026-12-21
+Livingston County,https://www.livingstoncountyny.gov,allowed: allowed,"200 https://www.livingstoncountyny.gov | livingston county, ny - official website | official website",2026-12-21
+Madison County,https://www.madisoncounty.ny.gov,allowed: allowed,"200 https://www.madisoncounty.ny.gov | madison county, ny | official website",2026-12-21
+Montgomery County,https://www.montgomerycountyny.gov/,allowed: allowed,"200 https://www.montgomerycountyny.gov/ | montgomery county, ny",2026-12-21
+Nassau County,https://www.nassaucountyny.gov,"blocked: robots.txt disallows ClaudeBot, Claude-SearchBot, Claude-User, Claude-Web, anthropic-ai for this path",,2026-12-21
+Niagara County,https://www.niagaracounty.gov/,allowed: no robots.txt (404),"200 https://www.niagaracounty.gov/ | niagara county, ny",2026-12-21
+Onondaga County,https://onondaga.gov,unreachable: robots.txt could not be read (<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>); not fetching,,2026-12-21
+Ontario County,https://ontariocountyny.gov,blocked: robots.txt returned 403; treated as a refusal,,2026-12-21
+Orange County,https://www.orangecountygov.com,blocked: robots.txt returned 403; treated as a refusal,,2026-12-21
+Orleans County,https://www.orleanscountyny.gov,allowed: no robots.txt (404),"200 https://www.orleanscountyny.gov | orleans county, ny",2026-12-21
+Oswego County,https://www.oswegocountyny.gov/,allowed: no robots.txt (404),"200 https://www.oswegocountyny.gov/ | oswego county, ny",2026-12-21
+Otsego County,https://www.otsegocountyny.gov,allowed: no robots.txt (404),"200 https://www.otsegocountyny.gov | otsego county, ny",2026-12-21
+Putnam County,https://www.putnamcountyny.gov/,allowed: allowed,"200 https://www.putnamcountyny.gov/ | home - putnam county, new york",2026-12-21
+Rensselaer County,https://www.renscony.gov/,allowed: allowed,"200 https://www.renscony.gov/ | rensselaer county, ny | official website",2026-12-21
+Schenectady County,https://www.schenectadycountyny.gov,"blocked: robots.txt disallows ClaudeBot, Claude-Web, anthropic-ai for this path",,2026-12-21
+Schoharie County,https://www4.schohariecounty-ny.gov,allowed: allowed,"200 https://www4.schohariecounty-ny.gov | schoharie county, new york &#8211; official website",2026-12-21
+Seneca County,https://www.co.seneca.ny.us,blocked: robots.txt returned 403; treated as a refusal,,2026-12-21
+Steuben County,https://www.steubencountyny.gov,allowed: allowed,"200 https://www.steubencountyny.gov | steuben county, ny | official website",2026-12-21
+Sullivan County,https://www.sullivanny.gov,allowed: allowed,"200 https://www.sullivanny.gov | welcome to sullivan county, ny | sullivan county ny",2026-12-21
+Tioga County,https://www.tiogacountyny.com,allowed: allowed,"200 https://www.tiogacountyny.com | tioga county, new york government - home",2026-12-21
+Tompkins County,https://www.tompkinscountyny.gov,blocked: robots.txt returned 403; treated as a refusal,,2026-12-21
+Allegany County,https://www.alleganyco.gov,blocked: robots.txt returned 403; treated as a refusal,,2026-12-21
+Washington County,https://www.washingtoncountyny.gov,blocked: robots.txt returned 403; treated as a refusal,,2026-12-21
+Wayne County,https://www.waynecountyny.gov/,allowed: allowed,"200 https://www.waynecountyny.gov/ | wayne county, ny | official website",2026-12-21
+Wyoming County,http://www.wyomingcountyny.gov/,allowed: allowed,"200 http://www.wyomingcountyny.gov/ | wyoming county, ny | official website",2026-12-21
+Yates County,https://www.yatescountyny.gov,blocked: robots.txt returned 403; treated as a refusal,,2026-12-21

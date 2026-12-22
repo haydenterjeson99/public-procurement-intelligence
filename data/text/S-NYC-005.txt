@@ -1,0 +1,16 @@
+request_id: 20250130022
+start_date: 2025-02-18T00:00:00.000
+end_date: 2025-02-18T00:00:00.000
+agency_name: Environmental Protection
+type_of_notice_description: Intent to Award
+category_description: Services (other than human services)
+short_title: Notice of Intent: SWP-123 - GIS Digital Orthoimagery and Lidar Data
+selection_method_description: Government to Government
+section_name: Procurement
+pin: 82625WS00009
+due_date: 2025-02-28T16:30:00.000
+address_to_request: 5917 Junction Boulevard, Elmhurst, NY 11368
+contact_name: Fiorella E. Leal
+contact_phone: (718) 595-4715
+email: ghall@dep.nyc.gov
+additional_description_1: DEP intends to enter into a Government-to-Government agreement with the State of New York , acting by and through the New York State Office of Information Technology Services (ITS) to collect updated high-resolution aircraft-based orthoimagery and LiDAR-based elevation data for the water supply watershed. As the state agency responsible for coordinating NYS orthoimagery development, ITS is uniquely suited to collect these data. Any firm which believes it can provide the required service IN THE FUTURE is invited to so, indicated by letter which must be received no later than February 28, 2025, 4:30 PM at: Department of Environmental Protection, Agency Chief Contracting Officer, 59-17 Junction Blvd., 17 th Floor, Flushing, New York 11373, ATTN: Fiorella E. Leal, fleal@dep.nyc.gov.

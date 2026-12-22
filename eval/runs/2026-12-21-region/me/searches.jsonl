@@ -1,0 +1,4 @@
+{"at": "2026-12-21T20:11:46", "tool": "robots.txt", "url": "https://opencheckbook.maine.gov/robots.txt", "status": 404}
+{"at": "2026-12-21T20:11:47", "tool": "fetch", "url": "https://opencheckbook.maine.gov/", "status": 200, "bytes": 42774, "robots": "no robots.txt (404)", "note": "ME checkbook", "saved": "eval/runs/2026-12-21-region/me/raw/31fd249c01d624fe.html", "sha256_16": "31fd249c01d624fe"}
+{"at": "2026-12-21T20:11:48", "tool": "robots.txt", "url": "https://www1.maine.gov/robots.txt", "status": 200}
+{"at": "2026-12-21T20:11:48", "tool": "fetch", "url": "https://www1.maine.gov/geolib/programs/ortho/2017-2022CommunityInfoSheet.pdf", "status": 404, "bytes": 0, "robots": "allowed", "note": "ME buy-up sheet on www1 host"}

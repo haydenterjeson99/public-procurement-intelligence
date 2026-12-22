@@ -1,0 +1,9 @@
+request_id: 20250227025
+start_date: 2025-03-06T00:00:00.000
+end_date: 2025-03-06T00:00:00.000
+agency_name: Environmental Protection
+type_of_notice_description: Public Hearings
+short_title: SWP-123 Geographic Information Systems, Digital Orthoimagery, and Lidar Data
+section_name: Contract Award Hearings
+additional_description_1: NOTICE IS HEREBY GIVEN that a Public Hearing will be held at the Department of Environmental Protection Offices, 59-17 Junction Boulevard, Flushing, 4 th Floor, NY 11373 on March 20, 2025, commencing at 10:00 A.M. on the following: IN THE MATTER OF a proposed contract between the Department of Environmental Protection and the State of New York (State), acting by and through the New York State Office of Information Technology Services (ITS) with offices located at State Capital, P.O. Box 2062, Albany, NY 12220-0062 for SWP-123 Geographic Information Systems, Digital Orthoimagery, and Lidar Data. The Contract term shall be 1825 consecutive calendar days from the date of the written notice to proceed. The Contract amount shall be $1,681,300.00. - Location: Upstate: EPIN 82625WS00009. This contract was selected as a Government to Government Contract pursuant to Section 1-02(f)(1) of the PPB Rules. Note: Individuals requesting Sign Language Interpreters should contact Fiorella E. Leal, Office of the ACCO, 59-17 Junction Boulevard, 17 th Floor, Flushing, New York 11373, (718) 595-4719 , fleal@dep.nyc.gov no later than FIVE (5) BUSINESS DAYS PRIOR TO THE PUBLIC HEARING.
+event_date: 2025-03-20T10:00:00.000

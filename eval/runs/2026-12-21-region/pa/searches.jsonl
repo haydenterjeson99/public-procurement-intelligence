@@ -1,0 +1,4 @@
+{"at": "2026-12-21T20:11:46", "tool": "robots.txt", "url": "https://data.pa.gov/robots.txt", "status": 200}
+{"at": "2026-12-21T20:11:47", "tool": "fetch", "url": "https://data.pa.gov/api/catalog/v1?domains=data.pa.gov&search_context=data.pa.gov&q=contracts&limit=15", "status": 200, "bytes": 92344, "robots": "allowed", "note": "find PA contract datasets", "saved": "eval/runs/2026-12-21-region/pa/raw/dd3d9ed617f6d599.json", "sha256_16": "dd3d9ed617f6d599"}
+{"at": "2026-12-21T20:11:48", "tool": "robots.txt", "url": "https://contracts.patreasury.gov/robots.txt", "status": 404}
+{"at": "2026-12-21T20:11:48", "tool": "fetch", "url": "https://contracts.patreasury.gov/", "status": 200, "bytes": 670, "robots": "no robots.txt (404)", "note": "PA Treasury contract library", "saved": "eval/runs/2026-12-21-region/pa/raw/20bbd11647c3286c.html", "sha256_16": "20bbd11647c3286c"}

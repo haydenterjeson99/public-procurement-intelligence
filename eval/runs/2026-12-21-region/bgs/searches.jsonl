@@ -1,0 +1,2 @@
+{"at": "2026-12-21T20:11:46", "tool": "robots.txt", "url": "https://bgs.vermont.gov/robots.txt", "status": 200}
+{"at": "2026-12-21T20:11:46", "tool": "fetch", "url": "https://bgs.vermont.gov/sites/bgs/files/files/purchasing-contracting/contracts/43088%202-2.pdf", "blocked": true, "reason": "robots.txt disallows ClaudeBot, Claude-Web, anthropic-ai for this path", "note": "VT contract 43088"}

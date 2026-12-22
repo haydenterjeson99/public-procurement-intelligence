@@ -1,0 +1,7 @@
+{
+ "https://openchecks.ct.gov": {
+  "status": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "text": null,
+  "read": "2026-12-21"
+ }
+}

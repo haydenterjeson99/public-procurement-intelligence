@@ -1,0 +1,17 @@
+request_id: 20160715003
+start_date: 2016-07-18T00:00:00.000
+end_date: 2016-07-18T00:00:00.000
+agency_name: Transportation
+type_of_notice_description: Intent to Award
+category_description: Services (other than human services)
+short_title: NEARMAP ADVANTAGE 64GB SUBSCRIPTION LICENSE
+selection_method_description: Sole Source
+section_name: Procurement
+special_case_reason_description: Available only from a single source
+pin: 84117S0001
+due_date: 2016-07-25T14:00:00.000
+address_to_request: Contract Management Unit, 55 Water Street, Ground Floor, New York, NY 10041
+contact_name: Bid Window
+contact_phone: 2128399435
+additional_description_1: The New York City Department of Transportation (NYCDOT) intends to enter into a sole source agreement with Nearmap US Inc., Inc., to purchase software subscriptions (Nearmap Advantage 64GB Subscription License)) and associated configuration/consulting services. On July 12, 2016 the ACCOs office determined, in accordance with Section 3-05(b) of the Procurement Policy Board Rules, that Nearmap US Inc. is the only vendor able to provide, Nearmap Advantage software subscriptions (Nearmap Advantage 64GB Subscription License) and associated configuration/consulting services which are supplied exclusively by Nearmap US Inc. Near map provides a cloud offering imagery as service for NYCDOT. A Nearmap offer includes frequent aerial imagery to be used for determining conditions of street pavement safety markings which a key component of enhanced street design and Vision Zero mayoral initiative. Vendors may express interest in providing this service by contacting Nicola Rahman, New York Department of Transportation, ACCOs Office, 55 Water Street, 8th Floor, New York, NY 10041.
+printout_1: NEARMAP ADVANTAGE 64GB SUBSCRIPTION LICENSE - Sole Source - Available only from a single source - PIN# 84117S0001 - Due 7-25-16 at 2:00 P.M. The New York City Department of Transportation (NYCDOT) intends to enter into a sole source agreement with Nearmap US Inc., Inc., to purchase software subscriptions (Nearmap Advantage 64GB Subscription License)) and associated configuration/consulting services. On July 12, 2016 the ACCOs office determined, in accordance with Section 3-05(b) of the Procurement Policy Board Rules, that Nearmap US Inc. is the only vendor able to provide, Nearmap Advantage software subscriptions (Nearmap Advantage 64GB Subscription License) and associated configuration/consulting services which are supplied exclusively by Nearmap US Inc. Near map provides a cloud offering imagery as service for NYCDOT. A Nearmap offer includes frequent aerial imagery to be used for determining conditions of street pavement safety markings which a key component of enhanced street design and Vision Zero mayoral initiative. Vendors may express interest in providing this service by contacting Nicola Rahman, New York Department of Transportation, ACCOs Office, 55 Water Street, 8th Floor, New York, NY 10041.

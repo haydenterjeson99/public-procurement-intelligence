@@ -1,0 +1,7 @@
+{
+ "https://transparency.ri.gov": {
+  "status": 200,
+  "text": "User-agent: Googlebot\nDisallow:\n\nUser-agent: archive.org_bot\nDisallow:\n\n\nUser-agent: special_archiver\nDisallow:\n\nUser-agent: ZoomSpider\nAllow: /*.htm\nAllow: /*.html\nAllow: /*.php\nAllow: /*.asp\nAllow: /*.cfm\nAllow: /*.aspx\nAllow: /*.php3\nAllow: /*.php4\nAllow: /*.pdf\nCrawl-delay: 5\n\nUser-agent: *\nDisallow: /\n\n",
+  "read": "2026-12-21"
+ }
+}

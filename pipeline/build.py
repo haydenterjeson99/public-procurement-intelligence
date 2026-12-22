@@ -96,6 +96,15 @@ def source_text_map():
     return out
 
 
+def pdftotext(path):
+    """Second reader for PDFs (poppler), used only when pypdf gets nothing. Empty if it is not installed."""
+    import shutil, subprocess
+    exe = shutil.which("pdftotext") or shutil.which("pdftotext", path="/opt/homebrew/bin:/usr/local/bin")
+    if not exe:
+        return ""
+    return subprocess.run([exe, "-layout", path, "-"], capture_output=True, text=True, errors="ignore").stdout
+
+
 def extract_text(path):
     ext = os.path.splitext(path)[1].lower()
     try:
@@ -103,7 +112,11 @@ def extract_text(path):
             return read_text(path)
         if ext == ".pdf":
             import pypdf
-            return "\n".join((pg.extract_text() or "") for pg in pypdf.PdfReader(path).pages)
+            try:
+                text = "\n".join((pg.extract_text() or "") for pg in pypdf.PdfReader(path).pages)
+            except Exception:  # e.g. a budget saved with print restrictions, which pypdf cannot open here
+                text = ""
+            return text if text.strip() else pdftotext(path)
         if ext == ".docx":
             import zipfile
             xml = zipfile.ZipFile(path).read("word/document.xml").decode("utf-8", "ignore")
@@ -405,6 +418,7 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
         if name in ("reference.yaml", "imports.yaml", "site.yaml", "merges.yaml"):
             continue
         doc = load_yaml(path)
+        checked = doc.get("checked") or dt.date(2026, 12, 6)  # files before 2026-12-21 carry no date
         for pr in doc.get("projects", []):
             if pr["id"] in project_ids:
                 raise BuildError(f"duplicate project {pr['id']}")
@@ -420,7 +434,7 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
                             raise BuildError(f"{pr['id']}: unknown jurisdiction {jid}")
                         con.execute("INSERT INTO project_service_areas VALUES (?,?,?,?)", [pr["id"], jid, cov, sa["source"]])
             for ev in pr["events"]:
-                insert_event(pr["id"], ev, "documented", "verified", dt.date(2026, 12, 6))
+                insert_event(pr["id"], ev, "documented", "verified", checked)
                 if ev.get("identifier") and ev["stage"] in ("contracted", "amended"):
                     curated_contracts.add(ev["identifier"])
             for cn, link in (pr.get("link_contracts") or {}).items():

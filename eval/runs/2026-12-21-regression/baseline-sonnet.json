@@ -1,0 +1,378 @@
+[
+  {
+    "doc_id": "D15",
+    "stage": "planned",
+    "buyer": "Albany County",
+    "product": "aerial imagery resolution upgrade",
+    "amount": 8000,
+    "amount_type": "estimate",
+    "passage": "in the amount of $8,000 toward the cost of imaging upgrades for the urbanized areas of Albany County",
+    "status": "verified",
+    "group": "albany-county-2017-ortho-upgrade",
+    "seller": "NYS ITS",
+    "date": "2017-02-13",
+    "date_type": "adopted",
+    "identifier": "Resolution 56 of 2017"
+  },
+  {
+    "doc_id": "D15",
+    "stage": "approved",
+    "buyer": "Albany County",
+    "product": "aerial imagery resolution upgrade",
+    "amount": 6200,
+    "amount_type": "contribution_ceiling",
+    "passage": "contribute funds in the amounts of $6,200 and $2,900 respectively",
+    "status": "verified",
+    "group": "albany-county-2017-ortho-upgrade",
+    "contributor": "Town of Bethlehem",
+    "date": "2017-02-13",
+    "date_type": "adopted",
+    "identifier": "Resolution 56 of 2017"
+  },
+  {
+    "doc_id": "D15",
+    "stage": "approved",
+    "buyer": "Albany County",
+    "product": "aerial imagery resolution upgrade",
+    "amount": 2900,
+    "amount_type": "contribution_ceiling",
+    "passage": "contribute funds in the amounts of $6,200 and $2,900 respectively",
+    "status": "verified",
+    "group": "albany-county-2017-ortho-upgrade",
+    "contributor": "City of Albany",
+    "date": "2017-02-13",
+    "date_type": "adopted",
+    "identifier": "Resolution 56 of 2017"
+  },
+  {
+    "doc_id": "D15",
+    "stage": "approved",
+    "buyer": "Albany County",
+    "product": "aerial imagery resolution upgrade",
+    "amount": 9100,
+    "amount_type": "budget_amendment",
+    "passage": "Increase Appropriation Account A8020.4 by $9,100",
+    "status": "verified",
+    "group": "albany-county-2017-ortho-upgrade",
+    "date": "2017-02-13",
+    "date_type": "adopted",
+    "identifier": "Resolution 56 of 2017"
+  },
+  {
+    "doc_id": "D07",
+    "stage": "planned",
+    "buyer": "Albany County",
+    "product": "aerial imagery resolution upgrade",
+    "amount": 41000,
+    "amount_type": "authorization_ceiling",
+    "passage": "agreement with New York State in the amount not to exceed $41,000",
+    "status": "verified",
+    "group": "albany-county-2021-ortho-upgrade",
+    "seller": "NYS ITS",
+    "date": "2021-01-27",
+    "date_type": "requested",
+    "identifier": "TMP-2272",
+    "also_in": [
+      {
+        "doc_id": "D08",
+        "passage_start": "The Department is seeking authorization"
+      },
+      {
+        "doc_id": "D06",
+        "passage_start": "WHEREAS, The Department of Economic Development"
+      }
+    ]
+  },
+  {
+    "doc_id": "D07",
+    "stage": "budgeted",
+    "buyer": "Albany County",
+    "product": "aerial imagery resolution upgrade",
+    "amount": 10000,
+    "amount_type": "appropriation",
+    "passage": "Albany County has budgeted $10,000 in the 2021 budget",
+    "status": "verified",
+    "group": "albany-county-2021-ortho-upgrade",
+    "date": "2021-01-27",
+    "date_type": "stated",
+    "identifier": "TMP-2272",
+    "also_in": [
+      {
+        "doc_id": "D08",
+        "passage_start": "Albany County has budgeted $10,000"
+      }
+    ]
+  },
+  {
+    "doc_id": "D06",
+    "stage": "approved",
+    "buyer": "Albany County",
+    "product": "aerial imagery resolution upgrade",
+    "amount": 9700,
+    "amount_type": "contribution_ceiling",
+    "passage": "up to the amount of $9,700  with the Town of Bethlehem",
+    "status": "verified",
+    "group": "albany-county-2021-ortho-upgrade",
+    "contributor": "Town of Bethlehem",
+    "date": "2021-03-08",
+    "date_type": "introduced",
+    "identifier": "Resolution 80 of 2021",
+    "also_in": [
+      {
+        "doc_id": "D07",
+        "passage_start": "In addition, the Towns of"
+      },
+      {
+        "doc_id": "D08",
+        "passage_start": "In addition, the Towns of"
+      }
+    ]
+  },
+  {
+    "doc_id": "D06",
+    "stage": "approved",
+    "buyer": "Albany County",
+    "product": "aerial imagery resolution upgrade",
+    "amount": 5950,
+    "amount_type": "contribution_ceiling",
+    "passage": "up to the amount of $5,950 with the City of Albany",
+    "status": "verified",
+    "group": "albany-county-2021-ortho-upgrade",
+    "contributor": "City of Albany",
+    "date": "2021-03-08",
+    "date_type": "introduced",
+    "identifier": "Resolution 80 of 2021",
+    "also_in": [
+      {
+        "doc_id": "D07",
+        "passage_start": "In addition, the Towns of"
+      },
+      {
+        "doc_id": "D08",
+        "passage_start": "In addition, the Towns of"
+      }
+    ]
+  },
+  {
+    "doc_id": "D06",
+    "stage": "approved",
+    "buyer": "Albany County",
+    "product": "aerial imagery resolution upgrade",
+    "amount": 15650,
+    "amount_type": "budget_amendment",
+    "passage": "Increase Appropriation Account A8020.4 by $15,650",
+    "status": "verified",
+    "group": "albany-county-2021-ortho-upgrade",
+    "date": "2021-03-08",
+    "date_type": "introduced",
+    "identifier": "Resolution 80 of 2021",
+    "also_in": [
+      {
+        "doc_id": "D09",
+        "passage_start": "A | 8020 | 4 | 4046"
+      },
+      {
+        "doc_id": "D07",
+        "passage_start": "Appropriation Amount: $15,650"
+      }
+    ]
+  },
+  {
+    "doc_id": "D01",
+    "stage": "planned",
+    "buyer": "Albany County",
+    "product": "aerial imagery resolution upgrade",
+    "amount": 41000,
+    "amount_type": "contribution_ceiling",
+    "passage": "Our county is therefore committing to provide funds to ITS up to the total amount of $41,000",
+    "status": "verified",
+    "group": "albany-county-2024-ortho-upgrade",
+    "seller": "NYS ITS",
+    "date": "2024-02-29",
+    "date_type": "signed"
+  },
+  {
+    "doc_id": "D03",
+    "stage": "planned",
+    "buyer": "Albany County",
+    "product": "aerial imagery resolution upgrade",
+    "amount": 41000,
+    "amount_type": "authorization_ceiling",
+    "passage": "agreement with New York State in the amount not to exceed $41,000",
+    "status": "verified",
+    "group": "albany-county-2024-ortho-upgrade",
+    "seller": "NYS ITS",
+    "date": "2024-09-06",
+    "date_type": "requested",
+    "identifier": "TMP-5876",
+    "also_in": [
+      {
+        "doc_id": "D02",
+        "passage_start": "The Department is seeking authorization"
+      }
+    ]
+  },
+  {
+    "doc_id": "D04",
+    "stage": "planned",
+    "buyer": "Albany County",
+    "product": "aerial imagery resolution upgrade",
+    "amount": 41000,
+    "amount_type": "contract_amount",
+    "passage": "agrees to pay the State a sum not to exceed $41,000",
+    "status": "verified",
+    "group": "albany-county-2024-ortho-upgrade",
+    "seller": "NYS ITS",
+    "identifier": "X000827"
+  },
+  {
+    "doc_id": "D05",
+    "stage": "approved",
+    "buyer": "Albany County",
+    "product": "aerial imagery resolution upgrade",
+    "amount": 41000,
+    "amount_type": "authorization_ceiling",
+    "passage": "enter into an agreement with the New York State Office of Information Technology  Services in an amount not to exceed $41,000 toward the cost of imaging upgrades",
+    "status": "verified",
+    "group": "albany-county-2024-ortho-upgrade",
+    "seller": "NYS ITS",
+    "date": "2024-11-12",
+    "date_type": "introduced",
+    "identifier": "Resolution 732 of 2024"
+  },
+  {
+    "doc_id": "D10",
+    "stage": "contracted",
+    "buyer": "NYS ITS",
+    "product": "orthoimagery and LIDAR services",
+    "amount": 7000000,
+    "amount_type": "contract_amount",
+    "passage": "\"Original Contract\",\"THE SANBORN MAP COMPANY INC\",\"Office of Information Technology Services\",\"C000567\",7000000,\"01/10/2020\",\"01/09/2025\",\"Orthoimagery and LIDAR services\",\"01/10/2020\"",
+    "status": "verified",
+    "group": "nys-its-c000567-ortho-lidar",
+    "vendor": "The Sanborn Map Company Inc",
+    "identifier": "C000567",
+    "date": "2020-01-10",
+    "date_type": "approved"
+  },
+  {
+    "doc_id": "D10",
+    "stage": "amended",
+    "buyer": "NYS ITS",
+    "product": "orthoimagery and LIDAR services",
+    "amount": 500000,
+    "amount_type": "amendment",
+    "passage": "\"Amendment\",\"THE SANBORN MAP COMPANY INC\",\"Office of Information Technology Services\",\"C000567\",500000,\"\",\"01/09/2026\",\"One year extension and contract value increase\",\"06/05/2025\"",
+    "status": "verified",
+    "group": "nys-its-c000567-ortho-lidar",
+    "vendor": "The Sanborn Map Company Inc",
+    "identifier": "C000567",
+    "date": "2025-06-05",
+    "date_type": "approved"
+  },
+  {
+    "doc_id": "D10",
+    "stage": "amended",
+    "buyer": "NYS ITS",
+    "product": "orthoimagery and LIDAR services",
+    "amount": 80000,
+    "amount_type": "amendment",
+    "passage": "\"Amendment\",\"THE SANBORN MAP COMPANY INC\",\"Office of Information Technology Services\",\"C000567\",80000,\"\",\"01/09/2027\",\"One year allowable renewal and contract value increase\",\"05/19/2026\"",
+    "status": "verified",
+    "group": "nys-its-c000567-ortho-lidar",
+    "vendor": "The Sanborn Map Company Inc",
+    "identifier": "C000567",
+    "date": "2026-05-19",
+    "date_type": "approved"
+  },
+  {
+    "doc_id": "D10",
+    "stage": "contracted",
+    "buyer": "NYS ITS",
+    "product": "statewide digital orthoimagery and LiDAR services",
+    "amount": 6500000,
+    "amount_type": "contract_amount",
+    "passage": "\"Original Contract\",\"THE SANBORN MAP COMPANY INC\",\"Office of Information Technology Services\",\"C000835\",6500000,\"03/16/2026\",\"09/15/2031\",\"Statewide digital orthoimagery and light detection and ranging services\",\"03/16/2026\"",
+    "status": "verified",
+    "group": "nys-its-c000835-ortho-lidar",
+    "vendor": "The Sanborn Map Company Inc",
+    "identifier": "C000835",
+    "date": "2026-03-16",
+    "date_type": "approved"
+  },
+  {
+    "doc_id": "D10",
+    "stage": "amended",
+    "buyer": "NYS DHSES",
+    "product": "digital orthoimagery services",
+    "amount": 1265500,
+    "amount_type": "amendment",
+    "passage": "\"Amendment\",\"THE SANBORN MAP COMPANY INC\",\"Office of Homeland Security and Emergency Services\",\"C002850\",1265500,\"\",\"06/30/2013\",\"Amend 1 yr./ Add $ to contract\",\"12/03/2012\"",
+    "status": "verified",
+    "group": "nys-dhses-c002850-orthoimagery",
+    "vendor": "The Sanborn Map Company Inc",
+    "identifier": "C002850",
+    "date": "2012-12-03",
+    "date_type": "approved"
+  },
+  {
+    "doc_id": "D10",
+    "stage": "amended",
+    "buyer": "NYS DHSES",
+    "product": "digital orthoimagery services",
+    "amount": 1317615.91,
+    "amount_type": "amendment",
+    "passage": "\"Amendment\",\"THE SANBORN MAP COMPANY INC\",\"Office of Homeland Security and Emergency Services\",\"C002850\",1317615.91,\"\",\"02/28/2014\",\"NYS DIGITAL ORTHOIMAGERY SERVICE\",\"08/28/2013\"",
+    "status": "verified",
+    "group": "nys-dhses-c002850-orthoimagery",
+    "vendor": "The Sanborn Map Company Inc",
+    "identifier": "C002850",
+    "date": "2013-08-28",
+    "date_type": "approved"
+  },
+  {
+    "doc_id": "D11",
+    "stage": "approved",
+    "buyer": "Warren County",
+    "product": "new aerial imagery, Spring 2022",
+    "amount": 86200,
+    "amount_type": "authorization_ceiling",
+    "passage": "for an amount not to exceed Eighty-Six Thousand Two Hundred Dollars\n($86,200)",
+    "status": "verified",
+    "group": "warren-county-2022-imagery",
+    "seller": "NYS ITS",
+    "date": "2021-12-17",
+    "date_type": "meeting",
+    "identifier": "Resolution 593 of 2021"
+  },
+  {
+    "doc_id": "D12",
+    "stage": "approved",
+    "buyer": "Warren County",
+    "product": "new aerial imagery, Spring 2023",
+    "amount": 86200,
+    "amount_type": "authorization_ceiling",
+    "passage": "for an amount not to exceed Eighty-Six Thousand\nTwo Hundred Dollars ($86,200)",
+    "status": "verified",
+    "group": "warren-county-2023-imagery",
+    "seller": "NYS ITS",
+    "date": "2022-09-16",
+    "date_type": "meeting",
+    "identifier": "Resolution 457 of 2022"
+  },
+  {
+    "doc_id": "D13",
+    "stage": "approved",
+    "buyer": "Warren County",
+    "product": "aerial imagery resolution upgrade",
+    "amount": 32000,
+    "amount_type": "authorization_ceiling",
+    "passage": "in an amount not to exceed\nThirty-Two Thousand Dollars ($32,000)",
+    "status": "verified",
+    "group": "warren-county-2026-ortho-upgrade",
+    "seller": "NYS Office of Technology Services",
+    "date": "2026-02-20",
+    "date_type": "meeting",
+    "identifier": "Resolution 86 of 2026"
+  }
+]
