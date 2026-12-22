@@ -96,6 +96,19 @@ def source_text_map():
     return out
 
 
+def excerpt_mismatches(sources, folder=None):
+    """Excerpt files whose first line names a saved file other than the one the registry lists for that
+    source. It means a source number was used twice (batch 4 reused two of Greene County's)."""
+    saved, bad = {s["source_id"]: s.get("sha256_16") for s in sources}, []
+    for path in sorted(glob.glob(os.path.join(folder or p("data", "text"), "*.txt"))):
+        sid = os.path.splitext(os.path.basename(path))[0]
+        with open(path) as f:
+            named = re.search(r"/([0-9a-f]{16})\.", f.readline())
+        if named and saved.get(sid) and named.group(1) != saved[sid]:
+            bad.append(f"{sid}: excerpt from {named.group(1)}, registry has {saved[sid]}")
+    return bad
+
+
 def pdftotext(path):
     """Second reader for PDFs (poppler), used only when pypdf gets nothing. Empty if it is not installed."""
     import shutil, subprocess
@@ -373,6 +386,8 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
 
     # registry
     sources = read_csv(p("registry", "sources.csv"))
+    if excerpt_mismatches(sources):
+        raise BuildError("excerpt files that belong to another source:\n  " + "\n  ".join(excerpt_mismatches(sources)))
     source_ids = set()
     for s in sources:
         if s["source_id"] in source_ids:

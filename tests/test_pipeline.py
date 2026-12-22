@@ -313,6 +313,17 @@ if __name__ == "__main__":
     unittest.main()
 
 
+class TestExcerptFiles(unittest.TestCase):
+    def test_reused_source_number_is_caught(self):
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "S-X-001.txt"), "w") as f:
+                f.write("# S-X-001: a budget, eval/runs/x/raw/aaaaaaaaaaaaaaaa.pdf\ntext\n")
+            right = [{"source_id": "S-X-001", "sha256_16": "aaaaaaaaaaaaaaaa"}]
+            wrong = [{"source_id": "S-X-001", "sha256_16": "bbbbbbbbbbbbbbbb"}]
+            self.assertEqual(B.excerpt_mismatches(right, d), [])
+            self.assertEqual(len(B.excerpt_mismatches(wrong, d)), 1)
+
+
 class TestBoundaryChecks(Base):
     def test_curated_place_that_disagrees_with_boundaries_fails(self):
         path = os.path.join(self.verified, "reference.yaml")

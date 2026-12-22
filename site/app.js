@@ -21,7 +21,7 @@ const AMOUNT_TYPE = {
 };
 
 function fmtDate(e) {
-  if (!e.event_date) return "date not stated";
+  if (!e.event_date) return e.deadline ? `responses due ${e.deadline}` : "date not stated";
   if (e.date_precision === "year") return e.event_date.slice(0, 4);
   if (e.date_precision === "month") return e.event_date.slice(0, 7);
   return e.event_date;
@@ -517,7 +517,7 @@ function renderDatabase() {
   });
   const order = { "Reviewed": 0, "Partly reviewed": 1, "Blocked by site rules": 2 };
   cs.sort((a, b) => (order[a.cov] ?? 3) - (order[b.cov] ?? 3) || b.bought - a.bought || R.places[a.cid].name.localeCompare(R.places[b.cid].name));
-  const searched = cs.filter((c) => c.types.length).length;
+  const searched = cs.filter((c) => /^(Reviewed|Partly)/.test(c.cov)).length;  // a blocked site does not count
   const covRows = cs.filter((c) => c.types.length || c.bought).map((c) => `<tr><td>${placeLink(c.cid)}</td><td><span class="badge ${coverageClass(c.cov)}">${esc(c.cov)}</span></td>
     <td>${esc([...new Set(c.types)].join("; ") || "None yet")}</td><td class="num">${c.bought}</td><td class="num">${c.leads}</td></tr>`).join("");
   const s = S_(st);
