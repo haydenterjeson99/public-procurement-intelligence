@@ -150,3 +150,19 @@ What failed
 
 Open questions worth a sentence
 - No Massachusetts record puts the contract reference and the flight on the same page. Is a match by company, account and month enough to show, if it is labeled?
+
+## For 2026-12-23 (New Jersey, batch 6)
+
+What the sources showed
+- Bergen County's Nearmap subscription went from $20,000 a year in 2020 to $27,326.30 in 2025.
+- Springfield paid Nearmap $24,000, then $26,280, then $28,645.20.
+- Orleans County agreed to nine years with EagleView at $39,140 a year. The county pays $10,000 and the towns pay the rest.
+- Oswego County set aside $131,000 for photos in 2022 and 2023.
+
+What failed
+- The tool that reads each site's rules had a bug. It turned away sites that allow us and opened 23 pages that do not. None of those pages is behind a published record.
+- New Jersey's statewide flights have no public price that I could find.
+- Clinton, Otsego and Herkimer had nothing from 2016 on.
+
+Open questions worth a sentence
+- Two counties marked as closed to us were open all along. How many other "nothing found" entries are really a tool problem?

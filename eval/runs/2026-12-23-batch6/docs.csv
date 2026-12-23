@@ -1,0 +1,18 @@
+doc_id,jurisdiction,path,extra_terms,note
+B6-01,"Bergen County, New Jersey",eval/runs/2026-12-23-batch6/bergen/raw/b983fb75ab1927a7.json.txt,Nearmap,"Resolution 692-20, 2020-10-07"
+B6-02,"Bergen County, New Jersey",eval/runs/2026-12-23-batch6/bergen/raw/07200820b0623303.json.txt,Nearmap,"Resolution 904-22, 2022-10-06"
+B6-03,"Bergen County, New Jersey",eval/runs/2026-12-23-batch6/bergen/raw/e6ed365813d76ecb.json.txt,Nearmap,"Resolution 1399-23, 2023-11-29"
+B6-04,"Bergen County, New Jersey",eval/runs/2026-12-23-batch6/bergen/raw/a023c7e310444641.json.txt,Nearmap,"Resolution 1439-24, 2024-12-04"
+B6-05,"Bergen County, New Jersey",eval/runs/2026-12-23-batch6/bergen/raw/9189a9d43f6e5364.json.txt,Nearmap,"Resolution 1527-25, 2025-11-12"
+B6-06,"Monmouth County, New Jersey",eval/runs/2026-12-23-batch6/monmouth/raw/e7b52a50ca2e331d.pdf,Nearmap,"Township of Aberdeen Resolution 2021-110"
+B6-07,"Ocean County, New Jersey",eval/runs/2026-12-23-batch6/ocean/raw/78fb9f55b6f20b47.pdf,Pictometry,"Board of Chosen Freeholders agenda, 2016-03-02"
+B6-08,State of New Jersey,eval/runs/2026-12-23-batch6/nj-state/raw/cec2fefb113147e2.pdf,,"Geospatial Forum minutes, 2019-10-02"
+B6-09,State of New Jersey,eval/runs/2026-12-23-batch6/nj-state/raw/7dd7ab98aefebe9e.pdf,,"Geospatial Forum minutes, 2019-12-04"
+B6-10,State of New Jersey,eval/runs/2026-12-23-batch6/nj-state/raw/e29d2b69ad9346bb.pdf,NV5,"Geospatial Forum agenda, 2026-03-05"
+B6-11,Orleans County,eval/runs/2026-12-23-batch6/orleans/raw/2f713517475d64cb.pdf,Pictometry,"Legislature minutes, 2026-01-27"
+B6-12,Orleans County,eval/runs/2026-12-23-batch6/orleans/raw/9d88fcde1701af1c.pdf,Pictometry,2021 adopted county budget
+B6-13,Oswego County,eval/runs/2026-12-23-batch6/oswego/raw/31f6f5bc4e76369f.pdf,Pictometry;ADOPTED BY VOICE VOTE ON JUNE 9,"Resolutions, 2022-06-09 (scan)"
+B6-14,Oswego County,eval/runs/2026-12-23-batch6/oswego/raw/1e4ea14977aa55e6.pdf,Pictometry,Capital Improvement Program 2024
+B6-15,"City of Springfield, Massachusetts",data/text/S-SPR-001.txt,,"Payment file, fiscal 2024"
+B6-16,"City of Springfield, Massachusetts",data/text/S-SPR-002.txt,,"Payment file, fiscal 2025"
+B6-17,"City of Springfield, Massachusetts",data/text/S-SPR-003.txt,,"Payment file, fiscal 2026"

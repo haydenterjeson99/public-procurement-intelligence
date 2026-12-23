@@ -1,0 +1,7 @@
+{
+ "https://www.herkimercountyny.gov": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /qdynamo/\nDisallow: /templates/\nSitemap: https://www.herkimercounty.org/sitemap.xml",
+  "read": "2026-12-23"
+ }
+}

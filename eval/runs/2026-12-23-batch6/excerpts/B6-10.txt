@@ -1,0 +1,58 @@
+# B6-10: State of New Jersey, eval/runs/2026-12-23-batch6/nj-state/raw/e29d2b69ad9346bb.pdf
+# 57 of 57 lines kept
+----- [excerpt from line 1] -----
+ 
+Register online: nj.gov/njgf 1 
+ 
+ 
+New Jersey Geospatial Forum General Meeting 
+Date Thursday, March 5, 2026 
+Time 10:00am to 12:00pm 
+Location In-person 
+NJ Office of Information Technology (NJOIT) 
+ITC Room 
+300 Riverview Plaza 
+Trenton, NJ 08611 (directions) 
+ 
+Virtual 
+Microsoft Teams 
+Agenda 
+Welcome 
+Executive Committee Announcements 
+Constituency Group Updates & Task Force Reports 
+Open Discussion & Announcements 
+Everyone is encouraged to bring a GIS issue or topic of discussion to the Forum meeting for the group to 
+consider. If you are uncomfortable raising the issue/topic at the meeting, please reach out to your 
+Executive Committee constituency group representative (EC Rep) prior to the meeting. Any 
+announcements should also be provided to your EC Rep ahead of the meeting if possible. 
+Scheduled Speakers & Presentations 
+USGS NGP NJ Project Updates and NV5 Deep Dive on the Statewide Orthoimagery Acquisition 
+Eliza Gross, National Map Liaison, USGS National Geospatial Program 
+Drew Meren, Senior Account Manager, NV5 Geospatial 
+USGS will provide updates on NJ's elevation and hydrography projects and discuss introductory 
+information about NJ's newest statewide orthoimagery acquisition. NV5 will do a deep dive on the 
+orthoimagery project and go into detail about the project specifications, imagery acquisition 
+requirements, ground control survey, orthoimagery production, and project deliverables, as well as key 
+differences between this acquisition and other aerial imaging options that are available. 
+  
+
+ 
+Register online: nj.gov/njgf 2 
+ 
+Future General Meeting Dates 
+Held in-person at the NJOIT ITC Room, 300 Riverview Plaza in Trenton (directions), as well as virtually via 
+Microsoft Teams, unless indicated otherwise, 10:00am to 12:00pm 
+Thursday, June 4, 2026 Lightning talks! at Rowan University in Glassboro, NJ 
+TBD at the 2026 Geospatial Professional Network Mid-Atlantic Chapter (GPN MAC) Conference 
+Thursday, December 3, 2026 
+Thursday, March 4, 2027 
+ 
+Future Executive Committee Meeting Dates 
+Held from 1:00pm to 2:30pm. Contact the NJGF Administrator for details. 
+ 
+Thursday, March 5, 2026 
+Thursday, June 4, 2026 
+Thursday, September 3, 2026 
+Thursday, November 12, 2026 
+Thursday, January 7, 2027 
+Thursday, March 4, 2027

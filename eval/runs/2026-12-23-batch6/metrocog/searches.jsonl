@@ -1,0 +1,3 @@
+{"at": "2026-12-23T08:07:44", "tool": "robots.txt", "url": "https://metrocogct.gov/robots.txt", "status": 200}
+{"at": "2026-12-23T08:07:45", "tool": "fetch", "url": "https://metrocogct.gov/wp-json/wp/v2/search?search=December%2022&per_page=20", "status": 200, "bytes": 4345, "robots": "allowed", "note": "Dec 22 2026 meeting: minutes posted?", "saved": "eval/runs/2026-12-23-batch6/metrocog/raw/56d56e85679197e8.json", "sha256_16": "56d56e85679197e8"}
+{"at": "2026-12-23T08:07:47", "tool": "fetch", "url": "https://metrocogct.gov/wp-json/wp/v2/media?per_page=30&orderby=date&order=desc", "status": 200, "bytes": 40295, "robots": "allowed", "note": "newest files", "saved": "eval/runs/2026-12-23-batch6/metrocog/raw/84cffb2fcb9ae18d.json", "sha256_16": "84cffb2fcb9ae18d"}

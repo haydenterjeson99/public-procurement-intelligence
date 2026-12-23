@@ -1,0 +1,7 @@
+{
+ "https://www.cumberlandcountynj.gov": {
+  "status": 200,
+  "text": "User-agent:*\r\nDisallow: /popup.aspx\r\nDisallow: /content/search.aspx\r\nDisallow: /QScendPublic/\r\nDisallow: /QscendPublic/\r\nDisallow: /qscendPublic/\r\nDisallow: /QScendpublic/\r\nDisallow: /Qscendpublic/\r\nDisallow: /qscendpublic/\r\nDisallow: /QCore/\r\nDisallow: /Qcore/\r\nDisallow: /qcore/\r\nDisallow: /QContent/\r\nDisallow: /Qcontent/\r\nDisallow: /qcontent/\r\nDisallow: /QAlert/\r\nDisallow: /Qalert/\r\nDisallow: /qalert/\r\nDisallow: /QScheduler/\r\nDisallow: /Qscheduler/\r\nDisallow: /qscheduler/\r\nDisallow: /QPolling/\r\nDisallow: /Qpolling/\r\nDisallow: /qpolling/\r\nDisallow: /QNotify/\r\nDisallow: /Qnotify/\r\nDisallow: /qnotify/\r\nDisallow: /QForms/\r\nDisallow: /Qforms/\r\nDisallow: /qforms/\r\nCrawl-delay: 15",
+  "read": "2026-12-23"
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "https://www.montgomerycountyny.gov": {
+  "status": 200,
+  "text": "User-agent: *\r\nAllow: / \r\nDisallow: /*?*  # Block any URL with query parameters",
+  "read": "2026-12-23"
+ }
+}

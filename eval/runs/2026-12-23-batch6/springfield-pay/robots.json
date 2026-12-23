@@ -1,0 +1,7 @@
+{
+ "https://www.springfield-ma.gov": {
+  "status": 200,
+  "text": "User-agent: *\nAllow: /code/\nAllow: /cos/\nAllow: /dpw/\nAllow: /elections/\nAllow: /finance/ \nDisallow: /finance/assessors/\nAllow: /fire/\nAllow: /hhs/\nAllow: /housing/\nAllow: /hr/\nAllow: /park/\nAllow: /planning/\nAllow: /police/ \nDisallow: /secure/\nDisallow: /typo3/\nDisallow: /packages/\nDisallow: /js/\nDisallow: /assessors/ \nDisallow: /cos/mayor/office-of-diversity-equity-inclusion\nDisallow: /cos/mayor/office-of-diversity-inclusion\nDisallow: /hhs/office-of-health-and-racial-equity\n\n",
+  "read": "2026-12-23"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "https://www.co.ocean.nj.us": {
+  "status": 200,
+  "text": "User-agent: *\r\nDisallow: /RCERoomBookingForm",
+  "read": "2026-12-23"
+ },
+ "https://thelakewoodscoop.com": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://thelakewoodscoop.com/wp-sitemap.xml\nDisallow: /wp-content/plugins/vimeography/lib/shared/assets/\n",
+  "read": "2026-12-23"
+ },
+ "https://co.ocean.nj.us": {
+  "status": 200,
+  "text": "User-agent: *\r\nDisallow: /RCERoomBookingForm",
+  "read": "2026-12-23"
+ },
+ "https://tax.co.ocean.nj.us": {
+  "status": 404,
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "http://www.co.ocean.nj.us": {
+  "status": 200,
+  "text": "User-agent: *\r\nDisallow: /RCERoomBookingForm",
+  "read": "2026-12-23"
+ }
+}

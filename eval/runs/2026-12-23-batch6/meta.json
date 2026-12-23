@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-23",
+ "names": {
+  "bergen": "Bergen County, New Jersey",
+  "monmouth": "Monmouth County, New Jersey",
+  "ocean": "Ocean County, New Jersey",
+  "nj-state": "State of New Jersey",
+  "nj-ledger": "State of New Jersey (payment totals)",
+  "orleans": "Orleans County",
+  "oswego": "Oswego County",
+  "clinton": "Clinton County",
+  "otsego": "Otsego County",
+  "herkimer": "Herkimer County",
+  "montgomery": "Montgomery County",
+  "delaware": "Delaware County",
+  "worcester": "City of Worcester, Massachusetts",
+  "springfield": "City of Springfield, Massachusetts",
+  "springfield-pay": "City of Springfield, Massachusetts (payment files)",
+  "quincy": "City of Quincy, Massachusetts",
+  "metrocog": "MetroCOG (Greater Bridgeport Planning Region), Connecticut",
+  "commbuys": "Commonwealth of Massachusetts (bid board)"
+ },
+ "models": {
+  "discovery": "sonnet",
+  "baseline": "sonnet",
+  "check": "opus"
+ },
+ "prompt_versions": {
+  "discovery": "v2.4",
+  "baseline": "baseline.md 2026-12-23 (above-described terms)",
+  "check": "v1.2"
+ },
+ "tokens": {
+  "otsego": 310255,
+  "bergen": 126921,
+  "delaware": 131311,
+  "quincy": 334901,
+  "ocean": 135083,
+  "nj-state": 177512,
+  "montgomery": 166223,
+  "herkimer": 131528,
+  "monmouth": 146054,
+  "springfield": 175958,
+  "worcester": 142377,
+  "clinton": 133127,
+  "orleans": 182774,
+  "oswego": 184054,
+  "baseline": 109866,
+  "check": 172431
+ },
+ "minutes": {
+  "baseline": 0.7,
+  "check": 1.8,
+  "oswego": 8.4
+ },
+ "loaded": {
+  "Bergen County, New Jersey": 5,
+  "Monmouth County, New Jersey": 1,
+  "Ocean County, New Jersey": 1,
+  "State of New Jersey": 2,
+  "Orleans County": 2,
+  "Oswego County": 1,
+  "City of Springfield, Massachusetts": 3
+ },
+ "new_purchases": {
+  "Bergen County, New Jersey": 1,
+  "Monmouth County, New Jersey": 1,
+  "Ocean County, New Jersey": 1,
+  "State of New Jersey": 2,
+  "Orleans County": 2,
+  "Oswego County": 1,
+  "Clinton County": 0,
+  "Otsego County": 0,
+  "Herkimer County": 0,
+  "Montgomery County": 0,
+  "Delaware County": 0,
+  "City of Worcester, Massachusetts": 0,
+  "City of Springfield, Massachusetts": 1,
+  "City of Quincy, Massachusetts": 0
+ },
+ "notes": {
+  "orleans": "reopened after the robots.txt fix",
+  "oswego": "reopened after the robots.txt fix",
+  "otsego": "tokens include the restart after the robots.txt fix",
+  "quincy": "tokens include the restart after the robots.txt fix"
+ }
+}

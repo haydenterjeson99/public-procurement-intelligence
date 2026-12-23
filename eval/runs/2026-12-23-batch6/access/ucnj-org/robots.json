@@ -1,0 +1,7 @@
+{
+ "https://ucnj.org": {
+  "status": 200,
+  "text": "Sitemap: https://ucnj.org/sitemap.xml\nSitemap: https://ucnj.org/news-sitemap.xml\nUser-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\n",
+  "read": "2026-12-23"
+ }
+}

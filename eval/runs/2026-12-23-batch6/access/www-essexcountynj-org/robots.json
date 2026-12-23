@@ -1,0 +1,7 @@
+{
+ "https://www.essexcountynj.org": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nCrawl-delay: 10\n\n# START WPFORMS BLOCK\n# ---------------------------\nUser-agent: *\nDisallow: /wp-content/uploads/wpforms/\n# ---------------------------\n# END WPFORMS BLOCK\nCrawl-delay: 10",
+  "read": "2026-12-23"
+ }
+}

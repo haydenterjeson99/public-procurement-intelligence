@@ -1,0 +1,29 @@
+# B6-02: Bergen County, New Jersey, eval/runs/2026-12-23-batch6/bergen/raw/07200820b0623303.json.txt
+# 27 of 27 lines kept
+----- [excerpt from line 1] -----
+..Title
+Planning and Engineering
+Meeting Date: 10/6/2022
+Purpose: Authorize Contract Renewal with NearMap U.S., Inc. to Provide Imagery for Geographic Information System (GIS)
+Dollar Amount: $22,000.00  NOT TO EXCEED
+Account No.:	 04-215-20-11-1900-486  CAPITAL
+Requisition No.: 249430 
+Vendor No.: 26071
+Name: NearMap U.S. Inc.
+Address: 10897 South River Front Parkway, Suite 150, Jordan, UT 84095
+Prepared By: JAF:sa
+
+..body
+BERGEN COUNTY
+BOARD OF COUNTY COMMISSIONERS
+RESOLUTION
+
+WHEREAS, the County of Bergen maintains a Geographic Information System (GIS) to serve various departments with GIS data and mapping needs; and
+
+WHEREAS, the County of Bergen entered into a contract with NearMap on October 7, 2020, Resolution No. 692-20; and
+
+WHEREAS, a renewal of the contract is necessary to update geo-referenced ortho and oblique aerial images, an important component of GIS system; and
+
+WHEREAS, the Department of Planning and Engineering has done comprehensive research and consultation with the NJ Office of GIS and determined the NearMap U.S. Inc. product and services to be state of art and cost effective.
+
+NOW, THEREFORE, BE IT RESOLVED, that NearMap aerial imagery as detailed in vendor's proposal be acquired by the County for the cost of $22,000.00.

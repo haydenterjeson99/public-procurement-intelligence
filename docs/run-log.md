@@ -190,3 +190,16 @@ What was done:
 5. MetroCOG's December 22, 2026 meeting page has the agenda only. The vote and price for the 2027 flight are not posted (L-029 stays open).
 6. The weekly bid check also searches CTsource. A run started by hand on 2026-12-23 passed. Staff phone numbers and emails are removed before a snapshot is saved.
 7. The New York payment note no longer lists county spending as if it were the state's Open Book payments.
+
+## 2026-12-23: New Jersey, batch 6, the robots.txt fix, the Massachusetts bid site
+
+Model: Claude Opus 5.6 (main session); discovery and extraction subagents on `sonnet`, the check on `opus`. Hayden approved the four-step batch.
+
+What was done:
+1. New Jersey: Census boundaries (21 counties, 564 municipalities), the 2020 and 2025 statewide flights, and Bergen, Monmouth and Ocean counties. No statewide price was found. The state's yearly payment totals show none tied to imagery.
+2. A bug in `tools/fetch.py`: Python's robots.txt reader ignores wildcard rules. It had wrongly refused PDFs on Revize-hosted sites (Oswego, Orleans, Otsego, Quincy) and wrongly allowed 23 pages that the sites' rules refuse: 16 on montgomerycountyny.gov, 4 on jeffersoncountyny.gov and 3 on finance.quincyma.gov. None of the 23 backs a published record. The 16 Montgomery copies were deleted. The tool now follows RFC 9309, with tests, and every past fetch was rechecked.
+3. Oswego (batch 4) and Orleans (batch 5) were reopened, and both had purchases.
+4. Clinton, Otsego, Herkimer, Montgomery and Delaware counties: no purchase loaded. Worcester and Quincy: none loaded. Springfield: three Nearmap payments.
+5. The weekly bid check reads the titles of all open bids on COMMBUYS. A run started by hand on 2026-12-23 passed; 802 bids read, none for imagery.
+6. MetroCOG's vote and price for the 2027 flight are still not posted (L-029 stays open). New leads L-048 to L-056.
+7. A budget line that is money coming in is now labeled "Income expected in a budget".

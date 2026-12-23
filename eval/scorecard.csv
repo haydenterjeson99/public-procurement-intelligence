@@ -43,7 +43,7 @@ date,batch,jurisdiction,role,model,prompt_version,searches,fetches,blocked,rule_
 2026-12-21,2026-12-21-batch3,all (batch total),check,opus,v1.1,,,,,,,,,,,,,,121580,0.6,tokens and time for the whole batch
 2026-12-22,2026-12-22-batch4,State of Connecticut,discovery,sonnet,v2.3,0,16,0,0,0,0.0,0,,,,,,1,,,"main session; statewide contract and 11 payments loaded from the state ledger, not through extraction"
 2026-12-22,2026-12-22-batch4,"Town of Greenwich, Connecticut",discovery,sonnet,v2.3,13,31,1,0,11,0.25,0,,,,,,3,155034,12.1,budget figures only
-2026-12-22,2026-12-22-batch4,Jefferson County,discovery,sonnet,v2.3,6,35,1,0,0,0.0,0,,,,,,0,144700,11.2,nothing found in what was read
+2026-12-22,2026-12-22-batch4,Jefferson County,discovery,sonnet,v2.3,6,35,1,4,0,0.0,0,,,,,,0,144700,11.2,nothing found in what was read; rule breaks found when the robots.txt reader was fixed on 2026-12-23
 2026-12-22,2026-12-22-batch4,"MetroCOG (Greater Bridgeport Planning Region), Connecticut",discovery,sonnet,v2.3,5,92,0,0,8,0.08,1,,,,,,3,154048,9.0,regional flight every three years; contributor shares and a reported $20000 payment kept in notes
 2026-12-22,2026-12-22-batch4,"Naugatuck Valley Council of Governments, Connecticut",discovery,sonnet,v2.3,6,54,0,0,2,0.03,0,,,,,,0,160732,8.9,nothing with an amount
 2026-12-22,2026-12-22-batch4,Oswego County,discovery,sonnet,v2.3,9,21,2,0,2,0.07,0,,,,,,0,131681,1.9,"documents on a host that refuses AI tools; software and flights named, no price"
@@ -87,3 +87,37 @@ date,batch,jurisdiction,role,model,prompt_version,searches,fetches,blocked,rule_
 2026-12-23,2026-12-23-batch5,Wyoming County,baseline,sonnet,baseline.md background-clause rule,,,,,,,,6,1,,,,,,,
 2026-12-23,2026-12-23-batch5,all (batch total),baseline,sonnet,baseline.md background-clause rule,,,,,,,,,,,,,,156766,1.2,tokens and time for the whole batch
 2026-12-23,2026-12-23-batch5,all (batch total),check,opus,v1.1,,,,,,,,,,,,,,170020,1.6,tokens and time for the whole batch
+2026-12-23,2026-12-23-batch6,"Bergen County, New Jersey",discovery,sonnet,v2.4,5,24,0,0,6,0.21,0,,,,,,1,126921,,
+2026-12-23,2026-12-23-batch6,Clinton County,discovery,sonnet,v2.4,5,34,0,0,0,0.0,3,,,,,,0,133127,,
+2026-12-23,2026-12-23-batch6,Commonwealth of Massachusetts (bid board),discovery,sonnet,v2.4,0,2,0,0,0,0.0,0,,,,,,,,,
+2026-12-23,2026-12-23-batch6,Delaware County,discovery,sonnet,v2.4,16,14,1,0,0,0.0,0,,,,,,0,131311,,
+2026-12-23,2026-12-23-batch6,Herkimer County,discovery,sonnet,v2.4,6,33,0,0,0,0.0,5,,,,,,0,131528,,
+2026-12-23,2026-12-23-batch6,"MetroCOG (Greater Bridgeport Planning Region), Connecticut",discovery,sonnet,v2.4,0,2,0,0,0,0.0,0,,,,,,,,,
+2026-12-23,2026-12-23-batch6,"Monmouth County, New Jersey",discovery,sonnet,v2.4,13,18,0,0,2,0.06,0,,,,,,1,146054,,
+2026-12-23,2026-12-23-batch6,Montgomery County,discovery,sonnet,v2.4,4,33,1,16,1,0.03,1,,,,,,0,166223,,rule breaks found when the robots.txt reader was fixed on 2026-12-23
+2026-12-23,2026-12-23-batch6,State of New Jersey (payment totals),discovery,sonnet,v2.4,0,3,0,0,0,0.0,0,,,,,,,,,
+2026-12-23,2026-12-23-batch6,State of New Jersey,discovery,sonnet,v2.4,9,28,0,0,7,0.19,0,,,,,,2,177512,,
+2026-12-23,2026-12-23-batch6,"Ocean County, New Jersey",discovery,sonnet,v2.4,12,23,0,0,1,0.03,0,,,,,,1,135083,,
+2026-12-23,2026-12-23-batch6,Orleans County,discovery,sonnet,v2.4,2,35,0,0,9,0.24,0,,,,,,2,182774,,reopened after the robots.txt fix
+2026-12-23,2026-12-23-batch6,Oswego County,discovery,sonnet,v2.4,2,32,0,0,3,0.09,11,,,,,,1,184054,8.4,reopened after the robots.txt fix
+2026-12-23,2026-12-23-batch6,Otsego County,discovery,sonnet,v2.4,5,43,2,0,0,0.0,0,,,,,,0,310255,,tokens include the restart after the robots.txt fix
+2026-12-23,2026-12-23-batch6,"City of Quincy, Massachusetts",discovery,sonnet,v2.4,10,38,3,3,0,0.0,1,,,,,,0,334901,,tokens include the restart after the robots.txt fix; rule breaks found when the robots.txt reader was fixed on 2026-12-23
+2026-12-23,2026-12-23-batch6,"City of Springfield, Massachusetts",discovery,sonnet,v2.4,11,26,0,0,5,0.14,0,,,,,,1,175958,,
+2026-12-23,2026-12-23-batch6,"City of Springfield, Massachusetts (payment files)",discovery,sonnet,v2.4,0,7,0,0,0,0.0,0,,,,,,,,,
+2026-12-23,2026-12-23-batch6,"City of Worcester, Massachusetts",discovery,sonnet,v2.4,9,24,4,0,1,0.03,0,,,,,,0,142377,,
+2026-12-23,2026-12-23-batch6,"Bergen County, New Jersey",check,opus,v1.2,,,,,,,,5,0,0,0,5,,,,
+2026-12-23,2026-12-23-batch6,"Bergen County, New Jersey",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,5,0,,,,,,,
+2026-12-23,2026-12-23-batch6,"City of Springfield, Massachusetts",check,opus,v1.2,,,,,,,,3,0,0,0,3,,,,
+2026-12-23,2026-12-23-batch6,"City of Springfield, Massachusetts",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,3,0,,,,,,,
+2026-12-23,2026-12-23-batch6,"Monmouth County, New Jersey",check,opus,v1.2,,,,,,,,1,0,0,0,1,,,,
+2026-12-23,2026-12-23-batch6,"Monmouth County, New Jersey",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,1,0,,,,,,,
+2026-12-23,2026-12-23-batch6,"Ocean County, New Jersey",check,opus,v1.2,,,,,,,,1,0,1,0,1,,,,
+2026-12-23,2026-12-23-batch6,"Ocean County, New Jersey",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,1,0,,,,,,,
+2026-12-23,2026-12-23-batch6,Orleans County,check,opus,v1.2,,,,,,,,2,0,0,0,2,,,,
+2026-12-23,2026-12-23-batch6,Orleans County,baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,2,0,,,,,,,
+2026-12-23,2026-12-23-batch6,Oswego County,check,opus,v1.2,,,,,,,,2,0,0,1,1,,,,
+2026-12-23,2026-12-23-batch6,Oswego County,baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,2,0,,,,,,,
+2026-12-23,2026-12-23-batch6,State of New Jersey,check,opus,v1.2,,,,,,,,3,0,1,0,2,,,,
+2026-12-23,2026-12-23-batch6,State of New Jersey,baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,3,0,,,,,,,
+2026-12-23,2026-12-23-batch6,all (batch total),baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,,,,,,,109866,0.7,tokens and time for the whole batch
+2026-12-23,2026-12-23-batch6,all (batch total),check,opus,v1.2,,,,,,,,,,,,,,172431,1.8,tokens and time for the whole batch

@@ -1,0 +1,22 @@
+{
+ "https://www.commbuys.com": {
+  "status": 200,
+  "text": "# Don't allow web crawlers to index Craft\nUser-agent: *\nDisallow: /craft\n",
+  "read": "2026-12-23"
+ },
+ "https://periscopeholdings.com:443": {
+  "status": 200,
+  "text": "# Don't allow web crawlers to index Craft\nUser-agent: *\nDisallow: /craft\n",
+  "read": "2026-12-23"
+ },
+ "https://www.periscopeholdings.com:443": {
+  "status": 200,
+  "text": "# Don't allow web crawlers to index Craft\nUser-agent: *\nDisallow: /craft\n",
+  "read": "2026-12-23"
+ },
+ "https://www.periscopeholdings.com": {
+  "status": 200,
+  "text": "# Don't allow web crawlers to index Craft\nUser-agent: *\nDisallow: /craft\n",
+  "read": "2026-12-23"
+ }
+}

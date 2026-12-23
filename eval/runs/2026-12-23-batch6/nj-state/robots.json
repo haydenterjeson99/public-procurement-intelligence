@@ -1,0 +1,27 @@
+{
+ "https://www.nj.gov": {
+  "status": 200,
+  "text": "User-agent: *\nAllow: /Support/agriculture/\nAllow: /Support/agriculture\nAllow: /Support/nj/\nAllow: /Support/nj\nDisallow: /cgi-bin/homelandsecurity/\nDisallow: /cgi-bin/dobi/licenseesearch/\nDisallow: /cgi-bin/consumeraffairs/search/\nDisallow: /cgi-bin/state/\nDisallow: /Support/\nDisallow: /treasury/treasdocuments/\nDisallow: /highereducation/higheddocs/\nDisallow: /oag/secure-pdf/",
+  "read": "2026-12-23"
+ },
+ "https://njgin.nj.gov": {
+  "status": 404,
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "https://www.njstart.gov": {
+  "status": 200,
+  "text": "# Don't allow web crawlers to index Craft\nUser-agent: *\nDisallow: /craft\n",
+  "read": "2026-12-23"
+ },
+ "http://njgin.nj.gov": {
+  "status": 404,
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "https://geoapps.nj.gov": {
+  "status": 404,
+  "text": "",
+  "read": "2026-12-23"
+ }
+}

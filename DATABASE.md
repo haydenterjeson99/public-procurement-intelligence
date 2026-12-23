@@ -26,7 +26,7 @@ The database is rebuilt from scratch on every run, from files committed here:
 1. Hand-checked facts with quotes: `data/verified/<county>.yaml`.
 2. Rules for importing state data: `data/verified/imports.yaml`, applied to dated snapshots in `data/snapshots/` (Open Book exports and pages, Connecticut's and Massachusetts's payment ledgers).
 3. The source, search and lead registries: `registry/*.csv`.
-4. Places: `data/boundaries/` (New York from the state's civil boundaries, Connecticut and Massachusetts from the Census Bureau). `pipeline/states.yaml` lists the states and which are live.
+4. Places: `data/boundaries/` (New York from the state's civil boundaries, Connecticut, Massachusetts and New Jersey from the Census Bureau). `pipeline/states.yaml` lists the states and which are live.
 
 `pipeline/build.py` loads these into DuckDB (`schema/schema.sql`), checks every quoted passage against the source text, and writes three things: the DuckDB file, the CSVs in `data/export/`, and the map's data in `site/data/`.
 

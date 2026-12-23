@@ -1,0 +1,6 @@
+{"at": "2026-12-23T08:00:27", "tool": "robots.txt", "url": "https://www.commbuys.com/robots.txt", "status": 200}
+{"at": "2026-12-23T08:00:32", "tool": "fetch", "url": "https://www.commbuys.com/bso/view/search/external/advancedSearchBid.xhtml?openBids=true", "status": 200, "bytes": 669508, "robots": "allowed", "note": "open bids list", "saved": "eval/runs/2026-12-23-batch6/commbuys/raw/7056d8b653303631.xhtml", "sha256_16": "7056d8b653303631"}
+{"at": "2026-12-23T08:00:33", "tool": "robots.txt", "url": "https://periscopeholdings.com:443/robots.txt", "status": 200}
+{"at": "2026-12-23T08:00:34", "tool": "robots.txt", "url": "https://www.periscopeholdings.com:443/robots.txt", "status": 200}
+{"at": "2026-12-23T08:00:34", "tool": "robots.txt", "url": "https://www.periscopeholdings.com/robots.txt", "status": 200}
+{"at": "2026-12-23T08:00:34", "tool": "fetch", "url": "https://www.commbuys.com/robots.txt", "status": 200, "bytes": 73, "robots": "allowed", "note": "rules", "saved": "eval/runs/2026-12-23-batch6/commbuys/raw/9450bca75282296a.txt", "sha256_16": "9450bca75282296a"}

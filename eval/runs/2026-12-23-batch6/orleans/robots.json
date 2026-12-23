@@ -1,0 +1,12 @@
+{
+ "https://www.orleanscountyny.gov": {
+  "status": 404,
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "https://cms9files.revize.com": {
+  "status": 200,
+  "text": "User-agent: FacebookBot\r\nAllow: /\r\n\r\nUser-agent: facebookexternalhit\r\nAllow: /\r\n\r\nUser-agent: facebookcatalog/1.0\r\nAllow: /\r\n\r\nUser-agent: LinkedInBot/1.0\r\nAllow: /\r\n\r\nUser-agent: Twitterbot\r\nAllow: /\r\n\r\nUser-agent: *\r\nAllow: /*.pdf$\r\nAllow: /*.DOC$\r\nAllow: /*.DOCX$\r\nAllow: /*.PPT$\r\nAllow: /*.PPTX$\r\nDisallow: /",
+  "read": "2026-12-23"
+ }
+}

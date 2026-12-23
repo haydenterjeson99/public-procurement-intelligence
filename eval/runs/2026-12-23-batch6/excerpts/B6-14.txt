@@ -1,0 +1,56 @@
+# B6-14: Oswego County, eval/runs/2026-12-23-batch6/oswego/raw/1e4ea14977aa55e6.pdf
+# 53 of 1663 lines kept
+----- [excerpt from line 1210] -----
+Description: This project provides the funding necessary to replace the entire superstructure and partially reconstruct the concrete subst ructures 
+of the Parker Road Bridge over Scriba Creek located in the Town of Constantia BIN 3208740 
+Authorization: Resolution No. 038, February 2022 
+Authorization Level: $350,000 
+Source of Funds: CR#16 
+Status: Project is complete.  Closed March 2023 Resolution No. 74 
+ 
+ 
+ 
+Project: Buildings and Grounds Vehicles – CP#E0122 
+2023-2024 CLOSED CAPITAL PROJECTS  
+31 
+ 
+Department: Buildings and Grounds 
+Description: This project provides the funding necessary to replace the 2014 Dodge Caravan, a 2006 Chevrolet Pickup Truck with snowplow and a 
+Bobcat Skid Steer. These vehicle replacements were included in the Buildings and Grounds 5-year plan. 
+Authorization: Resolution No. 041, February 2022 - $80,000 
+ Resolution No. 099, April 2022 - $55,000 
+ Resolution No. 313, November 2022 - $2,500 
+Authorization Level: $137,500   
+Source of Funds  CR#146  
+Status: Project is complete. Closed March 2024 Resolution No. 80 
+ 
+ 
+ 
+Project: Pictometry Digital Imagery – CP#T0222 
+Department: Multiple Departments   
+Description: This project provides the funding necessary for updated digital aerial photography images in 2022 and 2023, which is used by multiple 
+county departments, local municipalities, and the general public through technology interfaces.  
+Authorization: Resolution No. 131, June 2022 
+Authorization Level: $131,000 
+Source of Funds: CR#145 
+Status: Project is complete. Closed March 2024 Resolution No. 80 
+ 
+ 
+ 
+Project: Central Services Backup Storage – CP#T0422   
+Department: Information Technology – Central Services 
+Description: This project provides the funding necessary to upgrade the County’s disaster recovery related server backup storage infrastructure, 
+including enhanced security mechanisms to guard against contemporary and evolving cybersecurity threats.    
+Authorization: Resolution No. 314, November 2022  
+Authorization Level: $50,000 
+Source of Funds: CR#145   
+Status: Project is complete.  Closed March 2023 Resolution No. 74  
+ 
+ 
+Project: Airport HVAC Replacement – CP#0723   
+Department: Airport 
+Description: This project provides the funding necessary to upgrade the HVAC unit at the Oswego County Airport-Diner Area.  
+2023-2024 CLOSED CAPITAL PROJECTS  
+32 
+ 
+Authorization: Resolution No. 233, July 2023

@@ -1,0 +1,7 @@
+{
+ "https://www.camdencounty.com": {
+  "status": 200,
+  "text": "crawl-delay: 10\r\n\r\nUser-agent: *\r\nDisallow: /events/\r\nDisallow: /event/\r\nDisallow: /*?*\r\nDisallow: /wp-admin/\r\nAllow: /wp-admin/admin-ajax.php\r\n\r\nUser-agent: SemrushBot\r\nDisallow: /\r\n\r\nUser-agent: Googlebot\r\nDisallow: /*?*\r\nAllow: /events/*\r\nAllow: /event/*\r\n\r\nUser-agent: GPTBot\r\nDisallow: /\r\n\r\nSitemap: http://www.camdencounty.com/sitemap_index.xml\r\n",
+  "read": "2026-12-23"
+ }
+}

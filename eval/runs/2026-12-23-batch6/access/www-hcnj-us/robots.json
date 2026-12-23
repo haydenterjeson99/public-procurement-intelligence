@@ -1,0 +1,7 @@
+{
+ "https://www.hcnj.us": {
+  "status": 200,
+  "text": "User-agent: *\r\nDisallow: /wp-admin/\r\nAllow: /wp-admin/admin-ajax.php\r\n\r\nSitemap: https://www.hcnj.us/sitemap_index.xml",
+  "read": "2026-12-23"
+ }
+}

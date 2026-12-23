@@ -1,0 +1,42 @@
+{
+ "https://mma.org": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /wp-content/uploads/wc-logs/\nDisallow: /wp-content/uploads/woocommerce_transient_files/\nDisallow: /wp-content/uploads/woocommerce_uploads/\nDisallow: /*?add-to-cart=\nDisallow: /*?*add-to-cart=\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nCrawl-delay: 10\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://www.mma.org/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+  "read": "2026-12-23"
+ },
+ "https://www.mma.org": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /wp-content/uploads/wc-logs/\nDisallow: /wp-content/uploads/woocommerce_transient_files/\nDisallow: /wp-content/uploads/woocommerce_uploads/\nDisallow: /*?add-to-cart=\nDisallow: /*?*add-to-cart=\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nCrawl-delay: 10\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://www.mma.org/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+  "read": "2026-12-23"
+ },
+ "https://www.quincyma.gov": {
+  "status": 404,
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "https://cms7files1.revize.com": {
+  "status": 200,
+  "text": "User-agent: FacebookBot\r\nAllow: /\r\n\r\nUser-agent: facebookexternalhit\r\nAllow: /\r\n\r\nUser-agent: facebookcatalog/1.0\r\nAllow: /\r\n\r\nUser-agent: LinkedInBot/1.0\r\nAllow: /\r\n\r\nUser-agent: Twitterbot\r\nAllow: /\r\n\r\nUser-agent: *\r\nAllow: /*.pdf$\r\nAllow: /*.DOC$\r\nAllow: /*.DOCX$\r\nAllow: /*.PPT$\r\nAllow: /*.PPTX$\r\nDisallow: /",
+  "read": "2026-12-23"
+ },
+ "https://finance.quincyma.gov": {
+  "status": 200,
+  "text": "User-agent: *\nAllow: /favicon.ico\nAllow: /images/favicon.ico\nAllow: /images/favicon240x240.png\nAllow: /images/favicon144x144.png\n\nUser-agent: *\nCrawl-delay: 10\nDisallow: */~/*\nDisallow: /download/*\nDisallow: /ajax/*\nDisallow: /csv/*\nDisallow: /pdf/*\nDisallow: /print/*\n",
+  "read": "2026-12-23"
+ },
+ "https://projects.constructconnect.com": {
+  "status": 200,
+  "text": "User-agent: *\n\nSitemap: https://projects.constructconnect.com/hubfs/sitemap/daily_sitemap_index.xml\nDisallow: /_hcms/preview/\nDisallow: /hs/manage-preferences/\nDisallow: /hs/preferences-center/\nDisallow: /*?*hs_preview=*\nDisallow: /*?*hsCacheBuster=*\n",
+  "read": "2026-12-23"
+ },
+ "https://quincyma.mapgeo.io": {
+  "status": 200,
+  "text": "# http://www.robotstxt.org\nUser-agent: *\nDisallow:\n",
+  "read": "2026-12-23"
+ },
+ "https://www3.epa.gov": {
+  "status": "<urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1129)>",
+  "text": null,
+  "read": "2026-12-23"
+ }
+}

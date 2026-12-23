@@ -1,0 +1,7 @@
+{
+ "https://www.co.ocean.nj.us": {
+  "status": 200,
+  "text": "User-agent: *\r\nDisallow: /RCERoomBookingForm",
+  "read": "2026-12-23"
+ }
+}
