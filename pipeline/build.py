@@ -178,7 +178,15 @@ def ma_ledger_row(r):
             "passage": " | ".join(r[k] for k in ("vendor", "department", "appropriation_name", "object_code", "encumbrance_id", "payment_id", "date", "amount"))}
 
 
-LEDGER_FORMATS = {"ct": ct_ledger_row, "ma": ma_ledger_row}
+def vt_ledger_row(r):
+    """Vermont lists payments by quarter and purpose, with no payment or contract number, so a row is named by its quarter and amount."""
+    q, amt = r["qtrending"][:10], f"{float(r['amt']):.2f}"
+    return {"id": f"{q}-{amt}", "contract": None, "paid": float(amt) > 0, "date": q,
+            "notes": f"Paid in the quarter ending {q}. The state lists the purpose as \"{r['description']}\".",
+            "passage": " | ".join(r[k] for k in ("qtrending", "govtunit", "vendor", "description", "account", "amt"))}
+
+
+LEDGER_FORMATS = {"ct": ct_ledger_row, "ma": ma_ledger_row, "vt": vt_ledger_row}
 
 
 # ---------- build ----------
@@ -311,8 +319,8 @@ def load_census_places(st):
             raise BuildError(f"{st}: boundary IDs are not unique")
         return rows, within, meta, feats
     base = lambda pr: pr["BASENAME"].replace(" city (balance)", "")
-    place_kind = lambda pr: "borough" if pr["NAME"].endswith("borough") else "city"
-    label = {"city": "City of {}", "borough": "Borough of {}", "town": "Town of {}"}
+    place_kind = lambda pr: next((k for k in ("borough", "village") if pr["NAME"].endswith(k)), "city")
+    label = {"city": "City of {}", "borough": "Borough of {}", "town": "Town of {}", "village": "Village of {}"}
     shared = {pr["BASENAME"] for pr in (f["properties"] for f in layer["subdivisions"]) if pr["FUNCSTAT"] in ("C", "F")}
     by_base = {base(f["properties"]): place_kind(f["properties"]) for f in layer["places"]}
     # 14 Massachusetts cities keep "Town" in their legal name ("Barnstable Town city" in Census files).
@@ -323,14 +331,16 @@ def load_census_places(st):
         pr = f["properties"]
         if pr["BASENAME"] in shared and pr["BASENAME"] not in by_base:
             raise BuildError(f"{st}: {pr['NAME']} shares its limits with a city that is not in the places file")
-        kind = by_base[pr["BASENAME"]] if pr["BASENAME"] in shared else "town"
+        # Vermont has a city and a separate town with the same name (Barre, Newport, Rutland, St. Albans), so the
+        # name alone does not decide. Its gores and one grant have no town government.
+        kind = "gore" if pr["LSADC"] in ("31", "32") else by_base[pr["BASENAME"]] if pr["FUNCSTAT"] in ("C", "F") else "town"
         jid = f"{st}-{kind}-{ident(pr['BASENAME'])}"
-        add(f, jid, title(kind, pr["BASENAME"]), kind, region[pr["COUNTY"]], None)
+        add(f, jid, pr["NAME"].replace(" gore", " Gore").replace(" grant", " Grant") if kind == "gore" else title(kind, pr["BASENAME"]), kind, region[pr["COUNTY"]], None)
         within.append((jid, region[pr["COUNTY"]]))
         towns.append((jid, region[pr["COUNTY"]], f["geometry"]))
     for f in layer["places"]:
         pr = f["properties"]
-        if base(pr) in shared:
+        if base(pr) in shared and place_kind(pr) != "village":
             continue
         g = f["geometry"]
         ring = (g["coordinates"] if g["type"] == "Polygon" else g["coordinates"][0])[0]
@@ -667,21 +677,22 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
     # single payments from a state's own ledger: one paid event per row, tied by contract number
     for lp in imports.get("ledger_payments", []):
         rows = json.loads(read_text(p(lp["snapshot"])))
-        total = round(sum(float(r["amount"]) for r in rows), 2)
+        money = "amt" if lp.get("format") == "vt" else "amount"
+        total = round(sum(float(r[money]) for r in rows), 2)
         if len(rows) != lp["expect_payments"] or total != lp["expect_total"]:
             raise BuildError(f"{lp['snapshot']}: {len(rows)} payments, {total}; expected {lp['expect_payments']}, {lp['expect_total']}")
         if lp["project"] not in project_ids:
             raise BuildError(f"{lp['snapshot']}: no project {lp['project']}")
         for r in rows:
             row = LEDGER_FORMATS[lp.get("format", "ct")](r)
-            if row["contract"] != lp["contract"] or not row["paid"]:
-                raise BuildError(f"{lp['snapshot']}: payment {row['id']} is not a paid row of {lp['contract']}")
+            if row["contract"] != lp.get("contract") or not row["paid"]:
+                raise BuildError(f"{lp['snapshot']}: payment {row['id']} is not a paid row of {lp.get('contract') or lp['project']}")
             insert_event(lp["project"], {
                 "id": f"{lp['project']}/payment-{row['id']}", "stage": "paid", "date": row["date"],
-                "amount": float(r["amount"]), "amount_type": "payment", "identifier": lp["contract"],
-                "parties": {"buyer": lp["payer"], "vendor": lp["payee"]}, "notes": row["notes"],
+                "amount": float(r[money]), "amount_type": "payment", "identifier": lp.get("contract"),
+                "parties": {"buyer": lp["payers"][r["govtunit"]] if "payers" in lp else lp["payer"], "vendor": lp["payee"]}, "notes": row["notes"],
                 "evidence": [{"field": "amount", "source": lp["source"], "passage": row["passage"],
-                              "locator": f"ledger row ({os.path.basename(lp['snapshot'])})", "original_value": r["amount"]}]},
+                              "locator": f"ledger row ({os.path.basename(lp['snapshot'])})", "original_value": r[money]}]},
                 lp.get("link", "documented"), "verified", parse_date(lp["checked"])[0])
 
     # integrity checks

@@ -1,0 +1,7 @@
+{
+ "https://geodata.vermont.gov": {
+  "status": 200,
+  "text": "User-agent: *\nCrawl-delay: 60\nDisallow: /sites/\nDisallow: /admin/\nDisallow: /sessions/\nDisallow: /groups/\nDisallow: /people/\nDisallow: /workspace/\nSitemap: https://geodata.vermont.gov/sitemap.xml\n",
+  "read": "2026-12-23"
+ }
+}

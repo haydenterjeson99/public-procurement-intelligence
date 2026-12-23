@@ -1,0 +1,27 @@
+# S-VTS-008: Capital bill spreadsheet, Act 50 of 2021, eval/runs/2026-12-23-batch7/vt-state/raw/2a970841fe1234a4.pdf
+----- [excerpt from line 131] -----
+119 119 
+120 Section 15: Department of Labor 120 
+121 15(a), 15(b) Montpelier: Dept of Labor- mechanical systems, HVAC, life safety needs,  minor interior renovations 500,000 1,000,000 1,500,000 121 
+122 122 
+123 Department of Labor $500,000 $1,000,000 1,500,000 123 
+124 124 
+125 Section 16: Vermont Housing and Conservation Board 125 
+126 16(a), 16(b) Housing and Conservation 1,800,000 1,800,000 3,600,000 126 
+127 127 
+128 Vermont Housing and Conservation Board 1,800,000 1,800,000 3,600,000 128 
+129   129 
+130 Section 17: Agency of Digital Services 130 
+131 17(a), 17(b) Vermont Center For Geographic Information -Digital Orthophotography Mapping 125,000 125,000 250,000 131 
+132 132 
+133 Agency of Digital Services 125,000 125,000 250,000 133 
+134 134 
+135          TOTAL -  CAPITAL PROJECTS 70,049,988 57,328,706 127,378,694 135 
+VT LEG #352928 v.1
+Act 50 (H.438)   2021 Capital Bill (FY22 & FY23) 
+A B C J K L
+Fiscal Year 2022 - 2023 Capital Budget 
+line # Sec. No  Agency/Department: Project Description   FY22 FY23 T otal line # 
+FINAL 
+136 136 
+137 Proposed Funding Available 137

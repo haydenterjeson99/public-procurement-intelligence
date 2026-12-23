@@ -57,13 +57,27 @@ region:
     top_plural: counties
     places_line: counties, cities, boroughs, towns, townships and villages
     flat: true   # no municipality lies inside another
-    how_it_buys: "How New Jersey buys imagery: for the 2020 flight, state agencies pooled their money and the US Geological Survey was to hire the company. A county could pay the difference for sharper photos. The state shares those photos and newer ones from 2025. Who paid for the 2025 flight was not found. Counties also buy their own, often a yearly Nearmap subscription or EagleView."
-    no_bids: "New Jersey's bid site, NJSTART, is not part of the weekly check yet, so an open bid could be missed."
+    how_it_buys: "How New Jersey buys imagery: for the 2020 flight, state agencies pooled their money and the US Geological Survey hired the company. A county could pay the difference for sharper photos. The state shares those photos and newer ones from 2025. Who paid for the 2025 flight was not found. Counties also buy their own, often a yearly Nearmap subscription or an EagleView contract."
+    no_bids: "The titles of every open bid on New Jersey's bid site, NJSTART, are searched for the same imagery words as New York's. None was for aerial imagery. A bid posted only on a county's or town's own site would be missed."
     coverage_note: The rest have not been searched.
     unreviewed_top: Not reviewed
     next_top: Board of County Commissioners resolutions and the adopted budget
     next_place: Council or committee resolutions and the adopted budget
-  vt: {name: Vermont, fips: "50", live: false}
+  vt:
+    name: Vermont
+    full_name: State of Vermont
+    fips: "50"
+    live: true
+    top_kind: county
+    top_label: County
+    top_plural: counties
+    places_line: counties, cities, towns, villages and gores
+    how_it_buys: "How Vermont buys imagery: the state's map office (VCGI) hires a company to photograph the state in parts and shares the photos for free. The plans for 2016 to 2025 asked the legislature for $125,000 a year. How the photos have been paid for since mid-2023 was not found. Counties have little government here, so the map uses them only to group the towns. No town purchases have been searched for yet."
+    no_bids: "Vermont's bid site, VTBuys, refuses automated reading, so an open bid would be missed."
+    coverage_note: The rest have not been searched.
+    unreviewed_top: Not reviewed
+    next_top: The cities and towns inside it, and the regional planning commission
+    next_place: Select board or council minutes and the town report
   pa: {name: Pennsylvania, fips: "42", live: false}
   ri: {name: Rhode Island, fips: "44", live: false}
   nh: {name: New Hampshire, fips: "33", live: false}

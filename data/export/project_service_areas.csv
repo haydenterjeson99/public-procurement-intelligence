@@ -19,6 +19,7 @@ cor-2022-ortho-upgrade,ny-county-cortland,full,S-COR-001
 ct-2023-statewide-imagery,ct-state,full,S-CTS-002
 dut-2020-orthophotography,ny-county-dutchess,full,S-DUT-001
 erie-2026-ortho-oblique,ny-county-erie,full,S-ERI-001
+lew-2023-pictometry,ny-county-lewis,partial,S-LEW-002
 ma-2023-statewide-imagery,ma-state,full,S-MAS-002
 ma-2025-statewide-imagery,ma-state,full,S-MAS-003
 ma-2027-statewide-imagery,ma-state,full,S-MAS-005
@@ -31,4 +32,8 @@ sar-2019-eagleview,ny-county-saratoga,full,S-SAR-001
 sar-2023-eagleview,ny-county-saratoga,full,S-SAR-001
 sch-2025-ortho-upgrade,ny-county-schuyler,full,S-SCH-001
 stl-2024-ortho-upgrade,ny-county-st-lawrence,full,S-STL-001
+tio-2022-pictometry,ny-county-tioga,full,S-TIO-004
+vt-2016-orthophotos,vt-state,full,S-VTS-006
+vt-2021-orthophotos,vt-state,full,S-VTS-007
+vt-2023-lidar,vt-state,full,S-VTS-009
 wcg-2016-planimetrics,ct-region-western-connecticut,partial,S-WCG-001

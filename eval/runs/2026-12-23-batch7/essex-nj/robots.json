@@ -1,0 +1,27 @@
+{
+ "https://essexcountynj.org": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nCrawl-delay: 10\n\n# START WPFORMS BLOCK\n# ---------------------------\nUser-agent: *\nDisallow: /wp-content/uploads/wpforms/\n# ---------------------------\n# END WPFORMS BLOCK\nCrawl-delay: 10",
+  "read": "2026-12-23"
+ },
+ "https://www.essexcountynjtaxboard.org": {
+  "status": 200,
+  "text": "# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://www.essexcountynjtaxboard.org/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+  "read": "2026-12-23"
+ },
+ "https://essexcountynjprocure.org": {
+  "status": 404,
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "https://ecode360.com": {
+  "status": 200,
+  "text": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search:   building a search index and providing search results (e.g., returning\n#           hyperlinks and short excerpts from your website's contents). Search does not\n#           include providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models (e.g., retrieval\n#           augmented generation, grounding, or other real-time taking of content for\n#           generative AI search answers).\n# ai-train: training or fine-tuning AI models.\n# use:      how AI systems may consume the content (immediate, reference, or full).\n\n# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF\n# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT\n# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.\n\n# BEGIN Cloudflare Managed content\n\n\nUser-agent: *\nContent-Signal: search=yes,ai-train=no,use=reference\nAllow: /\n\n# Training crawlers\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: MistralAI-Training\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: QualifiedBot\nDisallow: /\n\nUser-agent: Cotoyogi\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: atlassian-bot\nDisallow: /\n\nUser-agent: FishBot\nDisallow: /\n\nUser-agent: BorderxBot\nDisallow: /\n\nUser-agent: NavuBot\nDisallow: /\n\nUser-agent: SemrushBot-SWA\nDisallow: /\n\nUser-agent: WARDBot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: KimiBot\nDisallow: /\n\nUser-agent: CitibotSiteCrawler\nDisallow: /\n\n# END Cloudflare Managed Content\n\nUser-agent: bingbot\nDisallow: /\n\nUser-agent: bingpreview\nDisallow: /\n\nUser-agent: msnbot\nDisallow: /\n\nUser-agent: msnbot-media\nDisallow: /\n\nUser-agent: adidxbot\nDisallow: /\n\nUser-agent: SemrushBot\nDisallow: /\n\nUser-agent: SemrushBot-SA\nDisallow: /\n\nUser-agent: Slurp\nDisallow: /\n\nUser-agent: GovAICrawler\nAllow: /\nUser-agent: Swiftbot\nAllow: /docs/LA1674\nAllow: /docs/LA1674/\nAllow: /docs/public/LA1674\nAllow: /docs/public/LA1674/\nUser-agent: Applebot\nDisallow: /\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: *\nDisallow: /admin\nDisallow: /admin/\nDisallow: /archives\nDisallow: /archives/\nDisallow: /attachment\nDisallow: /attachment/\nDisallow: /dashboard\nDisallow: /dashboard/\nDisallow: /documents\nDisallow: /documents/\nDisallow: /output\nDisallow: /output/\nDisallow: /permissions\nDisallow: /permissions/\nDisallow: /print\nDisallow: /print/\nDisallow: /search\nDisallow: /search/\nDisallow: /user\nDisallow: /user/\nDisallow:\nHost: ecode360.com\n",
+  "read": "2026-12-23"
+ },
+ "https://essexcountynj.new.swagit.com": {
+  "status": 200,
+  "text": "# See http://www.robotstxt.org/robotstxt.html for documentation on how to use the robots.txt file\n#\n# To ban all spiders from the entire site uncomment the next two lines:\n# User-agent: *\n# Disallow: /\n",
+  "read": "2026-12-23"
+ }
+}

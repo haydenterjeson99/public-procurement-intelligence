@@ -55,12 +55,12 @@ def coverage_label(kind, cov_rows, unreviewed_top):
 
 def payment_note_ledger(con, st):
     """States whose ledger lists single payments: count and add them, per contract."""
-    paid = con.execute("""SELECT e.identifier, count(*), sum(e.amount), min(e.event_date), max(e.event_date), bool_or(e.link = 'inferred') FROM events e
+    paid = con.execute("""SELECT e.identifier, count(*), sum(e.amount), min(e.event_date), max(e.event_date), bool_or(e.link = 'inferred'), any_value(p.title) FROM events e JOIN projects p USING (project_id)
                           JOIN project_states s USING (project_id) WHERE e.stage = 'paid' AND s.state = ? AND e.event_id LIKE '%/payment-%'
-                          GROUP BY e.identifier ORDER BY e.identifier""", [st]).fetchall()
+                          GROUP BY e.identifier, CASE WHEN e.identifier IS NULL THEN e.project_id END ORDER BY e.identifier, 6 DESC, 7""", [st]).fetchall()
     if not paid:
         return "No payment record has been found."
-    found = "; ".join(f"contract {r[0]}: {r[1]} payment{'' if r[1] == 1 else 's'}, ${float(r[2]):,.2f} in all, {r[3]} to {r[4]}" for r in paid)
+    found = "; ".join(f"{'contract ' + r[0] if r[0] else r[6]}: {r[1]} payment{'' if r[1] == 1 else 's'}, ${float(r[2]):,.2f} in all, {r[3]} to {r[4]}" for r in paid)
     if any(r[5] for r in paid):
         found += "; a contract is tied to a flight by company, accounts and dates where no document names both"
     local = [r[0] for r in con.execute("""SELECT DISTINCT o.name FROM events e JOIN projects p USING (project_id) JOIN organizations o ON o.org_id = p.buyer_org_id

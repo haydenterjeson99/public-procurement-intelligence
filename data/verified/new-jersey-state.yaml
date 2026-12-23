@@ -1,5 +1,6 @@
 # New Jersey statewide aerial photos: the 2020 and 2025 flights. The state pools agency money and the US Geological
-# Survey hires the company, so no state award or price was found. Batch 6 (eval/runs/2026-12-23-batch6/nj-state).
+# Survey hires the company, so no state award or price was found.
+# Batch 6 (eval/runs/2026-12-23-batch6/nj-state); the 2020 company and funders were added in batch 7.
 checked: 2026-12-23
 
 projects:
@@ -9,7 +10,7 @@ projects:
     product_category: orthoimagery
     product_description: "Statewide photos at 1 foot, four-band, planned for late winter or early spring 2020"
     service_areas: {full: [nj-state], source: S-NJS-003}
-    notes: "Five state agencies promised money: the technology office, Environmental Protection, Transportation, NJ Transit, and Military and Veterans Affairs. Environmental Protection led the contract and the US Geological Survey was to hire the companies. The state's news page later says Quantum Spatial sent corrected 2020 tiles (S-NJS-004). Counties could get 6-inch photos by paying the difference (S-NJS-003). No price was found (lead L-051)."
+    notes: "Five state agencies paid: Environmental Protection, the technology office, Transportation, Military and Veterans Affairs, and Homeland Security and Preparedness. The US Geological Survey hired the companies: Quantum Spatial, now NV5 Geospatial, took the photos and Woolpert checked them. Counties could get 6-inch photos by paying the difference (S-NJS-003). No price was found (lead L-051)."
     events:
       - id: nj-2020-statewide-imagery/planned
         stage: planned
@@ -22,6 +23,15 @@ projects:
           - {field: buyer, source: S-NJS-002, passage: "NJDEP is the lead on the contract"}
           - {field: background, source: S-NJS-003, passage: "Counties/Regional agencies can get 6-inch resolution if they pay the difference"}
           - {field: background, source: S-NJS-004, passage: "The following tiles were redelivered by Quantum Spatial, Inc."}
+      - id: nj-2020-statewide-imagery/delivered
+        stage: delivered
+        date: "2020"
+        parties: {buyer: org-nj-dep, vendor: org-nv5}
+        notes: "Dated by the flight year; the day the state received the photos was not found. The state's description of the photos names the company as Quantum Spatial, Inc."
+        evidence:
+          - {field: stage, source: S-NJS-007, passage: "2020 statewide orthophotography published by NJOIT - OGIS"}
+          - {field: vendor, source: S-NJS-007, passage: "Principal operating contractor was Quantum Spatial, Inc. Quality Assurance by Woolpert, Inc, under contract to US Geological Survey"}
+          - {field: background, source: S-NJS-007, passage: "-NJ Department of Environmental Protection-NJ Office of Information Technology-NJ Department of Military and Veterans Affairs-NJ Office of Homeland Security and Preparedness-NJ Department of Transportation"}
   - id: nj-2025-statewide-imagery
     title: New Jersey statewide aerial photos, 2025
     buyer: org-nj-oit

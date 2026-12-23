@@ -1,0 +1,54 @@
+# B7-14: State of Vermont, eval/runs/2026-12-23-batch7/vt-state/raw/2a970841fe1234a4.pdf.txt
+# 51 of 181 lines kept
+----- [excerpt from line 118] -----
+106 12(b) Pittsford: Feasibility Study, Vermont Police Academy 50,000 50,000 106 
+107 107 
+108 Public Safety 6,120,000 50,000 6,170,000 108 
+109 109 
+110 Section 13: Agency of Agriculture, Food & Markets   110 
+111 13(a), 13(b) Eastern States Exposition - Vermont Building, Major Maintenance 260,000 350,000 610,000 111 
+112 112 
+113 Agency of Agriculture $260,000 $350,000 610,000 113 
+114 114 
+115 Section 14: Vermont Rural Fire Protection   115 
+116 14(a), 14(b) Dry Hydrant Program- Continue Program Grants: Annual Appropriations 100,000 100,000 200,000 116 
+117 117 
+118 Vermont Rural Fire Protection 100,000 100,000 200,000 118 
+119 119 
+120 Section 15: Department of Labor 120 
+121 15(a), 15(b) Montpelier: Dept of Labor- mechanical systems, HVAC, life safety needs,  minor interior renovations 500,000 1,000,000 1,500,000 121 
+122 122 
+123 Department of Labor $500,000 $1,000,000 1,500,000 123 
+124 124 
+125 Section 16: Vermont Housing and Conservation Board 125 
+126 16(a), 16(b) Housing and Conservation 1,800,000 1,800,000 3,600,000 126 
+127 127 
+128 Vermont Housing and Conservation Board 1,800,000 1,800,000 3,600,000 128 
+129   129 
+130 Section 17: Agency of Digital Services 130 
+131 17(a), 17(b) Vermont Center For Geographic Information -Digital Orthophotography Mapping 125,000 125,000 250,000 131 
+132 132 
+133 Agency of Digital Services 125,000 125,000 250,000 133 
+134 134 
+135          TOTAL -  CAPITAL PROJECTS 70,049,988 57,328,706 127,378,694 135 
+VT LEG #352928 v.1
+Act 50 (H.438)   2021 Capital Bill (FY22 & FY23) 
+A B C J K L
+Fiscal Year 2022 - 2023 Capital Budget 
+line # Sec. No  Agency/Department: Project Description   FY22 FY23 T otal line # 
+FINAL 
+136 136 
+137 Proposed Funding Available 137 
+138 Section 18 Reallocations & Transfers  138 
+139 18(a)(1) BGS -  1708400210  - 109 and 111 State Street 45,128.00        45,128 139 
+140 18(a)(2) BGS -   1808400230 - 109 and 111 State Street 31,250.00        31,250 140 
+141 18(a)(3) BGS - 2004200230 - Windsor (former SECF): Renovation cost for relocation of F&W and FPR 700,000.00      700,000 141 
+142 18(b) BGS - 2004200333 Justice Reinvestment II 249,841.00      249,841 142 
+143 18(c)(1) DOL - 4100991801 - ACTE Equip Grant Pilot 133,399.66      133,400 143 
+144 18(c)(2) DOL - 4100991901 - ACTE Equip Grant Pilot 296,294.00      296,294 144 
+145 18(c)(3) DOL - 4100992001 - ACTE Equip Grant Pilot 299,809.00      299,809 145 
+146 18(d)(1) Public Safety - 2140991801 - School Safety & Security Grant 955,822.94      955,823 146 
+147 18(d)(2) Public Safety - 2140991901 - School Safety and Security 588,698.84      588,699 147 
+148 18(e) Public Service - 2240991801 - VTA Wireless Network 898,451.00      898,451 148 
+149   149 
+150 Total Reallocations/Transfers FY 2022/2023 4,198,694 .44 0 4,198,694 150

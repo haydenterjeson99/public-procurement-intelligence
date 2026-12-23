@@ -203,3 +203,17 @@ What was done:
 5. The weekly bid check reads the titles of all open bids on COMMBUYS. A run started by hand on 2026-12-23 passed; 802 bids read, none for imagery.
 6. MetroCOG's vote and price for the 2027 flight are still not posted (L-029 stays open). New leads L-048 to L-056.
 7. A budget line that is money coming in is now labeled "Income expected in a budget".
+
+## 2026-12-23: Vermont, batch 7, New Jersey's bid site
+
+Model: Claude Opus 5.6 (main session); discovery and extraction subagents on `sonnet`, the check on `opus`. Hayden approved the four-step batch.
+
+What was done:
+1. Vermont: Census boundaries (14 counties, 10 cities, 242 towns, 30 villages, 4 gores), the 2016 to 2020 and 2021 to 2025 photo programs, the 2023 lidar scan, and 39 payments ($2,865,422.94). Four payments to Sanborn name only the map office, so they are a separate purchase with the product not stated. Three payments listed under the name AppGeo carry Sanborn's vendor number and repeat three Sanborn payments; they are shown under the name the ledger gives.
+2. Vermont's ledger has no contract number, so a payment is tied to a purchase by its purpose line and company, and photo payments are marked as placed by inference. Rows for these companies with other purposes were left out, including two to Greenman-Pedersen that name only the map office ($24,738.08).
+3. New York: Lewis ($306,545 over six years, and a $400,000 lidar request for 2028) and Tioga ($192,368 for 2022 to 2026), both with Pictometry (EagleView). Essex, Franklin and Schoharie: no purchase found.
+4. New Jersey: Cape May's $144,203 award to Pictometry of December 15, 2026. Burlington uses Nearmap through a regional commission, with no price. Hunterdon and Essex: no purchase found. The 2020 statewide flight now names its company, Quantum Spatial, and the five agencies that paid.
+5. The Cape May search reported that the vote was missing. The final agenda records it: resolutions 694-26 through 717-26, three in favor, two absent.
+6. The weekly bid check reads New Jersey's bid site. A run started by hand on 2026-12-23 passed.
+7. `tools/fetch.py` now stays out of a site whose robots.txt answers with a server error.
+8. MetroCOG's vote and price for the 2027 flight are still not posted (L-029 stays open). New leads L-057 to L-064. Review: `eval/results/2026-12-23-batch7.md`.

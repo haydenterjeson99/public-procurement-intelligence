@@ -1,6 +1,8 @@
 # Vermont: scope for a second state
 
-Written 2026-12-06. A plan, not started work. Nothing here is in the database yet.
+Written 2026-12-06 as a plan. The state part was built on 2026-12-23 (batch 7): the map, 39 payments, the photo contract and the legislature's testimony. Towns and regional planning commissions have not been searched. What changed from the plan: boundaries come from the Census Bureau, as in the other new states, and the map opens on counties.
+
+The two questions below were followed up. The contract is number 40938 (up to $950,000, April 2021 to March 2026). No document explains the second lidar payment of $728,547.75, so it is shown as the ledger lists it, with lead L-062.
 
 ## Why Vermont is a useful second state
 

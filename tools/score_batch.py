@@ -56,6 +56,8 @@ def discovery_row(run, slug):
 def amount_in(amount, passage):
     a = float(amount)
     forms = {f"{a:,.2f}", f"{a:.2f}", f"{a:,.0f}", f"{a:.0f}"} if a == int(a) else {f"{a:,.2f}", f"{a:.2f}"}
+    if a >= 1000 and a % 1000 == 0 and re.search(rf"(?<![\d,.])\$?{int(a / 1000):,}k\b", passage, re.I):  # "$125k"
+        return True
     flat = passage.replace(" ", "")
     return any(f.replace(" ", "") in flat for f in forms)
 

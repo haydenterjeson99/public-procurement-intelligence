@@ -1,0 +1,20 @@
+# B7-12: State of Vermont, eval/runs/2026-12-23-batch7/vt-state/raw/c0c2e3e3feea1da6.pdf.txt
+# 18 of 18 lines kept
+----- [excerpt from line 1] -----
+SECTION 19 
+AGENCY OF DIGITAL SERVICES  
+SEC. 19 APPROPRIATIONS:  AGENCY OF DIGITAL SERVICES  
+The sum of $250,000 is the total amount requested for fiscal years 2020 and 2021 to be 
+appropriated to the Agency of Digital Services.  
+1. VT Center for Geographic Information – Digital Orthophotographic Quadrangle 
+Mapping…………………………………………………………………………..$250,000  
+The requested Capital funding is used to continue the State’s engineering quality 
+Orthophotographic imagery collection at a resolutio n that supports statewide resiliency 
+planning and high -quality infrastructure management and planning needs of agencies, 
+towns, and Regional Planning Commissions as well as the general public.  
+The orthophotographic imagery acquisition program is part of a  long-term, continuous, 
+imagery collection cycle in the state.  Complete statewide imagery collection is completed 
+every five years as 20% of the State is collected every year.  
+Total Request for FY 2020       $125,000  
+Total Request for FY 2021        $125,000  
+Total Request for Section 19 FY 2020 and FY 2021          $250,000

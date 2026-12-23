@@ -4,6 +4,8 @@ C000567,ob-c000567,org-nys-its,imagery_and_lidar,7000000.00,580000.00,2020-01-10
 C000835,ob-c000835,org-nys-its,imagery_and_lidar,6500000.00,0.00,2026-03-16,2031-09-15,1,ny
 COC-CO-FY27-31156,cam-2026-nearmap,org-city-of-cambridge-ma,other,,0.00,2026-08-29,2027-08-29,1,ma
 COC-RFP-FY26-30780,cam-2026-basemap,org-city-of-cambridge-ma,orthoimagery,,0.00,2026-03-18,2027-03-17,1,ma
+Contract 40938,vt-2021-orthophotos,org-vt-ads,orthoimagery,950000.00,0.00,,,1,vt
+Purchase order 0000011129,vt-2025-vcgi-sanborn,org-vt-ads,other,185071.11,0.00,,,1,vt
 X000452,ob-x000452,org-new-york-city,orthoimagery,340930.00,0.00,2016-03-18,2017-12-31,1,ny
 X000469,ob-x000469,org-new-york-city,orthoimagery_upgrade,116672.96,0.00,2017-07-19,2019-08-31,1,ny
 X000474,ob-x000474,org-warren-county,orthoimagery_upgrade,62823.97,0.00,2018-01-24,2019-12-31,1,ny

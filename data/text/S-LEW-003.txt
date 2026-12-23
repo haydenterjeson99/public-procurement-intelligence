@@ -1,0 +1,169 @@
+# S-LEW-003: Adopted Capital Improvement Plan 2025-2030, eval/runs/2026-12-23-batch7/lewis/raw/f1ad810aeec4df11.pdf
+----- [excerpt from line 20] -----
+PSB Backup Generator ............................................................. 13 
+PSB Front Door Push Buttons ................................................ 14 
+Information Technology .............................................................. 15 
+Backup Solutions ........................................................................ 15 
+Firewall and Security Products ............................................. 16 
+Highway ............................................................................................. 17 
+Asset Management Software ............................................... 17 
+Woodbattle Road Bridge Construction .............................. 18 
+Moose River Road Extension Design Phase ..................... 19 
+Future Bridge Design Phase (Marshy Road) ................... 20 
+County Highway Capital Improvements ............................ 21 
+Real Property .................................................................................. 22 
+Aerial Imagery- 2 Flights ........................................................ 22 
+ESRI Small Government Software ...................................... 23 
+Sheriff ................................................................................................ 24 
+Traffic Camera System ........................................................... 24 
+Social Services ............................................................................... 25 
+AI Powered Virtual Assistant ................................................ 25 
+2025 Capital Equipment Requests ............................................ 26 
+Buildings & Grounds .................................................................... 27 
+Zero Turn Mower ........................................................................ 27 
+Emergency Management ........................................................... 28 
+Mid-Size Pickup Truck ............................................................. 28 
+Highway............................................................................................. 29 
+Equipment Overview ................................................................. 29 
+
+----- [excerpt from line 63] -----
+ 3 
+Old Courthouse Elevator Replacement ............................. 41 
+Old Courthouse Flooring Update ......................................... 42 
+County Clerk ................................................................................... 43 
+Paperless Document Storage ............................................... 43 
+Information Technology ............................................................. 44 
+Minor Website Refresh ............................................................ 44 
+Servers/SAN ................................................................................ 45 
+Disaster Recovery Build .......................................................... 46 
+Network/Switches .................................................................... 47 
+Major Website Refresh ............................................................ 48 
+Real Property .................................................................................. 49 
+LiDAR Mapping ........................................................................... 49 
+Recreation, Forestry and Parks .............................................. 50 
+Playground at Singing Waters ............................................. 50 
+2026-2030  Capital Equipment Requests .............................. 51 
+Buildings & Grounds .................................................................... 52 
+Zero Turn Mower ........................................................................ 52 
+Floor Scrubber Machine .......................................................... 53 
+Skid Steer ..................................................................................... 54 
+Electric Man Lift ........................................................................ 55 
+Compact Tractor with Blower ............................................... 56 
+Emergency Management .......................................................... 57 
+SUV-with SSV Package .......................................................... 57 
+Highway............................................................................................ 58 
+
+----- [excerpt from line 119] -----
+Information Technology 
+Backup Solutions $150,000 - - - $150,000 
+Firewall and Security Products $75,000 - - - $75,000 
+Highway 
+Asset Management Software $30,000 - - - $30,000 
+Woodbattle Bridge Construction  $50,000 - $1,950,000 - $2,000,000 
+Moose River Road Extension Design $50,000  $1,950,000 - $2,000,000 
+Marshy Road Bridge Design $50,000  $1,950,000  $2,000,000 
+Capital Improvements (CHIPS) - $3,680,000 - - $3,680,000 
+Social Services  
+AI Powered Virtual Assistant $10,000 $40,000 - - $50,000 
+Real Property 
+Aerial Imagery Flyover Year 2 of 6 $52,000 - - - $52,000 
+ESRI Software Small Government - $31,000 - - $31,000 
+Sheriff 
+Traffic Camera System  - $40,000 - - $40,000 
+TOTAL CAPITAL - YEAR 2025 $727,000 $4,041,000 $5,850,000 - $10,618,000 
+  
+ 
+Lewis County, NY Adopted Capital Improvement Plan 2025-2030    
+ 5 
+Overview of Recommended Capital Equipment for 2025 
+DEPARTMENT COUNTY APPROPRIATIONS STATE REIMBURSEMENT FEDERAL REIMBUSEMENT OTHER TOTAL 
+BUILDINGS and GROUNDS  
+Zero Turn Lawn Mower $18,000 - - - $18,000 
+
+----- [excerpt from line 227] -----
+Other       
+Network/Switches 
+County   $200,000   $200,000 
+State       
+Federal       
+Other       
+Major Website Refresh  
+County    $50,000  $50,000 
+State       
+Federal       
+Other       
+REAL 
+PROPERTY LiDAR Mapping 
+County   $400,000   $400,000 
+State       
+Federal       
+Other       
+RECREATION 
+FORESTRY & 
+PARKS 
+Singing Waters Playground 
+County $75,000     $75,000 
+State       
+Federal       
+Other       
+
+----- [excerpt from line 614] -----
+2028 County  $150,000 State  $3,530,000 
+2029 County  $150,000 State  $3,530,000 
+2030 County  $150,000 State  $3,530,000 
+ 
+PRIOR REQUEST Yes 
+RECOMMENDATION Approval in the amount of $3,680,000 
+ 
+ 
+Lewis County, NY Adopted Capital Improvement Plan 2025-2030 
+22 
+Real Property 
+Project Request:  
+Aerial Imagery- 2 Flights 
+DEPARTMENT Real Property 
+PROJECT Aerial Imagery- 2 Flights 
+DESCRIPTION 
+Lewis County last did its own flyover in 2008. These 2 flights would be over the next six 
+years and would provide high quality imagery of the densely populated areas in the county.  
+These images will be used by multiple departments within the county and many other 
+outside agencies 
+JUSTIFICATION Images are outdated, and a lot of new construction has happened since 2008 that this will identify for town assessors to verify. 
+YEAR FUNDING REQUESTED 2023-2028 
+ESTIMATED COST $52,000 per year 
+SOURCE OF FUNDS 2025 County $52,000 per year  
+PRIOR REQUEST Yes 
+RECOMMENDATION Approve in the amount of $52,000 per year 
+ 
+ 
+  
+ 
+
+----- [excerpt from line 1062] -----
+STATUS OF PLANS In Development 
+SOURCE OF FUNDS 2029 County $50,000 
+PRIOR REQUEST Yes 
+RECOMMENDATION Project to be considered in future years 
+ 
+ 
+  
+ 
+Lewis County, NY Adopted Capital Improvement Plan 2025-2030    
+ 49 
+Real Property 
+Project Request:  
+LiDAR Mapping 
+DEPARTMENT Real Property 
+PROJECT LiDAR Mapping  
+DESCRIPTION A remote sensing technique that uses lasers to create 3D models of the Earth’s surfaces. 
+JUSTIFICATION This will allow for a more realistic map of terrain and variations of elevation within the County for use by multiple departments. 
+YEAR FUNDING REQUESTED 2028 
+ESTIMATED COST $400,000 
+STATUS OF PLANS In Development 
+SOURCE OF FUNDS 2028 County $400,000 
+PRIOR REQUEST No 
+RECOMMENDATION Project to be considered in future years 
+ 
+  
+Lewis County, NY Adopted Capital Improvement Plan 2025-2030 
+50

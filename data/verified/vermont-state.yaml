@@ -1,0 +1,166 @@
+# Vermont's statewide aerial photo program (2016 to 2020 and 2021 to 2025) and the 2023 lidar scan.
+# Payments are imported from the state ledger by data/verified/imports.yaml (ledger_payments).
+# Batch 7 (eval/runs/2026-12-23-batch7/vt-state and vt-ledger).
+checked: 2026-12-23
+
+projects:
+  - id: vt-2016-orthophotos
+    title: Vermont statewide aerial photos, 2016 to 2020
+    buyer: org-vt-ads
+    product_category: orthoimagery
+    product_description: "Straight-down photos at 30 centimeters, sharper in chosen areas, about a fifth of the state each year"
+    service_areas: {full: [vt-state], source: S-VTS-006}
+    notes: "The state ledger names the photo program on each payment. It does not name the five-year plan, so payments to mid-2021 are placed here by company and date. Part of the money also went to Aerial Services Inc; the ledger does not say what that company did. Quantum Spatial is now NV5 Geospatial, and both names are in the ledger under one vendor number."
+    events:
+      - id: vt-2016-orthophotos/planned
+        stage: planned
+        date: 2017-02-02
+        amount: 125000
+        amount_type: estimate
+        parties: {buyer: org-vt-ads}
+        notes: "The yearly request for the program's 2016 to 2020 plan."
+        evidence:
+          - {field: amount, source: S-VTS-004, passage: "Annual request of $125k", original_value: "$125k"}
+          - {field: event_date, source: S-VTS-004, passage: "FEBRUARY 2, 2017"}
+      - id: vt-2016-orthophotos/budgeted-2018
+        stage: budgeted
+        date: "2017"
+        amount: 125000
+        amount_type: appropriation
+        identifier: Act 84 of 2017
+        parties: {buyer: org-vt-ads}
+        notes: "The amount for fiscal 2018."
+        evidence:
+          - {field: amount, source: S-VTS-005, passage: "FY18 ($125k) and FY19 ($125k) amounts included in Capital Bill passed in 2017 (Act 84.)", original_value: "$125k"}
+      - id: vt-2016-orthophotos/budgeted-2019
+        stage: budgeted
+        date: "2017"
+        amount: 125000
+        amount_type: appropriation
+        identifier: Act 84 of 2017
+        parties: {buyer: org-vt-ads}
+        notes: "The amount for fiscal 2019, set aside by the same act."
+        evidence:
+          - {field: amount, source: S-VTS-005, passage: "FY18 ($125k) and FY19 ($125k) amounts included in Capital Bill passed in 2017 (Act 84.)", original_value: "$125k"}
+      - id: vt-2016-orthophotos/requested-2020
+        stage: planned
+        date: "2019"
+        amount: 250000
+        amount_type: estimate
+        parties: {buyer: org-vt-ads}
+        notes: "The request for fiscal 2020 and 2021 together. The paper has no date; it was filed with the 2019 capital bill."
+        evidence:
+          - {field: amount, source: S-VTS-006, passage: "The sum of $250,000 is the total amount requested for fiscal years 2020 and 2021", original_value: "$250,000"}
+          - {field: service_area, source: S-VTS-006, passage: "every five years as 20% of the State is collected every year"}
+  - id: vt-2021-orthophotos
+    title: Vermont statewide aerial photos, 2021 to 2025
+    buyer: org-vt-ads
+    product_category: orthoimagery
+    product_description: "Straight-down photos at 30 centimeters, sharper in chosen areas, under a five-year contract with Sanborn"
+    service_areas: {full: [vt-state], source: S-VTS-007}
+    notes: "The ledger names the photo program on these payments; they are placed under this plan by company and date. Three payments of early 2023, $91,985.62 in all, are listed under the name AppGeo with Sanborn's vendor number. They repeat three Sanborn payments of the quarter before to within a cent, and nothing explains why. Later Sanborn payments name only the state's map office, so they are listed as a separate purchase. Greenman-Pedersen was also paid from the photo program; the ledger does not say for what. How the photos were paid for after fiscal 2023 was not found (lead L-061)."
+    events:
+      - id: vt-2021-orthophotos/awarded
+        stage: awarded
+        date: "2020"
+        parties: {buyer: org-vt-ads, vendor: org-sanborn}
+        notes: "The state chose Sanborn from six proposals for photos and lidar."
+        evidence:
+          - {field: vendor, source: S-VTS-009, passage: "Out of six proposals, Vermont selected The Sanborn Map Company, Inc."}
+          - {field: event_date, source: S-VTS-009, passage: "In 2020 and interagency group with seven representatives completed the procurement process"}
+      - id: vt-2021-orthophotos/planned
+        stage: planned
+        date: 2021-02-04
+        amount: 125000
+        amount_type: estimate
+        parties: {buyer: org-vt-ads}
+        notes: "The yearly request for the program's 2021 to 2025 plan."
+        evidence:
+          - {field: amount, source: S-VTS-007, passage: "Annual request of $125k", original_value: "$125k"}
+          - {field: event_date, source: S-VTS-007, passage: "FEBRUARY 4, 2021"}
+      - id: vt-2021-orthophotos/contracted
+        stage: contracted
+        date: 2021-04-01
+        amount: 950000
+        amount_type: authorization_ceiling
+        identifier: Contract 40938
+        parties: {buyer: org-vt-ads, vendor: org-sanborn}
+        notes: "The most the state could spend, from its contract list. Dated by the start date. The listed end date is March 31, 2026. The state's list was last updated in January 2024."
+        evidence:
+          - {field: amount, source: S-VTS-002, passage: "max_amount: 950000", original_value: "950000"}
+          - {field: event_date, source: S-VTS-002, passage: "start_date: 2021-04-01"}
+          - {field: identifier, source: S-VTS-002, passage: "contract: 40938"}
+      - id: vt-2021-orthophotos/budgeted-2022
+        stage: budgeted
+        date: "2021"
+        amount: 250000
+        amount_type: appropriation
+        identifier: Act 50 of 2021
+        parties: {buyer: org-vt-ads}
+        notes: "$125,000 for each of fiscal 2022 and 2023."
+        evidence:
+          - {field: amount, source: S-VTS-008, passage: "Digital Orthophotography Mapping 125,000 125,000 250,000", original_value: "250,000"}
+          - {field: event_date, source: S-VTS-008, passage: "2021 Capital Bill (FY22 & FY23)"}
+  - id: vt-2023-lidar
+    title: Vermont statewide lidar, 2023
+    buyer: org-vt-ads
+    product_category: lidar
+    product_description: "A laser scan of the ground and buildings for the whole state, 9,649 square miles, planned for spring 2023"
+    area_value: 9649
+    area_unit: square miles
+    area_source: S-VTS-009
+    service_areas: {full: [vt-state], source: S-VTS-009}
+    notes: "The state's share is $1,734,000 and a federal grant covers $630,005, for a total of $2,364,005. The state ledger shows two equal payments to Sanborn of $728,547.75, in 2023 and 2026. No document explains the second one, so it is shown as the ledger lists it. The ledger also lists $366,468.23 paid to others under the same grant, mostly to the University of Vermont; those payments are not shown here (lead L-062)."
+    events:
+      - id: vt-2023-lidar/planned
+        stage: planned
+        date: 2023-01-17
+        amount: 1734000
+        amount_type: estimate
+        parties: {buyer: org-vt-ads}
+        notes: "The amount the map office asked the legislature for."
+        evidence:
+          - {field: amount, source: S-VTS-010, passage: "Requesting $1,734,000 to collect and process statewide Quality Level 1 lidar", original_value: "$1,734,000"}
+          - {field: event_date, source: S-VTS-010, passage: "January 17th 2023"}
+      - id: vt-2023-lidar/budgeted-state
+        stage: budgeted
+        date: "2023"
+        amount: 1734000
+        amount_type: appropriation
+        identifier: FY2023 Budget Adjustment Act
+        parties: {buyer: org-vt-ads}
+        evidence:
+          - {field: amount, source: S-VTS-009, passage: "matched with $1,734,000 of General Funds, appropriated to ADS from the FY2023 Budget Adjustment Act", original_value: "$1,734,000"}
+      - id: vt-2023-lidar/project-cost
+        stage: planned
+        date: 2024-09-24
+        amount: 2364005
+        amount_type: estimate
+        identifier: JFO 3241
+        parties: {buyer: org-vt-ads, vendor: org-sanborn}
+        notes: "The whole project's cost on the state's form for accepting the federal grant. It includes the state's $1,734,000, so the two should not be added. Dated by the cover memo."
+        evidence:
+          - {field: amount, source: S-VTS-009, passage: "the total cost of the project is $2,364,005", original_value: "$2,364,005"}
+          - {field: event_date, source: S-VTS-009, passage: "September 24, 2024"}
+          - {field: vendor, source: S-VTS-009, passage: "contract with Sanborn"}
+          - {field: background, source: S-VTS-009, passage: "The federal award totals $630,005"}
+          - {field: background, source: S-VTS-009, passage: "ADS has spent $728,547.75 of state funds from their General Funds appropriation in support of this project through August 2024"}
+  - id: vt-2025-vcgi-sanborn
+    title: Vermont map office payments to Sanborn, 2025 and 2026
+    buyer: org-vt-ads
+    product_category: other
+    product_description: "Payments to Sanborn, a company that takes aerial photos. The state does not say what they bought"
+    notes: "The ledger gives the purpose only as \"ADS VCGI\", the name of the state's map office. The 2026 payments match a purchase order of August 11, 2026, whose lines also do not say what was bought. They came after the listed end of Sanborn's photo contract (lead L-061)."
+    events:
+      - id: vt-2025-vcgi-sanborn/ordered
+        stage: contracted
+        date: 2026-08-11
+        amount: 185071.11
+        amount_type: contract_amount
+        identifier: Purchase order 0000011129
+        parties: {buyer: org-vt-ads, vendor: org-sanborn}
+        notes: "Two lines added together: $137,205.11 and $47,866.00."
+        evidence:
+          - {field: amount, source: S-VTS-003, passage: "merchandise_amt: 137205.11", original_value: "137205.11"}
+          - {field: amount, source: S-VTS-003, passage: "merchandise_amt: 47866.00", original_value: "47866.00"}
+          - {field: event_date, source: S-VTS-003, passage: "po_date: 2026-08-11"}

@@ -1,0 +1,35 @@
+# Cape May County, New Jersey: a six-year Pictometry (EagleView) contract awarded December 15, 2026.
+# Batch 7 of the research loop (eval/runs/2026-12-23-batch7).
+checked: 2026-12-23
+
+projects:
+  - id: cpm-2027-pictometry
+    title: Cape May County Pictometry aerial photos, 2027 to 2032
+    buyer: org-cape-may-county-nj
+    product_category: other
+    product_description: "Digital aerial photos and map system support from Pictometry for six years from January 1, 2027 (image types not stated)"
+    notes: "One company answered the county's request for proposals. The resolution says nothing is owed until the county orders work. The county's evaluation says Pictometry has worked with it for nearly 20 years; the earlier contracts were not found (lead L-059)."
+    events:
+      - id: cpm-2027-pictometry/solicited
+        stage: solicited
+        date: 2026-10-13
+        deadline: 2026-11-18
+        parties: {buyer: org-cape-may-county-nj}
+        notes: "The deadline is the day the county opened the one proposal."
+        evidence:
+          - {field: event_date, source: S-CPM-001, passage: "WHEREAS, on October 13, 2026, the County of Cape May advertised"}
+          - {field: deadline, source: S-CPM-001, passage: "WHEREAS, on November 18, 2026, the County received and opened one"}
+      - id: cpm-2027-pictometry/awarded
+        stage: awarded
+        date: 2026-12-15
+        amount: 144203
+        amount_type: contract_amount
+        identifier: Contract C6-156
+        parties: {buyer: org-cape-may-county-nj, vendor: org-eagleview}
+        notes: "Resolution 713-26. The price for all six years comes from the county's bid sheet; the resolution does not print it. The final agenda records the vote on resolutions 694-26 through 717-26 together: three in favor, two absent."
+        evidence:
+          - {field: amount, source: S-CPM-001, passage: "the Amount of: $144,203.00", original_value: "$144,203.00"}
+          - {field: event_date, source: S-CPM-001, passage: "HELD ON TUESDAY, DECEMBER 15, 2026"}
+          - {field: identifier, source: S-CPM-001, passage: "713-26 Resolution awarding Contract No. C6-156 to Pictometry International Corp. to Provide Digital Aerial Photography"}
+          - {field: stage, source: S-CPM-001, passage: "Nos.   694-26 through 717-26"}
+          - {field: background, source: S-CPM-002, passage: "provided to both by contract with"}

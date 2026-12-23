@@ -1,0 +1,64 @@
+# Lewis County: a six-year Pictometry (EagleView) agreement approved in 2023, and a lidar request for 2028.
+# Batch 7 of the research loop (eval/runs/2026-12-23-batch7).
+checked: 2026-12-23
+
+projects:
+  - id: lew-2023-pictometry
+    title: Lewis County Pictometry flights of 2023 and 2026
+    buyer: org-lewis-county
+    product_category: orthoimagery_and_oblique
+    product_description: "Straight-down and angled aerial photos from two flights, spring 2023 and spring 2026, with licenses to view them online"
+    service_areas: {partial: [ny-county-lewis], source: S-LEW-002}
+    notes: "The price is spread over six yearly payments of $51,090.83, 2023 to 2028. The capital plan says the photos cover the densely populated areas. The county also had a Pictometry contract in 2008. The 2027 budget says an add-on named Change Finder will raise the cost, with no amount, and calls the agreement three-year where the resolution says six. No record of payments was found (lead L-057)."
+    events:
+      - id: lew-2023-pictometry/budgeted-2023
+        stage: budgeted
+        date: "2023"
+        amount: 64000
+        amount_type: appropriation
+        parties: {buyer: org-lewis-county}
+        notes: "The first year's money in the capital plan for 2023 to 2028, written before the agreement was approved. The adoption date was not read."
+        evidence:
+          - {field: service_area, source: S-LEW-002, passage: "would provide high quality imagery of the densely populated areas in the county"}
+          - {field: amount, source: S-LEW-002, passage: "Aerial Imaging-paid over 6 years (payments) $64,000", original_value: "$64,000"}
+          - {field: event_date, source: S-LEW-002, passage: "TOTAL CAPITAL - YEAR 2023"}
+      - id: lew-2023-pictometry/approved
+        stage: approved
+        date: 2023-03-07
+        amount: 306545
+        amount_type: contract_amount
+        identifier: Resolution 46-2023
+        parties: {buyer: org-lewis-county, vendor: org-eagleview}
+        notes: "The total for six years. The signed agreement was not found."
+        evidence:
+          - {field: amount, source: S-LEW-001, passage: "at a cost of $306,545.00, payable in annual installments of $51,090.83 commencing", original_value: "$306,545.00"}
+          - {field: event_date, source: S-LEW-001, passage: "day of March, 2023"}
+          - {field: vendor, source: S-LEW-001, passage: "AND PICTOMETRY INTERNATIONAL CORP D/B/A EAGLEVIEW"}
+          - {field: background, source: S-LEW-004, passage: "The addition of Change Finder to our existing aerial imagery contract will increase the amount paid over the remaining portion of the three-year contract."}
+      - id: lew-2023-pictometry/budgeted-2025
+        stage: budgeted
+        date: "2025"
+        amount: 52000
+        amount_type: appropriation
+        parties: {buyer: org-lewis-county}
+        notes: "One year's money in the capital plan for 2025 to 2030. The adoption date was not read."
+        evidence:
+          - {field: amount, source: S-LEW-003, passage: "Aerial Imagery Flyover Year 2 of 6 $52,000", original_value: "$52,000"}
+          - {field: event_date, source: S-LEW-003, passage: "TOTAL CAPITAL - YEAR 2025"}
+  - id: lew-2028-lidar
+    title: Lewis County lidar request for 2028
+    buyer: org-lewis-county
+    product_category: lidar
+    product_description: "Laser mapping of the ground's height across the county"
+    notes: "A department's request in the county's capital plan. The plan recommends considering it in future years, so no money is set aside."
+    events:
+      - id: lew-2028-lidar/planned
+        stage: planned
+        date: "2025"
+        amount: 400000
+        amount_type: estimate
+        parties: {buyer: org-lewis-county}
+        notes: "Asked for in the capital plan for 2025 to 2030, with the money wanted in 2028."
+        evidence:
+          - {field: amount, source: S-LEW-003, passage: "ESTIMATED COST $400,000", original_value: "$400,000"}
+          - {field: stage, source: S-LEW-003, passage: "RECOMMENDATION Project to be considered in future years"}

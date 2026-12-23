@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-23",
+ "names": {
+  "lewis": "Lewis County",
+  "tioga": "Tioga County",
+  "essex-ny": "Essex County",
+  "franklin": "Franklin County",
+  "schoharie": "Schoharie County",
+  "burlington": "Burlington County, New Jersey",
+  "hunterdon": "Hunterdon County, New Jersey",
+  "cape-may": "Cape May County, New Jersey",
+  "essex-nj": "Essex County, New Jersey",
+  "nj-2025": "State of New Jersey",
+  "njstart": "State of New Jersey (bid site)",
+  "vt-state": "State of Vermont",
+  "vt-ledger": "State of Vermont (payment data)",
+  "metrocog": "MetroCOG (Greater Bridgeport Planning Region), Connecticut"
+ },
+ "models": {
+  "discovery": "sonnet",
+  "baseline": "sonnet",
+  "check": "opus"
+ },
+ "prompt_versions": {
+  "discovery": "v2.4",
+  "baseline": "baseline.md 2026-12-23 (above-described terms)",
+  "check": "v1.2"
+ },
+ "tokens": {
+  "franklin": 151823,
+  "burlington": 158545,
+  "schoharie": 141614,
+  "essex-nj": 129054,
+  "essex-ny": 157166,
+  "hunterdon": 133385,
+  "lewis": 138447,
+  "tioga": 169024,
+  "cape-may": 160252,
+  "vt-state": 178985,
+  "baseline": 158396,
+  "check": 258494
+ },
+ "minutes": {
+  "tioga": 6.7,
+  "cape-may": 7.4,
+  "vt-state": 8.4,
+  "baseline": 0.9,
+  "check": 2.7
+ },
+ "loaded": {
+  "Lewis County": 4,
+  "Tioga County": 4,
+  "Cape May County, New Jersey": 2,
+  "State of New Jersey": 1,
+  "State of Vermont": 12
+ },
+ "new_purchases": {
+  "Lewis County": 2,
+  "Tioga County": 1,
+  "Cape May County, New Jersey": 1,
+  "State of Vermont": 4,
+  "Essex County": 0,
+  "Franklin County": 0,
+  "Schoharie County": 0,
+  "Burlington County, New Jersey": 0,
+  "Hunterdon County, New Jersey": 0,
+  "Essex County, New Jersey": 0,
+  "State of New Jersey": 0
+ },
+ "notes": {
+  "vt-ledger": "39 payments imported from the ledger are counted apart from facts loaded",
+  "essex-nj": "44 log lines, over the limit of 40",
+  "hunterdon": "41 log lines, over the limit of 40",
+  "all": "check tokens include comparing the draft records with the documents"
+ }
+}

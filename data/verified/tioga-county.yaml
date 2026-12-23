@@ -1,0 +1,60 @@
+# Tioga County: a Pictometry agreement for 2022 to 2026, paid with federal pandemic money.
+# Batch 7 of the research loop (eval/runs/2026-12-23-batch7).
+checked: 2026-12-23
+
+projects:
+  - id: tio-2022-pictometry
+    title: Tioga County Pictometry imagery, 2022 to 2026
+    buyer: org-tioga-county
+    product_category: orthoimagery_and_oblique
+    product_description: "Straight-down and angled aerial photos, with flights planned every two years through 2026"
+    service_areas: {full: [ny-county-tioga], source: S-TIO-004}
+    notes: "Paid from the county's federal pandemic money (ARPA). The county's photos were last updated in 2015 before this. The agreement ends December 31, 2026 and no renewal was found. No record of payments was found; the budget entries show money set aside (lead L-058)."
+    events:
+      - id: tio-2022-pictometry/budgeted
+        stage: budgeted
+        date: 2021-12-14
+        amount: 192368
+        amount_type: budget_amendment
+        identifier: Resolution 293-21
+        parties: {buyer: org-tioga-county, vendor: org-eagleview}
+        evidence:
+          - {field: amount, source: S-TIO-001, passage: "TO: A1680 540140 M7674 ARPA Contracted Services  $192,368.00", original_value: "$192,368.00"}
+          - {field: vendor, source: S-TIO-001, passage: "VID: 1399 Pictometry International Corporation"}
+          - {field: event_date, source: S-TIO-001, passage: "The Twelfth Regular Meeting of 2021 was held on December 14, 2021"}
+      - id: tio-2022-pictometry/approved
+        stage: approved
+        date: 2021-12-14
+        amount: 192368
+        amount_type: contract_amount
+        identifier: Resolution 302-21
+        parties: {buyer: org-tioga-county, vendor: org-eagleview}
+        notes: "The total for January 1, 2022 through December 31, 2026. The resolution prints it in its background clauses; a 2025 resolution calls it the original contract amount."
+        evidence:
+          - {field: amount, source: S-TIO-001, passage: "with Pictometry International Corporation at a total cost of $192,368.00 for the period of January 1, 2022 through December 31, 2026", original_value: "$192,368.00"}
+          - {field: amount_type, source: S-TIO-002, passage: "Correcting the obligated amount back to the original contract amount from 2021 of $192,368"}
+          - {field: event_date, source: S-TIO-001, passage: "The Twelfth Regular Meeting of 2021 was held on December 14, 2021"}
+      - id: tio-2022-pictometry/budgeted-2025
+        stage: budgeted
+        date: 2025-08-12
+        amount: 53856
+        amount_type: budget_amendment
+        identifier: Resolution 273-25
+        parties: {buyer: org-tioga-county, vendor: org-eagleview}
+        notes: "Money moved to cover two payments of $26,928 still owed for the 2024 flight."
+        evidence:
+          - {field: amount, source: S-TIO-002, passage: "Contracting Services-ARPA       $53,856", original_value: "$53,856"}
+          - {field: event_date, source: S-TIO-002, passage: "The Eighth Regular Meeting of 2025 was held on August 12, 2025"}
+          - {field: background, source: S-TIO-002, passage: "dba Eagleview, both in the amount of $26,928 for the 1st and 2nd Anniversary"}
+      - id: tio-2022-pictometry/budgeted-2026
+        stage: budgeted
+        date: 2026-01-13
+        amount: 26928
+        amount_type: appropriation
+        identifier: Resolution 23-26
+        parties: {buyer: org-tioga-county, vendor: org-eagleview}
+        notes: "Unspent money carried from 2025 into the 2026 budget."
+        evidence:
+          - {field: amount, source: S-TIO-003, passage: "A1680 540140 M7674 CONTRACTING SERVICES     $26,928.00", original_value: "$26,928.00"}
+          - {field: vendor, source: S-TIO-003, passage: "ITCS - Pictometry Int. Eagle View GIS Imagery Flight"}
+          - {field: event_date, source: S-TIO-003, passage: "The First Regular Meeting of 2026 was held on January 13, 2026"}

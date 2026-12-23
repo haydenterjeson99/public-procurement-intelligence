@@ -1,0 +1,2 @@
+# S-VTS-002: Executed contracts for service: Sanborn, eval/runs/2026-12-23-batch7/vt-ledger/raw/4c9faef50aa61948.json
+bu_name: Agency of Digital Services | bu: 1105 | origin: CPS | contract: 40938 | vendor: 390122 | vendor_name: The Sanborn Map Company Inc | start_date: 2021-04-01T00:00:00.000 | exp_date: 2026-03-31T00:00:00.000 | max_amount: 950000 | amt_expended: 0 | remaining: 907383.80 | description: Orthophoto Services | contract_1: 40938 | process: STD | type: ITE

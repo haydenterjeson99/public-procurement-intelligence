@@ -2730,3 +2730,304 @@ ny-village-wurtsboro,Village of Wurtsboro,village,ny-county-sullivan,ny-town-mam
 ny-village-wyoming,Village of Wyoming,village,ny-county-wyoming,ny-town-middlebury,361214687783371,"NYS Civil Boundaries, Villages layer, SWIS 563801",March 2026 (retrieved 2026-12-06),,ny
 ny-village-yorkville,Village of Yorkville,village,ny-county-oneida,ny-town-whitestown,360658175484099,"NYS Civil Boundaries, Villages layer, SWIS 307005",March 2026 (retrieved 2026-12-06),,ny
 ny-village-youngstown,Village of Youngstown,village,ny-county-niagara,ny-town-porter,360635926784143,"NYS Civil Boundaries, Villages layer, SWIS 293401",March 2026 (retrieved 2026-12-06),,ny
+vt-city-barre,City of Barre,city,vt-county-washington,,5002303175,"US Census Bureau generalized boundaries, GEOID 5002303175",ACS 2025 (retrieved 2026-12-23),,vt
+vt-city-burlington,City of Burlington,city,vt-county-chittenden,,5000710675,"US Census Bureau generalized boundaries, GEOID 5000710675",ACS 2025 (retrieved 2026-12-23),,vt
+vt-city-essex-junction,City of Essex Junction,city,vt-county-chittenden,,5000724400,"US Census Bureau generalized boundaries, GEOID 5000724400",ACS 2025 (retrieved 2026-12-23),,vt
+vt-city-montpelier,City of Montpelier,city,vt-county-washington,,5002346000,"US Census Bureau generalized boundaries, GEOID 5002346000",ACS 2025 (retrieved 2026-12-23),,vt
+vt-city-newport,City of Newport,city,vt-county-orleans,,5001948850,"US Census Bureau generalized boundaries, GEOID 5001948850",ACS 2025 (retrieved 2026-12-23),,vt
+vt-city-rutland,City of Rutland,city,vt-county-rutland,,5002161225,"US Census Bureau generalized boundaries, GEOID 5002161225",ACS 2025 (retrieved 2026-12-23),,vt
+vt-city-south-burlington,City of South Burlington,city,vt-county-chittenden,,5000766175,"US Census Bureau generalized boundaries, GEOID 5000766175",ACS 2025 (retrieved 2026-12-23),,vt
+vt-city-st-albans,City of St. Albans,city,vt-county-franklin,,5001161675,"US Census Bureau generalized boundaries, GEOID 5001161675",ACS 2025 (retrieved 2026-12-23),,vt
+vt-city-vergennes,City of Vergennes,city,vt-county-addison,,5000174650,"US Census Bureau generalized boundaries, GEOID 5000174650",ACS 2025 (retrieved 2026-12-23),,vt
+vt-city-winooski,City of Winooski,city,vt-county-chittenden,,5000785150,"US Census Bureau generalized boundaries, GEOID 5000785150",ACS 2025 (retrieved 2026-12-23),,vt
+vt-county-addison,Addison County,county,,,50001,"US Census Bureau generalized boundaries, GEOID 50001",ACS 2025 (retrieved 2026-12-23),,vt
+vt-county-bennington,Bennington County,county,,,50003,"US Census Bureau generalized boundaries, GEOID 50003",ACS 2025 (retrieved 2026-12-23),,vt
+vt-county-caledonia,Caledonia County,county,,,50005,"US Census Bureau generalized boundaries, GEOID 50005",ACS 2025 (retrieved 2026-12-23),,vt
+vt-county-chittenden,Chittenden County,county,,,50007,"US Census Bureau generalized boundaries, GEOID 50007",ACS 2025 (retrieved 2026-12-23),,vt
+vt-county-essex,Essex County,county,,,50009,"US Census Bureau generalized boundaries, GEOID 50009",ACS 2025 (retrieved 2026-12-23),,vt
+vt-county-franklin,Franklin County,county,,,50011,"US Census Bureau generalized boundaries, GEOID 50011",ACS 2025 (retrieved 2026-12-23),,vt
+vt-county-grand-isle,Grand Isle County,county,,,50013,"US Census Bureau generalized boundaries, GEOID 50013",ACS 2025 (retrieved 2026-12-23),,vt
+vt-county-lamoille,Lamoille County,county,,,50015,"US Census Bureau generalized boundaries, GEOID 50015",ACS 2025 (retrieved 2026-12-23),,vt
+vt-county-orange,Orange County,county,,,50017,"US Census Bureau generalized boundaries, GEOID 50017",ACS 2025 (retrieved 2026-12-23),,vt
+vt-county-orleans,Orleans County,county,,,50019,"US Census Bureau generalized boundaries, GEOID 50019",ACS 2025 (retrieved 2026-12-23),,vt
+vt-county-rutland,Rutland County,county,,,50021,"US Census Bureau generalized boundaries, GEOID 50021",ACS 2025 (retrieved 2026-12-23),,vt
+vt-county-washington,Washington County,county,,,50023,"US Census Bureau generalized boundaries, GEOID 50023",ACS 2025 (retrieved 2026-12-23),,vt
+vt-county-windham,Windham County,county,,,50025,"US Census Bureau generalized boundaries, GEOID 50025",ACS 2025 (retrieved 2026-12-23),,vt
+vt-county-windsor,Windsor County,county,,,50027,"US Census Bureau generalized boundaries, GEOID 50027",ACS 2025 (retrieved 2026-12-23),,vt
+vt-gore-avery-s,Avery's Gore,gore,vt-county-essex,,5000902162,"US Census Bureau generalized boundaries, GEOID 5000902162",ACS 2025 (retrieved 2026-12-23),,vt
+vt-gore-buels,Buels Gore,gore,vt-county-chittenden,,5000710300,"US Census Bureau generalized boundaries, GEOID 5000710300",ACS 2025 (retrieved 2026-12-23),,vt
+vt-gore-warner-s,Warner's Grant,gore,vt-county-essex,,5000976337,"US Census Bureau generalized boundaries, GEOID 5000976337",ACS 2025 (retrieved 2026-12-23),,vt
+vt-gore-warren-s,Warren's Gore,gore,vt-county-essex,,5000976562,"US Census Bureau generalized boundaries, GEOID 5000976562",ACS 2025 (retrieved 2026-12-23),,vt
+vt-state,State of Vermont,state,,,50,,,,vt
+vt-town-addison,Town of Addison,town,vt-county-addison,,5000100325,"US Census Bureau generalized boundaries, GEOID 5000100325",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-albany,Town of Albany,town,vt-county-orleans,,5001900475,"US Census Bureau generalized boundaries, GEOID 5001900475",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-alburgh,Town of Alburgh,town,vt-county-grand-isle,,5001300860,"US Census Bureau generalized boundaries, GEOID 5001300860",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-andover,Town of Andover,town,vt-county-windsor,,5002701300,"US Census Bureau generalized boundaries, GEOID 5002701300",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-arlington,Town of Arlington,town,vt-county-bennington,,5000301450,"US Census Bureau generalized boundaries, GEOID 5000301450",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-athens,Town of Athens,town,vt-county-windham,,5002501900,"US Census Bureau generalized boundaries, GEOID 5002501900",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-averill,Town of Averill,town,vt-county-essex,,5000902125,"US Census Bureau generalized boundaries, GEOID 5000902125",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-bakersfield,Town of Bakersfield,town,vt-county-franklin,,5001102500,"US Census Bureau generalized boundaries, GEOID 5001102500",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-baltimore,Town of Baltimore,town,vt-county-windsor,,5002702575,"US Census Bureau generalized boundaries, GEOID 5002702575",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-barnard,Town of Barnard,town,vt-county-windsor,,5002702725,"US Census Bureau generalized boundaries, GEOID 5002702725",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-barnet,Town of Barnet,town,vt-county-caledonia,,5000502875,"US Census Bureau generalized boundaries, GEOID 5000502875",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-barre,Town of Barre,town,vt-county-washington,,5002303250,"US Census Bureau generalized boundaries, GEOID 5002303250",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-barton,Town of Barton,town,vt-county-orleans,,5001903550,"US Census Bureau generalized boundaries, GEOID 5001903550",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-belvidere,Town of Belvidere,town,vt-county-lamoille,,5001504375,"US Census Bureau generalized boundaries, GEOID 5001504375",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-bennington,Town of Bennington,town,vt-county-bennington,,5000304825,"US Census Bureau generalized boundaries, GEOID 5000304825",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-benson,Town of Benson,town,vt-county-rutland,,5002105200,"US Census Bureau generalized boundaries, GEOID 5002105200",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-berkshire,Town of Berkshire,town,vt-county-franklin,,5001105425,"US Census Bureau generalized boundaries, GEOID 5001105425",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-berlin,Town of Berlin,town,vt-county-washington,,5002305650,"US Census Bureau generalized boundaries, GEOID 5002305650",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-bethel,Town of Bethel,town,vt-county-windsor,,5002705800,"US Census Bureau generalized boundaries, GEOID 5002705800",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-bloomfield,Town of Bloomfield,town,vt-county-essex,,5000906325,"US Census Bureau generalized boundaries, GEOID 5000906325",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-bolton,Town of Bolton,town,vt-county-chittenden,,5000706550,"US Census Bureau generalized boundaries, GEOID 5000706550",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-bradford,Town of Bradford,town,vt-county-orange,,5001707375,"US Census Bureau generalized boundaries, GEOID 5001707375",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-braintree,Town of Braintree,town,vt-county-orange,,5001707600,"US Census Bureau generalized boundaries, GEOID 5001707600",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-brandon,Town of Brandon,town,vt-county-rutland,,5002107750,"US Census Bureau generalized boundaries, GEOID 5002107750",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-brattleboro,Town of Brattleboro,town,vt-county-windham,,5002507900,"US Census Bureau generalized boundaries, GEOID 5002507900",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-bridgewater,Town of Bridgewater,town,vt-county-windsor,,5002708275,"US Census Bureau generalized boundaries, GEOID 5002708275",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-bridport,Town of Bridport,town,vt-county-addison,,5000108575,"US Census Bureau generalized boundaries, GEOID 5000108575",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-brighton,Town of Brighton,town,vt-county-essex,,5000908725,"US Census Bureau generalized boundaries, GEOID 5000908725",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-bristol,Town of Bristol,town,vt-county-addison,,5000109025,"US Census Bureau generalized boundaries, GEOID 5000109025",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-brookfield,Town of Brookfield,town,vt-county-orange,,5001709325,"US Census Bureau generalized boundaries, GEOID 5001709325",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-brookline,Town of Brookline,town,vt-county-windham,,5002509475,"US Census Bureau generalized boundaries, GEOID 5002509475",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-brownington,Town of Brownington,town,vt-county-orleans,,5001909850,"US Census Bureau generalized boundaries, GEOID 5001909850",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-brunswick,Town of Brunswick,town,vt-county-essex,,5000910075,"US Census Bureau generalized boundaries, GEOID 5000910075",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-burke,Town of Burke,town,vt-county-caledonia,,5000510450,"US Census Bureau generalized boundaries, GEOID 5000510450",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-cabot,Town of Cabot,town,vt-county-washington,,5002311125,"US Census Bureau generalized boundaries, GEOID 5002311125",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-calais,Town of Calais,town,vt-county-washington,,5002311350,"US Census Bureau generalized boundaries, GEOID 5002311350",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-cambridge,Town of Cambridge,town,vt-county-lamoille,,5001511500,"US Census Bureau generalized boundaries, GEOID 5001511500",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-canaan,Town of Canaan,town,vt-county-essex,,5000911800,"US Census Bureau generalized boundaries, GEOID 5000911800",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-castleton,Town of Castleton,town,vt-county-rutland,,5002111950,"US Census Bureau generalized boundaries, GEOID 5002111950",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-cavendish,Town of Cavendish,town,vt-county-windsor,,5002712250,"US Census Bureau generalized boundaries, GEOID 5002712250",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-charleston,Town of Charleston,town,vt-county-orleans,,5001913150,"US Census Bureau generalized boundaries, GEOID 5001913150",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-charlotte,Town of Charlotte,town,vt-county-chittenden,,5000713300,"US Census Bureau generalized boundaries, GEOID 5000713300",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-chelsea,Town of Chelsea,town,vt-county-orange,,5001713525,"US Census Bureau generalized boundaries, GEOID 5001713525",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-chester,Town of Chester,town,vt-county-windsor,,5002713675,"US Census Bureau generalized boundaries, GEOID 5002713675",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-chittenden,Town of Chittenden,town,vt-county-rutland,,5002114350,"US Census Bureau generalized boundaries, GEOID 5002114350",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-clarendon,Town of Clarendon,town,vt-county-rutland,,5002114500,"US Census Bureau generalized boundaries, GEOID 5002114500",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-colchester,Town of Colchester,town,vt-county-chittenden,,5000714875,"US Census Bureau generalized boundaries, GEOID 5000714875",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-concord,Town of Concord,town,vt-county-essex,,5000915250,"US Census Bureau generalized boundaries, GEOID 5000915250",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-corinth,Town of Corinth,town,vt-county-orange,,5001715700,"US Census Bureau generalized boundaries, GEOID 5001715700",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-cornwall,Town of Cornwall,town,vt-county-addison,,5000116000,"US Census Bureau generalized boundaries, GEOID 5000116000",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-coventry,Town of Coventry,town,vt-county-orleans,,5001916150,"US Census Bureau generalized boundaries, GEOID 5001916150",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-craftsbury,Town of Craftsbury,town,vt-county-orleans,,5001916300,"US Census Bureau generalized boundaries, GEOID 5001916300",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-danby,Town of Danby,town,vt-county-rutland,,5002116825,"US Census Bureau generalized boundaries, GEOID 5002116825",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-danville,Town of Danville,town,vt-county-caledonia,,5000517125,"US Census Bureau generalized boundaries, GEOID 5000517125",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-derby,Town of Derby,town,vt-county-orleans,,5001917350,"US Census Bureau generalized boundaries, GEOID 5001917350",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-dorset,Town of Dorset,town,vt-county-bennington,,5000317725,"US Census Bureau generalized boundaries, GEOID 5000317725",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-dover,Town of Dover,town,vt-county-windham,,5002517875,"US Census Bureau generalized boundaries, GEOID 5002517875",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-dummerston,Town of Dummerston,town,vt-county-windham,,5002518325,"US Census Bureau generalized boundaries, GEOID 5002518325",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-duxbury,Town of Duxbury,town,vt-county-washington,,5002318550,"US Census Bureau generalized boundaries, GEOID 5002318550",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-east-haven,Town of East Haven,town,vt-county-essex,,5000921250,"US Census Bureau generalized boundaries, GEOID 5000921250",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-east-montpelier,Town of East Montpelier,town,vt-county-washington,,5002321925,"US Census Bureau generalized boundaries, GEOID 5002321925",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-eden,Town of Eden,town,vt-county-lamoille,,5001523500,"US Census Bureau generalized boundaries, GEOID 5001523500",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-elmore,Town of Elmore,town,vt-county-lamoille,,5001523725,"US Census Bureau generalized boundaries, GEOID 5001523725",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-enosburgh,Town of Enosburgh,town,vt-county-franklin,,5001124050,"US Census Bureau generalized boundaries, GEOID 5001124050",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-essex,Town of Essex,town,vt-county-chittenden,,5000724175,"US Census Bureau generalized boundaries, GEOID 5000724175",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-fair-haven,Town of Fair Haven,town,vt-county-rutland,,5002125375,"US Census Bureau generalized boundaries, GEOID 5002125375",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-fairfax,Town of Fairfax,town,vt-county-franklin,,5001124925,"US Census Bureau generalized boundaries, GEOID 5001124925",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-fairfield,Town of Fairfield,town,vt-county-franklin,,5001125225,"US Census Bureau generalized boundaries, GEOID 5001125225",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-fairlee,Town of Fairlee,town,vt-county-orange,,5001725675,"US Census Bureau generalized boundaries, GEOID 5001725675",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-fayston,Town of Fayston,town,vt-county-washington,,5002325825,"US Census Bureau generalized boundaries, GEOID 5002325825",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-ferdinand,Town of Ferdinand,town,vt-county-essex,,5000925975,"US Census Bureau generalized boundaries, GEOID 5000925975",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-ferrisburgh,Town of Ferrisburgh,town,vt-county-addison,,5000126300,"US Census Bureau generalized boundaries, GEOID 5000126300",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-fletcher,Town of Fletcher,town,vt-county-franklin,,5001126500,"US Census Bureau generalized boundaries, GEOID 5001126500",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-franklin,Town of Franklin,town,vt-county-franklin,,5001127100,"US Census Bureau generalized boundaries, GEOID 5001127100",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-georgia,Town of Georgia,town,vt-county-franklin,,5001127700,"US Census Bureau generalized boundaries, GEOID 5001127700",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-glastenbury,Town of Glastenbury,town,vt-county-bennington,,5000327962,"US Census Bureau generalized boundaries, GEOID 5000327962",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-glover,Town of Glover,town,vt-county-orleans,,5001928075,"US Census Bureau generalized boundaries, GEOID 5001928075",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-goshen,Town of Goshen,town,vt-county-addison,,5000128600,"US Census Bureau generalized boundaries, GEOID 5000128600",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-grafton,Town of Grafton,town,vt-county-windham,,5002528900,"US Census Bureau generalized boundaries, GEOID 5002528900",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-granby,Town of Granby,town,vt-county-essex,,5000929125,"US Census Bureau generalized boundaries, GEOID 5000929125",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-grand-isle,Town of Grand Isle,town,vt-county-grand-isle,,5001329275,"US Census Bureau generalized boundaries, GEOID 5001329275",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-granville,Town of Granville,town,vt-county-addison,,5000129575,"US Census Bureau generalized boundaries, GEOID 5000129575",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-greensboro,Town of Greensboro,town,vt-county-orleans,,5001930175,"US Census Bureau generalized boundaries, GEOID 5001930175",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-groton,Town of Groton,town,vt-county-caledonia,,5000530550,"US Census Bureau generalized boundaries, GEOID 5000530550",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-guildhall,Town of Guildhall,town,vt-county-essex,,5000930775,"US Census Bureau generalized boundaries, GEOID 5000930775",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-guilford,Town of Guilford,town,vt-county-windham,,5002530925,"US Census Bureau generalized boundaries, GEOID 5002530925",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-halifax,Town of Halifax,town,vt-county-windham,,5002531150,"US Census Bureau generalized boundaries, GEOID 5002531150",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-hancock,Town of Hancock,town,vt-county-addison,,5000131525,"US Census Bureau generalized boundaries, GEOID 5000131525",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-hardwick,Town of Hardwick,town,vt-county-caledonia,,5000531825,"US Census Bureau generalized boundaries, GEOID 5000531825",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-hartford,Town of Hartford,town,vt-county-windsor,,5002732275,"US Census Bureau generalized boundaries, GEOID 5002732275",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-hartland,Town of Hartland,town,vt-county-windsor,,5002732425,"US Census Bureau generalized boundaries, GEOID 5002732425",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-highgate,Town of Highgate,town,vt-county-franklin,,5001133025,"US Census Bureau generalized boundaries, GEOID 5001133025",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-hinesburg,Town of Hinesburg,town,vt-county-chittenden,,5000733475,"US Census Bureau generalized boundaries, GEOID 5000733475",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-holland,Town of Holland,town,vt-county-orleans,,5001933775,"US Census Bureau generalized boundaries, GEOID 5001933775",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-hubbardton,Town of Hubbardton,town,vt-county-rutland,,5002134450,"US Census Bureau generalized boundaries, GEOID 5002134450",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-huntington,Town of Huntington,town,vt-county-chittenden,,5000734600,"US Census Bureau generalized boundaries, GEOID 5000734600",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-hyde-park,Town of Hyde Park,town,vt-county-lamoille,,5001535050,"US Census Bureau generalized boundaries, GEOID 5001535050",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-ira,Town of Ira,town,vt-county-rutland,,5002135425,"US Census Bureau generalized boundaries, GEOID 5002135425",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-irasburg,Town of Irasburg,town,vt-county-orleans,,5001935575,"US Census Bureau generalized boundaries, GEOID 5001935575",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-isle-la-motte,Town of Isle La Motte,town,vt-county-grand-isle,,5001335875,"US Census Bureau generalized boundaries, GEOID 5001335875",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-jamaica,Town of Jamaica,town,vt-county-windham,,5002536175,"US Census Bureau generalized boundaries, GEOID 5002536175",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-jay,Town of Jay,town,vt-county-orleans,,5001936325,"US Census Bureau generalized boundaries, GEOID 5001936325",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-jericho,Town of Jericho,town,vt-county-chittenden,,5000736700,"US Census Bureau generalized boundaries, GEOID 5000736700",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-johnson,Town of Johnson,town,vt-county-lamoille,,5001537075,"US Census Bureau generalized boundaries, GEOID 5001537075",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-killington,Town of Killington,town,vt-county-rutland,,5002137685,"US Census Bureau generalized boundaries, GEOID 5002137685",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-kirby,Town of Kirby,town,vt-county-caledonia,,5000537900,"US Census Bureau generalized boundaries, GEOID 5000537900",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-landgrove,Town of Landgrove,town,vt-county-bennington,,5000339025,"US Census Bureau generalized boundaries, GEOID 5000339025",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-leicester,Town of Leicester,town,vt-county-addison,,5000139325,"US Census Bureau generalized boundaries, GEOID 5000139325",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-lemington,Town of Lemington,town,vt-county-essex,,5000939700,"US Census Bureau generalized boundaries, GEOID 5000939700",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-lewis,Town of Lewis,town,vt-county-essex,,5000939775,"US Census Bureau generalized boundaries, GEOID 5000939775",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-lincoln,Town of Lincoln,town,vt-county-addison,,5000140075,"US Census Bureau generalized boundaries, GEOID 5000140075",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-londonderry,Town of Londonderry,town,vt-county-windham,,5002540225,"US Census Bureau generalized boundaries, GEOID 5002540225",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-lowell,Town of Lowell,town,vt-county-orleans,,5001940525,"US Census Bureau generalized boundaries, GEOID 5001940525",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-ludlow,Town of Ludlow,town,vt-county-windsor,,5002741275,"US Census Bureau generalized boundaries, GEOID 5002741275",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-lunenburg,Town of Lunenburg,town,vt-county-essex,,5000941425,"US Census Bureau generalized boundaries, GEOID 5000941425",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-lyndon,Town of Lyndon,town,vt-county-caledonia,,5000541725,"US Census Bureau generalized boundaries, GEOID 5000541725",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-maidstone,Town of Maidstone,town,vt-county-essex,,5000942475,"US Census Bureau generalized boundaries, GEOID 5000942475",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-manchester,Town of Manchester,town,vt-county-bennington,,5000342850,"US Census Bureau generalized boundaries, GEOID 5000342850",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-marlboro,Town of Marlboro,town,vt-county-windham,,5002543375,"US Census Bureau generalized boundaries, GEOID 5002543375",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-marshfield,Town of Marshfield,town,vt-county-washington,,5002343600,"US Census Bureau generalized boundaries, GEOID 5002343600",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-mendon,Town of Mendon,town,vt-county-rutland,,5002144125,"US Census Bureau generalized boundaries, GEOID 5002144125",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-middlebury,Town of Middlebury,town,vt-county-addison,,5000144350,"US Census Bureau generalized boundaries, GEOID 5000144350",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-middlesex,Town of Middlesex,town,vt-county-washington,,5002344500,"US Census Bureau generalized boundaries, GEOID 5002344500",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-middletown-springs,Town of Middletown Springs,town,vt-county-rutland,,5002144800,"US Census Bureau generalized boundaries, GEOID 5002144800",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-milton,Town of Milton,town,vt-county-chittenden,,5000745250,"US Census Bureau generalized boundaries, GEOID 5000745250",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-monkton,Town of Monkton,town,vt-county-addison,,5000145550,"US Census Bureau generalized boundaries, GEOID 5000145550",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-montgomery,Town of Montgomery,town,vt-county-franklin,,5001145850,"US Census Bureau generalized boundaries, GEOID 5001145850",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-moretown,Town of Moretown,town,vt-county-washington,,5002346225,"US Census Bureau generalized boundaries, GEOID 5002346225",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-morgan,Town of Morgan,town,vt-county-orleans,,5001946450,"US Census Bureau generalized boundaries, GEOID 5001946450",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-morristown,Town of Morristown,town,vt-county-lamoille,,5001546675,"US Census Bureau generalized boundaries, GEOID 5001546675",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-mount-holly,Town of Mount Holly,town,vt-county-rutland,,5002147200,"US Census Bureau generalized boundaries, GEOID 5002147200",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-mount-tabor,Town of Mount Tabor,town,vt-county-rutland,,5002147425,"US Census Bureau generalized boundaries, GEOID 5002147425",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-new-haven,Town of New Haven,town,vt-county-addison,,5000148700,"US Census Bureau generalized boundaries, GEOID 5000148700",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-newark,Town of Newark,town,vt-county-caledonia,,5000547725,"US Census Bureau generalized boundaries, GEOID 5000547725",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-newbury,Town of Newbury,town,vt-county-orange,,5001748175,"US Census Bureau generalized boundaries, GEOID 5001748175",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-newfane,Town of Newfane,town,vt-county-windham,,5002548400,"US Census Bureau generalized boundaries, GEOID 5002548400",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-newport,Town of Newport,town,vt-county-orleans,,5001948925,"US Census Bureau generalized boundaries, GEOID 5001948925",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-north-hero,Town of North Hero,town,vt-county-grand-isle,,5001350650,"US Census Bureau generalized boundaries, GEOID 5001350650",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-northfield,Town of Northfield,town,vt-county-washington,,5002350275,"US Census Bureau generalized boundaries, GEOID 5002350275",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-norton,Town of Norton,town,vt-county-essex,,5000952750,"US Census Bureau generalized boundaries, GEOID 5000952750",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-norwich,Town of Norwich,town,vt-county-windsor,,5002752900,"US Census Bureau generalized boundaries, GEOID 5002752900",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-orange,Town of Orange,town,vt-county-orange,,5001753425,"US Census Bureau generalized boundaries, GEOID 5001753425",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-orwell,Town of Orwell,town,vt-county-addison,,5000153725,"US Census Bureau generalized boundaries, GEOID 5000153725",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-panton,Town of Panton,town,vt-county-addison,,5000153950,"US Census Bureau generalized boundaries, GEOID 5000153950",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-pawlet,Town of Pawlet,town,vt-county-rutland,,5002154250,"US Census Bureau generalized boundaries, GEOID 5002154250",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-peacham,Town of Peacham,town,vt-county-caledonia,,5000554400,"US Census Bureau generalized boundaries, GEOID 5000554400",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-peru,Town of Peru,town,vt-county-bennington,,5000355000,"US Census Bureau generalized boundaries, GEOID 5000355000",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-pittsfield,Town of Pittsfield,town,vt-county-rutland,,5002155450,"US Census Bureau generalized boundaries, GEOID 5002155450",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-pittsford,Town of Pittsford,town,vt-county-rutland,,5002155600,"US Census Bureau generalized boundaries, GEOID 5002155600",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-plainfield,Town of Plainfield,town,vt-county-washington,,5002355825,"US Census Bureau generalized boundaries, GEOID 5002355825",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-plymouth,Town of Plymouth,town,vt-county-windsor,,5002756050,"US Census Bureau generalized boundaries, GEOID 5002756050",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-pomfret,Town of Pomfret,town,vt-county-windsor,,5002756350,"US Census Bureau generalized boundaries, GEOID 5002756350",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-poultney,Town of Poultney,town,vt-county-rutland,,5002156875,"US Census Bureau generalized boundaries, GEOID 5002156875",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-pownal,Town of Pownal,town,vt-county-bennington,,5000357025,"US Census Bureau generalized boundaries, GEOID 5000357025",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-proctor,Town of Proctor,town,vt-county-rutland,,5002157250,"US Census Bureau generalized boundaries, GEOID 5002157250",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-putney,Town of Putney,town,vt-county-windham,,5002557700,"US Census Bureau generalized boundaries, GEOID 5002557700",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-randolph,Town of Randolph,town,vt-county-orange,,5001758075,"US Census Bureau generalized boundaries, GEOID 5001758075",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-reading,Town of Reading,town,vt-county-windsor,,5002758375,"US Census Bureau generalized boundaries, GEOID 5002758375",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-readsboro,Town of Readsboro,town,vt-county-bennington,,5000358600,"US Census Bureau generalized boundaries, GEOID 5000358600",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-richford,Town of Richford,town,vt-county-franklin,,5001159125,"US Census Bureau generalized boundaries, GEOID 5001159125",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-richmond,Town of Richmond,town,vt-county-chittenden,,5000759275,"US Census Bureau generalized boundaries, GEOID 5000759275",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-ripton,Town of Ripton,town,vt-county-addison,,5000159650,"US Census Bureau generalized boundaries, GEOID 5000159650",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-rochester,Town of Rochester,town,vt-county-windsor,,5002760100,"US Census Bureau generalized boundaries, GEOID 5002760100",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-rockingham,Town of Rockingham,town,vt-county-windham,,5002560250,"US Census Bureau generalized boundaries, GEOID 5002560250",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-roxbury,Town of Roxbury,town,vt-county-washington,,5002360625,"US Census Bureau generalized boundaries, GEOID 5002360625",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-royalton,Town of Royalton,town,vt-county-windsor,,5002760850,"US Census Bureau generalized boundaries, GEOID 5002760850",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-rupert,Town of Rupert,town,vt-county-bennington,,5000361000,"US Census Bureau generalized boundaries, GEOID 5000361000",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-rutland,Town of Rutland,town,vt-county-rutland,,5002161300,"US Census Bureau generalized boundaries, GEOID 5002161300",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-ryegate,Town of Ryegate,town,vt-county-caledonia,,5000561525,"US Census Bureau generalized boundaries, GEOID 5000561525",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-salisbury,Town of Salisbury,town,vt-county-addison,,5000162575,"US Census Bureau generalized boundaries, GEOID 5000162575",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-sandgate,Town of Sandgate,town,vt-county-bennington,,5000362875,"US Census Bureau generalized boundaries, GEOID 5000362875",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-searsburg,Town of Searsburg,town,vt-county-bennington,,5000363175,"US Census Bureau generalized boundaries, GEOID 5000363175",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-shaftsbury,Town of Shaftsbury,town,vt-county-bennington,,5000363550,"US Census Bureau generalized boundaries, GEOID 5000363550",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-sharon,Town of Sharon,town,vt-county-windsor,,5002763775,"US Census Bureau generalized boundaries, GEOID 5002763775",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-sheffield,Town of Sheffield,town,vt-county-caledonia,,5000564075,"US Census Bureau generalized boundaries, GEOID 5000564075",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-shelburne,Town of Shelburne,town,vt-county-chittenden,,5000764300,"US Census Bureau generalized boundaries, GEOID 5000764300",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-sheldon,Town of Sheldon,town,vt-county-franklin,,5001164600,"US Census Bureau generalized boundaries, GEOID 5001164600",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-shoreham,Town of Shoreham,town,vt-county-addison,,5000165050,"US Census Bureau generalized boundaries, GEOID 5000165050",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-shrewsbury,Town of Shrewsbury,town,vt-county-rutland,,5002165275,"US Census Bureau generalized boundaries, GEOID 5002165275",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-somerset,Town of Somerset,town,vt-county-windham,,5002565762,"US Census Bureau generalized boundaries, GEOID 5002565762",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-south-hero,Town of South Hero,town,vt-county-grand-isle,,5001367000,"US Census Bureau generalized boundaries, GEOID 5001367000",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-springfield,Town of Springfield,town,vt-county-windsor,,5002769550,"US Census Bureau generalized boundaries, GEOID 5002769550",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-st-albans,Town of St. Albans,town,vt-county-franklin,,5001161750,"US Census Bureau generalized boundaries, GEOID 5001161750",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-st-george,Town of St. George,town,vt-county-chittenden,,5000762050,"US Census Bureau generalized boundaries, GEOID 5000762050",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-st-johnsbury,Town of St. Johnsbury,town,vt-county-caledonia,,5000562200,"US Census Bureau generalized boundaries, GEOID 5000562200",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-stamford,Town of Stamford,town,vt-county-bennington,,5000369775,"US Census Bureau generalized boundaries, GEOID 5000369775",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-stannard,Town of Stannard,town,vt-county-caledonia,,5000569925,"US Census Bureau generalized boundaries, GEOID 5000569925",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-starksboro,Town of Starksboro,town,vt-county-addison,,5000170075,"US Census Bureau generalized boundaries, GEOID 5000170075",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-stockbridge,Town of Stockbridge,town,vt-county-windsor,,5002770375,"US Census Bureau generalized boundaries, GEOID 5002770375",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-stowe,Town of Stowe,town,vt-county-lamoille,,5001570525,"US Census Bureau generalized boundaries, GEOID 5001570525",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-strafford,Town of Strafford,town,vt-county-orange,,5001770675,"US Census Bureau generalized boundaries, GEOID 5001770675",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-stratton,Town of Stratton,town,vt-county-windham,,5002570750,"US Census Bureau generalized boundaries, GEOID 5002570750",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-sudbury,Town of Sudbury,town,vt-county-rutland,,5002171050,"US Census Bureau generalized boundaries, GEOID 5002171050",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-sunderland,Town of Sunderland,town,vt-county-bennington,,5000371425,"US Census Bureau generalized boundaries, GEOID 5000371425",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-sutton,Town of Sutton,town,vt-county-caledonia,,5000571575,"US Census Bureau generalized boundaries, GEOID 5000571575",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-swanton,Town of Swanton,town,vt-county-franklin,,5001171725,"US Census Bureau generalized boundaries, GEOID 5001171725",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-thetford,Town of Thetford,town,vt-county-orange,,5001772400,"US Census Bureau generalized boundaries, GEOID 5001772400",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-tinmouth,Town of Tinmouth,town,vt-county-rutland,,5002172925,"US Census Bureau generalized boundaries, GEOID 5002172925",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-topsham,Town of Topsham,town,vt-county-orange,,5001773075,"US Census Bureau generalized boundaries, GEOID 5001773075",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-townshend,Town of Townshend,town,vt-county-windham,,5002573300,"US Census Bureau generalized boundaries, GEOID 5002573300",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-troy,Town of Troy,town,vt-county-orleans,,5001973525,"US Census Bureau generalized boundaries, GEOID 5001973525",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-tunbridge,Town of Tunbridge,town,vt-county-orange,,5001773675,"US Census Bureau generalized boundaries, GEOID 5001773675",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-underhill,Town of Underhill,town,vt-county-chittenden,,5000773975,"US Census Bureau generalized boundaries, GEOID 5000773975",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-vernon,Town of Vernon,town,vt-county-windham,,5002574800,"US Census Bureau generalized boundaries, GEOID 5002574800",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-vershire,Town of Vershire,town,vt-county-orange,,5001774950,"US Census Bureau generalized boundaries, GEOID 5001774950",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-victory,Town of Victory,town,vt-county-essex,,5000975175,"US Census Bureau generalized boundaries, GEOID 5000975175",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-waitsfield,Town of Waitsfield,town,vt-county-washington,,5002375325,"US Census Bureau generalized boundaries, GEOID 5002375325",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-walden,Town of Walden,town,vt-county-caledonia,,5000575700,"US Census Bureau generalized boundaries, GEOID 5000575700",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-wallingford,Town of Wallingford,town,vt-county-rutland,,5002175925,"US Census Bureau generalized boundaries, GEOID 5002175925",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-waltham,Town of Waltham,town,vt-county-addison,,5000176075,"US Census Bureau generalized boundaries, GEOID 5000176075",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-wardsboro,Town of Wardsboro,town,vt-county-windham,,5002576225,"US Census Bureau generalized boundaries, GEOID 5002576225",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-warren,Town of Warren,town,vt-county-washington,,5002376525,"US Census Bureau generalized boundaries, GEOID 5002376525",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-washington,Town of Washington,town,vt-county-orange,,5001776750,"US Census Bureau generalized boundaries, GEOID 5001776750",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-waterbury,Town of Waterbury,town,vt-county-washington,,5002376975,"US Census Bureau generalized boundaries, GEOID 5002376975",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-waterford,Town of Waterford,town,vt-county-caledonia,,5000577125,"US Census Bureau generalized boundaries, GEOID 5000577125",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-waterville,Town of Waterville,town,vt-county-lamoille,,5001577425,"US Census Bureau generalized boundaries, GEOID 5001577425",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-weathersfield,Town of Weathersfield,town,vt-county-windsor,,5002777500,"US Census Bureau generalized boundaries, GEOID 5002777500",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-wells,Town of Wells,town,vt-county-rutland,,5002177950,"US Census Bureau generalized boundaries, GEOID 5002177950",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-west-fairlee,Town of West Fairlee,town,vt-county-orange,,5001779975,"US Census Bureau generalized boundaries, GEOID 5001779975",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-west-haven,Town of West Haven,town,vt-county-rutland,,5002180875,"US Census Bureau generalized boundaries, GEOID 5002180875",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-west-rutland,Town of West Rutland,town,vt-county-rutland,,5002182300,"US Census Bureau generalized boundaries, GEOID 5002182300",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-west-windsor,Town of West Windsor,town,vt-county-windsor,,5002783050,"US Census Bureau generalized boundaries, GEOID 5002783050",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-westfield,Town of Westfield,town,vt-county-orleans,,5001980200,"US Census Bureau generalized boundaries, GEOID 5001980200",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-westford,Town of Westford,town,vt-county-chittenden,,5000780350,"US Census Bureau generalized boundaries, GEOID 5000780350",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-westminster,Town of Westminster,town,vt-county-windham,,5002581400,"US Census Bureau generalized boundaries, GEOID 5002581400",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-westmore,Town of Westmore,town,vt-county-orleans,,5001981700,"US Census Bureau generalized boundaries, GEOID 5001981700",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-weston,Town of Weston,town,vt-county-windsor,,5002782000,"US Census Bureau generalized boundaries, GEOID 5002782000",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-weybridge,Town of Weybridge,town,vt-county-addison,,5000183275,"US Census Bureau generalized boundaries, GEOID 5000183275",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-wheelock,Town of Wheelock,town,vt-county-caledonia,,5000583500,"US Census Bureau generalized boundaries, GEOID 5000583500",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-whiting,Town of Whiting,town,vt-county-addison,,5000183800,"US Census Bureau generalized boundaries, GEOID 5000183800",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-whitingham,Town of Whitingham,town,vt-county-windham,,5002583950,"US Census Bureau generalized boundaries, GEOID 5002583950",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-williamstown,Town of Williamstown,town,vt-county-orange,,5001784175,"US Census Bureau generalized boundaries, GEOID 5001784175",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-williston,Town of Williston,town,vt-county-chittenden,,5000784475,"US Census Bureau generalized boundaries, GEOID 5000784475",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-wilmington,Town of Wilmington,town,vt-county-windham,,5002584700,"US Census Bureau generalized boundaries, GEOID 5002584700",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-windham,Town of Windham,town,vt-county-windham,,5002584850,"US Census Bureau generalized boundaries, GEOID 5002584850",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-windsor,Town of Windsor,town,vt-county-windsor,,5002784925,"US Census Bureau generalized boundaries, GEOID 5002784925",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-winhall,Town of Winhall,town,vt-county-bennington,,5000385075,"US Census Bureau generalized boundaries, GEOID 5000385075",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-wolcott,Town of Wolcott,town,vt-county-lamoille,,5001585375,"US Census Bureau generalized boundaries, GEOID 5001585375",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-woodbury,Town of Woodbury,town,vt-county-washington,,5002385525,"US Census Bureau generalized boundaries, GEOID 5002385525",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-woodford,Town of Woodford,town,vt-county-bennington,,5000385675,"US Census Bureau generalized boundaries, GEOID 5000385675",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-woodstock,Town of Woodstock,town,vt-county-windsor,,5002785975,"US Census Bureau generalized boundaries, GEOID 5002785975",ACS 2025 (retrieved 2026-12-23),,vt
+vt-town-worcester,Town of Worcester,town,vt-county-washington,,5002386125,"US Census Bureau generalized boundaries, GEOID 5002386125",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-albany,Village of Albany,village,vt-county-orleans,vt-town-albany,5000400,"US Census Bureau generalized boundaries, GEOID 5000400",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-alburgh,Village of Alburgh,village,vt-county-grand-isle,vt-town-alburgh,5000850,"US Census Bureau generalized boundaries, GEOID 5000850",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-barton,Village of Barton,village,vt-county-orleans,vt-town-barton,5003475,"US Census Bureau generalized boundaries, GEOID 5003475",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-bellows-falls,Village of Bellows Falls,village,vt-county-windham,vt-town-rockingham,5004225,"US Census Bureau generalized boundaries, GEOID 5004225",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-cambridge,Village of Cambridge,village,vt-county-lamoille,vt-town-cambridge,5011425,"US Census Bureau generalized boundaries, GEOID 5011425",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-derby-center,Village of Derby Center,village,vt-county-orleans,vt-town-derby,5017425,"US Census Bureau generalized boundaries, GEOID 5017425",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-derby-line,Village of Derby Line,village,vt-county-orleans,vt-town-derby,5017500,"US Census Bureau generalized boundaries, GEOID 5017500",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-enosburg-falls,Village of Enosburg Falls,village,vt-county-franklin,vt-town-enosburgh,5024025,"US Census Bureau generalized boundaries, GEOID 5024025",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-hyde-park,Village of Hyde Park,village,vt-county-lamoille,vt-town-hyde-park,5034975,"US Census Bureau generalized boundaries, GEOID 5034975",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-jacksonville,Village of Jacksonville,village,vt-county-windham,vt-town-whitingham,5036025,"US Census Bureau generalized boundaries, GEOID 5036025",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-jeffersonville,Village of Jeffersonville,village,vt-county-lamoille,vt-town-cambridge,5036475,"US Census Bureau generalized boundaries, GEOID 5036475",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-jericho,Village of Jericho,village,vt-county-chittenden,vt-town-jericho,5036625,"US Census Bureau generalized boundaries, GEOID 5036625",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-johnson,Village of Johnson,village,vt-county-lamoille,vt-town-johnson,5037000,"US Census Bureau generalized boundaries, GEOID 5037000",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-ludlow,Village of Ludlow,village,vt-county-windsor,vt-town-ludlow,5041200,"US Census Bureau generalized boundaries, GEOID 5041200",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-manchester,Village of Manchester,village,vt-county-bennington,vt-town-manchester,5042700,"US Census Bureau generalized boundaries, GEOID 5042700",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-marshfield,Village of Marshfield,village,vt-county-washington,vt-town-marshfield,5043525,"US Census Bureau generalized boundaries, GEOID 5043525",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-morrisville,Village of Morrisville,village,vt-county-lamoille,vt-town-morristown,5046825,"US Census Bureau generalized boundaries, GEOID 5046825",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-newbury,Village of Newbury,village,vt-county-orange,vt-town-newbury,5048100,"US Census Bureau generalized boundaries, GEOID 5048100",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-newfane,Village of Newfane,village,vt-county-windham,vt-town-newfane,5048325,"US Census Bureau generalized boundaries, GEOID 5048325",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-north-bennington,Village of North Bennington,village,vt-county-bennington,vt-town-bennington,5049075,"US Census Bureau generalized boundaries, GEOID 5049075",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-north-troy,Village of North Troy,village,vt-county-orleans,vt-town-troy,5052075,"US Census Bureau generalized boundaries, GEOID 5052075",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-old-bennington,Village of Old Bennington,village,vt-county-bennington,vt-town-bennington,5053125,"US Census Bureau generalized boundaries, GEOID 5053125",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-orleans,Village of Orleans,village,vt-county-orleans,vt-town-barton,5053575,"US Census Bureau generalized boundaries, GEOID 5053575",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-poultney,Village of Poultney,village,vt-county-rutland,vt-town-poultney,5056800,"US Census Bureau generalized boundaries, GEOID 5056800",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-saxtons-river,Village of Saxtons River,village,vt-county-windham,vt-town-rockingham,5062950,"US Census Bureau generalized boundaries, GEOID 5062950",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-swanton,Village of Swanton,village,vt-county-franklin,vt-town-swanton,5071650,"US Census Bureau generalized boundaries, GEOID 5071650",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-wells-river,Village of Wells River,village,vt-county-orange,vt-town-newbury,5078025,"US Census Bureau generalized boundaries, GEOID 5078025",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-west-burke,Village of West Burke,village,vt-county-caledonia,vt-town-burke,5079150,"US Census Bureau generalized boundaries, GEOID 5079150",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-westminster,Village of Westminster,village,vt-county-windham,vt-town-westminster,5081325,"US Census Bureau generalized boundaries, GEOID 5081325",ACS 2025 (retrieved 2026-12-23),,vt
+vt-village-woodstock,Village of Woodstock,village,vt-county-windsor,vt-town-woodstock,5085900,"US Census Bureau generalized boundaries, GEOID 5085900",ACS 2025 (retrieved 2026-12-23),,vt

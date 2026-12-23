@@ -166,3 +166,19 @@ What failed
 
 Open questions worth a sentence
 - Two counties marked as closed to us were open all along. How many other "nothing found" entries are really a tool problem?
+
+## For 2026-12-23 (Vermont, batch 7)
+
+What the sources showed
+- Vermont's map office asked for $125,000 a year for aerial photos from 2016 on. The bills I read stop naming the photos after fiscal 2023, and the payments go on.
+- Vermont paid Sanborn $728,547.75 for lidar in 2023 and the same amount again in 2026. No document explains the second payment.
+- Cape May County awarded EagleView $144,203 for six years on December 15, 2026. One company bid.
+- Tioga County is using federal pandemic money for its photos. It must be spent by the end of 2026, when the agreement also ends.
+
+What failed
+- Six of the nine counties searched had no purchase to load: Burlington, Hunterdon and both Essex counties, Franklin and Schoharie.
+- Vermont's map office and purchasing site refuse AI tools, so the contract itself has not been read.
+- Greater Bridgeport's 2027 price is still not posted.
+
+Open questions worth a sentence
+- Burlington County's photos are bought by a regional commission that also covers Pennsylvania. Is that commission the better place to start Pennsylvania?

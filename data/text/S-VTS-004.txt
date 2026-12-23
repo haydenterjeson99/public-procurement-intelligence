@@ -1,0 +1,51 @@
+# S-VTS-004: Orthophotography testimony to House Corrections and Institutions, February 2, 2017, eval/runs/2026-12-23-batch7/vt-state/raw/3be3ca3f8c69dd7c.pdf
+----- [excerpt from line 1] -----
+ORTHOPHOTOGRAPHY 
+ACQUISITION
+HOUSE COMMITTEE ON CORRECTIONS & INSTITUTIONS 
+FEBRUARY 2, 2017
+JOHN E. ADAMS
+2
+Orthophotographic Imagery
+2016-2020 ACQUISITION PLAN 
+• Annual request of $125k 
+SPECIFICATIONS
+• Color and Infrared
+• Leaf-Off, No Snow, No Clouds
+• Accuracy within 73.4cm meeting NSSDA accuracy
+• 30cm resolution (15cm targeted area)
+• Independent QA/QC
+
+3
+1968 
+Vermont Mapping 
+Program
+1974  
+Orthophotographs
+1994 
+Digital 
+Orthophotos
+2016
+VCGI Officially 
+takes over duties 
+from Tax Dept
+2011
+Color Infrared 
+History of Orthophotos 
+in Vermont
+4
+50cm resolution 15cm resolution
+5
+Availability and Users
+AVAILABILITY
+• Free for use by all (including commercial uses)
+• Imagery available for download & web service
+• Uncompressed available on hard drives
+USERS
+• State Agencies (AOT, DPS, Tax, ANR, AHS, 
+E911, PSD, ACCD)
+• Municipalities, RPCs and Federal Agencies
+• Academia
+• Private Sector (Engineers, Surveyors, 
+Foresters, Attorneys, Landscape Architects 
+Ecologists, and many more. )

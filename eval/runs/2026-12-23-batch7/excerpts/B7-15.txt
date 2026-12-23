@@ -1,0 +1,121 @@
+# B7-15: State of Vermont, data/text/S-VTS-009.txt
+# 118 of 118 lines kept
+----- [excerpt from line 1] -----
+# S-VTS-009: Grant request JFO 3241, statewide lidar, eval/runs/2026-12-23-batch7/vt-state/raw/c0139773e9ae9a94.pdf
+----- [lines 21 to 24] -----
+JFO #3241: $630,005.00 to the Vermont Agency of Transportation, Department of Finance and 
+Administration from the U.S. Department of the Interior. Funds will partially fund an updated 
+Lidar map of 9,649 square miles of Vermont (the entire State). Some portions of the current map 
+are more than 8 years out of date. Grant is matched with a one-time appropriation of 
+----- [lines 26 to 27] -----
+Budget Adjustment Act. The Agency of Transportation is acting as the fiscal agent for the funds 
+and they will be transferred to the Agency of Digital Services.  [Received 1/24/2025]   
+----- [lines 42 to 52] -----
+Grant Summary:  To partially fund an ADS-VCGI project to collect 9,649 square miles of 
+Quality Level 1 (QL1) lidar data in a single season for the entire State of 
+Vermont. Prior to this project, large portions of Vermont's QL2 lidar dataset 
+were out of date (>=8 years) and stakeholders expressed a desire to obtain 
+more recent elevation data at a higher resolution. Vermont has a history of 
+engaging with partners to acquire lidar data and this project leverages the 
+relationships built from past experiences. The resulting QL1 lidar products are 
+made publicly available through The National Map, USGS/Entwine, and the 
+Vermont Open Geodata Portal as stream-able services, direct downloads, in 
+interactive map viewers, and in customized web mapping applications where 
+they can serve an abundance of end user needs. 
+----- [lines 109 to 136] -----
+vtrans.vermont.gov [ttd]  800-253-0191 
+TO:  Joe Flynn, Secretary, Transportation 
+Jayna Morse, Director of Finance & Administration, Transportation 
+  
+FROM: Candace Elmquist, Chief Financial Officer, Transportation 
+ 
+DATE:  September 24, 2024 
+ 
+SUBJECT: Request for Federal Grant Acceptance to Support the Vermont 2023 
+Statewide QL1 Program 
+ 
+I am pleased to report that the Agency of Transportation has received a federal grant to support 
+the Vermont 2023 Statewide QL1 program from the U.S. Department of the Interior. This 
+program is administered by the Vermont Center for Geographic Information within the Agency of 
+Digital Services; the Agency of Transportation is acting as the fiscal agent for federal funds to 
+support this program and will transfer funds received to ADS. The federal award totals $630,005 
+with a period of performance from 6/26/2023 to 6/30/2025. 
+ 
+The purpose of this federal grant award is to acquire Quality Level 1 (QL1) inland topographic 
+Lidar data for 9,649 square miles comprising the entire state of Vermont. The federal award is 
+matched with $1,734,000 of General Funds, appropriated to ADS from the FY2023 Budget 
+Adjustment Act. 
+ 
+ADS has spent $728,547.75 of state funds from their General Funds appropriation in support of 
+this project through August 2024 and intends to finish the project within FY2025. 
+ 
+Please find enclosed a Grant Acceptance Request (AA-1) for your review and approval. 
+Docusign Envelope ID: 59443F92-D314-469B-A336-DDD01EAB612E
+----- [lines 160 to 206] -----
+8. Purpose of Grant:  
+This grant will partially fund an ADS-VCGI project to collect 9,649 square miles of Quality Level 1 (QL1) 
+lidar data in a single season for the entire State of Vermont. Prior to this project, large portions of Vermont's 
+QL2 lidar dataset were out of date (>=8 years) and stakeholders expressed a desire to obtain more recent 
+elevation data at a higher resolution. Vermont has a history of engaging with partners to acquire lidar data and 
+this project leverages the relationships built from past experiences. The resulting QL1 lidar products are made 
+publicly available through The National Map, USGS/Entwine, and the Vermont Open Geodata Portal as 
+stream-able services, direct downloads, in interactive map viewers, and in customized web mapping 
+applications where they can serve an abundance of end user needs. 
+ 
+The Agency of Transportation is acting as the fiscal agent for this grant and will transfer federal dollars once 
+received to ADS. 
+9. Impact on existing program if grant is not Accepted: 
+ Project expenses are being incurred by ADS and the total cost of the project is $2,364,005. ADS has a one-
+time General Fund appropriation for the state match portion of this project from 2023 Act 3 Sec. 45. If the 
+federal dollars are not accepted, ADS would be responsible for finding an equivalent amount in state funds to 
+support this project.  
+ 
+10. BUDGET INFORMATION 
+ 
+ SFY 1 SFY 2 SFY 3 Comments 
+Expenditures: FY 2023 FY 2024 FY 2025  
+   Personal Services $0 $0 $2,364,005 
+contract with 
+Sanborn 
+   Operating Expenses $      $      $            
+   Grants $      $      $            
+Total $      $      $            
+Revenues:     
+   State Funds: $0 $0 $1,734,000       
+      Cash $      $      $            
+   In-Kind $      $      $            
+    0 0 0  
+   Federal Funds: $0 $0 $630,005       
+Docusign Envelope ID: 59443F92-D314-469B-A336-DDD01EAB612E
+Docusign Envelope ID: 4761A3B6-CB5D-42E7-B8CE-B58A5B3DE05F
+     STATE OF VERMONT REQUEST FOR GRANT (*) ACCEPTANCE    (Form AA-1) 
+Department of Finance & Management             Page 2 of 3 
+Version 1.8_ 6/2016             
+      (Direct Costs) $0 $0 $2,364,005       
+      (Statewide Indirect) $      $      $            
+      (Departmental Indirect) $      $      $            
+ 0 0 0  
+   Other Funds: $      $      $            
+      Grant (source      ) $      $      $            
+Total $0 $0 $2,364,005       
+ 
+----- [lines 1591 to 1592] -----
+VCGI intends to contract with Sanborn, Inc. to collect and process the lidar data 
+to meet the USGS 3DEP Lidar Base Specifications requirements for QL1 data. The 
+----- [lines 1865 to 1880] -----
+ 
+Vendor Selection Process 
+In 2020 and interagency group with seven representatives completed the procurement process for 
+orthoimagery and lidar acquisition services. Contract evaluation included: 
+• Organizational experience and resources 
+• Capacity and ability to provide services 
+• Possession of required knowledge, skills, and abilities 
+• Technical approach and quality of proposed solutions 
+• Strength of proposed approach and understanding of responsibilities 
+• Reasonable cost and ROI 
+Out of six proposals, Vermont selected The Sanborn Map Company, Inc. (Sanborn) as the vendor. 
+Vermont is currently in the process of amending the current contract to better reflect the exact needs 
+of this project and to include specific 3DEP related provisions. 
+ 
+State Funding Source 
+The state funding source is proposed to come from a current fiscal year $138 million dollar general

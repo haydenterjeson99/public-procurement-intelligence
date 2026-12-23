@@ -1,0 +1,65 @@
+# B7-13: State of Vermont, data/text/S-VTS-007.txt
+# 62 of 62 lines kept
+----- [excerpt from line 1] -----
+# S-VTS-007: Orthophotography testimony to House Corrections and Institutions, February 4, 2021, eval/runs/2026-12-23-batch7/vt-state/raw/96e378685adf426e.pdf
+----- [lines 1 to 60] -----
+ORTHOPHOTOGRAPHY 
+ACQUISITION
+HOUSE COMMITTEE ON CORRECTIONS & INSTITUTIONS 
+FEBRUARY 4, 2021
+JOHN E. ADAMS
+
+An orthophoto is an aerial 
+photograph or geometrically 
+corrected ("orthorectified") such 
+that the scale is uniform: the photo 
+or image follows a given map 
+projection. Unlike an uncorrected 
+aerial photograph, an orthophoto 
+can be used to measure true 
+distances, because it is an 
+accurate representation of the 
+Earth's surface, having been 
+adjusted for topographic relief, lens 
+distortion, and camera tilt.
+2
+Orthophotographic 
+Imagery
+Orthophotographic
+Imagery
+2021-2025 ACQUISITION PLAN
+• Annual request of $125k 
+SPECIFICATIONS
+• Color and Infrared
+• Leaf-Off, No Snow, No Clouds
+• Accuracy within 73.4cm meeting NSSDA 
+accuracy
+• 30cm resolution (15cm targeted area)
+• Independent QA/QC
+3
+Courtesy of Quantum Spatial
+4
+1968 
+Vermont Mapping 
+Program
+1974  
+Orthophotographs
+1994 
+Digital 
+Orthophotos
+2016
+VCGI Officially 
+takes over duties 
+from Tax Dept
+2011
+Color Infrared 
+History of Orthophotos 
+in Vermont
+5
+50cm resolution 15cm resolution
+Orthophotography 
+Workgroup
+Members
+• Steve Sharp - VCGI
+• Erik Engstrom - ANR
+• Johnathan Croft + Brad Herring -

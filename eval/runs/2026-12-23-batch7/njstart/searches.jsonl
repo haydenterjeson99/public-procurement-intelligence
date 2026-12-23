@@ -1,0 +1,2 @@
+{"at": "2026-12-23T08:22:48", "tool": "robots.txt", "url": "https://www.njstart.gov/robots.txt", "status": 200}
+{"at": "2026-12-23T08:22:49", "tool": "fetch", "url": "https://www.njstart.gov/bso/view/search/external/advancedSearchBid.xhtml?openBids=true", "status": 200, "bytes": 319779, "robots": "allowed", "note": "open bids list", "saved": "eval/runs/2026-12-23-batch7/njstart/raw/52573739db34352e.xhtml", "sha256_16": "52573739db34352e"}

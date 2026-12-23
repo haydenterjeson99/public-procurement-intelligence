@@ -37,3 +37,10 @@ eval/runs/2026-12-23-batch6/*/*.py
 eval/runs/2026-12-23-batch6/*/*.sh
 eval/runs/2026-12-23-batch6/*/ids*.txt
 eval/runs/2026-12-23-batch6/otsego/doclist.tsv
+eval/runs/2026-12-23-batch7/**/raw/*.txt
+eval/runs/2026-12-23-batch7/*/*.py
+eval/runs/2026-12-23-batch7/*/*.sh
+eval/runs/2026-12-23-batch7/*/pages/
+eval/runs/2026-12-23-batch7/*/ocr-*.txt
+eval/runs/2026-12-23-batch7/schoharie/links.tsv
+eval/runs/2026-12-23-batch7/schoharie/packets.txt

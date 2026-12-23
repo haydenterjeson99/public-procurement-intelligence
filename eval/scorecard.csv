@@ -121,3 +121,27 @@ date,batch,jurisdiction,role,model,prompt_version,searches,fetches,blocked,rule_
 2026-12-23,2026-12-23-batch6,State of New Jersey,baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,3,0,,,,,,,
 2026-12-23,2026-12-23-batch6,all (batch total),baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,,,,,,,109866,0.7,tokens and time for the whole batch
 2026-12-23,2026-12-23-batch6,all (batch total),check,opus,v1.2,,,,,,,,,,,,,,172431,1.8,tokens and time for the whole batch
+2026-12-23,2026-12-23-batch7,"Burlington County, New Jersey",discovery,sonnet,v2.4,10,15,1,0,1,0.04,0,,,,,,0,158545,,
+2026-12-23,2026-12-23-batch7,"Cape May County, New Jersey",discovery,sonnet,v2.4,5,30,0,0,2,0.06,1,,,,,,1,160252,7.4,
+2026-12-23,2026-12-23-batch7,"Essex County, New Jersey",discovery,sonnet,v2.4,7,30,3,0,0,0.0,4,,,,,,0,129054,,"44 log lines, over the limit of 40"
+2026-12-23,2026-12-23-batch7,Essex County,discovery,sonnet,v2.4,5,19,2,0,3,0.12,3,,,,,,0,157166,,
+2026-12-23,2026-12-23-batch7,Franklin County,discovery,sonnet,v2.4,4,19,0,0,0,0.0,3,,,,,,0,151823,,
+2026-12-23,2026-12-23-batch7,"Hunterdon County, New Jersey",discovery,sonnet,v2.4,7,30,1,0,1,0.03,0,,,,,,0,133385,,"41 log lines, over the limit of 40"
+2026-12-23,2026-12-23-batch7,Lewis County,discovery,sonnet,v2.4,5,33,0,0,6,0.16,1,,,,,,2,138447,,
+2026-12-23,2026-12-23-batch7,"MetroCOG (Greater Bridgeport Planning Region), Connecticut",discovery,sonnet,v2.4,0,2,0,0,0,0.0,0,,,,,,,,,
+2026-12-23,2026-12-23-batch7,State of New Jersey,discovery,sonnet,v2.4,0,3,0,0,0,0.0,0,,,,,,0,,,
+2026-12-23,2026-12-23-batch7,State of New Jersey (bid site),discovery,sonnet,v2.4,0,1,0,0,0,0.0,0,,,,,,,,,
+2026-12-23,2026-12-23-batch7,Schoharie County,discovery,sonnet,v2.4,3,33,1,0,0,0.0,24,,,,,,0,141614,,
+2026-12-23,2026-12-23-batch7,Tioga County,discovery,sonnet,v2.4,2,37,0,0,6,0.15,0,,,,,,1,169024,6.7,
+2026-12-23,2026-12-23-batch7,State of Vermont (payment data),discovery,sonnet,v2.4,0,11,0,0,0,0.0,0,,,,,,,,,39 payments imported from the ledger are counted apart from facts loaded
+2026-12-23,2026-12-23-batch7,State of Vermont,discovery,sonnet,v2.4,14,19,4,0,11,0.33,0,,,,,,4,178985,8.4,
+2026-12-23,2026-12-23-batch7,"Cape May County, New Jersey",check,opus,v1.2,,,,,,,,1,0,1,0,2,,,,
+2026-12-23,2026-12-23-batch7,"Cape May County, New Jersey",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,1,0,,,,,,,
+2026-12-23,2026-12-23-batch7,Lewis County,check,opus,v1.2,,,,,,,,4,0,0,0,4,,,,
+2026-12-23,2026-12-23-batch7,Lewis County,baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,4,0,,,,,,,
+2026-12-23,2026-12-23-batch7,State of Vermont,check,opus,v1.2,,,,,,,,16,0,0,0,12,,,,
+2026-12-23,2026-12-23-batch7,State of Vermont,baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,16,0,,,,,,,
+2026-12-23,2026-12-23-batch7,Tioga County,check,opus,v1.2,,,,,,,,5,0,0,1,4,,,,
+2026-12-23,2026-12-23-batch7,Tioga County,baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,5,0,,,,,,,
+2026-12-23,2026-12-23-batch7,all (batch total),baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,,,,,,,158396,0.9,tokens and time for the whole batch
+2026-12-23,2026-12-23-batch7,all (batch total),check,opus,v1.2,,,,,,,,,,,,,,258494,2.7,tokens and time for the whole batch

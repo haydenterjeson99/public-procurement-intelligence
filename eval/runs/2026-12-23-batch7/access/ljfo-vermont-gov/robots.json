@@ -1,0 +1,7 @@
+{
+ "https://ljfo.vermont.gov": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow:\n",
+  "read": "2026-12-23"
+ }
+}

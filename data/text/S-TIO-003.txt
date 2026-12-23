@@ -1,0 +1,47 @@
+# S-TIO-003: Legislature minutes, January 13, 2026 (Resolution 23-26), eval/runs/2026-12-23-batch7/tioga/raw/bb54df1cda27a13e.pdf
+----- [excerpt from line 1] -----
+10                                        PROCEEDINGS OF THE TIOGA COUNTY LEGISLATURE - 2026 
+ 
+First Regular Meeting 
+January 13, 2026 
+ 
+The First Regular Meeting of 2026 was held on January 13, 2026 and was called 
+to order by the Chair at 12:00 P.M. Legislators Aronstam, Brown, Bunce , Cantella, 
+Ciotoli, Flesher, Monell, Rose and Standinger were present.    
+ 
+Chair Monell asked Legislator Aronstam to have a moment of prayer.   
+“Lord, as this Legislature enters a new year, please give us the wisdom to find the 
+right roads and the strength to follow that path and always ensure that the decisions 
+we make are consistent with your teaching.” 
+ 
+ Legislator Aronstam led all Legislators and those in attendance in the Pledge 
+of Allegiance.   
+  
+There were 9 people in attendance.   
+
+----- [excerpt from line 861] -----
+County by the US Treasury in 2021 in the total amount of $9,362,868; and 
+WHEREAS: As of 12/31/2025 there is approximately $885,386.49 in unspent ARPA 
+funds; and 
+30                                        PROCEEDINGS OF THE TIOGA COUNTY LEGISLATURE - 2026 
+ 
+WHEREAS: It has been determined by the US Treasury that ARPA funds granted are 
+to be considered obligated by calendar yearend 2024, and be expended by the 
+end of calendar year 2026; therefore be it 
+RESOLVED: The following amounts be re-established and carried forward within the 
+2026 Budget: 
+Operational Appropriations  
+A1680 540140 M7674 CONTRACTING SERVICES     $26,928.00  
+ITCS - Pictometry Int. Eagle View GIS Imagery Flight  
+ 
+Capital Appropriations  
+H1620 520994 M7674 BUILDING CONSTRUCTION    $435,811.26  
+PWORKS - New Equipment/Truck Wash Facility 
+ 
+H1620 520927 M7674 COURT ANNEX RENOVATIONS   $203,800.00  
+PWORKS - Court Annex Renovations 
+ 
+H1680 520620 M7674 SOFTWARE EXPENSE     $15,656.00 
+ITCS – Freshserv Software/Multi-Factor Auth 
+ 
+ROLL CALL VOTE

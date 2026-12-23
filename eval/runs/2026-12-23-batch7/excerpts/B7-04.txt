@@ -1,0 +1,54 @@
+# B7-04: Lewis County, eval/runs/2026-12-23-batch7/lewis/raw/be7a97eadaf23f21.pdf.txt
+# 51 of 5068 lines kept
+----- [excerpt from line 3384] -----
+44 Contractual      
+A0105000 440700  Supplies 144.41 600.00 600.00 600.00 600.00 
+A0105000 440901  IT Services Costs 477.26 860.00 11,860.00 11,860.00 11,860.00 
+A0105000 450500  Dues/Subscriptions 182.95 500.00 500.00 500.00 500.00 
+A0105000 450700  Travel 1,001.51 1,500.00 1,500.00 1,500.00 1,500.00 
+       
+TOTAL Purchasing 78,998.38 82,413.04 90,365.00 90,365.00 90,365.00 
+ 
+112 | P a g e  
+ 
+Real Property  
+Initatives:  
+• Continue to encourage schools and municipalities to begin to 
+accept online payment options to their property owners.  
+• Assist the Town of Greig with the 2028 revaluation project by 
+providing data collection services.  
+• The state plans to resume county conversions to the online real 
+property database. We plan to continue preparing our 
+database for the conversion.  
+ 
+Budgetary Issues:  
+• Personnel enrollment into the count y’s health plan had the 
+largest impact on the department budget.   
+• Increase in the cost of mailing tax bills due to scheduled 
+postage increases.  
+• The addition of Change Finder to our existing aerial imagery 
+contract will increase the amount paid over the remaining 
+portion of the three-year contract.  
+ 
+ 
+ 
+ 
+837
+256
+1,693
+587
+778
+156
+Annual Property Transfers vs 
+Arm's Length Sales 
+2024 2025 2026 (YTD)
+113 | P a g e  
+ 
+ACCOUNTS FOR: Real Property  2025 2026 2027 2027 2027 
+General  Actual Orig Bud Det Reqst Tentative Adopted 
+1355 Real Property     
+ 
+31 Local Sources     
+ 
+A0135500 322101  Real Prop Tax Assess - Schools  (24,404.00) (24,365.00) (24,400.00) (24,400.00) (24,400.00) 
+A0135500 322105  Real Prop Tax Assess - Village  (4,100.32) (2,974.00) (2,985.00) (2,985.00) (2,985.00)

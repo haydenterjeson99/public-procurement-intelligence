@@ -1,0 +1,7 @@
+{
+ "https://essexcountyny.gov": {
+  "status": 200,
+  "text": "# START YOAST BLOCK\r\n# ---------------------------\r\nUser-agent: *\r\nDisallow:\r\n\r\nSitemap: https://essexcountyny.gov/sitemap_index.xml\r\n# ---------------------------\r\n# END YOAST BLOCK",
+  "read": "2026-12-23"
+ }
+}

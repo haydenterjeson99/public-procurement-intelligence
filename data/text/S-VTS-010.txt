@@ -1,0 +1,259 @@
+# S-VTS-010: Lidar testimony to Senate Appropriations, January 17, 2023, eval/runs/2026-12-23-batch7/vt-state/raw/5772806549ac5311.pdf
+----- [excerpt from line 1] -----
+Lidar Data Acquisition
+FY23 BUDGET ADJUSTMENT ACT
+Senate Committee on Appropriations
+January 17th 2023
+John E. Adams
+Director, Vermont Center for Geographic Information 
+Overview
+Requesting $1,734,000 to collect and 
+process statewide Quality Level 1 lidar 
+data in the Spring of 2023. 
+1. What is Lidar?
+2. Current Status & Needs
+3. Acquisition Plan
+What is Lidar?
+Point clouds
+Derivatives
+Uses
+
+What is lidar?
+Light Detection and Ranging (lidar) is a 
+technology used to create high-
+resolution models of ground and surface 
+elevation. Lidar data are collected from aircraft 
+using sensors that detect the reflections of a 
+pulsed laser beam. The reflections are 
+recorded as billions of individual points, which 
+are processed into digital three-dimensional 
+models of Vermont in formats readily 
+accessible for use by state agencies, partners, 
+and the public.
+
+Point 
+Clouds
+Point Cloud
+First Returns DSM
+Ground Class DEM
+nDSM
+Query
+Subtraction
+Interpolation
+Interpolation
+…plus
+• ASPECT
+• CONTOURS
+• HILLSHADE
+• SLOPE
+Lidar Derivatives
+Credit: UVM Spatial Analysis Lab
+
+Ex ample Derivative Pr oducts
+M A R L B O R O ,  V T
+ D I G I T A L  E L E V A T I O N
+M O D E L  ( D E M )
+D I G I T A L  S U R F A C E
+M O D E L  ( D S M )
+N O R M A L I Z E D  D S M
+(
+ n D S M
+ )
+A S P E C T  ( A Z I M U T H )
+ “ B A R E  E A R T H ”
+H I L L S H A D E
+S L O P E
+ 1  F O O T  C O N T O U R S
+Changing With
+Time
+
+Changing With
+Time
+
+LIDAR
+ORTHOIMAGERY
+Land Cover
+Automated Building Footprint Extraction
+University of Vermont  
+Spatial Analysis Lab 
+
+Identification of 
+Missing E911 
+Points
+E-911 E-Site Points
+GMP (meter counts)
+DMV 
+Regional Planning 
+Commission Data
+Wastewater Permits
+Fire Safety
+Voter Registration
+Address Databases
+Imagery/Lidar
+Building Footprints
+Census Master 
+Address File 
+Property Transfer
+8634 homes added to 
+the Census address 
+database.
+Estimated difference in federal Medicaid funds to Vermont 
+resulting from the 8634 homes added to the census address 
+database:
+$318 million dollars over ten years. 
+Read more here: https://maps.vcgi.vermont.gov/HighCostLowCount
+
+----- [excerpt from line 118] -----
+Regulatory 
+Floodway Zone AE
+1% Annual Chance 
+Flood - Zone AE
+0.2% Annual 
+Chance Flood -
+Zone X
+(not shown)
+FLOODING:
+Managing Risk
+Exposure
+UVM’s
+Lidar-aided Flood 
+Inundation Layer 
+(2022)
+
+FLOODING:
+Managing Risk
+Exposure
+UVM’s
+Lidar-aided Flood 
+Inundation Layer 
+(2022)
+
+ArchaeologyWetlands Assessment
+Solar AssessmentSite Suitability
+
+Lidar supports
+activities across
+all sectors of the 
+Statewide Strategic Plan
+Current Status & Needs
+
+https://maps.vcgi.vermont.gov/lidarstatus/
+Quality Level 2 (QL2 Coverage)
+2013
+2014
+2016
+2015
+2017
+Return on 
+Investment Study
+“Nearly 5:1 return on 
+investment, informing critical 
+decisions that are made across 
+our Nation every day that 
+depend on elevation data, 
+ranging from immediate safety 
+of life, property, and 
+environment to long term 
+planning for infrastructure 
+projects.”- United States Geological Survey 
+Priority: 8 years or older. 
+
+The average age of lidar data 
+in Vermont is now >8 years 
+old, qualifying the state as a 
+high priority area.
+Quality Level 1 (QL1)
+“Consistently, we found that in order 
+to support the work stakeholders 
+wished to conduct, quality level 
+1(QL1) data with a minimum 
+aggregate density of 8 pulses per 
+square meter (ppsm) is required. 
+Without this level of density, the bare 
+earth under even moderate 
+vegetation cannot be accurately 
+characterized. 
+For other applications, such as 
+development and resource planning, 
+a QL1 lidar dataset is needed as a 
+baseline for future work, and 
+ultimately QL1 data provides the 
+opportunity to serve a much wider 
+range of applications.”
+Quality Level 1 Point Cloud Courtesy of Daniel Coe Washington Geological Survey
+Example
+of Quality 
+Level 1 
+Data in 
+Florida
+FL Peninsular FDEM Orange 2018, USGS 3DEP 
+Distributed by Open Topography 
+Orthoimagery
+for context
+Elevation Model
+Downsampled to
+Quality Level 2
+2 pts per square 
+meter
+FL Peninsular FDEM Orange 2018, USGS 3DEP 
+Distributed by Open Topography (1M DSM)
+FL Peninsular FDEM Orange 2018, USGS 3DEP 
+Distributed by Open Topography (15cm DSM)
+Elevation Model
+Quality Level 1
+> 8 pts per square meter
+Partner Needs
+1) Vermont needs updated topographic data, 
+which is now on average 8 years old and 
+older than 10 years in parts of the state
+2) Higher resolution data QL1 is needed to 
+meet the most use cases
+3) A consistent single year collection would 
+simplify use of the data and leverage 
+economies of scale. 
+Relative Elevation Model Courtesy of Daniel Coe Washington Geological Survey
+Acquisition Plan
+Quality Level 1 lidar data collected statewide in the Spring 
+of 2023 during leaf
+-
+off conditions
+
+Nov
+3DEP Application
+Oct 
+USGS 3DEP 
+Announcement
+April 
+Task Order
+& Acquisition
+
+----- [excerpt from line 255] -----
+Dec-April 
+Derivative 
+Processing
+20232022 2024
+Steering Committee
+Pam Brangan – Chittenden County Regional Planning Commission 
+Johnathan Croft – AOT Mapping Section Chief 
+Ben DeJong, PhD – State Geologist
+Jess Robinson, PhD – State Archeologist
+John Van Hoesen, PhD - USDA Natural Resources Conservation Service
+Brian Voight, PhD – Central Vermont Regional Planning Commission 
+
+• Vermont Lidar Program
+• Lidar FAQ’s
+• VT Interactive Map Viewer
+• ANR Natural Resources Atlas
+• Beneath the Trees App
+• What’s My Elevation App
+• VT Open Geodata Portal 
+Elevation Page (Raw Data 
+Access)
+• VT Lidar Status App
+• VT Lidar Finder App
+• VCGI News and Announcements 
+(e.g., new data release notice)
+• Learning Resources (for going 
+further on your own)
+Resources
+Imagery ParcelsElevation

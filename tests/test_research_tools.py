@@ -90,6 +90,8 @@ class TestScoreBatch(unittest.TestCase):
     def test_amount_must_be_in_passage(self):
         self.assertTrue(score_batch.amount_in(41000, "not to exceed $41,000 toward"))
         self.assertFalse(score_batch.amount_in(41000, "not to exceed $14,000"))
+        self.assertTrue(score_batch.amount_in(125000, "Annual request of $125k"))
+        self.assertFalse(score_batch.amount_in(25000, "Annual request of $125k"))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,50 @@
+[
+ {
+  "qtrending": "2023-03-31T00:00:00.000",
+  "govtunit": "Agency of Digital Services",
+  "unitno": "01105",
+  "vno": "0000390122",
+  "vendor": "AppGeo",
+  "city": "Colorado Springs",
+  "state": "CO",
+  "description": "ADS - Digital Orthophoto Map",
+  "objcode": "1105992001",
+  "amt": "22310.00",
+  "account": "Other Contr and 3rd Pty Serv",
+  "acctno": "507600",
+  "fund_description": "General Gov Projects Fund",
+  "fund": "31100"
+ },
+ {
+  "qtrending": "2023-03-31T00:00:00.000",
+  "govtunit": "Agency of Digital Services",
+  "unitno": "01105",
+  "vno": "0000390122",
+  "vendor": "AppGeo",
+  "city": "Colorado Springs",
+  "state": "CO",
+  "description": "ADS - Digital Orthophoto Map",
+  "objcode": "1105992101",
+  "amt": "57768.99",
+  "account": "Other Contr and 3rd Pty Serv",
+  "acctno": "507600",
+  "fund_description": "General Gov Projects Fund",
+  "fund": "31100"
+ },
+ {
+  "qtrending": "2023-03-31T00:00:00.000",
+  "govtunit": "Agency of Digital Services",
+  "unitno": "01105",
+  "vno": "0000390122",
+  "vendor": "AppGeo",
+  "city": "Colorado Springs",
+  "state": "CO",
+  "description": "Digital Orthophoto Mapping",
+  "objcode": "1105991901",
+  "amt": "11906.63",
+  "account": "Other Contr and 3rd Pty Serv",
+  "acctno": "507600",
+  "fund_description": "General Gov Projects Fund",
+  "fund": "31100"
+ }
+]

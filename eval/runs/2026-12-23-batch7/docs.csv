@@ -1,0 +1,19 @@
+doc_id,jurisdiction,path,extra_terms,note
+B7-01,Lewis County,eval/runs/2026-12-23-batch7/lewis/raw/fc67279f078bb78e.pdf.txt,RESOLUTION NO. 46,"Legislature minutes, 2023-03-07"
+B7-02,Lewis County,eval/runs/2026-12-23-batch7/lewis/raw/45e0fba0ba46f096.pdf.txt,Aerial Imag,Capital plan 2023-2028
+B7-03,Lewis County,eval/runs/2026-12-23-batch7/lewis/raw/f1ad810aeec4df11.pdf.txt,Aerial Imag,Capital plan 2025-2030
+B7-04,Lewis County,eval/runs/2026-12-23-batch7/lewis/raw/be7a97eadaf23f21.pdf.txt,Change Finder,2027 adopted budget
+B7-05,Tioga County,eval/runs/2026-12-23-batch7/tioga/raw/be11cc531940ffa5.pdf.txt,Pictometry;Twelfth Regular Meeting,2021 journal
+B7-06,Tioga County,eval/runs/2026-12-23-batch7/tioga/raw/8b24f7526a9752bf.pdf.txt,"26,928;Eighth Regular Meeting",2025 journal
+B7-07,Tioga County,eval/runs/2026-12-23-batch7/tioga/raw/bb54df1cda27a13e.pdf.txt,Pictometry;First Regular Meeting,"Legislature minutes, 2026-01-13"
+B7-08,"Cape May County, New Jersey",eval/runs/2026-12-23-batch7/cape-may/raw/cape-may-packet-all.txt,"Pictometry;C6-156;694-26 through;144,203","Commissioners' final agenda and papers, 2026-12-15"
+B7-09,State of New Jersey,data/text/S-NJS-007.txt,Quantum Spatial,2020 photo service description
+B7-10,State of Vermont,eval/runs/2026-12-23-batch7/vt-state/raw/3be3ca3f8c69dd7c.pdf.txt,,Testimony 2017-02-02
+B7-11,State of Vermont,eval/runs/2026-12-23-batch7/vt-state/raw/cdcd6eff87715dcc.pdf.txt,,Capital bill memo 2018-03-27
+B7-12,State of Vermont,eval/runs/2026-12-23-batch7/vt-state/raw/c0c2e3e3feea1da6.pdf.txt,,Capital request FY2020 and 2021
+B7-13,State of Vermont,data/text/S-VTS-007.txt,,Testimony 2021-02-04
+B7-14,State of Vermont,eval/runs/2026-12-23-batch7/vt-state/raw/2a970841fe1234a4.pdf.txt,,Capital bill spreadsheet FY22-23
+B7-15,State of Vermont,data/text/S-VTS-009.txt,,"Grant request JFO 3241, lidar"
+B7-16,State of Vermont,eval/runs/2026-12-23-batch7/vt-state/raw/5772806549ac5311.pdf.txt,"1,734,000",Lidar testimony 2023-01-17
+B7-17,State of Vermont,data/text/S-VTS-002.txt,,State contract list row
+B7-18,State of Vermont,data/text/S-VTS-003.txt,,State purchase order rows

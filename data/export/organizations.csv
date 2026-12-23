@@ -1,7 +1,10 @@
 org_id,name,kind,jurisdiction_id,notes
+org-aerial-services,Aerial Services Inc,vendor,,
 org-albany-county,Albany County,local_government,ny-county-albany,
 org-allegany-county,Allegany County,local_government,ny-county-allegany,created by import
+org-appgeo,AppGeo,vendor,,Listed in Vermont's ledger under the same vendor number as Sanborn
 org-bergen-county-nj,Bergen County (New Jersey),local_government,nj-county-bergen,
+org-cape-may-county-nj,Cape May County (New Jersey),local_government,nj-county-cape-may,
 org-cattaraugus-county,Cattaraugus County,local_government,ny-county-cattaraugus,
 org-chautauqua-county,Chautauqua County,local_government,ny-county-chautauqua,
 org-chemung-county,Chemung County,local_government,ny-county-chemung,created by import
@@ -18,9 +21,11 @@ org-eagleview,EagleView,vendor,,Named 'Eagleview' in Erie Resolution 26 of 2026;
 org-empire-electronics,"Empire Electronics, Inc.",vendor,,Reseller; named in a 2020 NYC DOT hearing notice for Nearmap
 org-erie-county,Erie County,local_government,ny-county-erie,
 org-greene-county,Greene County,local_government,ny-county-greene,
+org-greenman-pedersen,Greenman-Pedersen Inc,vendor,,
 org-insight-public-sector,"Insight Public Sector, Inc",vendor,,Reseller; named in Cambridge's contract list for Nearmap
 org-jamestown-bpu,City of Jamestown Board of Public Utilities,city_government,ny-city-jamestown,
 org-k-systems-solutions,K Systems Solutions LLC,vendor,,Reseller; named in a 2022 NYC Finance hearing notice for Nearmap
+org-lewis-county,Lewis County,local_government,ny-county-lewis,
 org-ma-ago,Massachusetts Attorney General's Office,state_agency,ma-state,
 org-ma-eotss,Massachusetts Executive Office of Technology Services and Security (MassGIS),state_agency,ma-state,
 org-madison-county,Madison County,local_government,ny-county-madison,
@@ -33,7 +38,7 @@ org-niagara-county,Niagara County,local_government,ny-county-niagara,
 org-nj-dep,New Jersey Department of Environmental Protection,state_agency,nj-state,
 org-nj-oit,New Jersey Office of Information Technology (Office of GIS),state_agency,nj-state,
 org-north-chautauqua-lake-sewer-district,North Chautauqua Lake Sewer District,authority,,
-org-nv5,"NV5 Geospatial, Inc.",vendor,,
+org-nv5,"NV5 Geospatial, Inc.",vendor,,Named Quantum Spatial until about 2021; Vermont's ledger shows both names under one vendor number
 org-nys-its,NYS Office of Information Technology Services,state_agency,ny-state,
 org-ocean-county-nj,Ocean County (New Jersey),local_government,nj-county-ocean,
 org-oneida-county,Oneida County,local_government,ny-county-oneida,
@@ -48,9 +53,12 @@ org-south-center-chautauqua-lake-sewer-districts,South & Center Chautauqua Lake 
 org-st-lawrence-county,St. Lawrence County,local_government,ny-county-st-lawrence,
 org-steuben-county,Steuben County,local_government,ny-county-steuben,
 org-sullivan-county,Sullivan County,local_government,ny-county-sullivan,
+org-tioga-county,Tioga County,local_government,ny-county-tioga,
 org-town-of-bethlehem,Town of Bethlehem,local_government,ny-town-bethlehem,
 org-town-of-greenwich-ct,Town of Greenwich (Connecticut),local_government,ct-town-greenwich,
 org-ulster-county,Ulster County,local_government,ny-county-ulster,created by import
+org-vt-accd,Vermont Agency of Commerce and Community Development,state_agency,vt-state,
+org-vt-ads,Vermont Agency of Digital Services (Center for Geographic Information),state_agency,vt-state,
 org-warren-county,Warren County,local_government,ny-county-warren,
 org-wayne-county,Wayne County,local_government,ny-county-wayne,
 org-westcog,WestCOG (Western Connecticut Council of Governments),local_government,ct-region-western-connecticut,

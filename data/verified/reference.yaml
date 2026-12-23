@@ -5,6 +5,7 @@
 jurisdictions:
   - {id: ny-state, name: New York State, kind: state}
   - {id: nj-state, name: State of New Jersey, kind: state}
+  - {id: vt-state, name: State of Vermont, kind: state}
   - {id: ny-county-albany, name: Albany County, kind: county}
   - {id: ny-county-warren, name: Warren County, kind: county}
   - {id: ny-city-albany, name: City of Albany, kind: city, county: ny-county-albany}
@@ -57,7 +58,7 @@ organizations:
   - {id: org-wayne-county, name: Wayne County, kind: local_government, jurisdiction: ny-county-wayne}
   - {id: org-ma-eotss, name: "Massachusetts Executive Office of Technology Services and Security (MassGIS)", kind: state_agency, jurisdiction: ma-state}
   - {id: org-ma-ago, name: Massachusetts Attorney General's Office, kind: state_agency, jurisdiction: ma-state}
-  - {id: org-nv5, name: "NV5 Geospatial, Inc.", kind: vendor}
+  - {id: org-nv5, name: "NV5 Geospatial, Inc.", kind: vendor, notes: "Named Quantum Spatial until about 2021; Vermont's ledger shows both names under one vendor number"}
   - {id: org-city-of-stamford-ct, name: City of Stamford (Connecticut), kind: local_government, jurisdiction: ct-city-stamford}
   - {id: org-cattaraugus-county, name: Cattaraugus County, kind: local_government, jurisdiction: ny-county-cattaraugus}
   - {id: org-wyoming-county, name: Wyoming County, kind: local_government, jurisdiction: ny-county-wyoming}
@@ -74,6 +75,14 @@ organizations:
   - {id: org-orleans-county, name: Orleans County, kind: local_government, jurisdiction: ny-county-orleans}
   - {id: org-oswego-county, name: Oswego County, kind: local_government, jurisdiction: ny-county-oswego}
   - {id: org-city-of-springfield-ma, name: City of Springfield (Massachusetts), kind: local_government, jurisdiction: ma-city-springfield}
+  - {id: org-lewis-county, name: Lewis County, kind: local_government, jurisdiction: ny-county-lewis}
+  - {id: org-tioga-county, name: Tioga County, kind: local_government, jurisdiction: ny-county-tioga}
+  - {id: org-cape-may-county-nj, name: Cape May County (New Jersey), kind: local_government, jurisdiction: nj-county-cape-may}
+  - {id: org-vt-ads, name: "Vermont Agency of Digital Services (Center for Geographic Information)", kind: state_agency, jurisdiction: vt-state}
+  - {id: org-vt-accd, name: Vermont Agency of Commerce and Community Development, kind: state_agency, jurisdiction: vt-state}
+  - {id: org-appgeo, name: AppGeo, kind: vendor, notes: "Listed in Vermont's ledger under the same vendor number as Sanborn"}
+  - {id: org-aerial-services, name: Aerial Services Inc, kind: vendor}
+  - {id: org-greenman-pedersen, name: Greenman-Pedersen Inc, kind: vendor}
 
 aliases:
   "ALBANY COUNTY OF": org-albany-county
@@ -164,3 +173,17 @@ coverage:
   - {jurisdiction: ma-city-worcester, source_type: "council records and checkbook data", last_success: 2026-12-23, status: blocked, gaps: "The meeting portal and the data host refuse AI tools"}
   - {jurisdiction: ma-city-springfield, source_type: "yearly payment files and budgets", date_from: 2017-07-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: payment files for fiscal 2018 to 2026 searched by company name; contracts not found"}
   - {jurisdiction: ma-city-quincy, source_type: "city budgets and web search", date_from: 2017-07-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: fiscal 2018 to 2027 budgets searched, no purchase found; most of the 2022 budget is a scan not read"}
+  - {jurisdiction: vt-state, source_type: "state payment, contract and purchase order data", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: payments read for the imagery companies found by purpose line; payments data ends September 2026"}
+  - {jurisdiction: vt-state, source_type: "legislature testimony and capital bills", date_from: 2017-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: capital money found through fiscal 2023; no photo line found in the 2023 and 2025 bills"}
+  - {jurisdiction: vt-state, source_type: "state map office, purchasing and finance websites", last_success: 2026-12-23, status: blocked, gaps: "vcgi.vermont.gov, bgs.vermont.gov and finance.vermont.gov refuse AI tools"}
+  - {jurisdiction: ny-county-lewis, source_type: "board minutes, capital plans and budgets", date_from: 2022-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: one agreement found; most 2025 and 2026 minutes and payments not read"}
+  - {jurisdiction: ny-county-tioga, source_type: "legislature journals and budgets", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: one agreement found; late 2026 committee papers and payments not read"}
+  - {jurisdiction: ny-county-essex, source_type: "county budgets", date_from: 2021-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: no purchase named; a Real Property license account changes size with no company named"}
+  - {jurisdiction: ny-county-essex, source_type: "board minutes and bids (co.essex.ny.us)", last_success: 2026-12-23, status: blocked, gaps: "The site was offline for maintenance"}
+  - {jurisdiction: ny-county-franklin, source_type: "budgets and resolution titles", date_from: 2017-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: no purchase found; resolution texts and 2016 to 2019 titles not read"}
+  - {jurisdiction: ny-county-schoharie, source_type: "committee packets", date_from: 2025-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: no purchase found in 11 of 24 packets; the rest are scans not read"}
+  - {jurisdiction: ny-county-schoharie, source_type: "county document site (www4.schohariecounty-ny.gov)", last_success: 2026-12-23, status: blocked, gaps: "The site answered with an error, treated as a refusal"}
+  - {jurisdiction: nj-county-burlington, source_type: "map guide, budgets and county pages", date_from: 2023-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: the county uses Nearmap through the Delaware Valley Regional Planning Commission; no price found"}
+  - {jurisdiction: nj-county-hunterdon, source_type: "budgets, minutes search and map pages", date_from: 2020-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: no purchase found; most years not searched"}
+  - {jurisdiction: nj-county-cape-may, source_type: "commissioners' agendas and tax board minutes", date_from: 2020-11-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: the December 2026 award found; the contract before it and payments not found"}
+  - {jurisdiction: nj-county-essex, source_type: "budgets, bid list and tax board minutes", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: no purchase found; commissioners' resolutions not read"}

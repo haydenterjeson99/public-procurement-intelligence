@@ -284,7 +284,7 @@ function drawLegend() {
   else h = sw("var(--buyer-1)", "Buyer: 1 contract or approval only") + sw("var(--buyer-2)", "Buyer: 2 contracts") + sw("var(--buyer-3)", "Buyer: 3 or more")
     + `<span><svg class="swatch" width="11" height="11"><rect width="11" height="11" fill="url(#hatch)"/></svg>Service area of another government's purchase</span>`
     + sw("var(--fill-none)", "No records found");
-  if (state.county && placesInCounty(state.county).some((i) => isNested(R.places[i]))) h += `<span><span class="swatch" style="background:var(--surface);border:1px dashed var(--ink-2)"></span>${state.st === "ny" ? "Village, drawn over its town" : "City or borough inside a town"}</span>`;
+  if (state.county && placesInCounty(state.county).some((i) => isNested(R.places[i]))) h += `<span><span class="swatch" style="background:var(--surface);border:1px dashed var(--ink-2)"></span>${["ny", "vt"].includes(state.st) ? "Village, drawn over its town" : "City or borough inside a town"}</span>`;
   $("#legend").innerHTML = h;
 }
 
@@ -367,9 +367,10 @@ function coverageBlock(p) {
 function municipalityList(cid) {
   const ids = placesInCounty(cid);
   const cities = ids.filter((i) => ["city", "borough", "village"].includes(R.places[i].kind) && !isNested(R.places[i])).sort(byName);
-  const towns = ids.filter((i) => ["town", "township"].includes(R.places[i].kind)).sort(byName);
+  const towns = ids.filter((i) => ["town", "township", "gore"].includes(R.places[i].kind)).sort(byName);
   const villages = ids.filter((i) => isNested(R.places[i]));
-  const ny = state.st === "ny";
+  const withVillages = villages.some((v) => R.places[v].kind === "village");
+  const gores = towns.some((t) => R.places[t].kind === "gore") ? " and gores" : "";
   const mark = (i) => { const p = R.places[i]; return [p.buyer_of.length && "buyer", p.contributor_of.length && "contributor", p.service_area_of.length && "service area"].filter(Boolean).map((x) => ` (${x})`).join(""); };
   const li = (i) => `<li>${placeLink(i)}${esc(mark(i))}`;
   const townItems = towns.map((t) => {
@@ -378,7 +379,7 @@ function municipalityList(cid) {
   }).join("");
   return `<h3>Places in this ${topWord(state.st)}</h3>
     ${cities.length ? `<p class="meta">${cities.some((c) => R.places[c].kind === "village") ? "Cities, boroughs and villages" : cities.some((c) => R.places[c].kind === "borough") ? "Cities and boroughs" : "Cities"}</p><ul class="munis">${cities.map((c) => li(c) + "</li>").join("")}</ul>` : ""}
-    <p class="meta">${ny ? "Towns, with their villages" : towns.some((t) => R.places[t].kind === "township") ? "Towns and townships" : "Towns"}</p><ul class="munis">${townItems}</ul>`;
+    <p class="meta">${withVillages ? `Towns${gores}, with their villages` : towns.some((t) => R.places[t].kind === "township") ? "Towns and townships" : `Towns${gores}`}</p><ul class="munis">${townItems}</ul>`;
 }
 const byName = (a, b) => R.places[a].name.localeCompare(R.places[b].name);
 

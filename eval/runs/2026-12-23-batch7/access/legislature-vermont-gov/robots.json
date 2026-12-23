@@ -1,0 +1,7 @@
+{
+ "https://legislature.vermont.gov": {
+  "status": 200,
+  "text": "User-agent: *\nCrawl-delay: 30\nDisallow: /bill/loadBillDetailedStatus/\nDisallow: /bill/loadBillRollCalls/\nDisallow: /bill/loadBillRollCallDetails/\nDisallow: /bill/loadBillsIntroduced/\nSitemap: https://legislature.vermont.gov/sitemap.xml\n",
+  "read": "2026-12-23"
+ }
+}

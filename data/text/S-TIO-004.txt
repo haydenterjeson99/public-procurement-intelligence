@@ -1,0 +1,28 @@
+# S-TIO-004: Information technology department annual report, 2021, eval/runs/2026-12-23-batch7/tioga/raw/e632c92b38607d97.pdf
+----- [excerpt from line 15] -----
+• As part of the Tioga County Hardware Lifecycle Management Plan, over 80 End of 
+Life (EOL) desktop computers were replaced using quality checked, off-lease 
+computers.   
+• Public Safety Infrastructure improvements were completed, including upgrading 
+patrol cars to wi-fi via USB data transferring capabilities. 
+• A detailed Chief Information Officer recruitment process was completed by 
+successfully appointing a qualified individual to fill the responsibilities as CIO. 
+• The ITCS Deputy Director was also transitioned, with a qualified individual being 
+appointed.  As part of this appointment, a strategic Department restructuring was 
+implemented, including the creation of an additional System Administrator position 
+within the Department. 
+• Planned and procured funding through the American Rescue Plan Act (ARPA) to 
+complete several Imagery flights to update Tioga County Ortho and Oblique 
+Imagery.  This was last completed in 2015 and should be done every two years.  
+Using ARPA funds, Tioga County has recurring flights, every two years, through 2026. 
+• GIS continues to provide dedication professional development to Tioga County 
+employees on the various GIS systems available. 
+Looking Ahead: 
+• As part of a Cyber Security Audit, several findings were identified.  One of which 
+was the requirement to implement Data-At-Rest (DAR) encryption.  Using American 
+Rescue Plan Act (ARPA) and Capital funding, the ITCS Department is planning on 
+upgrading our Storage Area Network (SAN) devices to include DAR encryption.  
+These devices also improve the Business Continuity stance currently being 
+developed and implemented by the Tioga County Information Security Officer. 
+ 
+• The Information Technology and Communication Services Department will be
