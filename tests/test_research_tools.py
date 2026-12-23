@@ -3,6 +3,7 @@ import json, os, shutil, sys, tempfile, unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
+import check_ctsource  # noqa: E402
 import fetch  # noqa: E402
 import score_batch  # noqa: E402
 
@@ -71,6 +72,22 @@ class TestScoreBatch(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestConnecticutBidCheck(unittest.TestCase):
+    def record(self, title, description=""):
+        return {"bidid": 7, "bidNumber": "R-1", "title": title, "description": description, "startDate": 1704931200000,
+                "openDate": 1706745600000, "creatorOrg": {"name": "Stamford, City of", "login": "secret"}, "creator": {"email": "a@b.gov"}}
+
+    def test_imagery_bid_kept_and_library_dropped(self):
+        self.assertTrue(check_ctsource.is_imagery(check_ctsource.slim(self.record("GIS Orthophotography"))))
+        self.assertFalse(check_ctsource.is_imagery(check_ctsource.slim(self.record("Library roof repair"))))
+
+    def test_contact_details_are_left_out(self):
+        bid = check_ctsource.slim(self.record("Aerial imagery", "Call 203-555-0100 or (203) 555-0101, or write x.y@town.gov today"))
+        self.assertEqual(bid["description"], "Call [phone] or [phone], or write [email] today")
+        self.assertNotIn("secret", str(bid))
+        self.assertEqual((bid["issued"], bid["due"]), ("2024-01-11", "2024-02-01"))
 
 
 class TestExcerptHeaders(unittest.TestCase):

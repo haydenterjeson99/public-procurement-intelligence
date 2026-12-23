@@ -1,0 +1,183 @@
+{
+ "checked": "2026-12-23",
+ "source": "https://portal.ct.gov/DAS/CTSource/BidBoard",
+ "user_agent": "ppi-research/0.1 (Claude Code)",
+ "searches": [
+  {
+   "term": "orthoimagery",
+   "start": 0,
+   "url": "https://webprocure.proactiscloud.com/wp-full-text-search/search/sols?customerid=51&q=%22orthoimagery%22&from=0&sort=r&f=&oids=",
+   "returned": 0,
+   "kept": 0
+  },
+  {
+   "term": "orthophoto",
+   "start": 0,
+   "url": "https://webprocure.proactiscloud.com/wp-full-text-search/search/sols?customerid=51&q=%22orthophoto%22&from=0&sort=r&f=&oids=",
+   "returned": 2,
+   "kept": 2
+  },
+  {
+   "term": "orthophotography",
+   "start": 0,
+   "url": "https://webprocure.proactiscloud.com/wp-full-text-search/search/sols?customerid=51&q=%22orthophotography%22&from=0&sort=r&f=&oids=",
+   "returned": 2,
+   "kept": 2
+  },
+  {
+   "term": "imagery",
+   "start": 0,
+   "url": "https://webprocure.proactiscloud.com/wp-full-text-search/search/sols?customerid=51&q=%22imagery%22&from=0&sort=r&f=&oids=",
+   "returned": 3,
+   "kept": 3
+  },
+  {
+   "term": "aerial",
+   "start": 0,
+   "url": "https://webprocure.proactiscloud.com/wp-full-text-search/search/sols?customerid=51&q=%22aerial%22&from=0&sort=r&f=&oids=",
+   "returned": 10,
+   "kept": 1
+  },
+  {
+   "term": "aerial",
+   "start": 10,
+   "url": "https://webprocure.proactiscloud.com/wp-full-text-search/search/sols?customerid=51&q=%22aerial%22&from=10&sort=r&f=&oids=",
+   "returned": 0,
+   "kept": 0
+  },
+  {
+   "term": "lidar",
+   "start": 0,
+   "url": "https://webprocure.proactiscloud.com/wp-full-text-search/search/sols?customerid=51&q=%22lidar%22&from=0&sort=r&f=&oids=",
+   "returned": 0,
+   "kept": 0
+  },
+  {
+   "term": "planimetric",
+   "start": 0,
+   "url": "https://webprocure.proactiscloud.com/wp-full-text-search/search/sols?customerid=51&q=%22planimetric%22&from=0&sort=r&f=&oids=",
+   "returned": 2,
+   "kept": 2
+  },
+  {
+   "term": "photogrammetry",
+   "start": 0,
+   "url": "https://webprocure.proactiscloud.com/wp-full-text-search/search/sols?customerid=51&q=%22photogrammetry%22&from=0&sort=r&f=&oids=",
+   "returned": 0,
+   "kept": 0
+  },
+  {
+   "term": "pictometry",
+   "start": 0,
+   "url": "https://webprocure.proactiscloud.com/wp-full-text-search/search/sols?customerid=51&q=%22pictometry%22&from=0&sort=r&f=&oids=",
+   "returned": 0,
+   "kept": 0
+  },
+  {
+   "term": "eagleview",
+   "start": 0,
+   "url": "https://webprocure.proactiscloud.com/wp-full-text-search/search/sols?customerid=51&q=%22eagleview%22&from=0&sort=r&f=&oids=",
+   "returned": 0,
+   "kept": 0
+  },
+  {
+   "term": "oblique",
+   "start": 0,
+   "url": "https://webprocure.proactiscloud.com/wp-full-text-search/search/sols?customerid=51&q=%22oblique%22&from=0&sort=r&f=&oids=",
+   "returned": 0,
+   "kept": 0
+  },
+  {
+   "term": "change detection",
+   "start": 0,
+   "url": "https://webprocure.proactiscloud.com/wp-full-text-search/search/sols?customerid=51&q=%22change%20detection%22&from=0&sort=r&f=&oids=",
+   "returned": 0,
+   "kept": 0
+  },
+  {
+   "term": "geospatial",
+   "start": 0,
+   "url": "https://webprocure.proactiscloud.com/wp-full-text-search/search/sols?customerid=51&q=%22geospatial%22&from=0&sort=r&f=&oids=",
+   "returned": 0,
+   "kept": 0
+  }
+ ],
+ "bids": [
+  {
+   "bid_id": "118581",
+   "number": "0402-0034-Aerial",
+   "title": "Aerial Surveys - Rapid Transit (BRT) corridors",
+   "agency": "Transportation, Dept. of",
+   "issued": "2023-11-16",
+   "due": "2023-11-24",
+   "description": "",
+   "terms": [
+    "aerial"
+   ]
+  },
+  {
+   "bid_id": "120213",
+   "number": "2024.0256",
+   "title": "City RFP - GIS Orthophotography and Planimetric Data Capture",
+   "agency": "Stamford, City of",
+   "issued": "2024-01-11",
+   "due": "2024-02-01",
+   "description": "2024.0256, City RFP - GIS Orthophotography and Planimetric Data Capture RFP Opening: February 1, 2024 at 4:00 PM No RFP Deposit or Pre-Proposal Meeting Contact for Technical Questions: Cynthia Barber, GIS Coordinator, [phone] or [email] All Proposal and Bid documents, drawings and specifications can be viewed/ downloaded from ProcureWare (https://stamfordct.procureware.com). For questions regarding the purchasing or bidding procedures, call or email Erik J. Larson, Purchasing Agent at [phone] or [email].",
+   "terms": [
+    "orthophoto",
+    "orthophotography",
+    "planimetric"
+   ]
+  },
+  {
+   "bid_id": "125285",
+   "number": "4372 Norwalk",
+   "title": "Street Level Imagery",
+   "agency": "Norwalk, City of",
+   "issued": "2024-06-07",
+   "due": "2024-07-03",
+   "description": "The Information Technology Department, representing the City of Norwalk, is soliciting proposals from qualified firms to provide street-level (street view) imagery services. The selected vendor will be entrusted with delivering high-quality imagery and associated services outlined in this Request for Proposal (RFP). The budget for this project is $80,000.00. The requirements of this project are outlined in greater detail under Section 2 Scope of Work/Project Specifications. URL to Solicitation docs: https://norwalkct.bonfirehub.com/opportunities/142479",
+   "terms": [
+    "imagery"
+   ]
+  },
+  {
+   "bid_id": "129518",
+   "number": "2025.0186",
+   "title": "City RFP - GIS Orthophotography and Planimetric Data Capture",
+   "agency": "Stamford, City of",
+   "issued": "2024-10-17",
+   "due": "2024-11-14",
+   "description": "2025.0186, City RFP - GIS Orthophotography and Planimetric Data Capture RFP Opening: November 14, 2024 at 4:00 PM No RFP Deposit or Pre-Proposal Meeting Contact for Technical Questions: Cynthia Barber, GIS Coordinator, [phone] or [email] All Proposal and Bid documents, drawings and specifications can be viewed/ downloaded from ProcureWare (https://stamfordct.procureware.com). For questions regarding the purchasing or bidding procedures, call or email Erik J. Larson, Purchasing Agent at [phone] or [email].",
+   "terms": [
+    "orthophoto",
+    "orthophotography",
+    "planimetric"
+   ]
+  },
+  {
+   "bid_id": "135213",
+   "number": "24PSX0166",
+   "title": "In-House Pavement Data and Hosting of Imagery Collection, Processing, Reporting",
+   "agency": "State of CT - DAS Procurement",
+   "issued": "2025-05-06",
+   "due": "2025-05-30",
+   "description": "The Department of Administrative Services (\u201cDAS\u201d) on behalf of The Connecticut Department of Transportation (Client Agency), is soliciting a Request for Proposal (RFP) for a comprehensive in-house pavement data collection, processing, verification, hosting, reporting, and viewing platform, inclusive of all components (software, hardware, equipment, support, and hosting services) necessary to fulfill the Client Agency\u2019s in-house roadway network pavement data collection needs.",
+   "terms": [
+    "imagery"
+   ]
+  },
+  {
+   "bid_id": "138306",
+   "number": "25PSX0229",
+   "title": "In-House Pavement Data and Imagery Collection, Processing, Reporting",
+   "agency": "State of CT - DAS Procurement",
+   "issued": "2025-09-27",
+   "due": "2025-10-22",
+   "description": "In-House Pavement Data and Imagery Collection, Processing, Reporting, and Viewing Platform Procurement",
+   "terms": [
+    "imagery"
+   ]
+  }
+ ]
+}
