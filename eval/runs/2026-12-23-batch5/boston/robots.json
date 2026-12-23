@@ -1,0 +1,67 @@
+{
+ "https://data.boston.gov": {
+  "status": 200,
+  "text": "\nSitemap: https://data.boston.gov/sitemap_index.xml\n\nUser-agent: *\nDisallow: /contact\nDisallow: /dataset/activity/*\nDisallow: /dataset/groups/*\nDisallow: /dataset/showcases/*\nDisallow: /dataset/*/issues/*\nDisallow: /datastore/*\nDisallow: /datarequest/*\nDisallow: /issues/\nDisallow: /revision/\nDisallow: /user/*\nDisallow: /api/\nDisallow: /cgi-bin\nDisallow: /wp-admin/\nDisallow: /wp-content/\nDisallow: /wp-includes/\nDisallow: /*.php$\nDisallow: /*.inc$\nDisallow: /*.gz$\nDisallow: /*.wmv$\nDisallow: /*.cgi$\nDisallow: /*.xhtml$\nDisallow: /am/\nDisallow: /ar/\nDisallow: /bg/\nDisallow: /ca\nDisallow: /cs_CZ/\nDisallow: /da_DK/\nDisallow: /de/\nDisallow: /el/\nDisallow: /en/\nDisallow: /en_AU/\nDisallow: /en_GB/\nDisallow: /es/\nDisallow: /es_AR/\nDisallow: /eu/\nDisallow: /fa_IR/\nDisallow: /fi/\nDisallow: /fr/\nDisallow: /gl/\nDisallow: /he/\nDisallow: /hr/\nDisallow: /hu/\nDisallow: /id/\nDisallow: /is/\nDisallow: /it/\nDisallow: /ja/\nDisallow: /km/\nDisallow: /ko_KR/\nDisallow: /lt/\nDisallow: /lv/\nDisallow: /mk/\nDisallow: /mn_MN/\nDisallow: /my_MM/\nDisallow: /nb_NO/\nDisallow: /ne/\nDisallow: /nl/\nDisallow: /no/\nDisallow: /pl/\nDisallow: /pt_BR/\nDisallow: /pt_PT/\nDisallow: /ro/\nDisallow: /ru/\nDisallow: /sk/\nDisallow: /sl/\nDisallow: /sq/\nDisallow: /sr/\nDisallow: /sr_Latn/\nDisallow: /sv/\nDisallow: /th/\nDisallow: /tl/\nDisallow: /tr/\nDisallow: /uk/\nDisallow: /uk_UA/\nDisallow: /vi/\nDisallow: /zh_CN/\nDisallow: /zh_HK/\nDisallow: /zh_TW/\nDisallow: /zh_Hant_TW/\nDisallow: /zh_Hans_CN/\n\nUser-agent: *\nCrawl-delay: 10\n\nUser-agent: Jigsaw\nAllow: /\nUser-agent: LinkCheck\nAllow: /\nUser-agent: SiteCheck-sitecrawl\nAllow: /\nUser-agent: SiteimproveBot\nAllow: /\nUser-agent: SiteimproveBot-Crawler\nAllow: /\nUser-agent: Siteimprove_W3C_Validator\nAllow: /\n\nUser-agent: 360Spider\nDisallow: /\nUser-agent: AhrefsBot\nDisallow: /\nUser-agent: Baiduspider\nDisallow: /\nUser-agent: BLEXBot\nDisallow: /\nUser-agent: BUbiNG\nDisallow: /\nUser-agent: Buck\nDisallow: /\nUser-agent: CensysInspect\nDisallow: /\nUser-agent: DotBot\nDisallow: /\nUser-agent: HTTrack\nDisallow: /\nUser-agent: Jorgee\nDisallow: /\nUser-agent: larbin\nDisallow: /\nUser-agent: MauiBot\nDisallow: /\nUser-agent: MJ12bot\nDisallow: /\nUser-agent: Mozlila\nDisallow: /\nUser-agent: MSIECrawler\nDisallow: /\nUser-agent: Nessus\nDisallow: /\nUser-agent: netEstate NE Crawler\nDisallow: /\nUser-agent: NPBot\nDisallow: /\nUser-agent: Petalbot\nDisallow: /\nUser-agent: Scrapy\nDisallow: /\nUser-agent: SemrushBot\nDisallow: /\nUser-agent: SemrushBot-BA\nDisallow: /\nUser-agent: SemrushBot-FT\nDisallow: /\nUser-agent: SemrushBot-OCOB\nDisallow: /\nUser-agent: SemrushBot-SI\nDisallow: /\nUser-agent: SemrushBot-SWA\nDisallow: /\nUser-agent: SeznamBot\nDisallow: /\nUser-agent: SiteSnagger\nDisallow: /\nUser-agent: spbot\nDisallow: /\nUser-agent: Teleport\nDisallow: /\nUser-agent: TeleportPro\nDisallow: /\nUser-agent: Xenu\nDisallow: /\nUser-agent: WebCopier\nDisallow: /\nUser-agent: WebReaper\nDisallow: /\nUser-agent: WebStripper\nDisallow: /\nUser-agent: WebZIP\nDisallow: /\nUser-agent: Yandex\nDisallow: /\nUser-agent: YandexBot\nDisallow: /\nUser-agent: Zealbot\nDisallow: /\nUser-agent: ZyBORG\nDisallow: /",
+  "read": "2026-12-23"
+ },
+ "https://www.boston.gov": {
+  "status": 200,
+  "text": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.md\nDisallow: /composer/Metapackage/README.txt\nDisallow: /composer/Plugin/ProjectMessage/README.md\nDisallow: /composer/Plugin/Scaffold/README.md\nDisallow: /composer/Plugin/VendorHardening/README.txt\nDisallow: /composer/Template/README.txt\nDisallow: /modules/README.txt\nDisallow: /sites/README.txt\nDisallow: /themes/README.txt\nDisallow: /web.config\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /user/register\nDisallow: /user/password\nDisallow: /user/login\nDisallow: /user/logout\nDisallow: /media/oembed\nDisallow: /*/media/oembed\n# Paths (no clean URLs)\nDisallow: /index.php/admin/\nDisallow: /index.php/comment/reply/\nDisallow: /index.php/filter/tips\nDisallow: /index.php/node/add/\nDisallow: /index.php/search/\nDisallow: /index.php/user/password\nDisallow: /index.php/user/register\nDisallow: /index.php/user/login\nDisallow: /index.php/user/logout\nDisallow: /index.php/media/oembed\nDisallow: /index.php/*/media/oembed\n",
+  "read": "2026-12-23"
+ },
+ "https://www.mass.gov": {
+  "status": 403,
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "https://www.cityofboston.gov": {
+  "status": 200,
+  "text": "User-agent: pingalink\r\nDisallow: /\r\n\r\nUser-agent: *\r\nDisallow: /zzz/\r\nDisallow: /dnd/REMSfind/\r\nDisallow: /popup/\r\nDisallow: /news/pdfs/email/\r\n\r\n\r\n",
+  "read": "2026-12-23"
+ },
+ "https://gis.boston.gov": {
+  "status": 200,
+  "text": "Default rule reached",
+  "read": "2026-12-23"
+ },
+ "http://maps.bostonplans.org": {
+  "status": 404,
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "https://maps.bostonplans.org": {
+  "status": 404,
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "https://www.bostonplans.org": {
+  "status": 200,
+  "text": "User-Agent: *\r\nDisallow: /about-us/staff\r\nDisallow: /about-us/staff/\r\nDisallow: /calendar\r\nDisallow: /Calendar\r\nDisallow: /_cmshelp\r\nDisallow: /BRAComponents\r\nDisallow: /Utility/Templates",
+  "read": "2026-12-23"
+ },
+ "https://www.bwsc.org": {
+  "status": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>",
+  "text": null,
+  "read": "2026-12-23"
+ },
+ "https://gisportal.boston.gov": {
+  "status": 200,
+  "text": "Default rule reached",
+  "read": "2026-12-23"
+ },
+ "https://boston.gov": {
+  "status": 200,
+  "text": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.md\nDisallow: /composer/Metapackage/README.txt\nDisallow: /composer/Plugin/ProjectMessage/README.md\nDisallow: /composer/Plugin/Scaffold/README.md\nDisallow: /composer/Plugin/VendorHardening/README.txt\nDisallow: /composer/Template/README.txt\nDisallow: /modules/README.txt\nDisallow: /sites/README.txt\nDisallow: /themes/README.txt\nDisallow: /web.config\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /user/register\nDisallow: /user/password\nDisallow: /user/login\nDisallow: /user/logout\nDisallow: /media/oembed\nDisallow: /*/media/oembed\n# Paths (no clean URLs)\nDisallow: /index.php/admin/\nDisallow: /index.php/comment/reply/\nDisallow: /index.php/filter/tips\nDisallow: /index.php/node/add/\nDisallow: /index.php/search/\nDisallow: /index.php/user/password\nDisallow: /index.php/user/register\nDisallow: /index.php/user/login\nDisallow: /index.php/user/logout\nDisallow: /index.php/media/oembed\nDisallow: /index.php/*/media/oembed\n",
+  "read": "2026-12-23"
+ },
+ "https://content.boston.gov": {
+  "status": 200,
+  "text": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.md\nDisallow: /composer/Metapackage/README.txt\nDisallow: /composer/Plugin/ProjectMessage/README.md\nDisallow: /composer/Plugin/Scaffold/README.md\nDisallow: /composer/Plugin/VendorHardening/README.txt\nDisallow: /composer/Template/README.txt\nDisallow: /modules/README.txt\nDisallow: /sites/README.txt\nDisallow: /themes/README.txt\nDisallow: /web.config\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /user/register\nDisallow: /user/password\nDisallow: /user/login\nDisallow: /user/logout\nDisallow: /media/oembed\nDisallow: /*/media/oembed\n# Paths (no clean URLs)\nDisallow: /index.php/admin/\nDisallow: /index.php/comment/reply/\nDisallow: /index.php/filter/tips\nDisallow: /index.php/node/add/\nDisallow: /index.php/search/\nDisallow: /index.php/user/password\nDisallow: /index.php/user/register\nDisallow: /index.php/user/login\nDisallow: /index.php/user/logout\nDisallow: /index.php/media/oembed\nDisallow: /index.php/*/media/oembed\n",
+  "read": "2026-12-23"
+ },
+ "https://search.boston.gov": {
+  "status": 200,
+  "text": "#\n# robots.txt\n#\n# This file is to prevent the crawling and indexing of certain parts\n# of your site by web crawlers and spiders run by sites like Yahoo!\n# and Google. By telling these \"robots\" where not to go on your site,\n# you save bandwidth and server resources.\n#\n# This file will be ignored unless it is at the root of your host:\n# Used:    http://example.com/robots.txt\n# Ignored: http://example.com/site/robots.txt\n#\n# For more information about the robots.txt standard, see:\n# http://www.robotstxt.org/robotstxt.html\n\nUser-agent: *\n# CSS, JS, Images\nAllow: /core/*.css$\nAllow: /core/*.css?\nAllow: /core/*.js$\nAllow: /core/*.js?\nAllow: /core/*.gif\nAllow: /core/*.jpg\nAllow: /core/*.jpeg\nAllow: /core/*.png\nAllow: /core/*.svg\nAllow: /profiles/*.css$\nAllow: /profiles/*.css?\nAllow: /profiles/*.js$\nAllow: /profiles/*.js?\nAllow: /profiles/*.gif\nAllow: /profiles/*.jpg\nAllow: /profiles/*.jpeg\nAllow: /profiles/*.png\nAllow: /profiles/*.svg\n# Directories\nDisallow: /core/\nDisallow: /profiles/\n# Files\nDisallow: /README.md\nDisallow: /composer/Metapackage/README.txt\nDisallow: /composer/Plugin/ProjectMessage/README.md\nDisallow: /composer/Plugin/Scaffold/README.md\nDisallow: /composer/Plugin/VendorHardening/README.txt\nDisallow: /composer/Template/README.txt\nDisallow: /modules/README.txt\nDisallow: /sites/README.txt\nDisallow: /themes/README.txt\nDisallow: /web.config\n# Paths (clean URLs)\nDisallow: /admin/\nDisallow: /comment/reply/\nDisallow: /filter/tips\nDisallow: /node/add/\nDisallow: /search/\nDisallow: /user/register\nDisallow: /user/password\nDisallow: /user/login\nDisallow: /user/logout\nDisallow: /media/oembed\nDisallow: /*/media/oembed\n# Paths (no clean URLs)\nDisallow: /index.php/admin/\nDisallow: /index.php/comment/reply/\nDisallow: /index.php/filter/tips\nDisallow: /index.php/node/add/\nDisallow: /index.php/search/\nDisallow: /index.php/user/password\nDisallow: /index.php/user/register\nDisallow: /index.php/user/login\nDisallow: /index.php/user/logout\nDisallow: /index.php/media/oembed\nDisallow: /index.php/*/media/oembed\n",
+  "read": "2026-12-23"
+ }
+}

@@ -27,12 +27,26 @@ region:
     top_plural: planning regions
     places_line: planning regions, towns, cities and boroughs
     how_it_buys: "How Connecticut buys imagery: the state pays one company to photograph and laser-scan the whole state (spring 2023 and spring 2026) and shares the results. A town, city or regional council that wants more can pay the same company for extras. Counties have no government here, so the map uses the nine planning regions, each run by a council of governments."
-    no_bids: "Connecticut's bid sites have not been searched yet, so an open bid would be missed."
+    no_bids: "Connecticut's bid board, CTsource, is searched for the same imagery words as New York's. None of the open bids was for aerial imagery. A bid posted only on a town's own site would be missed."
     coverage_note: The rest have not been searched.
     unreviewed_top: Not reviewed
     next_top: Council of governments board minutes, RFP page and budget
     next_place: Town council or board of selectmen minutes and the adopted budget
-  ma: {name: Massachusetts, fips: "25", live: false}
+  ma:
+    name: Massachusetts
+    full_name: Commonwealth of Massachusetts
+    fips: "25"
+    live: true
+    top_kind: county
+    top_label: County
+    top_plural: counties
+    places_line: counties, cities and towns
+    how_it_buys: "How Massachusetts buys imagery: the state's map office, MassGIS, hires a company to photograph the whole state and shares the results, paid from several agencies' accounts. Most counties have no government here, so the map uses them only to group the 351 cities and towns, which buy their own when they want more."
+    no_bids: "Massachusetts's bid site, COMMBUYS, is not part of the weekly check yet, so an open bid could be missed."
+    coverage_note: The rest have not been searched.
+    unreviewed_top: Not reviewed
+    next_top: The cities and towns inside it, and the regional planning agency
+    next_place: City council or select board minutes, the capital plan and the adopted budget
   nj: {name: New Jersey, fips: "34", live: false}
   vt: {name: Vermont, fips: "50", live: false}
   pa: {name: Pennsylvania, fips: "42", live: false}

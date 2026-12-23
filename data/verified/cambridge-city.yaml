@@ -1,0 +1,67 @@
+# City of Cambridge, Massachusetts: base map flights and Nearmap, from the city budget and open data.
+# Batch 5 of the research loop (eval/runs/2026-12-23-batch5).
+checked: 2026-12-23
+
+projects:
+  - id: cam-2018-basemap
+    title: Cambridge base map photos and lidar, 2018 proposals
+    buyer: org-city-of-cambridge-ma
+    product_category: imagery_and_lidar
+    product_description: Aerial photo mapping (photogrammetry), base map updates and lidar
+    notes: "Known only from the city's list of past bids. The winner and price were not found (lead L-047)."
+    events:
+      - id: cam-2018-basemap/solicited
+        stage: solicited
+        date: 2018-01-25
+        deadline: 2018-02-15
+        identifier: "00007910"
+        parties: {buyer: org-city-of-cambridge-ma}
+        evidence:
+          - {field: identifier, source: S-CAM-003, passage: "00007910"}
+          - {field: event_date, source: S-CAM-003, passage: "2018-01-25T00:00:00.000"}
+          - {field: deadline, source: S-CAM-003, passage: "2018-02-15T00:00:00.000"}
+          - {field: stage, source: S-CAM-003, passage: "Request for Proposals for Photgrammetry,GIS Base Map Development, and Lida Data Capture"}
+  - id: cam-2026-basemap
+    title: Cambridge flight and base map update, 2026
+    buyer: org-city-of-cambridge-ma
+    product_category: orthoimagery
+    product_description: "Aerial photos, elevation lines and paved-surface mapping from a spring 2026 flight. The city updates its base map about every seven years."
+    notes: "The city budgeted $100,000 for a spring 2026 flight. Its contract list shows a base map agreement with NV5 Geospatial that began in March 2026, with no price. The two match in subject and season, and no document found names both (lead L-047)."
+    events:
+      - id: cam-2026-basemap/budgeted
+        stage: budgeted
+        amount: 100000
+        amount_type: appropriation
+        parties: {buyer: org-city-of-cambridge-ma}
+        notes: "Adopted budget for the fiscal year that began July 1, 2025. Paid from free cash."
+        evidence:
+          - {field: amount, source: S-CAM-001, passage: "project will receive $100,000 in funding for a Spring 2026 flyover to create these data sets", original_value: "$100,000"}
+      - id: cam-2026-basemap/contracted
+        stage: contracted
+        date: 2026-03-18
+        identifier: COC-RFP-FY26-30780
+        term_start: 2026-03-18
+        term_end: 2027-03-17
+        link: inferred
+        parties: {buyer: org-city-of-cambridge-ma, vendor: org-nv5}
+        notes: "The city's contract list gives no price."
+        evidence:
+          - {field: identifier, source: S-CAM-002, passage: '"vendor_name":"NV5 Geospatial Inc","contract_title":"RFP for Photogrammetry and GIS Base Map Development","contract_id":"COC-RFP-FY26-30780"'}
+          - {field: term_start, source: S-CAM-002, passage: '"start_date":"2026-03-18T00:00:00.000","end_date":"2027-03-17T00:00:00.000"'}
+  - id: cam-2026-nearmap
+    title: Cambridge Nearmap subscription
+    buyer: org-city-of-cambridge-ma
+    product_category: other
+    product_description: One year of access to Nearmap's straight-down photos, bought through a reseller
+    notes: "Bought from Insight Public Sector under a state contract. The city's contract list gives no price (lead L-047)."
+    events:
+      - id: cam-2026-nearmap/contracted
+        stage: contracted
+        date: 2026-08-29
+        identifier: COC-CO-FY27-31156
+        term_start: 2026-08-29
+        term_end: 2027-08-29
+        parties: {buyer: org-city-of-cambridge-ma, vendor: org-insight-public-sector}
+        evidence:
+          - {field: identifier, source: S-CAM-002, passage: '"vendor_name":"Insight Public Sector, Inc","contract_title":"Nearmap Vertical Imaging","contract_id":"COC-CO-FY27-31156"'}
+          - {field: term_start, source: S-CAM-002, passage: '"start_date":"2026-08-29T00:00:00.000","end_date":"2027-08-29T00:00:00.000"'}

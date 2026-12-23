@@ -1,0 +1,7 @@
+{
+ "https://www.cmrpc.org": {
+  "status": 200,
+  "text": "# START YOAST BLOCK\r\n# ---------------------------\r\nUser-agent: *\r\nDisallow: /?s=\r\nDisallow: /search/\r\nDisallow: /wp-admin/\r\nAllow: /wp-admin/admin-ajax.php\r\n\r\nSitemap: https://cmrpc.wpengine.com/sitemap_index.xml\r\n# ---------------------------\r\n# END YOAST BLOCK",
+  "read": "2026-12-23"
+ }
+}

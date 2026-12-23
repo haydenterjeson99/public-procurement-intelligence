@@ -1,0 +1,7 @@
+{
+ "https://westcog.org": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://westcog.org/wp-sitemap.xml\n",
+  "read": "2026-12-23"
+ }
+}

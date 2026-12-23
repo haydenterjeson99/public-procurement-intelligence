@@ -1,0 +1,114 @@
+# Madison County: Pictometry budget lines and spending from adopted budgets, and one committee discussion.
+# Batch 5 of the research loop (eval/runs/2026-12-23-batch5).
+checked: 2026-12-23
+
+projects:
+  - id: mad-2018-pictometry
+    title: Madison County Pictometry imagery, agreement through 2021
+    buyer: org-madison-county
+    product_category: other
+    product_description: "Pictometry imagery with a flight planned for 2018 and 100 licenses used by the towns and villages (image types not stated)"
+    notes: "The Planning Department has a budget account named Pictometry. The agreement, its start date and its total were not found (lead L-046). The \"actual\" figures are what the county spent from that account in a year. The budget does not print who was paid."
+    events:
+      - id: mad-2018-pictometry/spent-2017
+        stage: paid
+        date: "2017"
+        amount: 61460.66
+        amount_type: payment
+        identifier: Account A802080 529010
+        parties: {buyer: org-madison-county}
+        notes: "Spending for the year on the account named Pictometry, from the 2019 adopted budget."
+        evidence:
+          - {field: amount, source: S-MAD-001, passage: "A802080 529010 - PICTOMETRY                         $61,460.66", original_value: "$61,460.66"}
+          - {field: event_date, source: S-MAD-001, passage: "2017 Actual"}
+      - id: mad-2018-pictometry/upgrade-discussed
+        stage: planned
+        date: 2017-11-16
+        amount: 133
+        amount_type: estimate
+        parties: {buyer: org-madison-county, vendor: org-eagleview}
+        notes: "The minutes print November 16; the year comes from the October 19, 2017 minutes they approve. The extra cost of sharper photos in the 2018 flight and 100 renewed licenses. The Planning Committee asked staff to write the resolution, which was not found."
+        evidence:
+          - {field: amount, source: S-MAD-002, passage: "renew the annual licenses for 100 seats (used by the municipalities) for only an additional $133.00", original_value: "$133.00"}
+          - {field: event_date, source: S-MAD-002, passage: "November 16    -"}
+      - id: mad-2018-pictometry/budgeted-2019
+        stage: budgeted
+        date: 2018-12-31
+        amount: 67134
+        amount_type: appropriation
+        identifier: Account A802080 529010
+        parties: {buyer: org-madison-county}
+        notes: "2019 adopted budget. Dated by the report's print date."
+        evidence:
+          - {field: amount, source: S-MAD-001, passage: "$61,460.66       $67,000.00       $67,134.00       $67,134.00            $67,134.00", original_value: "$67,134.00"}
+          - {field: event_date, source: S-MAD-001, passage: "12/31/2018"}
+      - id: mad-2018-pictometry/spent-2020
+        stage: paid
+        date: "2020"
+        amount: 67133.98
+        amount_type: payment
+        identifier: Account A802080 540128
+        parties: {buyer: org-madison-county}
+        notes: "Spending for the year on the account named Pictometry, from the 2022 adopted budget. In May 2020 the county moved the line from account 529010 to 540128 (S-MAD-003)."
+        evidence:
+          - {field: amount, source: S-MAD-004, passage: "A802080 540128 - PICTOMETRY                          $67,133.98", original_value: "$67,133.98"}
+          - {field: event_date, source: S-MAD-004, passage: "2020 Actual"}
+          - {field: identifier, source: S-MAD-003, passage: "A802080 540128 Pictometry                              -0-       67,134"}
+  - id: mad-2022-pictometry
+    title: Madison County Pictometry imagery, 2022 on
+    buyer: org-madison-county
+    product_category: other
+    product_description: Pictometry imagery (image types and flight years not stated)
+    notes: "Budget lines and yearly spending only. The agreement that followed the one ending in 2021 was not found; minutes from 2021 on are on a site that refuses AI tools (lead L-046). The budget does not print who was paid."
+    events:
+      - id: mad-2022-pictometry/budgeted-2022
+        stage: budgeted
+        date: 2021-12-07
+        amount: 67134
+        amount_type: appropriation
+        identifier: Account A802080 540128
+        parties: {buyer: org-madison-county}
+        notes: "2022 adopted budget. Dated by the report's print date."
+        evidence:
+          - {field: amount, source: S-MAD-004, passage: "$67,133.98        $67,134.00       $67,134.00      $67,134.00            $67,134.00", original_value: "$67,134.00"}
+          - {field: event_date, source: S-MAD-004, passage: "12/7/2021"}
+      - id: mad-2022-pictometry/spent-2022
+        stage: paid
+        date: "2022"
+        amount: 67133.97
+        amount_type: payment
+        identifier: Account A802080 540128
+        parties: {buyer: org-madison-county}
+        notes: "Spending for the year on the account named Pictometry, from the 2024 adopted budget."
+        evidence:
+          - {field: amount, source: S-MAD-005, passage: "A802080 540128 - PICTOMETRY                         $67,133.97", original_value: "$67,133.97"}
+          - {field: event_date, source: S-MAD-005, passage: "2022 Actual"}
+      - id: mad-2022-pictometry/budgeted-2024
+        stage: budgeted
+        date: 2023-12-08
+        amount: 79000
+        amount_type: appropriation
+        identifier: Account A802080 540128
+        parties: {buyer: org-madison-county}
+        notes: "2024 adopted budget. Dated by the report's print date."
+        evidence:
+          - {field: amount, source: S-MAD-005, passage: "$67,134.00      $79,000.00      $79,000.00            $79,000.00", original_value: "$79,000.00"}
+          - {field: event_date, source: S-MAD-005, passage: "12/8/2023"}
+      - id: mad-2022-pictometry/spent-2025
+        stage: paid
+        date: "2025"
+        amount: 76866
+        amount_type: payment
+        parties: {buyer: org-madison-county}
+        notes: "Spending for the year on the line named Pictometry, from the 2027 adopted budget, which prints whole dollars."
+        evidence:
+          - {field: amount, source: S-MAD-006, passage: "PICTOMETRY                    $76,866", original_value: "$76,866"}
+      - id: mad-2022-pictometry/budgeted-2027
+        stage: budgeted
+        date: "2026"
+        amount: 80000
+        amount_type: appropriation
+        parties: {buyer: org-madison-county}
+        notes: "2027 adopted budget. The 2026 budget had $77,000. The adoption date was not read."
+        evidence:
+          - {field: amount, source: S-MAD-006, passage: "$76,866    $77,000     $77,000     $80,000     $80,000     $80,000", original_value: "$80,000"}

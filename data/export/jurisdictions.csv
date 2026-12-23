@@ -188,6 +188,372 @@ ct-town-wolcott,Town of Wolcott,town,ct-region-naugatuck-valley,,0914087560,"US 
 ct-town-woodbridge,Town of Woodbridge,town,ct-region-south-central-connecticut,,0917087700,"US Census Bureau generalized boundaries, GEOID 0917087700",ACS 2025 (retrieved 2026-12-22),,ct
 ct-town-woodbury,Town of Woodbury,town,ct-region-naugatuck-valley,,0914087910,"US Census Bureau generalized boundaries, GEOID 0914087910",ACS 2025 (retrieved 2026-12-22),,ct
 ct-town-woodstock,Town of Woodstock,town,ct-region-northeastern-connecticut,,0915088190,"US Census Bureau generalized boundaries, GEOID 0915088190",ACS 2025 (retrieved 2026-12-22),,ct
+ma-city-agawam,Town of Agawam (city government),city,ma-county-hampden,,2501300840,"US Census Bureau generalized boundaries, GEOID 2501300840",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-amesbury,City of Amesbury,city,ma-county-essex,,2500901185,"US Census Bureau generalized boundaries, GEOID 2500901185",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-amherst,Town of Amherst (city government),city,ma-county-hampshire,,2501501370,"US Census Bureau generalized boundaries, GEOID 2501501370",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-attleboro,City of Attleboro,city,ma-county-bristol,,2500502690,"US Census Bureau generalized boundaries, GEOID 2500502690",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-barnstable,Town of Barnstable (city government),city,ma-county-barnstable,,2500103690,"US Census Bureau generalized boundaries, GEOID 2500103690",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-beverly,City of Beverly,city,ma-county-essex,,2500905595,"US Census Bureau generalized boundaries, GEOID 2500905595",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-boston,City of Boston,city,ma-county-suffolk,,2502507000,"US Census Bureau generalized boundaries, GEOID 2502507000",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-braintree,Town of Braintree (city government),city,ma-county-norfolk,,2502107740,"US Census Bureau generalized boundaries, GEOID 2502107740",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-bridgewater,Town of Bridgewater (city government),city,ma-county-plymouth,,2502308130,"US Census Bureau generalized boundaries, GEOID 2502308130",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-brockton,City of Brockton,city,ma-county-plymouth,,2502309000,"US Census Bureau generalized boundaries, GEOID 2502309000",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-cambridge,City of Cambridge,city,ma-county-middlesex,,2501711000,"US Census Bureau generalized boundaries, GEOID 2501711000",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-chelsea,City of Chelsea,city,ma-county-suffolk,,2502513205,"US Census Bureau generalized boundaries, GEOID 2502513205",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-chicopee,City of Chicopee,city,ma-county-hampden,,2501313660,"US Census Bureau generalized boundaries, GEOID 2501313660",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-easthampton,City of Easthampton,city,ma-county-hampshire,,2501519365,"US Census Bureau generalized boundaries, GEOID 2501519365",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-everett,City of Everett,city,ma-county-middlesex,,2501721990,"US Census Bureau generalized boundaries, GEOID 2501721990",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-fall-river,City of Fall River,city,ma-county-bristol,,2500523000,"US Census Bureau generalized boundaries, GEOID 2500523000",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-fitchburg,City of Fitchburg,city,ma-county-worcester,,2502723875,"US Census Bureau generalized boundaries, GEOID 2502723875",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-framingham,City of Framingham,city,ma-county-middlesex,,2501724960,"US Census Bureau generalized boundaries, GEOID 2501724960",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-franklin,Town of Franklin (city government),city,ma-county-norfolk,,2502125172,"US Census Bureau generalized boundaries, GEOID 2502125172",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-gardner,City of Gardner,city,ma-county-worcester,,2502725485,"US Census Bureau generalized boundaries, GEOID 2502725485",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-gloucester,City of Gloucester,city,ma-county-essex,,2500926150,"US Census Bureau generalized boundaries, GEOID 2500926150",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-greenfield,City of Greenfield,city,ma-county-franklin,,2501127060,"US Census Bureau generalized boundaries, GEOID 2501127060",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-haverhill,City of Haverhill,city,ma-county-essex,,2500929405,"US Census Bureau generalized boundaries, GEOID 2500929405",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-holyoke,City of Holyoke,city,ma-county-hampden,,2501330840,"US Census Bureau generalized boundaries, GEOID 2501330840",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-lawrence,City of Lawrence,city,ma-county-essex,,2500934550,"US Census Bureau generalized boundaries, GEOID 2500934550",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-leominster,City of Leominster,city,ma-county-worcester,,2502735075,"US Census Bureau generalized boundaries, GEOID 2502735075",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-lowell,City of Lowell,city,ma-county-middlesex,,2501737000,"US Census Bureau generalized boundaries, GEOID 2501737000",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-lynn,City of Lynn,city,ma-county-essex,,2500937490,"US Census Bureau generalized boundaries, GEOID 2500937490",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-malden,City of Malden,city,ma-county-middlesex,,2501737875,"US Census Bureau generalized boundaries, GEOID 2501737875",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-marlborough,City of Marlborough,city,ma-county-middlesex,,2501738715,"US Census Bureau generalized boundaries, GEOID 2501738715",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-medford,City of Medford,city,ma-county-middlesex,,2501739835,"US Census Bureau generalized boundaries, GEOID 2501739835",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-melrose,City of Melrose,city,ma-county-middlesex,,2501740115,"US Census Bureau generalized boundaries, GEOID 2501740115",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-methuen,City of Methuen,city,ma-county-essex,,2500940675,"US Census Bureau generalized boundaries, GEOID 2500940675",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-new-bedford,City of New Bedford,city,ma-county-bristol,,2500545000,"US Census Bureau generalized boundaries, GEOID 2500545000",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-newburyport,City of Newburyport,city,ma-county-essex,,2500945245,"US Census Bureau generalized boundaries, GEOID 2500945245",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-newton,City of Newton,city,ma-county-middlesex,,2501745560,"US Census Bureau generalized boundaries, GEOID 2501745560",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-north-adams,City of North Adams,city,ma-county-berkshire,,2500346225,"US Census Bureau generalized boundaries, GEOID 2500346225",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-north-attleborough,Town of North Attleborough (city government),city,ma-county-bristol,,2500546598,"US Census Bureau generalized boundaries, GEOID 2500546598",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-northampton,City of Northampton,city,ma-county-hampshire,,2501546330,"US Census Bureau generalized boundaries, GEOID 2501546330",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-palmer,Town of Palmer (city government),city,ma-county-hampden,,2501352144,"US Census Bureau generalized boundaries, GEOID 2501352144",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-peabody,City of Peabody,city,ma-county-essex,,2500952490,"US Census Bureau generalized boundaries, GEOID 2500952490",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-pittsfield,City of Pittsfield,city,ma-county-berkshire,,2500353960,"US Census Bureau generalized boundaries, GEOID 2500353960",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-quincy,City of Quincy,city,ma-county-norfolk,,2502155745,"US Census Bureau generalized boundaries, GEOID 2502155745",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-randolph,Town of Randolph (city government),city,ma-county-norfolk,,2502156000,"US Census Bureau generalized boundaries, GEOID 2502156000",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-revere,City of Revere,city,ma-county-suffolk,,2502556585,"US Census Bureau generalized boundaries, GEOID 2502556585",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-salem,City of Salem,city,ma-county-essex,,2500959105,"US Census Bureau generalized boundaries, GEOID 2500959105",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-somerville,City of Somerville,city,ma-county-middlesex,,2501762535,"US Census Bureau generalized boundaries, GEOID 2501762535",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-southbridge,Town of Southbridge (city government),city,ma-county-worcester,,2502763345,"US Census Bureau generalized boundaries, GEOID 2502763345",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-springfield,City of Springfield,city,ma-county-hampden,,2501367000,"US Census Bureau generalized boundaries, GEOID 2501367000",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-taunton,City of Taunton,city,ma-county-bristol,,2500569170,"US Census Bureau generalized boundaries, GEOID 2500569170",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-waltham,City of Waltham,city,ma-county-middlesex,,2501772600,"US Census Bureau generalized boundaries, GEOID 2501772600",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-watertown,City of Watertown,city,ma-county-middlesex,,2501773405,"US Census Bureau generalized boundaries, GEOID 2501773405",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-west-springfield,Town of West Springfield (city government),city,ma-county-hampden,,2501377890,"US Census Bureau generalized boundaries, GEOID 2501377890",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-westfield,City of Westfield,city,ma-county-hampden,,2501376030,"US Census Bureau generalized boundaries, GEOID 2501376030",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-weymouth,Town of Weymouth (city government),city,ma-county-norfolk,,2502178972,"US Census Bureau generalized boundaries, GEOID 2502178972",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-winthrop,Town of Winthrop (city government),city,ma-county-suffolk,,2502581005,"US Census Bureau generalized boundaries, GEOID 2502581005",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-woburn,City of Woburn,city,ma-county-middlesex,,2501781035,"US Census Bureau generalized boundaries, GEOID 2501781035",ACS 2025 (retrieved 2026-12-23),,ma
+ma-city-worcester,City of Worcester,city,ma-county-worcester,,2502782000,"US Census Bureau generalized boundaries, GEOID 2502782000",ACS 2025 (retrieved 2026-12-23),,ma
+ma-county-barnstable,Barnstable County,county,,,25001,"US Census Bureau generalized boundaries, GEOID 25001",ACS 2025 (retrieved 2026-12-23),,ma
+ma-county-berkshire,Berkshire County,county,,,25003,"US Census Bureau generalized boundaries, GEOID 25003",ACS 2025 (retrieved 2026-12-23),,ma
+ma-county-bristol,Bristol County,county,,,25005,"US Census Bureau generalized boundaries, GEOID 25005",ACS 2025 (retrieved 2026-12-23),,ma
+ma-county-dukes,Dukes County,county,,,25007,"US Census Bureau generalized boundaries, GEOID 25007",ACS 2025 (retrieved 2026-12-23),,ma
+ma-county-essex,Essex County,county,,,25009,"US Census Bureau generalized boundaries, GEOID 25009",ACS 2025 (retrieved 2026-12-23),,ma
+ma-county-franklin,Franklin County,county,,,25011,"US Census Bureau generalized boundaries, GEOID 25011",ACS 2025 (retrieved 2026-12-23),,ma
+ma-county-hampden,Hampden County,county,,,25013,"US Census Bureau generalized boundaries, GEOID 25013",ACS 2025 (retrieved 2026-12-23),,ma
+ma-county-hampshire,Hampshire County,county,,,25015,"US Census Bureau generalized boundaries, GEOID 25015",ACS 2025 (retrieved 2026-12-23),,ma
+ma-county-middlesex,Middlesex County,county,,,25017,"US Census Bureau generalized boundaries, GEOID 25017",ACS 2025 (retrieved 2026-12-23),,ma
+ma-county-nantucket,Nantucket County,county,,,25019,"US Census Bureau generalized boundaries, GEOID 25019",ACS 2025 (retrieved 2026-12-23),,ma
+ma-county-norfolk,Norfolk County,county,,,25021,"US Census Bureau generalized boundaries, GEOID 25021",ACS 2025 (retrieved 2026-12-23),,ma
+ma-county-plymouth,Plymouth County,county,,,25023,"US Census Bureau generalized boundaries, GEOID 25023",ACS 2025 (retrieved 2026-12-23),,ma
+ma-county-suffolk,Suffolk County,county,,,25025,"US Census Bureau generalized boundaries, GEOID 25025",ACS 2025 (retrieved 2026-12-23),,ma
+ma-county-worcester,Worcester County,county,,,25027,"US Census Bureau generalized boundaries, GEOID 25027",ACS 2025 (retrieved 2026-12-23),,ma
+ma-state,Commonwealth of Massachusetts,state,,,25,,,,ma
+ma-town-abington,Town of Abington,town,ma-county-plymouth,,2502300170,"US Census Bureau generalized boundaries, GEOID 2502300170",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-acton,Town of Acton,town,ma-county-middlesex,,2501700380,"US Census Bureau generalized boundaries, GEOID 2501700380",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-acushnet,Town of Acushnet,town,ma-county-bristol,,2500500520,"US Census Bureau generalized boundaries, GEOID 2500500520",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-adams,Town of Adams,town,ma-county-berkshire,,2500300555,"US Census Bureau generalized boundaries, GEOID 2500300555",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-alford,Town of Alford,town,ma-county-berkshire,,2500300975,"US Census Bureau generalized boundaries, GEOID 2500300975",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-andover,Town of Andover,town,ma-county-essex,,2500901465,"US Census Bureau generalized boundaries, GEOID 2500901465",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-aquinnah,Town of Aquinnah,town,ma-county-dukes,,2500701585,"US Census Bureau generalized boundaries, GEOID 2500701585",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-arlington,Town of Arlington,town,ma-county-middlesex,,2501701605,"US Census Bureau generalized boundaries, GEOID 2501701605",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-ashburnham,Town of Ashburnham,town,ma-county-worcester,,2502701885,"US Census Bureau generalized boundaries, GEOID 2502701885",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-ashby,Town of Ashby,town,ma-county-middlesex,,2501701955,"US Census Bureau generalized boundaries, GEOID 2501701955",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-ashfield,Town of Ashfield,town,ma-county-franklin,,2501102095,"US Census Bureau generalized boundaries, GEOID 2501102095",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-ashland,Town of Ashland,town,ma-county-middlesex,,2501702130,"US Census Bureau generalized boundaries, GEOID 2501702130",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-athol,Town of Athol,town,ma-county-worcester,,2502702480,"US Census Bureau generalized boundaries, GEOID 2502702480",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-auburn,Town of Auburn,town,ma-county-worcester,,2502702760,"US Census Bureau generalized boundaries, GEOID 2502702760",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-avon,Town of Avon,town,ma-county-norfolk,,2502102935,"US Census Bureau generalized boundaries, GEOID 2502102935",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-ayer,Town of Ayer,town,ma-county-middlesex,,2501703005,"US Census Bureau generalized boundaries, GEOID 2501703005",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-barre,Town of Barre,town,ma-county-worcester,,2502703740,"US Census Bureau generalized boundaries, GEOID 2502703740",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-becket,Town of Becket,town,ma-county-berkshire,,2500304545,"US Census Bureau generalized boundaries, GEOID 2500304545",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-bedford,Town of Bedford,town,ma-county-middlesex,,2501704615,"US Census Bureau generalized boundaries, GEOID 2501704615",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-belchertown,Town of Belchertown,town,ma-county-hampshire,,2501504825,"US Census Bureau generalized boundaries, GEOID 2501504825",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-bellingham,Town of Bellingham,town,ma-county-norfolk,,2502104930,"US Census Bureau generalized boundaries, GEOID 2502104930",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-belmont,Town of Belmont,town,ma-county-middlesex,,2501705070,"US Census Bureau generalized boundaries, GEOID 2501705070",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-berkley,Town of Berkley,town,ma-county-bristol,,2500505280,"US Census Bureau generalized boundaries, GEOID 2500505280",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-berlin,Town of Berlin,town,ma-county-worcester,,2502705490,"US Census Bureau generalized boundaries, GEOID 2502705490",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-bernardston,Town of Bernardston,town,ma-county-franklin,,2501105560,"US Census Bureau generalized boundaries, GEOID 2501105560",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-billerica,Town of Billerica,town,ma-county-middlesex,,2501705805,"US Census Bureau generalized boundaries, GEOID 2501705805",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-blackstone,Town of Blackstone,town,ma-county-worcester,,2502706015,"US Census Bureau generalized boundaries, GEOID 2502706015",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-blandford,Town of Blandford,town,ma-county-hampden,,2501306085,"US Census Bureau generalized boundaries, GEOID 2501306085",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-bolton,Town of Bolton,town,ma-county-worcester,,2502706365,"US Census Bureau generalized boundaries, GEOID 2502706365",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-bourne,Town of Bourne,town,ma-county-barnstable,,2500107175,"US Census Bureau generalized boundaries, GEOID 2500107175",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-boxborough,Town of Boxborough,town,ma-county-middlesex,,2501707350,"US Census Bureau generalized boundaries, GEOID 2501707350",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-boxford,Town of Boxford,town,ma-county-essex,,2500907420,"US Census Bureau generalized boundaries, GEOID 2500907420",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-boylston,Town of Boylston,town,ma-county-worcester,,2502707525,"US Census Bureau generalized boundaries, GEOID 2502707525",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-brewster,Town of Brewster,town,ma-county-barnstable,,2500107980,"US Census Bureau generalized boundaries, GEOID 2500107980",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-brimfield,Town of Brimfield,town,ma-county-hampden,,2501308470,"US Census Bureau generalized boundaries, GEOID 2501308470",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-brookfield,Town of Brookfield,town,ma-county-worcester,,2502709105,"US Census Bureau generalized boundaries, GEOID 2502709105",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-brookline,Town of Brookline,town,ma-county-norfolk,,2502109175,"US Census Bureau generalized boundaries, GEOID 2502109175",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-buckland,Town of Buckland,town,ma-county-franklin,,2501109595,"US Census Bureau generalized boundaries, GEOID 2501109595",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-burlington,Town of Burlington,town,ma-county-middlesex,,2501709840,"US Census Bureau generalized boundaries, GEOID 2501709840",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-canton,Town of Canton,town,ma-county-norfolk,,2502111315,"US Census Bureau generalized boundaries, GEOID 2502111315",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-carlisle,Town of Carlisle,town,ma-county-middlesex,,2501711525,"US Census Bureau generalized boundaries, GEOID 2501711525",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-carver,Town of Carver,town,ma-county-plymouth,,2502311665,"US Census Bureau generalized boundaries, GEOID 2502311665",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-charlemont,Town of Charlemont,town,ma-county-franklin,,2501112505,"US Census Bureau generalized boundaries, GEOID 2501112505",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-charlton,Town of Charlton,town,ma-county-worcester,,2502712715,"US Census Bureau generalized boundaries, GEOID 2502712715",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-chatham,Town of Chatham,town,ma-county-barnstable,,2500112995,"US Census Bureau generalized boundaries, GEOID 2500112995",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-chelmsford,Town of Chelmsford,town,ma-county-middlesex,,2501713135,"US Census Bureau generalized boundaries, GEOID 2501713135",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-cheshire,Town of Cheshire,town,ma-county-berkshire,,2500313345,"US Census Bureau generalized boundaries, GEOID 2500313345",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-chester,Town of Chester,town,ma-county-hampden,,2501313485,"US Census Bureau generalized boundaries, GEOID 2501313485",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-chesterfield,Town of Chesterfield,town,ma-county-hampshire,,2501513590,"US Census Bureau generalized boundaries, GEOID 2501513590",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-chilmark,Town of Chilmark,town,ma-county-dukes,,2500713800,"US Census Bureau generalized boundaries, GEOID 2500713800",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-clarksburg,Town of Clarksburg,town,ma-county-berkshire,,2500314010,"US Census Bureau generalized boundaries, GEOID 2500314010",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-clinton,Town of Clinton,town,ma-county-worcester,,2502714395,"US Census Bureau generalized boundaries, GEOID 2502714395",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-cohasset,Town of Cohasset,town,ma-county-norfolk,,2502114640,"US Census Bureau generalized boundaries, GEOID 2502114640",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-colrain,Town of Colrain,town,ma-county-franklin,,2501114885,"US Census Bureau generalized boundaries, GEOID 2501114885",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-concord,Town of Concord,town,ma-county-middlesex,,2501715060,"US Census Bureau generalized boundaries, GEOID 2501715060",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-conway,Town of Conway,town,ma-county-franklin,,2501115200,"US Census Bureau generalized boundaries, GEOID 2501115200",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-cummington,Town of Cummington,town,ma-county-hampshire,,2501516040,"US Census Bureau generalized boundaries, GEOID 2501516040",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-dalton,Town of Dalton,town,ma-county-berkshire,,2500316180,"US Census Bureau generalized boundaries, GEOID 2500316180",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-danvers,Town of Danvers,town,ma-county-essex,,2500916250,"US Census Bureau generalized boundaries, GEOID 2500916250",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-dartmouth,Town of Dartmouth,town,ma-county-bristol,,2500516425,"US Census Bureau generalized boundaries, GEOID 2500516425",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-dedham,Town of Dedham,town,ma-county-norfolk,,2502116495,"US Census Bureau generalized boundaries, GEOID 2502116495",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-deerfield,Town of Deerfield,town,ma-county-franklin,,2501116670,"US Census Bureau generalized boundaries, GEOID 2501116670",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-dennis,Town of Dennis,town,ma-county-barnstable,,2500116775,"US Census Bureau generalized boundaries, GEOID 2500116775",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-dighton,Town of Dighton,town,ma-county-bristol,,2500516950,"US Census Bureau generalized boundaries, GEOID 2500516950",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-douglas,Town of Douglas,town,ma-county-worcester,,2502717300,"US Census Bureau generalized boundaries, GEOID 2502717300",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-dover,Town of Dover,town,ma-county-norfolk,,2502117405,"US Census Bureau generalized boundaries, GEOID 2502117405",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-dracut,Town of Dracut,town,ma-county-middlesex,,2501717475,"US Census Bureau generalized boundaries, GEOID 2501717475",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-dudley,Town of Dudley,town,ma-county-worcester,,2502717685,"US Census Bureau generalized boundaries, GEOID 2502717685",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-dunstable,Town of Dunstable,town,ma-county-middlesex,,2501717825,"US Census Bureau generalized boundaries, GEOID 2501717825",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-duxbury,Town of Duxbury,town,ma-county-plymouth,,2502317895,"US Census Bureau generalized boundaries, GEOID 2502317895",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-east-bridgewater,Town of East Bridgewater,town,ma-county-plymouth,,2502318455,"US Census Bureau generalized boundaries, GEOID 2502318455",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-east-brookfield,Town of East Brookfield,town,ma-county-worcester,,2502718560,"US Census Bureau generalized boundaries, GEOID 2502718560",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-east-longmeadow,Town of East Longmeadow,town,ma-county-hampden,,2501319645,"US Census Bureau generalized boundaries, GEOID 2501319645",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-eastham,Town of Eastham,town,ma-county-barnstable,,2500119295,"US Census Bureau generalized boundaries, GEOID 2500119295",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-easton,Town of Easton,town,ma-county-bristol,,2500520100,"US Census Bureau generalized boundaries, GEOID 2500520100",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-edgartown,Town of Edgartown,town,ma-county-dukes,,2500721150,"US Census Bureau generalized boundaries, GEOID 2500721150",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-egremont,Town of Egremont,town,ma-county-berkshire,,2500321360,"US Census Bureau generalized boundaries, GEOID 2500321360",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-erving,Town of Erving,town,ma-county-franklin,,2501121780,"US Census Bureau generalized boundaries, GEOID 2501121780",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-essex,Town of Essex,town,ma-county-essex,,2500921850,"US Census Bureau generalized boundaries, GEOID 2500921850",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-fairhaven,Town of Fairhaven,town,ma-county-bristol,,2500522130,"US Census Bureau generalized boundaries, GEOID 2500522130",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-falmouth,Town of Falmouth,town,ma-county-barnstable,,2500123105,"US Census Bureau generalized boundaries, GEOID 2500123105",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-florida,Town of Florida,town,ma-county-berkshire,,2500324120,"US Census Bureau generalized boundaries, GEOID 2500324120",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-foxborough,Town of Foxborough,town,ma-county-norfolk,,2502124820,"US Census Bureau generalized boundaries, GEOID 2502124820",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-freetown,Town of Freetown,town,ma-county-bristol,,2500525240,"US Census Bureau generalized boundaries, GEOID 2500525240",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-georgetown,Town of Georgetown,town,ma-county-essex,,2500925625,"US Census Bureau generalized boundaries, GEOID 2500925625",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-gill,Town of Gill,town,ma-county-franklin,,2501125730,"US Census Bureau generalized boundaries, GEOID 2501125730",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-goshen,Town of Goshen,town,ma-county-hampshire,,2501526290,"US Census Bureau generalized boundaries, GEOID 2501526290",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-gosnold,Town of Gosnold,town,ma-county-dukes,,2500726325,"US Census Bureau generalized boundaries, GEOID 2500726325",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-grafton,Town of Grafton,town,ma-county-worcester,,2502726430,"US Census Bureau generalized boundaries, GEOID 2502726430",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-granby,Town of Granby,town,ma-county-hampshire,,2501526535,"US Census Bureau generalized boundaries, GEOID 2501526535",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-granville,Town of Granville,town,ma-county-hampden,,2501326675,"US Census Bureau generalized boundaries, GEOID 2501326675",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-great-barrington,Town of Great Barrington,town,ma-county-berkshire,,2500326815,"US Census Bureau generalized boundaries, GEOID 2500326815",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-groton,Town of Groton,town,ma-county-middlesex,,2501727480,"US Census Bureau generalized boundaries, GEOID 2501727480",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-groveland,Town of Groveland,town,ma-county-essex,,2500927620,"US Census Bureau generalized boundaries, GEOID 2500927620",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hadley,Town of Hadley,town,ma-county-hampshire,,2501527690,"US Census Bureau generalized boundaries, GEOID 2501527690",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-halifax,Town of Halifax,town,ma-county-plymouth,,2502327795,"US Census Bureau generalized boundaries, GEOID 2502327795",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hamilton,Town of Hamilton,town,ma-county-essex,,2500927900,"US Census Bureau generalized boundaries, GEOID 2500927900",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hampden,Town of Hampden,town,ma-county-hampden,,2501328075,"US Census Bureau generalized boundaries, GEOID 2501328075",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hancock,Town of Hancock,town,ma-county-berkshire,,2500328180,"US Census Bureau generalized boundaries, GEOID 2500328180",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hanover,Town of Hanover,town,ma-county-plymouth,,2502328285,"US Census Bureau generalized boundaries, GEOID 2502328285",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hanson,Town of Hanson,town,ma-county-plymouth,,2502328495,"US Census Bureau generalized boundaries, GEOID 2502328495",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hardwick,Town of Hardwick,town,ma-county-worcester,,2502728740,"US Census Bureau generalized boundaries, GEOID 2502728740",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-harvard,Town of Harvard,town,ma-county-worcester,,2502728950,"US Census Bureau generalized boundaries, GEOID 2502728950",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-harwich,Town of Harwich,town,ma-county-barnstable,,2500129020,"US Census Bureau generalized boundaries, GEOID 2500129020",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hatfield,Town of Hatfield,town,ma-county-hampshire,,2501529265,"US Census Bureau generalized boundaries, GEOID 2501529265",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hawley,Town of Hawley,town,ma-county-franklin,,2501129475,"US Census Bureau generalized boundaries, GEOID 2501129475",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-heath,Town of Heath,town,ma-county-franklin,,2501129650,"US Census Bureau generalized boundaries, GEOID 2501129650",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hingham,Town of Hingham,town,ma-county-plymouth,,2502330210,"US Census Bureau generalized boundaries, GEOID 2502330210",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hinsdale,Town of Hinsdale,town,ma-county-berkshire,,2500330315,"US Census Bureau generalized boundaries, GEOID 2500330315",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-holbrook,Town of Holbrook,town,ma-county-norfolk,,2502130455,"US Census Bureau generalized boundaries, GEOID 2502130455",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-holden,Town of Holden,town,ma-county-worcester,,2502730560,"US Census Bureau generalized boundaries, GEOID 2502730560",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-holland,Town of Holland,town,ma-county-hampden,,2501330665,"US Census Bureau generalized boundaries, GEOID 2501330665",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-holliston,Town of Holliston,town,ma-county-middlesex,,2501730700,"US Census Bureau generalized boundaries, GEOID 2501730700",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hopedale,Town of Hopedale,town,ma-county-worcester,,2502730945,"US Census Bureau generalized boundaries, GEOID 2502730945",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hopkinton,Town of Hopkinton,town,ma-county-middlesex,,2501731085,"US Census Bureau generalized boundaries, GEOID 2501731085",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hubbardston,Town of Hubbardston,town,ma-county-worcester,,2502731435,"US Census Bureau generalized boundaries, GEOID 2502731435",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hudson,Town of Hudson,town,ma-county-middlesex,,2501731540,"US Census Bureau generalized boundaries, GEOID 2501731540",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-hull,Town of Hull,town,ma-county-plymouth,,2502331645,"US Census Bureau generalized boundaries, GEOID 2502331645",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-huntington,Town of Huntington,town,ma-county-hampshire,,2501531785,"US Census Bureau generalized boundaries, GEOID 2501531785",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-ipswich,Town of Ipswich,town,ma-county-essex,,2500932310,"US Census Bureau generalized boundaries, GEOID 2500932310",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-kingston,Town of Kingston,town,ma-county-plymouth,,2502333220,"US Census Bureau generalized boundaries, GEOID 2502333220",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-lakeville,Town of Lakeville,town,ma-county-plymouth,,2502333920,"US Census Bureau generalized boundaries, GEOID 2502333920",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-lancaster,Town of Lancaster,town,ma-county-worcester,,2502734165,"US Census Bureau generalized boundaries, GEOID 2502734165",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-lanesborough,Town of Lanesborough,town,ma-county-berkshire,,2500334340,"US Census Bureau generalized boundaries, GEOID 2500334340",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-lee,Town of Lee,town,ma-county-berkshire,,2500334655,"US Census Bureau generalized boundaries, GEOID 2500334655",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-leicester,Town of Leicester,town,ma-county-worcester,,2502734795,"US Census Bureau generalized boundaries, GEOID 2502734795",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-lenox,Town of Lenox,town,ma-county-berkshire,,2500334970,"US Census Bureau generalized boundaries, GEOID 2500334970",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-leverett,Town of Leverett,town,ma-county-franklin,,2501135180,"US Census Bureau generalized boundaries, GEOID 2501135180",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-lexington,Town of Lexington,town,ma-county-middlesex,,2501735215,"US Census Bureau generalized boundaries, GEOID 2501735215",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-leyden,Town of Leyden,town,ma-county-franklin,,2501135285,"US Census Bureau generalized boundaries, GEOID 2501135285",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-lincoln,Town of Lincoln,town,ma-county-middlesex,,2501735425,"US Census Bureau generalized boundaries, GEOID 2501735425",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-littleton,Town of Littleton,town,ma-county-middlesex,,2501735950,"US Census Bureau generalized boundaries, GEOID 2501735950",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-longmeadow,Town of Longmeadow,town,ma-county-hampden,,2501336300,"US Census Bureau generalized boundaries, GEOID 2501336300",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-ludlow,Town of Ludlow,town,ma-county-hampden,,2501337175,"US Census Bureau generalized boundaries, GEOID 2501337175",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-lunenburg,Town of Lunenburg,town,ma-county-worcester,,2502737420,"US Census Bureau generalized boundaries, GEOID 2502737420",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-lynnfield,Town of Lynnfield,town,ma-county-essex,,2500937560,"US Census Bureau generalized boundaries, GEOID 2500937560",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-manchester-by-the-sea,Town of Manchester-by-the-Sea,town,ma-county-essex,,2500937995,"US Census Bureau generalized boundaries, GEOID 2500937995",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-mansfield,Town of Mansfield,town,ma-county-bristol,,2500538225,"US Census Bureau generalized boundaries, GEOID 2500538225",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-marblehead,Town of Marblehead,town,ma-county-essex,,2500938400,"US Census Bureau generalized boundaries, GEOID 2500938400",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-marion,Town of Marion,town,ma-county-plymouth,,2502338540,"US Census Bureau generalized boundaries, GEOID 2502338540",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-marshfield,Town of Marshfield,town,ma-county-plymouth,,2502338855,"US Census Bureau generalized boundaries, GEOID 2502338855",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-mashpee,Town of Mashpee,town,ma-county-barnstable,,2500139100,"US Census Bureau generalized boundaries, GEOID 2500139100",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-mattapoisett,Town of Mattapoisett,town,ma-county-plymouth,,2502339450,"US Census Bureau generalized boundaries, GEOID 2502339450",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-maynard,Town of Maynard,town,ma-county-middlesex,,2501739625,"US Census Bureau generalized boundaries, GEOID 2501739625",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-medfield,Town of Medfield,town,ma-county-norfolk,,2502139765,"US Census Bureau generalized boundaries, GEOID 2502139765",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-medway,Town of Medway,town,ma-county-norfolk,,2502139975,"US Census Bureau generalized boundaries, GEOID 2502139975",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-mendon,Town of Mendon,town,ma-county-worcester,,2502740255,"US Census Bureau generalized boundaries, GEOID 2502740255",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-merrimac,Town of Merrimac,town,ma-county-essex,,2500940430,"US Census Bureau generalized boundaries, GEOID 2500940430",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-middleborough,Town of Middleborough,town,ma-county-plymouth,,2502340850,"US Census Bureau generalized boundaries, GEOID 2502340850",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-middlefield,Town of Middlefield,town,ma-county-hampshire,,2501540990,"US Census Bureau generalized boundaries, GEOID 2501540990",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-middleton,Town of Middleton,town,ma-county-essex,,2500941095,"US Census Bureau generalized boundaries, GEOID 2500941095",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-milford,Town of Milford,town,ma-county-worcester,,2502741165,"US Census Bureau generalized boundaries, GEOID 2502741165",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-millbury,Town of Millbury,town,ma-county-worcester,,2502741340,"US Census Bureau generalized boundaries, GEOID 2502741340",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-millis,Town of Millis,town,ma-county-norfolk,,2502141515,"US Census Bureau generalized boundaries, GEOID 2502141515",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-millville,Town of Millville,town,ma-county-worcester,,2502741585,"US Census Bureau generalized boundaries, GEOID 2502741585",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-milton,Town of Milton,town,ma-county-norfolk,,2502141690,"US Census Bureau generalized boundaries, GEOID 2502141690",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-monroe,Town of Monroe,town,ma-county-franklin,,2501142040,"US Census Bureau generalized boundaries, GEOID 2501142040",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-monson,Town of Monson,town,ma-county-hampden,,2501342145,"US Census Bureau generalized boundaries, GEOID 2501342145",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-montague,Town of Montague,town,ma-county-franklin,,2501142285,"US Census Bureau generalized boundaries, GEOID 2501142285",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-monterey,Town of Monterey,town,ma-county-berkshire,,2500342460,"US Census Bureau generalized boundaries, GEOID 2500342460",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-montgomery,Town of Montgomery,town,ma-county-hampden,,2501342530,"US Census Bureau generalized boundaries, GEOID 2501342530",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-mount-washington,Town of Mount Washington,town,ma-county-berkshire,,2500343300,"US Census Bureau generalized boundaries, GEOID 2500343300",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-nahant,Town of Nahant,town,ma-county-essex,,2500943580,"US Census Bureau generalized boundaries, GEOID 2500943580",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-nantucket,Town of Nantucket,town,ma-county-nantucket,,2501943790,"US Census Bureau generalized boundaries, GEOID 2501943790",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-natick,Town of Natick,town,ma-county-middlesex,,2501743895,"US Census Bureau generalized boundaries, GEOID 2501743895",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-needham,Town of Needham,town,ma-county-norfolk,,2502144105,"US Census Bureau generalized boundaries, GEOID 2502144105",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-new-ashford,Town of New Ashford,town,ma-county-berkshire,,2500344385,"US Census Bureau generalized boundaries, GEOID 2500344385",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-new-braintree,Town of New Braintree,town,ma-county-worcester,,2502745105,"US Census Bureau generalized boundaries, GEOID 2502745105",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-new-marlborough,Town of New Marlborough,town,ma-county-berkshire,,2500345420,"US Census Bureau generalized boundaries, GEOID 2500345420",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-new-salem,Town of New Salem,town,ma-county-franklin,,2501145490,"US Census Bureau generalized boundaries, GEOID 2501145490",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-newbury,Town of Newbury,town,ma-county-essex,,2500945175,"US Census Bureau generalized boundaries, GEOID 2500945175",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-norfolk,Town of Norfolk,town,ma-county-norfolk,,2502146050,"US Census Bureau generalized boundaries, GEOID 2502146050",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-north-andover,Town of North Andover,town,ma-county-essex,,2500946365,"US Census Bureau generalized boundaries, GEOID 2500946365",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-north-brookfield,Town of North Brookfield,town,ma-county-worcester,,2502747135,"US Census Bureau generalized boundaries, GEOID 2502747135",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-north-reading,Town of North Reading,town,ma-county-middlesex,,2501748955,"US Census Bureau generalized boundaries, GEOID 2501748955",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-northborough,Town of Northborough,town,ma-county-worcester,,2502746820,"US Census Bureau generalized boundaries, GEOID 2502746820",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-northbridge,Town of Northbridge,town,ma-county-worcester,,2502746925,"US Census Bureau generalized boundaries, GEOID 2502746925",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-northfield,Town of Northfield,town,ma-county-franklin,,2501147835,"US Census Bureau generalized boundaries, GEOID 2501147835",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-norton,Town of Norton,town,ma-county-bristol,,2500549970,"US Census Bureau generalized boundaries, GEOID 2500549970",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-norwell,Town of Norwell,town,ma-county-plymouth,,2502350145,"US Census Bureau generalized boundaries, GEOID 2502350145",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-norwood,Town of Norwood,town,ma-county-norfolk,,2502150250,"US Census Bureau generalized boundaries, GEOID 2502150250",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-oak-bluffs,Town of Oak Bluffs,town,ma-county-dukes,,2500750390,"US Census Bureau generalized boundaries, GEOID 2500750390",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-oakham,Town of Oakham,town,ma-county-worcester,,2502750670,"US Census Bureau generalized boundaries, GEOID 2502750670",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-orange,Town of Orange,town,ma-county-franklin,,2501151265,"US Census Bureau generalized boundaries, GEOID 2501151265",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-orleans,Town of Orleans,town,ma-county-barnstable,,2500151440,"US Census Bureau generalized boundaries, GEOID 2500151440",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-otis,Town of Otis,town,ma-county-berkshire,,2500351580,"US Census Bureau generalized boundaries, GEOID 2500351580",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-oxford,Town of Oxford,town,ma-county-worcester,,2502751825,"US Census Bureau generalized boundaries, GEOID 2502751825",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-paxton,Town of Paxton,town,ma-county-worcester,,2502752420,"US Census Bureau generalized boundaries, GEOID 2502752420",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-pelham,Town of Pelham,town,ma-county-hampshire,,2501552560,"US Census Bureau generalized boundaries, GEOID 2501552560",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-pembroke,Town of Pembroke,town,ma-county-plymouth,,2502352630,"US Census Bureau generalized boundaries, GEOID 2502352630",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-pepperell,Town of Pepperell,town,ma-county-middlesex,,2501752805,"US Census Bureau generalized boundaries, GEOID 2501752805",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-peru,Town of Peru,town,ma-county-berkshire,,2500353050,"US Census Bureau generalized boundaries, GEOID 2500353050",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-petersham,Town of Petersham,town,ma-county-worcester,,2502753120,"US Census Bureau generalized boundaries, GEOID 2502753120",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-phillipston,Town of Phillipston,town,ma-county-worcester,,2502753225,"US Census Bureau generalized boundaries, GEOID 2502753225",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-plainfield,Town of Plainfield,town,ma-county-hampshire,,2501554030,"US Census Bureau generalized boundaries, GEOID 2501554030",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-plainville,Town of Plainville,town,ma-county-norfolk,,2502154100,"US Census Bureau generalized boundaries, GEOID 2502154100",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-plymouth,Town of Plymouth,town,ma-county-plymouth,,2502354310,"US Census Bureau generalized boundaries, GEOID 2502354310",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-plympton,Town of Plympton,town,ma-county-plymouth,,2502354415,"US Census Bureau generalized boundaries, GEOID 2502354415",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-princeton,Town of Princeton,town,ma-county-worcester,,2502755395,"US Census Bureau generalized boundaries, GEOID 2502755395",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-provincetown,Town of Provincetown,town,ma-county-barnstable,,2500155500,"US Census Bureau generalized boundaries, GEOID 2500155500",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-raynham,Town of Raynham,town,ma-county-bristol,,2500556060,"US Census Bureau generalized boundaries, GEOID 2500556060",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-reading,Town of Reading,town,ma-county-middlesex,,2501756130,"US Census Bureau generalized boundaries, GEOID 2501756130",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-rehoboth,Town of Rehoboth,town,ma-county-bristol,,2500556375,"US Census Bureau generalized boundaries, GEOID 2500556375",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-richmond,Town of Richmond,town,ma-county-berkshire,,2500356795,"US Census Bureau generalized boundaries, GEOID 2500356795",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-rochester,Town of Rochester,town,ma-county-plymouth,,2502357600,"US Census Bureau generalized boundaries, GEOID 2502357600",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-rockland,Town of Rockland,town,ma-county-plymouth,,2502357775,"US Census Bureau generalized boundaries, GEOID 2502357775",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-rockport,Town of Rockport,town,ma-county-essex,,2500957880,"US Census Bureau generalized boundaries, GEOID 2500957880",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-rowe,Town of Rowe,town,ma-county-franklin,,2501158335,"US Census Bureau generalized boundaries, GEOID 2501158335",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-rowley,Town of Rowley,town,ma-county-essex,,2500958405,"US Census Bureau generalized boundaries, GEOID 2500958405",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-royalston,Town of Royalston,town,ma-county-worcester,,2502758580,"US Census Bureau generalized boundaries, GEOID 2502758580",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-russell,Town of Russell,town,ma-county-hampden,,2501358650,"US Census Bureau generalized boundaries, GEOID 2501358650",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-rutland,Town of Rutland,town,ma-county-worcester,,2502758825,"US Census Bureau generalized boundaries, GEOID 2502758825",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-salisbury,Town of Salisbury,town,ma-county-essex,,2500959245,"US Census Bureau generalized boundaries, GEOID 2500959245",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-sandisfield,Town of Sandisfield,town,ma-county-berkshire,,2500359665,"US Census Bureau generalized boundaries, GEOID 2500359665",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-sandwich,Town of Sandwich,town,ma-county-barnstable,,2500159735,"US Census Bureau generalized boundaries, GEOID 2500159735",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-saugus,Town of Saugus,town,ma-county-essex,,2500960015,"US Census Bureau generalized boundaries, GEOID 2500960015",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-savoy,Town of Savoy,town,ma-county-berkshire,,2500360225,"US Census Bureau generalized boundaries, GEOID 2500360225",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-scituate,Town of Scituate,town,ma-county-plymouth,,2502360330,"US Census Bureau generalized boundaries, GEOID 2502360330",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-seekonk,Town of Seekonk,town,ma-county-bristol,,2500560645,"US Census Bureau generalized boundaries, GEOID 2500560645",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-sharon,Town of Sharon,town,ma-county-norfolk,,2502160785,"US Census Bureau generalized boundaries, GEOID 2502160785",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-sheffield,Town of Sheffield,town,ma-county-berkshire,,2500361065,"US Census Bureau generalized boundaries, GEOID 2500361065",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-shelburne,Town of Shelburne,town,ma-county-franklin,,2501161135,"US Census Bureau generalized boundaries, GEOID 2501161135",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-sherborn,Town of Sherborn,town,ma-county-middlesex,,2501761380,"US Census Bureau generalized boundaries, GEOID 2501761380",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-shirley,Town of Shirley,town,ma-county-middlesex,,2501761590,"US Census Bureau generalized boundaries, GEOID 2501761590",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-shrewsbury,Town of Shrewsbury,town,ma-county-worcester,,2502761800,"US Census Bureau generalized boundaries, GEOID 2502761800",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-shutesbury,Town of Shutesbury,town,ma-county-franklin,,2501161905,"US Census Bureau generalized boundaries, GEOID 2501161905",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-somerset,Town of Somerset,town,ma-county-bristol,,2500562430,"US Census Bureau generalized boundaries, GEOID 2500562430",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-south-hadley,Town of South Hadley,town,ma-county-hampshire,,2501564145,"US Census Bureau generalized boundaries, GEOID 2501564145",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-southampton,Town of Southampton,town,ma-county-hampshire,,2501562745,"US Census Bureau generalized boundaries, GEOID 2501562745",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-southborough,Town of Southborough,town,ma-county-worcester,,2502763165,"US Census Bureau generalized boundaries, GEOID 2502763165",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-southwick,Town of Southwick,town,ma-county-hampden,,2501365825,"US Census Bureau generalized boundaries, GEOID 2501365825",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-spencer,Town of Spencer,town,ma-county-worcester,,2502766105,"US Census Bureau generalized boundaries, GEOID 2502766105",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-sterling,Town of Sterling,town,ma-county-worcester,,2502767385,"US Census Bureau generalized boundaries, GEOID 2502767385",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-stockbridge,Town of Stockbridge,town,ma-county-berkshire,,2500367595,"US Census Bureau generalized boundaries, GEOID 2500367595",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-stoneham,Town of Stoneham,town,ma-county-middlesex,,2501767665,"US Census Bureau generalized boundaries, GEOID 2501767665",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-stoughton,Town of Stoughton,town,ma-county-norfolk,,2502167945,"US Census Bureau generalized boundaries, GEOID 2502167945",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-stow,Town of Stow,town,ma-county-middlesex,,2501768050,"US Census Bureau generalized boundaries, GEOID 2501768050",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-sturbridge,Town of Sturbridge,town,ma-county-worcester,,2502768155,"US Census Bureau generalized boundaries, GEOID 2502768155",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-sudbury,Town of Sudbury,town,ma-county-middlesex,,2501768260,"US Census Bureau generalized boundaries, GEOID 2501768260",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-sunderland,Town of Sunderland,town,ma-county-franklin,,2501168400,"US Census Bureau generalized boundaries, GEOID 2501168400",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-sutton,Town of Sutton,town,ma-county-worcester,,2502768610,"US Census Bureau generalized boundaries, GEOID 2502768610",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-swampscott,Town of Swampscott,town,ma-county-essex,,2500968645,"US Census Bureau generalized boundaries, GEOID 2500968645",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-swansea,Town of Swansea,town,ma-county-bristol,,2500568750,"US Census Bureau generalized boundaries, GEOID 2500568750",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-templeton,Town of Templeton,town,ma-county-worcester,,2502769275,"US Census Bureau generalized boundaries, GEOID 2502769275",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-tewksbury,Town of Tewksbury,town,ma-county-middlesex,,2501769415,"US Census Bureau generalized boundaries, GEOID 2501769415",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-tisbury,Town of Tisbury,town,ma-county-dukes,,2500769940,"US Census Bureau generalized boundaries, GEOID 2500769940",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-tolland,Town of Tolland,town,ma-county-hampden,,2501370045,"US Census Bureau generalized boundaries, GEOID 2501370045",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-topsfield,Town of Topsfield,town,ma-county-essex,,2500970150,"US Census Bureau generalized boundaries, GEOID 2500970150",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-townsend,Town of Townsend,town,ma-county-middlesex,,2501770360,"US Census Bureau generalized boundaries, GEOID 2501770360",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-truro,Town of Truro,town,ma-county-barnstable,,2500170605,"US Census Bureau generalized boundaries, GEOID 2500170605",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-tyngsborough,Town of Tyngsborough,town,ma-county-middlesex,,2501771025,"US Census Bureau generalized boundaries, GEOID 2501771025",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-tyringham,Town of Tyringham,town,ma-county-berkshire,,2500371095,"US Census Bureau generalized boundaries, GEOID 2500371095",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-upton,Town of Upton,town,ma-county-worcester,,2502771480,"US Census Bureau generalized boundaries, GEOID 2502771480",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-uxbridge,Town of Uxbridge,town,ma-county-worcester,,2502771620,"US Census Bureau generalized boundaries, GEOID 2502771620",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-wakefield,Town of Wakefield,town,ma-county-middlesex,,2501772215,"US Census Bureau generalized boundaries, GEOID 2501772215",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-wales,Town of Wales,town,ma-county-hampden,,2501372390,"US Census Bureau generalized boundaries, GEOID 2501372390",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-walpole,Town of Walpole,town,ma-county-norfolk,,2502172495,"US Census Bureau generalized boundaries, GEOID 2502172495",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-ware,Town of Ware,town,ma-county-hampshire,,2501572880,"US Census Bureau generalized boundaries, GEOID 2501572880",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-wareham,Town of Wareham,town,ma-county-plymouth,,2502372985,"US Census Bureau generalized boundaries, GEOID 2502372985",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-warren,Town of Warren,town,ma-county-worcester,,2502773090,"US Census Bureau generalized boundaries, GEOID 2502773090",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-warwick,Town of Warwick,town,ma-county-franklin,,2501173265,"US Census Bureau generalized boundaries, GEOID 2501173265",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-washington,Town of Washington,town,ma-county-berkshire,,2500373335,"US Census Bureau generalized boundaries, GEOID 2500373335",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-wayland,Town of Wayland,town,ma-county-middlesex,,2501773790,"US Census Bureau generalized boundaries, GEOID 2501773790",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-webster,Town of Webster,town,ma-county-worcester,,2502773895,"US Census Bureau generalized boundaries, GEOID 2502773895",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-wellesley,Town of Wellesley,town,ma-county-norfolk,,2502174175,"US Census Bureau generalized boundaries, GEOID 2502174175",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-wellfleet,Town of Wellfleet,town,ma-county-barnstable,,2500174385,"US Census Bureau generalized boundaries, GEOID 2500174385",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-wendell,Town of Wendell,town,ma-county-franklin,,2501174525,"US Census Bureau generalized boundaries, GEOID 2501174525",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-wenham,Town of Wenham,town,ma-county-essex,,2500974595,"US Census Bureau generalized boundaries, GEOID 2500974595",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-west-boylston,Town of West Boylston,town,ma-county-worcester,,2502775155,"US Census Bureau generalized boundaries, GEOID 2502775155",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-west-bridgewater,Town of West Bridgewater,town,ma-county-plymouth,,2502375260,"US Census Bureau generalized boundaries, GEOID 2502375260",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-west-brookfield,Town of West Brookfield,town,ma-county-worcester,,2502775400,"US Census Bureau generalized boundaries, GEOID 2502775400",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-west-newbury,Town of West Newbury,town,ma-county-essex,,2500977150,"US Census Bureau generalized boundaries, GEOID 2500977150",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-west-stockbridge,Town of West Stockbridge,town,ma-county-berkshire,,2500377990,"US Census Bureau generalized boundaries, GEOID 2500377990",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-west-tisbury,Town of West Tisbury,town,ma-county-dukes,,2500778235,"US Census Bureau generalized boundaries, GEOID 2500778235",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-westborough,Town of Westborough,town,ma-county-worcester,,2502775015,"US Census Bureau generalized boundaries, GEOID 2502775015",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-westford,Town of Westford,town,ma-county-middlesex,,2501776135,"US Census Bureau generalized boundaries, GEOID 2501776135",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-westhampton,Town of Westhampton,town,ma-county-hampshire,,2501576380,"US Census Bureau generalized boundaries, GEOID 2501576380",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-westminster,Town of Westminster,town,ma-county-worcester,,2502777010,"US Census Bureau generalized boundaries, GEOID 2502777010",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-weston,Town of Weston,town,ma-county-middlesex,,2501777255,"US Census Bureau generalized boundaries, GEOID 2501777255",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-westport,Town of Westport,town,ma-county-bristol,,2500577570,"US Census Bureau generalized boundaries, GEOID 2500577570",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-westwood,Town of Westwood,town,ma-county-norfolk,,2502178690,"US Census Bureau generalized boundaries, GEOID 2502178690",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-whately,Town of Whately,town,ma-county-franklin,,2501179110,"US Census Bureau generalized boundaries, GEOID 2501179110",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-whitman,Town of Whitman,town,ma-county-plymouth,,2502379530,"US Census Bureau generalized boundaries, GEOID 2502379530",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-wilbraham,Town of Wilbraham,town,ma-county-hampden,,2501379740,"US Census Bureau generalized boundaries, GEOID 2501379740",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-williamsburg,Town of Williamsburg,town,ma-county-hampshire,,2501579915,"US Census Bureau generalized boundaries, GEOID 2501579915",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-williamstown,Town of Williamstown,town,ma-county-berkshire,,2500379985,"US Census Bureau generalized boundaries, GEOID 2500379985",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-wilmington,Town of Wilmington,town,ma-county-middlesex,,2501780230,"US Census Bureau generalized boundaries, GEOID 2501780230",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-winchendon,Town of Winchendon,town,ma-county-worcester,,2502780405,"US Census Bureau generalized boundaries, GEOID 2502780405",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-winchester,Town of Winchester,town,ma-county-middlesex,,2501780510,"US Census Bureau generalized boundaries, GEOID 2501780510",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-windsor,Town of Windsor,town,ma-county-berkshire,,2500380685,"US Census Bureau generalized boundaries, GEOID 2500380685",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-worthington,Town of Worthington,town,ma-county-hampshire,,2501582175,"US Census Bureau generalized boundaries, GEOID 2501582175",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-wrentham,Town of Wrentham,town,ma-county-norfolk,,2502182315,"US Census Bureau generalized boundaries, GEOID 2502182315",ACS 2025 (retrieved 2026-12-23),,ma
+ma-town-yarmouth,Town of Yarmouth,town,ma-county-barnstable,,2500182525,"US Census Bureau generalized boundaries, GEOID 2500182525",ACS 2025 (retrieved 2026-12-23),,ma
 ny-city-albany,City of Albany,city,ny-county-albany,,3600101000,"NYS Civil Boundaries, Cities Towns layer, SWIS 010100",March 2026 (retrieved 2026-12-06),,ny
 ny-city-amsterdam,City of Amsterdam,city,ny-county-montgomery,,3605702066,"NYS Civil Boundaries, Cities Towns layer, SWIS 270100",March 2026 (retrieved 2026-12-06),,ny
 ny-city-auburn,City of Auburn,city,ny-county-cayuga,,3601103078,"NYS Civil Boundaries, Cities Towns layer, SWIS 050100",March 2026 (retrieved 2026-12-06),,ny

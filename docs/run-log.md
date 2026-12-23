@@ -177,3 +177,16 @@ What was done:
 5. The Capitol and South Central councils and the cities of Stamford, New Haven and Hartford refuse AI tools, so they are recorded as blocked.
 6. Two source numbers were reused by mistake and two of Greene County's excerpt files overwritten; both were restored before any commit, and the build now checks for it.
 7. The site shows "responses due" for a bid whose issue date is unknown, and says when a ceiling is per year.
+
+## 2026-12-23: Massachusetts, batch 5, Connecticut's bid board
+
+Model: Claude Opus 5.6 (main session); discovery and extraction subagents on `sonnet`, the check on `opus`. Hayden approved the four-step batch.
+
+What was done:
+1. Massachusetts: Census boundaries (14 counties, 351 cities and towns), three statewide flights, 17 payments to NV5 Geospatial ($1,223,184.65, tied to the 2023 and 2025 flights by inference) and two Attorney General payments to Nearmap ($35,100). The payment importer now reads both states' row layouts.
+2. Five New York counties: Livingston, Orleans, Wyoming, Cattaraugus and Madison. Nassau and Schenectady refuse AI tools and were replaced by the last two.
+3. Three Connecticut places: the Western and Southeastern councils and Norwalk. Stamford's two 2024 requests for proposals came from the state bid board.
+4. Boston, Cambridge and the Boston area's regional planning council. Review of the batch: `eval/results/2026-12-23-batch5.md`. New leads L-035 to L-047.
+5. MetroCOG's December 22, 2026 meeting page has the agenda only. The vote and price for the 2027 flight are not posted (L-029 stays open).
+6. The weekly bid check also searches CTsource. A run started by hand on 2026-12-23 passed. Staff phone numbers and emails are removed before a snapshot is saved.
+7. The New York payment note no longer lists county spending as if it were the state's Open Book payments.

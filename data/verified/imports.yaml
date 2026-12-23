@@ -26,6 +26,13 @@ openbook:
 # contract number, so nothing here is guessed from a vendor's name. The count and total are checked.
 ledger_payments:
   - {snapshot: data/snapshots/ct-ledger-23OPM0266AA-2026-12-22.json, source: S-CTS-001, checked: 2026-12-22, project: ct-2023-statewide-imagery, contract: 23OPM0266AA, payer: org-ct-opm, payee: org-dewberry, expect_payments: 11, expect_total: 4984983.86}
+  # Massachusetts splits one payment into a row per account. The ledger names the vendor and a contract
+  # reference, and no document found prints that reference beside a flight, so the two NV5 contracts are
+  # tied to their flights by company, paying accounts and months (link: inferred).
+  - {format: ma, snapshot: data/snapshots/ma-ledger-2023NV5GEOSPATIAL661-2026-12-23.json, source: S-MAS-001, checked: 2026-12-23, project: ma-2023-statewide-imagery, contract: 2023NV5GEOSPATIAL661, payer: org-ma-eotss, payee: org-nv5, link: inferred, expect_payments: 8, expect_total: 553712.55}
+  - {format: ma, snapshot: data/snapshots/ma-ledger-2025NV5GEOSPATIA3361-2026-12-23.json, source: S-MAS-001, checked: 2026-12-23, project: ma-2025-statewide-imagery, contract: 2025NV5GEOSPATIA3361, payer: org-ma-eotss, payee: org-nv5, link: inferred, expect_payments: 9, expect_total: 669472.1}
+  - {format: ma, snapshot: data/snapshots/ma-ledger-25NEARMAPGEODATAGOVT-2026-12-23.json, source: S-MAS-001, checked: 2026-12-23, project: ma-ago-nearmap, contract: 25NEARMAPGEODATAGOVT, payer: org-ma-ago, payee: org-nearmap, link: documented, expect_payments: 1, expect_total: 25000.0}
+  - {format: ma, snapshot: data/snapshots/ma-ledger-27NEARMAPGEODATAGOVT-2026-12-23.json, source: S-MAS-001, checked: 2026-12-23, project: ma-ago-nearmap, contract: 27NEARMAPGEODATAGOVT, payer: org-ma-ago, payee: org-nearmap, link: documented, expect_payments: 1, expect_total: 10100.0}
 
 # Cumulative state payments on ITS's own vendor contracts, read from saved Open Book result
 # pages ("Spending to Date"). Each becomes one paid event dated the day checked; it is a

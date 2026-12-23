@@ -1,0 +1,7 @@
+{
+ "https://northwesthillscog.org": {
+  "status": "<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>",
+  "text": null,
+  "read": "2026-12-23"
+ }
+}

@@ -1,0 +1,88 @@
+# Wyoming County: Pictometry and EagleView approvals from the board's journals and Finance Committee minutes.
+# Batch 5 of the research loop (eval/runs/2026-12-23-batch5).
+checked: 2026-12-23
+
+projects:
+  - id: wyo-2016-health-pictometry
+    title: Wyoming County Health Department Pictometry web access
+    buyer: org-wyoming-county
+    product_category: other
+    product_description: Web access to the image library, with licenses
+    events:
+      - id: wyo-2016-health-pictometry/approved
+        stage: approved
+        date: 2016-05-10
+        amount: 7425
+        amount_type: authorization_ceiling
+        identifier: Resolution 16-206
+        term_start: 2016-06-22
+        term_end: 2019-06-22
+        parties: {buyer: org-wyoming-county, vendor: org-eagleview}
+        notes: "Up to $2,475 a year for three years."
+        evidence:
+          - {field: amount, source: S-WYO-001, passage: "four hundred twenty-five dollars ($7,425.00), for three (3) years", original_value: "$7,425.00"}
+          - {field: event_date, source: S-WYO-001, passage: "(May 10, 2016)"}
+  - id: wyo-2022-flyover
+    title: Wyoming County Pictometry flight, 2022
+    buyer: org-wyoming-county
+    product_category: other
+    product_description: New flight to update the county's Pictometry photos (image types not stated)
+    notes: "The Finance Committee was told the last flight was in 2014 and that federal pandemic aid (ARPA) would pay for this one. The flight date and payments were not found (lead L-045)."
+    events:
+      - id: wyo-2022-flyover/approved
+        stage: approved
+        date: 2022-08-16
+        amount: 134800
+        amount_type: authorization_ceiling
+        identifier: Resolution 22-420
+        term_start: 2022-08-17
+        parties: {buyer: org-wyoming-county, vendor: org-eagleview}
+        notes: "The Finance Committee approved the same amount on August 2, 2022. The agreement runs until the project is finished."
+        evidence:
+          - {field: amount, source: S-WYO-003, passage: "($134,800.00); effective August 17, 2022 through completion of", original_value: "$134,800.00"}
+          - {field: vendor, source: S-WYO-003, passage: "NY 14623 for the update of Pictometry (Flyover) in an amount not to"}
+          - {field: event_date, source: S-WYO-003, passage: "(August 16, 2022)"}
+          - {field: background, source: S-WYO-002, passage: "The last fly over was completed in 2014"}
+  - id: wyo-pictometry-connect
+    title: Wyoming County Pictometry Connect renewals
+    buyer: org-wyoming-county
+    product_category: other
+    product_description: Yearly access to the photo viewing software
+    notes: "In May 2026 the Finance Committee was told that state flights are being offered at about $70,000, and the county's IT director recommended joining the next round (lead L-045)."
+    events:
+      - id: wyo-pictometry-connect/approved-2024
+        stage: approved
+        date: 2024-04-09
+        amount: 4500
+        amount_type: authorization_ceiling
+        identifier: Resolution 24-260
+        term_start: 2024-06-22
+        term_end: 2025-06-21
+        parties: {buyer: org-wyoming-county, vendor: org-eagleview}
+        evidence:
+          - {field: amount, source: S-WYO-004, passage: "($4,500.00), effective June 22, 2024 through June 21, 2025", original_value: "$4,500.00"}
+          - {field: event_date, source: S-WYO-004, passage: "(April 9, 2024)"}
+      - id: wyo-pictometry-connect/approved-2025
+        stage: approved
+        date: 2025-05-13
+        amount: 8000
+        amount_type: authorization_ceiling
+        identifier: Resolution 25-310
+        parties: {buyer: org-wyoming-county, vendor: org-eagleview}
+        notes: "The resolution prints the term as June 22, 2024 to June 21, 2025, the same as the year before. That looks like a typing error, so no term is recorded."
+        evidence:
+          - {field: amount, source: S-WYO-005, passage: "Pictometry Connect, in an amount not to exceed eight thousand dollars ($8,000.00)", original_value: "$8,000.00"}
+          - {field: event_date, source: S-WYO-005, passage: "(May 13, 2025)"}
+      - id: wyo-pictometry-connect/approved-2026
+        stage: approved
+        date: 2026-05-05
+        amount: 4500
+        amount_type: authorization_ceiling
+        identifier: Contract 3776
+        term_start: 2026-06-22
+        term_end: 2027-06-21
+        parties: {buyer: org-wyoming-county, vendor: org-eagleview}
+        notes: "Approved by the Finance Committee, which handles contracts of this size. No board resolution was found."
+        evidence:
+          - {field: amount, source: S-WYO-006, passage: "amount not to exceed $4,500.00; effective June 22, 2026", original_value: "$4,500.00"}
+          - {field: event_date, source: S-WYO-006, passage: "Date: Tuesday, May 5, 2026"}

@@ -92,7 +92,7 @@ function drawFrame() {
   const s = state.st && S_(state.st);
   document.title = s ? `${s.name} public imagery purchases` : "Public imagery purchases in the Northeast";
   $("#hsub").textContent = `What ${s ? s.name : "Northeast"} governments pay for aerial imagery, from public records`;
-  $("#place-line").textContent = s ? `${s.name === "New York" ? "New York State" : s.name} · ${s.places_line}` : `${liveStates().map((st) => S_(st).name).join(" and ")} started · ${Object.keys(R.meta.states).length} states planned`;
+  $("#place-line").textContent = s ? `${s.name === "New York" ? "New York State" : s.name} · ${s.places_line}` : `${new Intl.ListFormat("en-US").format(liveStates().map((st) => S_(st).name))} started · ${Object.keys(R.meta.states).length} states planned`;
   $("#title-line").textContent = `Who buys aerial imagery in ${s ? s.name : "the Northeast"}, and for how much.`;
   drawBand();
   $("#attrib").innerHTML = shownStates().map((st) => {
@@ -320,7 +320,7 @@ function eventItem(e) {
   const kind = amountLabel(e);
   const contributors = [...new Set((e.parties || []).filter((x) => x.role === "contributor").map((x) => x.org))];
   return `<li class="ev">
-    <div class="ev-top"><span class="ev-stage">${esc(e.single_payment ? "Payment" : STAGE[e.stage] || e.stage)}</span><span class="ev-amt">${e.amount == null ? "" : money(e.amount)}</span></div>
+    <div class="ev-top"><span class="ev-stage">${esc(e.single_payment ? "Payment" : e.stage === "paid" && e.date_precision === "year" ? "Spent that year" : STAGE[e.stage] || e.stage)}</span><span class="ev-amt">${e.amount == null ? "" : money(e.amount)}</span></div>
     <div class="ev-sub">${esc(fmtDate(e))}${kind && e.amount != null ? ` · ${esc(kind)}` : ""}${num ? ` · ${num}` : ""}</div>
     ${contributors.length ? `<div class="ev-sub">Share from ${esc(contributors.join(", "))}</div>` : ""}
     <div class="ev-sub">Source: ${srcs || "none"} · checked ${esc(e.last_checked)}</div>

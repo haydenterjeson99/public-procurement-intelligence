@@ -1,0 +1,25 @@
+# S-MAS-005: RFQ-27-04833, Massachusetts Statewide Remotely Sensed Data, eval/runs/2026-12-23-batch5/ma-state/raw/42215b254958b9e4.sda
+ITS81 Category 4: GIS (Geographic Information Systems)
+C. Event Calendar
+All times in this RFQ are prevailing Eastern Time. Responses must be received no later than the response due date and time indicated below or they will not be evaluated. Bidders must have their responses fully loaded and accepted in COMMBUYS prior to the RFQ Response Due date and time listed below. Bidders are urged to allow sufficient time to upload their entire response.
+Procurement Step
+Due Date
+Time
+RFQ Posted
+4/30/2026
+3:00PM
+5/14/2026
+3:00PM
+RFQ Response Due
+5/28/2026
+3:00PM
+MassGIS is responsible for the acquisition and distribution of orthoimagery as well as the archiving and distribution of other digital imagery and raster data of interest to Massachusetts’s GIS stakeholders. MassGIS continues to be the organization responsible for the quality and the continuation of the distribution of digital orthoimagery, lidar and other digital imagery and raster data.
+B.Description of Services
+The awarded Bidder will provide statewide leaf-off, 4-band natural color and near infrared orthorectified aerial imagery with a 15 cm Ground Sample Distance (GSD), detailed enough to support local, regional, and state needs. Initially, this aerial imagery will be collected in spring 2027. For future acquisitions, the collection area and acquisition timing will be determined by MassGIS based upon available funding, previous collection dates for that area, and the acquisition status from earlier acquisitions. The contract will also include optional acquisitions of 7.5 cm aerial imagery for specified areas of the state.
+The contract resulting from this procurement will extend for multiple years with the intent of allowing future purchases by Eligible Entities, as defined herein, if funding is available. Funding for the FY26 acquisition is being provided by the Massachusetts Department of Transportation, the State 911 Department of the Executive Office of Public Safety and Security, and MassGIS reflecting their respective needs in the areas of transportation planning, the state’s more than 200 emergency dispatch centers, and the wide variety of uses by other agencies and organizations across the Commonwealth.
+This procurement also includes leaf-on imagery that would be collected after leaves are on the trees but before the arrival of fall colors (timing varies across the state with the earliest fall colors arriving in Western Massachusetts and at higher elevations of Central Massachusetts typically by or before the end of September). A contract resulting from this RFQ may also be used to purchase summer “leaf-on” imagery to support land cover mapping and other use cases.
+Statewide means all areas represented in Massachusetts UTM Zone 18 and Zone 19. The tile index for this area includes 10,218 tiles including the overlap between the two UTM zones. Based on the tile index, the total project area covers 22,883 sq. km. (approximately 8,835 sq. mi.). This area includes 22.5 sq. km. (approximately 8.7 square miles) where a ‘Street View’ is required (minimized building lean over the transportation network). There is no requirement in the ‘Street View’ area for photogrammetric modeling (wireframing) of individual buildings for use in creating "true orthos".
+Note that the project area includes data coverage outside of the state boundary. Every tile in any Project Area whether for spring leaf-off or summer leaf-on imagery shall be completely “filled” with orthoimagery. For previous imagery acquisitions, all imagery products delivered by the contractor have become the sole property of the Commonwealth of Massachusetts and the contractor been prohibited from copyrighting or reselling the imagery. That is the preferred arrangement for this procurement, however, MassGIS is willing to consider other arrangements if they are beneficial to the Commonwealth, as determined by MassGIS.
+This procurement also includes statewide aerial topographic lidar data that meets Quality Level 1 (QL1) or better requirements, along with selected derivative raster products. The lidar should, at a minimum, include a classified point cloud, a hydro-flattened bare earth DEM, intensity imagery, and a maximum surface height raster. It should be acquired during spring leaf-off conditions. If funding is available the first lidar acquisition under this contract would be in spring 2027. It is possible that UTM Zone 19 would be collected in the first acquisition, with UTM Zone 18 collected in a subsequent year.
+The project area for the lidar acquisition will be the entire Commonwealth of Massachusetts plus a 100-meter buffer. The work shall conform to the most current USGS Lidar Base Specification in effect at the time of award, or another specific revision for possible future contract extensions.
+MassGIS is also interested in proposals that include inland and marine bathymetry, as well as hyperspectral remote sensing, indoor lidar, and drone-collected imagery.

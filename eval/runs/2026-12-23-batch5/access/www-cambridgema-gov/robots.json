@@ -1,0 +1,7 @@
+{
+ "https://www.cambridgema.gov": {
+  "status": 200,
+  "text": "User-Agent: *\r\nDisallow: /propertydatabase/",
+  "read": "2026-12-23"
+ }
+}

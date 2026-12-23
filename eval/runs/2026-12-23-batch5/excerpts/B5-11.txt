@@ -1,0 +1,59 @@
+# B5-11: Wyoming County, eval/runs/2026-12-23-batch5/wyoming/raw/ff779988b57d4fb1.pdf
+# 53 of 924 lines kept
+----- [nearest meeting header above, line 77] -----
+Date:  Tuesday, May 5, 2026 @ 9:00 AM    
+
+----- [excerpt from line 90] -----
+1. Professional Service Contract ($5,000 or greater): 
+Authorize Chairman to sign a contract, pursuant to General 
+Municipal Law §104(b), with ESRI Inc. (Environmental 
+Systems Research Institution), 380 New York Street, 
+Redlands, CA 92373, for the annual renewal of GIS licensing 
+and maintenance, in an amount not to exceed $20,837.13; 
+effective June 15, 2026 through June 14, 2027. NYS contract 
+#PM67345.  MUNIS CONTRACT #3785 *Funds budgeted* 
+$3,102.10 will be paid for by the Planning 
+Department with grant reimbursement   
+IT’s total cost will be $17,735.03. 
+Motion: Leuer   
+Ayes: 6  
+Noes: 
+Absent: 2 Rudgers, Smith 
+Carried: XXX   
+Defeated: 
+Referred to:   
+ 
+ 
+ 
+ 
+*RESOLUTION 
+2. Professional Service Contract ($3,000 to $4,999): 
+Authorize Chairman to sign a contract, pursuant to General 
+Municipal Law §104(b), with Pictometry International Corp, 
+aka Eagleview, 25 Methodist Hill Drive, Rochester, NY 
+14623, for the annual renewal of Pictometry Connect, in an 
+amount not to exceed $4,500.00; effective June 22, 2026 
+through June 21, 2027.  MUNIS CONTRACT #3776 *Funds 
+budgeted* 
+NYS is starting to do “fly-overs” at an estimated 
+$70K.  IT Director Sikes became aware of the 
+opportunity late but is recommending for next 
+round. 
+Motion: Leuer   
+Ayes: 6  
+Noes: 
+Absent: 2 Rudgers, Smith 
+Carried: XXX   
+Defeated: 
+Referred to:   
+ 
+ 
+ 
+ 
+ 
+APPROVED 
+3. Amend Resolution No. 19-561: 
+Authorize Chairman to sign a contract, pursuant to General 
+Municipal Law §104(b), with Tyler Technologies, Inc., 1 
+Tyler Drive, Yarmouth, Maine 04096, to reflect the following:  
+• Extend the term of our existing contract through

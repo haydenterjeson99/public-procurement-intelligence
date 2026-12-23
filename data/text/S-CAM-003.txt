@@ -1,0 +1,12 @@
+# S-CAM-003: Historical bid list: GIS, eval/runs/2026-12-23-batch5/cambridge/raw/1ddba8e8b0eec8cb.json
+{
+"bid_record_id": "4808",
+"bid_number": "00007910",
+"bid_type_description": "Regular RFP",
+"release_date": "2018-01-25T00:00:00.000",
+"bid_title": "Request for Proposals for Photgrammetry,GIS Base Map Development, and Lida Data Capture",
+"departments": "Information Technology Department",
+"addenda_count": "2",
+"open_date": "2018-02-15T00:00:00.000"
+},
+{

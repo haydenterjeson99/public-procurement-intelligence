@@ -1,0 +1,88 @@
+# Cattaraugus County: Pictometry and EagleView approvals from the county legislature's minutes.
+# Batch 5 of the research loop (eval/runs/2026-12-23-batch5).
+checked: 2026-12-23
+
+projects:
+  - id: cat-2017-pictometry-support
+    title: Cattaraugus County Pictometry software support, 2017 to 2019
+    buyer: org-cattaraugus-county
+    product_category: other
+    product_description: Yearly support and licenses for the software that shows the county's aerial photos
+    notes: "Software only. The photos themselves came under an agreement from 2012, before this project's 2016 start date."
+    events:
+      - id: cat-2017-pictometry-support/approved-2016
+        stage: approved
+        date: 2016-11-09
+        amount: 2500
+        amount_type: contract_amount
+        identifier: Act 500-2016
+        term_start: 2017-01-01
+        term_end: 2017-12-31
+        parties: {buyer: org-cattaraugus-county, vendor: org-eagleview}
+        evidence:
+          - {field: amount, source: S-CAT-001, passage: "$2,500.00, to be paid as invoiced", original_value: "$2,500.00"}
+          - {field: event_date, source: S-CAT-001, passage: "Adopted November 9, 2016 by voice vote"}
+      - id: cat-2017-pictometry-support/approved-2017
+        stage: approved
+        date: 2017-12-13
+        amount: 2950
+        amount_type: contract_amount
+        identifier: Act 585-2017
+        term_start: 2018-01-01
+        term_end: 2018-12-31
+        parties: {buyer: org-cattaraugus-county, vendor: org-eagleview}
+        evidence:
+          - {field: amount, source: S-CAT-002, passage: "$2,950.00, to be paid as invoiced", original_value: "$2,950.00"}
+          - {field: event_date, source: S-CAT-002, passage: "Adopted December 13, 2017 by voice vote"}
+      - id: cat-2017-pictometry-support/approved-2018
+        stage: approved
+        date: 2018-10-10
+        amount: 2950
+        amount_type: contract_amount
+        identifier: Act 445-2018
+        term_start: 2019-01-01
+        term_end: 2019-12-31
+        parties: {buyer: org-cattaraugus-county, vendor: org-eagleview}
+        evidence:
+          - {field: amount, source: S-CAT-003, passage: "$2,950.00, to be paid as invoiced", original_value: "$2,950.00"}
+          - {field: event_date, source: S-CAT-003, passage: "Adopted October 10, 2018 by voice vote"}
+  - id: cat-2019-aerial-photography
+    title: Cattaraugus County aerial photography, 2019 license
+    buyer: org-cattaraugus-county
+    product_category: orthoimagery_and_oblique
+    product_description: New straight-down and angled photos of the whole county, with licenses
+    service_areas: {full: [ny-county-cattaraugus], source: S-CAT-004}
+    notes: "$35,465.66 a year for three years. The flight dates, the signed agreement and payments were not found (lead L-044)."
+    events:
+      - id: cat-2019-aerial-photography/approved
+        stage: approved
+        date: 2019-11-13
+        amount: 106396.98
+        amount_type: contract_amount
+        identifier: Act 480-2019
+        parties: {buyer: org-cattaraugus-county, vendor: org-eagleview}
+        notes: "An amended license agreement, for three years from signing, if the 2020 budget carried the money."
+        evidence:
+          - {field: amount, source: S-CAT-004, passage: "County for an amount of $35,465.66 per year for a total three-year contract amount of $106,396.98", original_value: "$106,396.98"}
+          - {field: product, source: S-CAT-004, passage: "of real property throughout the entire County, including both oblique images and ortho images"}
+          - {field: event_date, source: S-CAT-004, passage: "Adopted November 13, 2019 by voice vote"}
+  - id: cat-2026-eagleview
+    title: Cattaraugus County EagleView software and support, 2026 to 2034
+    buyer: org-cattaraugus-county
+    product_category: other
+    product_description: "Nine years of aerial photography software and support. The approval does not say whether new flights are included."
+    notes: "The amount is the most the county can pay over nine years, about $40,890 a year. The signed contract was not found (lead L-044)."
+    events:
+      - id: cat-2026-eagleview/approved
+        stage: approved
+        date: 2026-02-25
+        amount: 368010
+        amount_type: authorization_ceiling
+        identifier: Act 94-2026
+        term_start: 2026-01-01
+        term_end: 2034-12-31
+        parties: {buyer: org-cattaraugus-county, vendor: org-eagleview}
+        evidence:
+          - {field: amount, source: S-CAT-005, passage: "amount not to exceed $368,010.00, to be paid as invoiced", original_value: "$368,010.00"}
+          - {field: term_end, source: S-CAT-005, passage: "1, 2026 and terminating December 31, 2034"}
+          - {field: event_date, source: S-CAT-005, passage: "Adopted February 25, 2026 by voice vote"}

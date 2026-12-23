@@ -1,0 +1,58 @@
+# B5-14: Madison County, eval/runs/2026-12-23-batch5/madison/raw/3b65e281447b8593.pdf
+# 52 of 1367 lines kept
+----- [nearest meeting header above, line 3] -----
+Meeting Minutes – Tuesday, May 12, 2020
+
+----- [excerpt from line 235] -----
+Modification No. 5
+General Fund
+3114 Grant-Multidisciplinary Teams
+Expense
+A311430 512000    Personal Services Grants $122,734 $122,735
+A311430 540040    Equipment 6,000 -0-
+A311430 540200    Miscellaneous Expense                       33,302 29,249
+A311430 541000    Travel 3,951 4,951
+A311430 542340    Contracted Services 3,957 5,877
+A311430 549110    Supplies 1,368 8,499
+A311430 581001    Allocation of Fringe Benefits 68,863 68,864
+            Control Totals $240,175 $240,175
+(Modification No. 6 Deleted – Duplicate)
+Modification No. 7
+General Fund
+8020 Planning
+Expense
+A802080 544010 Municipal Utility Expense $60,000        $72,600
+            Control Total $12,600
+A 300599 Appropriated Fund Balance                              $8,339,159           $8,351,759
+            Control Total $12,600
+Modification No. 8
+General Fund
+8020 Planning
+Expense
+A802080 529010 Pictometry                                                    $67,134        $-0-
+A802080 540128 Pictometry                                                              -0-          67,134
+            Control Totals                                                               $67,134          $67,134
+Modification No. 9
+Capital Projects Fund
+3097 SIC Grants
+Expense
+H309730 524020 Equipment Expense SI 17                         $782,596          $269,788
+H309730 540226 Other Expense SI 18                                   503,889                      -0-
+            Totals                                                                      $1,286,485           $269,788
+            Control Total                                                                                    $(1,016,697)
+Revenue
+H309730 433976 SA 2017 SIC Grant                                $782,596              $269,788
+H309730 433977 SA 2018 SIC Grant                                  763,731                259,842
+            Totals                                                                     1,546,327               529,630
+8
+            Control Total                                                                                   $(1,016,697)
+Modification No. 10
+Capital Projects Fund
+5132 Highway Facility
+Expense
+H513250 540361 Building Permit Expense                           $7,000          $19,000
+H513250 529803 Contingency                                            872,730          860,730
+              Control Totals                                                        $879,730        $879,730
+ADOPTED:  AYES – 1500  NAYS – 0
+RESOLUTION NO. 20-199
+AUTHORIZING THE COUNTY TREASURER TO CANCEL

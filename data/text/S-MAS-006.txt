@@ -1,0 +1,10 @@
+# S-MAS-006: Apparent Successful Bidder Notice for RFQ-27-04833, July 20, 2026, eval/runs/2026-12-23-batch5/ma-state/raw/cb8e3e1d4398b290.sda
+Apparent Successful Bidder Notice
+7/20/2026
+RFQ-27-04833 Massachusetts Statewide Remotely Sensed Data
+The Executive Office of Technology Services and Security (“EOTSS”) hereby posts this Apparent Successful Bidder Notice for the solicitation RFQ-27-04833 Massachusetts Statewide Remotely Sensed Data.  The following respondent has been identified as the apparent successful bidder:
+NV5 Geospatial, Inc.
+Nothing in this notice entitles the named bidder(s) to a contract with the Commonwealth.
+The initiation of discussions or negotiations with any one vendor in no way guarantees that the Commonwealth will enter into a contract or contracts with that vendor.  Nor is the identification of any respondent as an Apparent Successful Bidder a warrant or representation by the Commonwealth that the Commonwealth will enter into discussions or negotiations with that vendor.  Final contract award will be at the discretion of EOTSS and subject to mutually agreeable negotiation of applicable contract documents.
+This Apparent Successful Bidder Notice will continue to be posted on COMMBUYS indefinitely.
+Questions concerning this notice may be directed to: Nelson Wong, nelson.wong@mass.gov

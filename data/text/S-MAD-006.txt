@@ -1,0 +1,60 @@
+# S-MAD-006: 2027 adopted budget, eval/runs/2026-12-23-batch5/madison/raw/1e0605204abfcadb.pdf
+----- [PDF page 244, layout text] -----
+Planning Department
+Expenditures by Department
+                                                                                                       FY 2026 vs
+                                                                     FY 2027
+                                 FY 2025     FY 2026    FY 2026                 FY 2027      FY 2027     FY 2027
+Category                                                          Department
+                                  Actual    Adopted    Amended                 Tentative    Adopted     Adopted
+                                                                   Requested
+                                                                                                         Budgets
+PLANNING
+ PERSONAL SERVICES              $419,574   $438,095    $455,787    $491,500    $491,500    $491,500     $53,405
+   PERSONAL SERVICES FULL
+   TIME                         $408,433   $436,595    $454,287    $479,500    $479,500    $479,500     $42,905
+   SUPPLEMENTAL PAY              $11,141     $1,500      $1,500     $12,000     $12,000     $12,000     $10,500
+ CONTRACTUAL EXPENSE            $334,019   $171,900    $299,900    $172,400    $172,400    $172,400        $500
+   DUES & MEMBERSHIPS               $201       $300        $300        $300        $300        $300           -
+   COMPUTER SOFTWARE              $5,912     $7,500      $7,500      $8,000      $8,000      $8,000        $500
+   PICTOMETRY                    $76,866    $77,000     $77,000     $80,000     $80,000     $80,000      $3,000
+   BUY LOCAL CAMPAIGN
+   EXPENSE                       $53,425    $55,000     $55,000     $55,000     $55,000     $55,000           -
+   FOREST MANAGEMENT
+   EXPENS                              -       $500        $500        $500        $500        $500           -
+   PZI TRAINING/BANQUET EXP         $315     $6,000      $6,000      $3,000      $3,000      $3,000     -$3,000
+   OLD ERIE CANAL EXPENSE        $30,486     $1,000      $1,000      $1,000      $1,000      $1,000           -
+   TRAVEL EXPENSE (MILEAGE)         $174     $1,000      $1,000      $1,000      $1,000      $1,000           -
+   TRAVEL
+   EXP(CONFERENCE/SEMINAR)
+                                       -    $12,000     $12,000     $12,000     $12,000     $12,000           -
+   MUNICIPAL UTILITY
+   EXPENSES                     $158,570          -    $128,000           -           -           -           -
+   PHOTOCOPY USAGE/LEASE          $3,793     $3,900      $3,900      $3,900      $3,900      $3,900           -
+   CENTRAL POSTAGE EXPENSE          $831     $1,200      $1,200      $1,200      $1,200      $1,200           -
+   CENTRAL PRINT & SUPPLY
+   EXPENSE
+                                    $222       $350        $350        $350        $350        $350           -
+   OFFICE SUPPLIES &
+   EXPENSE                        $2,060     $5,000      $5,000      $5,000      $5,000      $5,000           -
+   CENTRAL TELEPHONE
+   EXPENSE                          $530       $550        $550        $550        $550        $550           -
+   CENTRAL GARAGE EXPENSE           $635       $600        $600        $600        $600        $600           -
+ FRINGE BENEFITS                $178,386   $220,709    $223,308    $232,015    $227,081    $227,081      $6,372
+   STATE RETIREMENT
+   EXPENSE                       $59,764    $75,129     $76,373     $82,320     $80,192     $80,192      $5,063
+   SOCIAL SECURITY EXPENSE       $31,770    $33,399     $34,754     $37,600     $37,600     $37,600      $4,201
+   WORKERS COMPENSATION
+   EXPENSE                          $286       $307        $307        $251        $251        $251        -$56
+   DISABILITY EXPENSE               $241       $270        $270        $240        $240        $240        -$30
+   EMPLOYEE HEALTH
+   INSURANCE
+                                 $86,326   $111,604    $111,604    $111,604    $108,798    $108,798     -$2,806
+Total PLANNING                  $931,979   $830,704    $978,995    $895,915    $890,981    $890,981     $60,277
+Total Expenditures              $931,979   $830,704    $978,995    $895,915    $890,981    $890,981     $60,277
+
+
+
+
+2027 Adopted Budget | Madison                                                                           Page 244
+

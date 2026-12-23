@@ -1,0 +1,30 @@
+# City of Stamford, Connecticut: two requests for proposals found on the state bid board (CTsource).
+# The city's own site and its bid portal refuse AI tools, so the documents were not read.
+checked: 2026-12-23
+
+projects:
+  - id: stm-2024-orthophotography
+    title: Stamford aerial photos and mapping
+    buyer: org-city-of-stamford-ct
+    product_category: orthoimagery
+    product_description: Aerial photos (orthophotography) and mapping of buildings, roads and other features (planimetrics)
+    notes: "The city asked for proposals in January 2024 and again, under the same title, in October 2024. Why it asked twice, who won and the price are on sites that refuse AI tools (lead L-037)."
+    events:
+      - id: stm-2024-orthophotography/solicited-2024-01
+        stage: solicited
+        date: 2024-01-11
+        deadline: 2024-02-01
+        identifier: "2024.0256"
+        parties: {buyer: org-city-of-stamford-ct}
+        evidence:
+          - {field: identifier, source: S-STM-001, passage: "2024.0256, City RFP - GIS Orthophotography and Planimetric Data Capture"}
+          - {field: event_date, source: S-STM-001, passage: "2024.0256 | issued 2024-01-11 | due 2024-02-01"}
+      - id: stm-2024-orthophotography/solicited-2024-10
+        stage: solicited
+        date: 2024-10-17
+        deadline: 2024-11-14
+        identifier: "2025.0186"
+        parties: {buyer: org-city-of-stamford-ct}
+        evidence:
+          - {field: identifier, source: S-STM-001, passage: "2025.0186, City RFP - GIS Orthophotography and Planimetric Data Capture"}
+          - {field: event_date, source: S-STM-001, passage: "2025.0186 | issued 2024-10-17 | due 2024-11-14"}

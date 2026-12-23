@@ -1,0 +1,22 @@
+{
+ "https://westcog.org": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://westcog.org/wp-sitemap.xml\n",
+  "read": "2026-12-23"
+ },
+ "https://biznet.ct.gov": {
+  "status": 200,
+  "text": "# Rule 1\r\nUser-agent: *\r\nDisallow: /lawexam/\r\nDisallow: /FuelMaintenance/",
+  "read": "2026-12-23"
+ },
+ "https://maps.cteco.uconn.edu": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /*?s=\nDisallow: /*?*&s=",
+  "read": "2026-12-23"
+ },
+ "https://portal.ct.gov": {
+  "status": 200,
+  "text": "#  First allow all user agenents to crawl site\r\n\r\nUser-agent: *\r\nAllow: /\r\n\r\n# now block specific directories\r\n\r\nUser-agent: *\r\nDisallow: /sitecore/*\r\nDisallow: /oec-beta/\r\nDisallow: /oma-beta/\r\nDisallow: /Training/\r\nDisallow: /Training/ChooseCT/\r\nDisallow: /DMHAS-Beta/\r\nDisallow: /DMHAS-beta/\r\nDisallow: /dmhas-Beta/\r\nDisallow: /dmhas-beta/\r\nDisallow: /JRC-Beta\r\nDisallow: /JRC-beta \r\nDisallow: /jrc-Beta \r\nDisallow: /jrc-beta \r\nDisallow: /JSC-Beta \r\nDisallow: /JSC-beta \r\nDisallow: /jsc-Beta \r\nDisallow: /jsc-beta \r\nDisallow: /OCA-Beta \r\nDisallow: /OCA-beta  \r\nDisallow: /oca-Beta \r\nDisallow: /oca-beta \r\nDisallow: /SCSB-Beta \r\nDisallow: /SCSB-beta \r\nDisallow: /scsb-Beta \r\nDisallow: /scsb-beta \r\nDisallow: /-/media/business/ct-reopen-poster/\r\nDisallow: /WCC-Beta\r\nDisallow: /WCC-beta\r\nDisallow: /wcc-Beta\r\nDisallow: /wcc-beta\r\nDisallow: /*-beta\r\nDisallow: /*/common elements/\r\nDisallow: /*/search-results/\r\nDisallow: /sde/search-results/\r\nDisallow: /search-results/\r\nDisallow: /*/search?q=\r\nDisallow: /-/speak/\r\nDisallow: /*?SearchKeyword=\r\nDisallow: /keepalive.aspx\r\nUser-agent: AhrefsBot\r\nDisallow: /\r\nUser-agent: AhrefsSiteAudit\r\nDisallow: /\r\nUser-agent: *semrush*\r\nDisallow: /\r\nUser-agent: AwarioBot\r\nDisallow: /\r\n\r\n# help google find the sitemap\r\nSitemap: https://portal.ct.gov/sitemap.xml",
+  "read": "2026-12-23"
+ }
+}

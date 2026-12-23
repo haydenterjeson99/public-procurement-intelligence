@@ -162,6 +162,25 @@ def norm(s):
 STRUCTURED_LOCATORS = ("histories", "Open Book", "worksheet", "ledger row")
 
 
+# ---------- state payment ledgers: one function per state's row layout ----------
+
+def ct_ledger_row(r):
+    return {"id": r["payment_id"], "contract": r["contract_number"], "paid": r["payment_description"] == "Paid", "date": r["payment_date"][:10],
+            "notes": f"One payment. Payment {r['payment_id']}, state fiscal year {r['fiscal_year']}, coded {r['expense_category']} under {r['department']}.",
+            "passage": " | ".join(r[k] for k in ("vendor", "department", "expense_category", "contract_number", "payment_id", "payment_date", "amount", "payment_description"))}
+
+
+def ma_ledger_row(r):
+    """Every row of the Massachusetts spending dataset is money paid out; a payment has one row per account."""
+    return {"id": r["base_id"], "contract": r["encumbrance_id"].replace("(CT) ", "", 1), "paid": bool(r.get("payment_id")) and float(r["amount"]) > 0,
+            "date": r["date"][:10],
+            "notes": f"One ledger row, state budget year {r['budget_fiscal_year']}, paid from {r['appropriation_name']}.",
+            "passage": " | ".join(r[k] for k in ("vendor", "department", "appropriation_name", "object_code", "encumbrance_id", "payment_id", "date", "amount"))}
+
+
+LEDGER_FORMATS = {"ct": ct_ledger_row, "ma": ma_ledger_row}
+
+
 # ---------- build ----------
 
 KIND_LABEL = {"city": "City of {}", "town": "Town of {}", "village": "Village of {}", "county": "{} County"}
@@ -248,8 +267,9 @@ def inside(pt, geom):
 def load_census_places(st):
     """Places of a New England state from Census boundaries (tools/fetch_census_boundaries.py).
 
-    Level 1 is the planning region, level 2 the town. A town that shares its limits with a city or
-    borough (FUNCSTAT C) is listed once, under the city or borough's kind. A city or borough that is
+    Level 1 is top_kind in pipeline/states.yaml (planning region in Connecticut, county in Massachusetts),
+    level 2 the town. A town that shares its limits with a city or borough (FUNCSTAT C or F) is listed
+    once, under the city or borough's kind. A city or borough that is
     only part of a town is listed inside that town, found by comparing shapes.
     Returns (rows, within, meta, features), with rows and features in the same order.
     """
@@ -258,6 +278,7 @@ def load_census_places(st):
     vintage = f"{meta['publication_date']} (retrieved {meta['retrieved_on']})"
     layer = {k: json.loads(read_text(os.path.join(bdir, k + ".geojson")))["features"] for k in ("counties", "subdivisions", "places")}
     rows, within, feats, region = [], [], [], {}
+    top = states()[st]["top_kind"]
 
     def add(f, jid, name, kind, county, contained):
         pr = f["properties"]
@@ -267,21 +288,24 @@ def load_census_places(st):
 
     for f in layer["counties"]:
         pr = f["properties"]
-        region[pr["COUNTY"]] = f"{st}-region-{slug(pr['BASENAME'])}"
-        add(f, region[pr["COUNTY"]], pr["NAME"], "planning_region", None, None)
+        region[pr["COUNTY"]] = f"{st}-{'region' if top == 'planning_region' else top}-{slug(pr['BASENAME'])}"
+        add(f, region[pr["COUNTY"]], pr["NAME"], top, None, None)
     base = lambda pr: pr["BASENAME"].replace(" city (balance)", "")
     place_kind = lambda pr: "borough" if pr["NAME"].endswith("borough") else "city"
     label = {"city": "City of {}", "borough": "Borough of {}", "town": "Town of {}"}
-    shared = {pr["BASENAME"] for pr in (f["properties"] for f in layer["subdivisions"]) if pr["FUNCSTAT"] == "C"}
+    shared = {pr["BASENAME"] for pr in (f["properties"] for f in layer["subdivisions"]) if pr["FUNCSTAT"] in ("C", "F")}
     by_base = {base(f["properties"]): place_kind(f["properties"]) for f in layer["places"]}
+    # 14 Massachusetts cities keep "Town" in their legal name ("Barnstable Town city" in Census files).
+    title = lambda kind, b: f"Town of {b[:-5]} (city government)" if kind == "city" and b.endswith(" Town") else label[kind].format(b)
+    ident = lambda b: slug(b[:-5] if b.endswith(" Town") else b)
     towns = []
     for f in layer["subdivisions"]:
         pr = f["properties"]
         if pr["BASENAME"] in shared and pr["BASENAME"] not in by_base:
             raise BuildError(f"{st}: {pr['NAME']} shares its limits with a city that is not in the places file")
         kind = by_base[pr["BASENAME"]] if pr["BASENAME"] in shared else "town"
-        jid = f"{st}-{kind}-{slug(pr['BASENAME'])}"
-        add(f, jid, label[kind].format(pr["BASENAME"]), kind, region[pr["COUNTY"]], None)
+        jid = f"{st}-{kind}-{ident(pr['BASENAME'])}"
+        add(f, jid, title(kind, pr["BASENAME"]), kind, region[pr["COUNTY"]], None)
         within.append((jid, region[pr["COUNTY"]]))
         towns.append((jid, region[pr["COUNTY"]], f["geometry"]))
     for f in layer["places"]:
@@ -488,6 +512,7 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
             checks["not_found"].append(f"{ev_id} {e['source']}: {e['passage'][:60]}")
 
     def insert_event(project_id, ev, link, status, checked):
+        link = ev.get("link", link)  # a curated event can say its tie to the project is inferred
         if ev["id"] in event_ids:
             raise BuildError(f"duplicate event_id {ev['id']}")
         event_ids.add(ev["id"])
@@ -628,17 +653,16 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
         if lp["project"] not in project_ids:
             raise BuildError(f"{lp['snapshot']}: no project {lp['project']}")
         for r in rows:
-            if r["contract_number"] != lp["contract"] or r["payment_description"] != "Paid":
-                raise BuildError(f"{lp['snapshot']}: payment {r['payment_id']} is not a paid row of {lp['contract']}")
+            row = LEDGER_FORMATS[lp.get("format", "ct")](r)
+            if row["contract"] != lp["contract"] or not row["paid"]:
+                raise BuildError(f"{lp['snapshot']}: payment {row['id']} is not a paid row of {lp['contract']}")
             insert_event(lp["project"], {
-                "id": f"{lp['project']}/payment-{r['payment_id']}", "stage": "paid", "date": r["payment_date"][:10],
+                "id": f"{lp['project']}/payment-{row['id']}", "stage": "paid", "date": row["date"],
                 "amount": float(r["amount"]), "amount_type": "payment", "identifier": lp["contract"],
-                "parties": {"buyer": lp["payer"], "vendor": lp["payee"]},
-                "notes": f"One payment. Payment {r['payment_id']}, state fiscal year {r['fiscal_year']}, coded {r['expense_category']} under {r['department']}.",
-                "evidence": [{"field": "amount", "source": lp["source"],
-                              "passage": " | ".join(r[k] for k in ("vendor", "department", "expense_category", "contract_number", "payment_id", "payment_date", "amount", "payment_description")),
+                "parties": {"buyer": lp["payer"], "vendor": lp["payee"]}, "notes": row["notes"],
+                "evidence": [{"field": "amount", "source": lp["source"], "passage": row["passage"],
                               "locator": f"ledger row ({os.path.basename(lp['snapshot'])})", "original_value": r["amount"]}]},
-                "documented", "verified", parse_date(lp["checked"])[0])
+                lp.get("link", "documented"), "verified", parse_date(lp["checked"])[0])
 
     # integrity checks
     homeless = con.execute("SELECT project_id FROM project_states WHERE state IS NULL").fetchall()

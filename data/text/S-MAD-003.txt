@@ -1,0 +1,117 @@
+# S-MAD-003: Board of Supervisors minutes, May 12, 2020, eval/runs/2026-12-23-batch5/madison/raw/3b65e281447b8593.pdf
+----- [PDF page 1, layout text] -----
+                  MADISON COUNTY BOARD OF SUPERVISORS
+                    Meeting Minutes – Tuesday, May 12, 2020
+
+The Board convened at 2:00 p.m. in the Supervisors chambers, second floor, County
+Office Building, Wampsville, New York with all Supervisors in attendance via Zoom
+Video Conferencing (1500 votes).
+
+Department Heads and Bruce Burke from PAC 99 were also in attendance.
+
+Pledge of Allegiance.
+
+On motion by Supervisor Roberts, seconded by Supervisor Moses, the minutes from the
+previous meeting were dispensed with and adopted as filed.
+
+Chairman Becker congratulated Supervisor Stokes on the new addition to his family a
+baby girl just recently born.
+
+Chairman Becker then thanked everyone for their hard work during the coronavirus
+pandemic, especially thanking the Public Health Director Eric Faisst along with the
+Public Health department, Emergency Management Director Dan Degear, Public
+Information Officer, Sam Field, Christine Coe, Administrative Asst. to the County
+Administrator, and Kristin Welch, Recycling Coordinator, all who have worked countless
+hours through this pandemic. All have done an exceptional job. Chairman Becker
+pointed out negative comments on Facebook, one in particular from an Onondaga
+County resident criticizing the Public Health Director for not wearing his facemask
+correctly when he was indeed wearing it correctly, being six feet away from everyone
+around him.
+
+Chairman Becker also stated that Madison County will be starting to open on Monday,
+May 18, 2020, with a limited number of employees working on premises and many
+working from home with no public interaction yet.
+
+                          Resolutions – Preferred Agenda
+
+By Government Operations Committee:
+
+                              RESOLUTION NO. 20-192
+
+          AUTHORIZING CHAIRMAN TO ENTER INTO AGREEMENT WITH
+           TIME WARNER CABLE NORTHEAST, LLC DBA SPECTRUM
+
+     WHEREAS, Madison County has a need for increased bandwidth due to the
+COVID-19 Epidemic and employees working from home; and
+
+       WHEREAS, Spectrum has agreed to increase the current broad bandwidth to
+200 MB temporarily at an additional monthly cost of $1,269. per month until the County
+requests that the reduction in speed; and
+
+       WHEREAS, the Government Operations Committee have reviewed and
+recommends entering into an agreement with Time Warner Cable Northeast, LLC DBA
+Spectrucm for this service;
+
+      NOW, THEREFORE, BE IT RESOLVED, that the Chairman of the Board of
+Supervisors is hereby authorized to enter into an Agreement with Time Warner Cable
+
+                                           1
+
+----- [PDF page 7, layout text] -----
+    Control Totals                                     $646,538     $646,538
+
+Modification No. 5
+General Fund
+3114 Grant-Multidisciplinary Teams
+Expense
+A311430 512000 Personal Services Grants                $122,734     $122,735
+A311430 540040 Equipment                                  6,000           -0-
+A311430 540200 Miscellaneous Expense                     33,302       29,249
+A311430 541000 Travel                                     3,951        4,951
+A311430 542340 Contracted Services                        3,957        5,877
+A311430 549110 Supplies                                   1,368        8,499
+A311430 581001 Allocation of Fringe Benefits             68,863       68,864
+
+       Control Totals                                  $240,175     $240,175
+
+(Modification No. 6 Deleted – Duplicate)
+
+Modification No. 7
+General Fund
+8020 Planning
+Expense
+A802080 544010 Municipal Utility Expense            $60,000          $72,600
+
+       Control Total                                                 $12,600
+
+A 300599 Appropriated Fund Balance              $8,339,159        $8,351,759
+
+       Control Total                                                 $12,600
+
+Modification No. 8
+General Fund
+8020 Planning
+Expense
+A802080 529010 Pictometry                         $67,134      $-0-
+A802080 540128 Pictometry                              -0-       67,134
+
+       Control Totals                             $67,134       $67,134
+
+Modification No. 9
+Capital Projects Fund
+3097 SIC Grants
+Expense
+H309730 524020 Equipment Expense SI 17           $782,596       $269,788
+H309730 540226 Other Expense SI 18                503,889             -0-
+       Totals                                  $1,286,485       $269,788
+
+       Control Total                                          $(1,016,697)
+
+Revenue
+H309730 433976 SA 2017 SIC Grant               $782,596         $269,788
+H309730 433977 SA 2018 SIC Grant                763,731          259,842
+
+       Totals                                  1,546,327          529,630
+
+                                           7
+

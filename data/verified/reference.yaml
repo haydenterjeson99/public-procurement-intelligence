@@ -54,6 +54,16 @@ organizations:
   - {id: org-town-of-greenwich-ct, name: Town of Greenwich (Connecticut), kind: local_government, jurisdiction: ct-town-greenwich}
   - {id: org-sullivan-county, name: Sullivan County, kind: local_government, jurisdiction: ny-county-sullivan}
   - {id: org-wayne-county, name: Wayne County, kind: local_government, jurisdiction: ny-county-wayne}
+  - {id: org-ma-eotss, name: "Massachusetts Executive Office of Technology Services and Security (MassGIS)", kind: state_agency, jurisdiction: ma-state}
+  - {id: org-ma-ago, name: Massachusetts Attorney General's Office, kind: state_agency, jurisdiction: ma-state}
+  - {id: org-nv5, name: "NV5 Geospatial, Inc.", kind: vendor}
+  - {id: org-city-of-stamford-ct, name: City of Stamford (Connecticut), kind: local_government, jurisdiction: ct-city-stamford}
+  - {id: org-cattaraugus-county, name: Cattaraugus County, kind: local_government, jurisdiction: ny-county-cattaraugus}
+  - {id: org-wyoming-county, name: Wyoming County, kind: local_government, jurisdiction: ny-county-wyoming}
+  - {id: org-madison-county, name: Madison County, kind: local_government, jurisdiction: ny-county-madison}
+  - {id: org-city-of-cambridge-ma, name: City of Cambridge (Massachusetts), kind: local_government, jurisdiction: ma-city-cambridge}
+  - {id: org-insight-public-sector, name: "Insight Public Sector, Inc", kind: vendor, notes: "Reseller; named in Cambridge's contract list for Nearmap"}
+  - {id: org-westcog, name: "WestCOG (Western Connecticut Council of Governments)", kind: local_government, jurisdiction: ct-region-western-connecticut}
 
 aliases:
   "ALBANY COUNTY OF": org-albany-county
@@ -99,7 +109,7 @@ coverage:
   - {jurisdiction: ct-state, source_type: "state payment ledger, contract reports and imagery program pages", date_from: 2023-02-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "One contract followed (23OPM0266AA); the bid documents, the signed contract and statewide flights before 2023 not found or not searched"}
   - {jurisdiction: ct-region-capitol, source_type: council of governments website, last_success: 2026-12-22, status: blocked, gaps: "crcog.org refuses AI tools"}
   - {jurisdiction: ct-region-south-central-connecticut, source_type: council of governments website, last_success: 2026-12-22, status: blocked, gaps: "scrcog.org refuses AI tools"}
-  - {jurisdiction: ct-city-stamford, source_type: city website, last_success: 2026-12-22, status: blocked, gaps: "stamfordct.gov refuses AI tools"}
+  - {jurisdiction: ct-city-stamford, source_type: city website and bid portal, last_success: 2026-12-23, status: blocked, gaps: "stamfordct.gov and the city bid portal refuse AI tools; two requests for proposals are shown from the state bid board"}
   - {jurisdiction: ct-city-new-haven, source_type: city website, last_success: 2026-12-22, status: blocked, gaps: "newhavenct.gov refuses AI tools"}
   - {jurisdiction: ct-city-hartford, source_type: city website, last_success: 2026-12-22, status: blocked, gaps: "hartfordct.gov refuses AI tools"}
   - {jurisdiction: ct-region-greater-bridgeport, source_type: council of governments minutes and resolutions, date_from: 2018-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: board, GIS committee and some transportation board minutes; the signed agreements, council budgets and the towns' own payments not found"}
@@ -111,3 +121,20 @@ coverage:
   - {jurisdiction: ny-county-jefferson, source_type: "board minutes, budgets and capital plans", date_from: 2019-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: some months of 2019, 2020, 2022 and 2023, no purchase found; 2016 to 2018, 2021 and 2024 on not read; the 2016 and 2017 budgets are on a host that refuses AI tools"}
   - {jurisdiction: ny-county-sullivan, source_type: "legislature minutes, resolution titles and budgets", date_from: 2015-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: resolution titles searched through the county's Legistar data; committee minutes after 2019 and payments not read; Real Property reports are on a host that refuses AI tools"}
   - {jurisdiction: ny-county-wayne, source_type: "board proceedings, committee minutes and budgets", date_from: 2020-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: nothing from 2016 to 2019 is online; $72,549.46 a year of account spending found for 2023 and 2024 with no payee named, so no payment is recorded"}
+  - {jurisdiction: ma-state, source_type: "state payment ledger, bid site and imagery descriptions", date_from: 2023-06-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: the ledger was read for NV5 Geospatial, Sanborn and Nearmap only; signed contracts and flights before 2023 not found"}
+  - {jurisdiction: ma-state, source_type: "state imagery web pages (mass.gov)", last_success: 2026-12-23, status: blocked, gaps: "mass.gov refuses AI tools"}
+  - {jurisdiction: ma-city-boston, source_type: "city map server, planning documents and web search", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: the city uses Nearmap photos from 2022 to 2025; no price, contract or payment found"}
+  - {jurisdiction: ma-city-boston, source_type: "city checkbook (data.boston.gov)", last_success: 2026-12-23, status: blocked, gaps: "The checkbook page refused the request and its data service is closed to AI tools"}
+  - {jurisdiction: ct-region-southeastern-connecticut, source_type: "council of governments audits, reports and work programs", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: no purchase found; board minutes from 2015 and 2016 not found"}
+  - {jurisdiction: ct-city-norwalk, source_type: "city budgets and web search", date_from: 2018-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: four budget books read, no imagery named; two council approvals seen only in web search snippets are not loaded"}
+  - {jurisdiction: ct-city-norwalk, source_type: "council minutes portal", last_success: 2026-12-23, status: blocked, gaps: "The meeting portal refuses AI tools"}
+  - {jurisdiction: ny-county-orleans, source_type: "county documents", last_success: 2026-12-23, status: blocked, gaps: "Minutes and budgets are stored on a host that refuses AI tools; a 2018 news story names a Pictometry contract with no amount"}
+  - {jurisdiction: ny-county-nassau, source_type: "county website", last_success: 2026-12-23, status: blocked, gaps: "nassaucountyny.gov refuses AI tools"}
+  - {jurisdiction: ny-county-schenectady, source_type: "county website", last_success: 2026-12-23, status: blocked, gaps: "schenectadycountyny.gov refuses AI tools"}
+  - {jurisdiction: ny-county-cattaraugus, source_type: "legislature minutes", date_from: 2016-11-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: five approvals found; most minutes from 2020 to 2025 and some from 2016 not read; payments not found"}
+  - {jurisdiction: ny-county-wyoming, source_type: "board journals and Finance Committee minutes", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: 2016 to 2025 journals searched; no viewer renewals found for 2017 to 2023; payments not found"}
+  - {jurisdiction: ny-county-madison, source_type: "adopted budgets, committee and board minutes", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: budgets for 2019, 2022, 2024 and 2027 read; the Pictometry agreements not found"}
+  - {jurisdiction: ny-county-madison, source_type: "agendas and minutes from 2021 on, and the bid page", last_success: 2026-12-23, status: blocked, gaps: "The meeting portal and bid page refuse AI tools"}
+  - {jurisdiction: ny-county-livingston, source_type: "board journals and agenda search", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: 2016 to 2024 journals searched, no purchase found; budgets and 2025 and 2026 minutes not read"}
+  - {jurisdiction: ma-city-cambridge, source_type: "city budget and open data", date_from: 2018-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: the fiscal 2026 budget, contract list and bid list read; council orders, prices and payments not found"}
+  - {jurisdiction: ct-region-western-connecticut, source_type: "council of governments projects page, minutes and reports", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: two mapping jobs named with no price; minutes for several years not read"}

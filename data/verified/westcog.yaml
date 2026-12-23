@@ -1,0 +1,26 @@
+# Western Connecticut Council of Governments (WestCOG): regional mapping made from the 2016 state flight.
+# Batch 5 of the research loop (eval/runs/2026-12-23-batch5).
+checked: 2026-12-23
+
+projects:
+  - id: wcg-2016-planimetrics
+    title: WestCOG mapping detail from the 2016 state photos
+    buyer: org-westcog
+    product_category: planimetric
+    product_description: "Mapping of buildings, roads and other features for the 10 northern towns, then updates for fast-growing areas in Stamford, Norwalk and along Route 1"
+    service_areas: {partial: [ct-region-western-connecticut], source: S-WCG-001}
+    notes: "Paid from a state grant for regional projects. No price or contract was found (lead L-043). An earlier flight for the southern towns, by Kucera in 2014, is before this project's 2016 start date and is not loaded."
+    events:
+      - id: wcg-2016-planimetrics/delivered-northern
+        stage: delivered
+        date: "2016"
+        parties: {buyer: org-westcog}
+        notes: "The company is not named."
+        evidence:
+          - {field: stage, source: S-WCG-001, passage: "This effort was performed in 2016 using data from a state flyover performed in 2016"}
+      - id: wcg-2016-planimetrics/delivered-updates
+        stage: delivered
+        date: "2018"
+        parties: {buyer: org-westcog, vendor: org-sanborn}
+        evidence:
+          - {field: stage, source: S-WCG-001, passage: "This work was completed by Sanborn in 2018"}

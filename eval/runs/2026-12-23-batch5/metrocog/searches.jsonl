@@ -1,0 +1,3 @@
+{"at": "2026-12-23T07:25:04", "tool": "robots.txt", "url": "https://metrocogct.gov/robots.txt", "status": 200}
+{"at": "2026-12-23T07:25:05", "tool": "fetch", "url": "https://metrocogct.gov/meetings/metrocog-board-meeting-12-17-26/", "status": 200, "bytes": 127049, "robots": "allowed", "note": "2027 flight vote", "saved": "eval/runs/2026-12-23-batch5/metrocog/raw/22f28cd0156d1eb5.html", "sha256_16": "22f28cd0156d1eb5"}
+{"at": "2026-12-23T07:31:00", "tool": "fetch", "url": "https://metrocogct.gov/meetings/metrocog-board-meeting-12-17-26/", "status": 200, "bytes": 127049, "robots": "allowed", "note": null, "saved": "eval/runs/2026-12-23-batch5/metrocog/raw/22f28cd0156d1eb5.html", "sha256_16": "22f28cd0156d1eb5"}

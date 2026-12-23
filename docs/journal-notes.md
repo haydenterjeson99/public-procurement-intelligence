@@ -131,3 +131,22 @@ What failed
 
 Open questions worth a sentence
 - Wayne County's account spent $72,549.46 in 2023 and again in 2024, one cent over the yearly cap, but the report never says to whom. When is that enough to call a payment?
+
+## For 2026-12-23 (Massachusetts, batch 5)
+
+What happened
+- Massachusetts is the third state on the map. Five more New York counties and three Connecticut places were searched.
+
+What the sources showed
+- Massachusetts paid NV5 Geospatial $1,223,184.65 around its 2023 and 2025 flights. NV5 is also the apparent winner for 2027.
+- Cattaraugus signed up with EagleView through 2034, for up to $368,010.
+- Madison County has a budget account called Pictometry. It spent $61,460.66 in 2017 and $76,866 in 2025.
+- Stamford asked for the same aerial photo proposals twice in 2024.
+
+What failed
+- Boston uses Nearmap, and no record shows the price.
+- Orleans County's documents are on a host that refuses AI tools. Livingston's journals had nothing.
+- Greater Bridgeport's 2027 price is still not posted.
+
+Open questions worth a sentence
+- No Massachusetts record puts the contract reference and the flight on the same page. Is a match by company, account and month enough to show, if it is labeled?

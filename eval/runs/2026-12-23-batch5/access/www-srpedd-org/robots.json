@@ -1,0 +1,7 @@
+{
+ "https://www.srpedd.org": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nCrawl-delay: 10\n\nSitemap: https://srpedd.org/sitemap_index.xml",
+  "read": "2026-12-23"
+ }
+}

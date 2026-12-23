@@ -1,0 +1,14 @@
+# B5-20: City of Cambridge, Massachusetts, eval/runs/2026-12-23-batch5/cambridge/raw/1ddba8e8b0eec8cb.json
+# 11 of 11 lines kept
+----- [excerpt from line 1] -----
+[{"bid_record_id":"4808","bid_number":"00007910","bid_type_description":"Regular RFP","release_date":"2018-01-25T00:00:00.000","bid_title":"Request for Proposals for Photgrammetry,GIS Base Map Development, and Lida Data Capture","departments":"Information Technology Department","addenda_count":"2","open_date":"2018-02-15T00:00:00.000"}
+,{"bid_record_id":"1161","bid_number":"00005141","bid_type_description":"Regular Bid","release_date":"2010-01-13T00:00:00.000","bid_title":"Photogrammetry and GIS Base Map Development","departments":"Information Technology Department","addenda_count":"1","open_date":"2010-01-28T00:00:00.000"}
+,{"bid_record_id":"1939","bid_number":"00005927","bid_type_description":"Informal","bid_title":"Annual Software Maintenance & GIS Software Maintenance","departments":"Assessing Department","addenda_count":"0"}
+,{"bid_record_id":"2250","bid_number":"00006227","bid_type_description":"Informal","bid_title":"Annual Software Maintenance & GIS Software Maintenance","departments":"Assessing Department","addenda_count":"0"}
+,{"bid_record_id":"2631","bid_number":"00006631","bid_type_description":"Informal","bid_title":"Cambridge GIS Citywide 3D Models","departments":"Community Development Department","addenda_count":"0"}
+,{"bid_record_id":"5028","bid_number":"00008171","bid_type_description":"Informal","bid_title":"GIS & Vision Appraisal Software","departments":"Assessing Department","addenda_count":"0"}
+,{"bid_record_id":"8313","bid_number":"00010666","bid_type_description":"Informal","bid_title":"GIS & Vision Appraisal Software for Assessing","departments":"Assessing Department","addenda_count":"0"}
+,{"bid_record_id":"7706","bid_number":"00010005","bid_type_description":"Informal","bid_title":"GIS & Vision Appraisal Software Maintenance","departments":"Assessing Department","addenda_count":"0"}
+,{"bid_record_id":"1624","bid_number":"00005619","bid_type_description":"Informal","bid_title":"Vision Appraisal Software, Vision Appraisal GIS and Vision Appraisal Tablet Maintenance","departments":"Assessing Department","addenda_count":"0"}
+,{"bid_record_id":"8904","bid_number":"00011303","bid_type_description":"Informal","bid_title":"GIS & Vision Appraisal Software","departments":"Assessing Department","addenda_count":"0"}
+,{"bid_record_id":"9444","bid_number":"00011909","bid_type_description":"Informal","bid_title":"GIS & Vision Appraisal Software for Assessing","departments":"Assessing Department","addenda_count":"0"}]

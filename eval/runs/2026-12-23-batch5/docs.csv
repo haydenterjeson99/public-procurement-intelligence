@@ -1,0 +1,23 @@
+doc_id,jurisdiction,path,extra_terms,note
+B5-01,Cattaraugus County,eval/runs/2026-12-23-batch5/cattaraugus/raw/013a33e775264d44.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,"Legislature minutes, 2016-11-09"
+B5-02,Cattaraugus County,eval/runs/2026-12-23-batch5/cattaraugus/raw/cffe9386f3cab4e4.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,"Legislature minutes, 2017-12-13"
+B5-03,Cattaraugus County,eval/runs/2026-12-23-batch5/cattaraugus/raw/02fae397d5de3e02.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,"Legislature minutes, 2018-10-10"
+B5-04,Cattaraugus County,eval/runs/2026-12-23-batch5/cattaraugus/raw/146a014c7c2e26a5.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,"Legislature minutes, 2019-11-13"
+B5-05,Cattaraugus County,eval/runs/2026-12-23-batch5/cattaraugus/raw/767f3a6d2223065b.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,"Legislature minutes, 2026-02-25"
+B5-06,Wyoming County,eval/runs/2026-12-23-batch5/wyoming/raw/4282f6fac02045e3.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,"2016 Journal, volume I"
+B5-07,Wyoming County,eval/runs/2026-12-23-batch5/wyoming/raw/f7e5c8dfda66f7fe.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,"Finance Committee minutes, 2022-08-02"
+B5-08,Wyoming County,eval/runs/2026-12-23-batch5/wyoming/raw/8a558250a2c97a59.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,"2022 Journal, volume II"
+B5-09,Wyoming County,eval/runs/2026-12-23-batch5/wyoming/raw/369840f8748f8eda.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,"2024 Journal, volume I"
+B5-10,Wyoming County,eval/runs/2026-12-23-batch5/wyoming/raw/ce253c70d919b400.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,"Board of Supervisors minutes, 2025-05-13"
+B5-11,Wyoming County,eval/runs/2026-12-23-batch5/wyoming/raw/ff779988b57d4fb1.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,"Finance Committee minutes, 2026-05-05"
+B5-12,Madison County,eval/runs/2026-12-23-batch5/madison/raw/f491e7b124512a70.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,2019 adopted budget
+B5-13,Madison County,eval/runs/2026-12-23-batch5/madison/raw/12e2d89fb7ff7f93.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,"Supervisors notebook, February 2018"
+B5-14,Madison County,eval/runs/2026-12-23-batch5/madison/raw/3b65e281447b8593.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,"Board minutes, 2020-05-12"
+B5-15,Madison County,eval/runs/2026-12-23-batch5/madison/raw/b7d711173bc95147.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,2022 adopted budget
+B5-16,Madison County,eval/runs/2026-12-23-batch5/madison/raw/b9009bf2d66c357d.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,2024 adopted budget
+B5-17,Madison County,eval/runs/2026-12-23-batch5/madison/raw/1e0605204abfcadb.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,2027 adopted budget
+B5-18,"City of Cambridge, Massachusetts",eval/runs/2026-12-23-batch5/cambridge/raw/f81cb8ce581c5ac4.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,"Fiscal 2026 adopted budget, public investment"
+B5-19,"City of Cambridge, Massachusetts",eval/runs/2026-12-23-batch5/cambridge/raw/e534917ae7a74c15.json,Pictometry;Eagleview;flyover;NV5;Nearmap,"City contract register, NV5 and Nearmap rows"
+B5-20,"City of Cambridge, Massachusetts",eval/runs/2026-12-23-batch5/cambridge/raw/1ddba8e8b0eec8cb.json,Pictometry;Eagleview;flyover;NV5;Nearmap,"Historical bid list, GIS"
+B5-21,"Western Connecticut Council of Governments, Connecticut",eval/runs/2026-12-23-batch5/westcog/raw/6e09d69c6156298b.html,Pictometry;Eagleview;flyover;NV5;Nearmap,Projects page
+B5-22,"Western Connecticut Council of Governments, Connecticut",eval/runs/2026-12-23-batch5/westcog/raw/246ba328ae50b43d.pdf,Pictometry;Eagleview;flyover;NV5;Nearmap,"Council minutes, April 2016"

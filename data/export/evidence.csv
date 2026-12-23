@@ -14,6 +14,27 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "alb-2024-ortho-upgrade/contracted#2",alb-2024-ortho-upgrade/contracted,identifier,S-ALB-006,"Contract # X000827",title block (unsigned draft),
 "alb-2024-ortho-upgrade/planned#1",alb-2024-ortho-upgrade/planned,amount,S-ALB-003,"Total estimated cost of requested option $41,000",page 1,
 "alb-2024-ortho-upgrade/planned#2",alb-2024-ortho-upgrade/planned,event_date,S-ALB-003,"February, 29th 2024",page 1,
+"cam-2018-basemap/solicited#1",cam-2018-basemap/solicited,identifier,S-CAM-003,00007910,,
+"cam-2018-basemap/solicited#2",cam-2018-basemap/solicited,event_date,S-CAM-003,2018-01-25T00:00:00.000,,
+"cam-2018-basemap/solicited#3",cam-2018-basemap/solicited,deadline,S-CAM-003,2018-02-15T00:00:00.000,,
+"cam-2018-basemap/solicited#4",cam-2018-basemap/solicited,stage,S-CAM-003,"Request for Proposals for Photgrammetry,GIS Base Map Development, and Lida Data Capture",,
+"cam-2026-basemap/budgeted#1",cam-2026-basemap/budgeted,amount,S-CAM-001,"project will receive $100,000 in funding for a Spring 2026 flyover to create these data sets",,"$100,000"
+"cam-2026-basemap/contracted#1",cam-2026-basemap/contracted,identifier,S-CAM-002,"""vendor_name"":""NV5 Geospatial Inc"",""contract_title"":""RFP for Photogrammetry and GIS Base Map Development"",""contract_id"":""COC-RFP-FY26-30780""",,
+"cam-2026-basemap/contracted#2",cam-2026-basemap/contracted,term_start,S-CAM-002,"""start_date"":""2026-03-18T00:00:00.000"",""end_date"":""2027-03-17T00:00:00.000""",,
+"cam-2026-nearmap/contracted#1",cam-2026-nearmap/contracted,identifier,S-CAM-002,"""vendor_name"":""Insight Public Sector, Inc"",""contract_title"":""Nearmap Vertical Imaging"",""contract_id"":""COC-CO-FY27-31156""",,
+"cam-2026-nearmap/contracted#2",cam-2026-nearmap/contracted,term_start,S-CAM-002,"""start_date"":""2026-08-29T00:00:00.000"",""end_date"":""2027-08-29T00:00:00.000""",,
+"cat-2017-pictometry-support/approved-2016#1",cat-2017-pictometry-support/approved-2016,amount,S-CAT-001,"$2,500.00, to be paid as invoiced",,"$2,500.00"
+"cat-2017-pictometry-support/approved-2016#2",cat-2017-pictometry-support/approved-2016,event_date,S-CAT-001,"Adopted November 9, 2016 by voice vote",,
+"cat-2017-pictometry-support/approved-2017#1",cat-2017-pictometry-support/approved-2017,amount,S-CAT-002,"$2,950.00, to be paid as invoiced",,"$2,950.00"
+"cat-2017-pictometry-support/approved-2017#2",cat-2017-pictometry-support/approved-2017,event_date,S-CAT-002,"Adopted December 13, 2017 by voice vote",,
+"cat-2017-pictometry-support/approved-2018#1",cat-2017-pictometry-support/approved-2018,amount,S-CAT-003,"$2,950.00, to be paid as invoiced",,"$2,950.00"
+"cat-2017-pictometry-support/approved-2018#2",cat-2017-pictometry-support/approved-2018,event_date,S-CAT-003,"Adopted October 10, 2018 by voice vote",,
+"cat-2019-aerial-photography/approved#1",cat-2019-aerial-photography/approved,amount,S-CAT-004,"County for an amount of $35,465.66 per year for a total three-year contract amount of $106,396.98",,"$106,396.98"
+"cat-2019-aerial-photography/approved#2",cat-2019-aerial-photography/approved,product,S-CAT-004,"of real property throughout the entire County, including both oblique images and ortho images",,
+"cat-2019-aerial-photography/approved#3",cat-2019-aerial-photography/approved,event_date,S-CAT-004,"Adopted November 13, 2019 by voice vote",,
+"cat-2026-eagleview/approved#1",cat-2026-eagleview/approved,amount,S-CAT-005,"amount not to exceed $368,010.00, to be paid as invoiced",,"$368,010.00"
+"cat-2026-eagleview/approved#2",cat-2026-eagleview/approved,term_end,S-CAT-005,"1, 2026 and terminating December 31, 2034",,
+"cat-2026-eagleview/approved#3",cat-2026-eagleview/approved,event_date,S-CAT-005,"Adopted February 25, 2026 by voice vote",,
 "chq-2016-ortho-upgrade/approved#1",chq-2016-ortho-upgrade/approved,amount,S-CHA-003,"Four Hundred and No/100 Dollars.($10,400.00) as payment for ITS’ actual costs in securing",,
 "chq-2016-ortho-upgrade/approved#2",chq-2016-ortho-upgrade/approved,identifier,S-CHA-003,RES. NO. 15-16,,
 "chq-2016-ortho-upgrade/approved#3",chq-2016-ortho-upgrade/approved,event_date,S-CHA-003,"Unanimously Adopted — January 27, 2016",,
@@ -82,6 +103,51 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "gwt-2026-aerial-photos/planned-mapping#2",gwt-2026-aerial-photos/planned-mapping,event_date,S-GWT-006,1-23-24,,
 "gwt-2026-aerial-photos/planned-photos#1",gwt-2026-aerial-photos/planned-photos,amount,S-GWT-006,"ArcGIS Flyover Photos                                         $110,000",,"$110,000"
 "gwt-2026-aerial-photos/planned-photos#2",gwt-2026-aerial-photos/planned-photos,event_date,S-GWT-006,1-23-24,,
+"ma-2023-statewide-imagery/delivered#1",ma-2023-statewide-imagery/delivered,stage,S-MAS-002,Funding for this imagery was provided by,,
+"ma-2023-statewide-imagery/payment-202300002515670#1",ma-2023-statewide-imagery/payment-202300002515670,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (80000911) ENHANCED 911 FUND | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2023NV5GEOSPATIAL661 | 23061323305000000000 | 2023-06-21T00:00:00.000 | 76638.29",ledger row (ma-ledger-2023NV5GEOSPATIAL661-2026-12-23.json),76638.29
+"ma-2023-statewide-imagery/payment-202300002515671#1",ma-2023-statewide-imagery/payment-202300002515671,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (61212114) FEDERAL AID | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2023NV5GEOSPATIAL661 | 23061323305000000000 | 2023-06-21T00:00:00.000 | 89657.46",ledger row (ma-ledger-2023NV5GEOSPATIAL661-2026-12-23.json),89657.46
+"ma-2023-statewide-imagery/payment-202400000574175#1",ma-2023-statewide-imagery/payment-202400000574175,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (80000911) ENHANCED 911 FUND | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2023NV5GEOSPATIAL661 | 24100523114000000000 | 2023-10-11T00:00:00.000 | 29346.69",ledger row (ma-ledger-2023NV5GEOSPATIAL661-2026-12-23.json),29346.69
+"ma-2023-statewide-imagery/payment-202400000574176#1",ma-2023-statewide-imagery/payment-202400000574176,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (61212114) FEDERAL AID | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2023NV5GEOSPATIAL661 | 24100523114000000000 | 2023-10-11T00:00:00.000 | 29538.21",ledger row (ma-ledger-2023NV5GEOSPATIAL661-2026-12-23.json),29538.21
+"ma-2023-statewide-imagery/payment-202400001139589#1",ma-2023-statewide-imagery/payment-202400001139589,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (80000911) ENHANCED 911 FUND | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2023NV5GEOSPATIAL661 | 24121823100000000000 | 2023-12-27T00:00:00.000 | 68901.78",ledger row (ma-ledger-2023NV5GEOSPATIAL661-2026-12-23.json),68901.78
+"ma-2023-statewide-imagery/payment-202400001139590#1",ma-2023-statewide-imagery/payment-202400001139590,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (61212114) FEDERAL AID | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2023NV5GEOSPATIAL661 | 24121823100000000000 | 2023-12-27T00:00:00.000 | 69351.42",ledger row (ma-ledger-2023NV5GEOSPATIAL661-2026-12-23.json),69351.42
+"ma-2023-statewide-imagery/payment-202400002156391#1",ma-2023-statewide-imagery/payment-202400002156391,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (80000911) ENHANCED 911 FUND | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2023NV5GEOSPATIAL661 | 24050324307000000000 | 2024-05-10T00:00:00.000 | 94829.93",ledger row (ma-ledger-2023NV5GEOSPATIAL661-2026-12-23.json),94829.93
+"ma-2023-statewide-imagery/payment-202400002156392#1",ma-2023-statewide-imagery/payment-202400002156392,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (61212114) FEDERAL AID | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2023NV5GEOSPATIAL661 | 24050324307000000000 | 2024-05-10T00:00:00.000 | 95448.77",ledger row (ma-ledger-2023NV5GEOSPATIAL661-2026-12-23.json),95448.77
+"ma-2025-statewide-imagery/delivered#1",ma-2025-statewide-imagery/delivered,stage,S-MAS-003,"Imagery was collected on 14 days, from 3/18/2025 to 4/23/2025",,
+"ma-2025-statewide-imagery/payment-202500002294150#1",ma-2025-statewide-imagery/payment-202500002294150,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (17900300) COMPUTER SERVICES TO GENERAL PUBLIC | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2025NV5GEOSPATIA3361 | 25051325310000000000 | 2025-05-19T00:00:00.000 | 103974.08",ledger row (ma-ledger-2025NV5GEOSPATIA3361-2026-12-23.json),103974.08
+"ma-2025-statewide-imagery/payment-202500002294151#1",ma-2025-statewide-imagery/payment-202500002294151,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (80000911) ENHANCED 911 FUND | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2025NV5GEOSPATIA3361 | 25051325310000000000 | 2025-05-19T00:00:00.000 | 81349.21",ledger row (ma-ledger-2025NV5GEOSPATIA3361-2026-12-23.json),81349.21
+"ma-2025-statewide-imagery/payment-202500002294152#1",ma-2025-statewide-imagery/payment-202500002294152,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (17903017) GENERAL IT | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2025NV5GEOSPATIA3361 | 25051325310000000000 | 2025-05-19T00:00:00.000 | 5870.19",ledger row (ma-ledger-2025NV5GEOSPATIA3361-2026-12-23.json),5870.19
+"ma-2025-statewide-imagery/payment-202500002707119#1",ma-2025-statewide-imagery/payment-202500002707119,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (17903017) GENERAL IT | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2025NV5GEOSPATIA3361 | 25063025315000000000 | 2025-07-09T00:00:00.000 | 92129.82",ledger row (ma-ledger-2025NV5GEOSPATIA3361-2026-12-23.json),92129.82
+"ma-2025-statewide-imagery/payment-202600000857681#1",ma-2025-statewide-imagery/payment-202600000857681,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (80000911) ENHANCED 911 FUND | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2025NV5GEOSPATIA3361 | 26110525303000000000 | 2025-11-14T00:00:00.000 | 44185.43",ledger row (ma-ledger-2025NV5GEOSPATIA3361-2026-12-23.json),44185.43
+"ma-2025-statewide-imagery/payment-202600000857682#1",ma-2025-statewide-imagery/payment-202600000857682,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (17903017) GENERAL IT | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2025NV5GEOSPATIA3361 | 26110525303000000000 | 2025-11-14T00:00:00.000 | 97999.99",ledger row (ma-ledger-2025NV5GEOSPATIA3361-2026-12-23.json),97999.99
+"ma-2025-statewide-imagery/payment-202600001868214#1",ma-2025-statewide-imagery/payment-202600001868214,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (61212214) HIGHWAY/FEDERAL AID | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2025NV5GEOSPATIA3361 | 26033026305000000000 | 2026-04-08T00:00:00.000 | 177016.17",ledger row (ma-ledger-2025NV5GEOSPATIA3361-2026-12-23.json),177016.17
+"ma-2025-statewide-imagery/payment-202600002498154#1",ma-2025-statewide-imagery/payment-202600002498154,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (80000911) ENHANCED 911 FUND | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2025NV5GEOSPATIA3361 | 26071726302000000000 | 2026-07-24T00:00:00.000 | 53814.57",ledger row (ma-ledger-2025NV5GEOSPATIA3361-2026-12-23.json),53814.57
+"ma-2025-statewide-imagery/payment-202600002498155#1",ma-2025-statewide-imagery/payment-202600002498155,amount,S-MAS-001,"NV5 GEOSPATIAL, INC. | EXECUTIVE OFFICE OF TECHNOLOGY SERVICES AND SECURITY (ITD) | (61212214) HIGHWAY/FEDERAL AID | (U11) INFORMATION TECHNOLOGY (IT) CONTRACT SERVICES | (CT) 2025NV5GEOSPATIA3361 | 26071726302000000000 | 2026-07-24T00:00:00.000 | 13132.64",ledger row (ma-ledger-2025NV5GEOSPATIA3361-2026-12-23.json),13132.64
+"ma-2027-statewide-imagery/awarded#1",ma-2027-statewide-imagery/awarded,vendor,S-MAS-006,"NV5 Geospatial, Inc.",,
+"ma-2027-statewide-imagery/awarded#2",ma-2027-statewide-imagery/awarded,event_date,S-MAS-006,7/20/2026,,
+"ma-2027-statewide-imagery/awarded#3",ma-2027-statewide-imagery/awarded,stage,S-MAS-006,Nothing in this notice entitles the named bidder(s) to a contract with the Commonwealth,,
+"ma-2027-statewide-imagery/solicited#1",ma-2027-statewide-imagery/solicited,identifier,S-MAS-004,RFQ-27-04833 Massachusetts Statewide Remotely Sensed Data,,
+"ma-2027-statewide-imagery/solicited#2",ma-2027-statewide-imagery/solicited,event_date,S-MAS-004,Available Date : 04/30/2026,,
+"ma-2027-statewide-imagery/solicited#3",ma-2027-statewide-imagery/solicited,deadline,S-MAS-004,Bid Opening Date: 05/28/2026,,
+"ma-2027-statewide-imagery/solicited#4",ma-2027-statewide-imagery/solicited,stage,S-MAS-005,"Initially, this aerial imagery will be collected in spring 2027",,
+"ma-ago-nearmap/payment-202500002822631#1",ma-ago-nearmap/payment-202500002822631,amount,S-MAS-001,"NEARMAP US, INC | ATTORNEY GENERAL OFFICE (AGO) | (08100016) CLEAN WATER AND AIR ENFORCEMENT RETAINED REVENUE | (U12) INFORMATION TECH (IT) CLOUD SERVICES | (CT) 25NEARMAPGEODATAGOVT | 07162500000000004746 | 2025-08-13T00:00:00.000 | 25000.00",ledger row (ma-ledger-25NEARMAPGEODATAGOVT-2026-12-23.json),25000.00
+"ma-ago-nearmap/payment-202700000108120#1",ma-ago-nearmap/payment-202700000108120,amount,S-MAS-001,"NEARMAP US, INC | ATTORNEY GENERAL OFFICE (AGO) | (08100016) CLEAN WATER AND AIR ENFORCEMENT RETAINED REVENUE | (U12) INFORMATION TECH (IT) CLOUD SERVICES | (CT) 27NEARMAPGEODATAGOVT | 08102600000000011919 | 2026-08-10T00:00:00.000 | 10100.00",ledger row (ma-ledger-27NEARMAPGEODATAGOVT-2026-12-23.json),10100.00
+"mad-2018-pictometry/budgeted-2019#1",mad-2018-pictometry/budgeted-2019,amount,S-MAD-001,"$61,460.66       $67,000.00       $67,134.00       $67,134.00            $67,134.00",,"$67,134.00"
+"mad-2018-pictometry/budgeted-2019#2",mad-2018-pictometry/budgeted-2019,event_date,S-MAD-001,12/31/2018,,
+"mad-2018-pictometry/spent-2017#1",mad-2018-pictometry/spent-2017,amount,S-MAD-001,"A802080 529010 - PICTOMETRY                         $61,460.66",,"$61,460.66"
+"mad-2018-pictometry/spent-2017#2",mad-2018-pictometry/spent-2017,event_date,S-MAD-001,2017 Actual,,
+"mad-2018-pictometry/spent-2020#1",mad-2018-pictometry/spent-2020,amount,S-MAD-004,"A802080 540128 - PICTOMETRY                          $67,133.98",,"$67,133.98"
+"mad-2018-pictometry/spent-2020#2",mad-2018-pictometry/spent-2020,event_date,S-MAD-004,2020 Actual,,
+"mad-2018-pictometry/spent-2020#3",mad-2018-pictometry/spent-2020,identifier,S-MAD-003,"A802080 540128 Pictometry                              -0-       67,134",,
+"mad-2018-pictometry/upgrade-discussed#1",mad-2018-pictometry/upgrade-discussed,amount,S-MAD-002,renew the annual licenses for 100 seats (used by the municipalities) for only an additional $133.00,,$133.00
+"mad-2018-pictometry/upgrade-discussed#2",mad-2018-pictometry/upgrade-discussed,event_date,S-MAD-002,November 16    -,,
+"mad-2022-pictometry/budgeted-2022#1",mad-2022-pictometry/budgeted-2022,amount,S-MAD-004,"$67,133.98        $67,134.00       $67,134.00      $67,134.00            $67,134.00",,"$67,134.00"
+"mad-2022-pictometry/budgeted-2022#2",mad-2022-pictometry/budgeted-2022,event_date,S-MAD-004,12/7/2021,,
+"mad-2022-pictometry/budgeted-2024#1",mad-2022-pictometry/budgeted-2024,amount,S-MAD-005,"$67,134.00      $79,000.00      $79,000.00            $79,000.00",,"$79,000.00"
+"mad-2022-pictometry/budgeted-2024#2",mad-2022-pictometry/budgeted-2024,event_date,S-MAD-005,12/8/2023,,
+"mad-2022-pictometry/budgeted-2027#1",mad-2022-pictometry/budgeted-2027,amount,S-MAD-006,"$76,866    $77,000     $77,000     $80,000     $80,000     $80,000",,"$80,000"
+"mad-2022-pictometry/spent-2022#1",mad-2022-pictometry/spent-2022,amount,S-MAD-005,"A802080 540128 - PICTOMETRY                         $67,133.97",,"$67,133.97"
+"mad-2022-pictometry/spent-2022#2",mad-2022-pictometry/spent-2022,event_date,S-MAD-005,2022 Actual,,
+"mad-2022-pictometry/spent-2025#1",mad-2022-pictometry/spent-2025,amount,S-MAD-006,"PICTOMETRY                    $76,866",,"$76,866"
 "met-2019-pictometry/approved#1",met-2019-pictometry/approved,stage,S-MET-001,"enter into an agreement with Pictometry International Corporation, to conduct a regional photography flight",,
 "met-2019-pictometry/approved#2",met-2019-pictometry/approved,event_date,S-MET-001,"Date at Bridgeport, Connecticut, on November 21, 2019",,
 "met-2019-pictometry/contracted#1",met-2019-pictometry/contracted,stage,S-MET-002,"As of 12/17/2019, the Pictometry contract has been signed",,
@@ -168,6 +234,10 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "stl-2024-ortho-upgrade/budget-modification#1",stl-2024-ortho-upgrade/budget-modification,amount,S-STL-001,"BL010104 43007  B LB Other Fees & Services $182,200",,
 "stl-2024-ortho-upgrade/budget-modification#2",stl-2024-ortho-upgrade/budget-modification,amount,S-STL-002,"BL010104 43007  B LB Other Fees & Services $182,200",,
 "stl-2024-ortho-upgrade/budget-modification#3",stl-2024-ortho-upgrade/budget-modification,event_date,S-STL-001,"Board of Legislators Monday, January 2, 2024",,
+"stm-2024-orthophotography/solicited-2024-01#1",stm-2024-orthophotography/solicited-2024-01,identifier,S-STM-001,"2024.0256, City RFP - GIS Orthophotography and Planimetric Data Capture",,
+"stm-2024-orthophotography/solicited-2024-01#2",stm-2024-orthophotography/solicited-2024-01,event_date,S-STM-001,2024.0256 | issued 2024-01-11 | due 2024-02-01,,
+"stm-2024-orthophotography/solicited-2024-10#1",stm-2024-orthophotography/solicited-2024-10,identifier,S-STM-001,"2025.0186, City RFP - GIS Orthophotography and Planimetric Data Capture",,
+"stm-2024-orthophotography/solicited-2024-10#2",stm-2024-orthophotography/solicited-2024-10,event_date,S-STM-001,2025.0186 | issued 2024-10-17 | due 2024-11-14,,
 "sul-2019-eagleview/approved#1",sul-2019-eagleview/approved,amount,S-SUL-001,"enter into a 9-year agreement with Eagleview for a 3-flight updated aerial flyover and imagery, licensed access to Pictometry Connect and ChangeFinder at a total cost not to exceed $69,000/year",,"$69,000/year"
 "sul-2019-eagleview/approved#2",sul-2019-eagleview/approved,identifier,S-SUL-001,Resolution No. 482-19,,
 "sul-2019-eagleview/approved#3",sul-2019-eagleview/approved,event_date,S-SUL-001,"declared duly adopted on motion December 19, 2019",,
@@ -196,3 +266,17 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "way-2022-eagleview/solicited#3",way-2022-eagleview/solicited,competing_bids,S-WAY-001,"EagleView (formerly Pictometry) $198,594 $198,594",,
 "way-2022-eagleview/solicited#4",way-2022-eagleview/solicited,competing_bids,S-WAY-001,"Change Detection: Eagleview: $19,054.35 per flyover",,
 "way-2025-orthophotography/planned#1",way-2025-orthophotography/planned,amount,S-WAY-004,"2025 for $210,000",,"$210,000"
+"wcg-2016-planimetrics/delivered-northern#1",wcg-2016-planimetrics/delivered-northern,stage,S-WCG-001,This effort was performed in 2016 using data from a state flyover performed in 2016,,
+"wcg-2016-planimetrics/delivered-updates#1",wcg-2016-planimetrics/delivered-updates,stage,S-WCG-001,This work was completed by Sanborn in 2018,,
+"wyo-2016-health-pictometry/approved#1",wyo-2016-health-pictometry/approved,amount,S-WYO-001,"four hundred twenty-five dollars ($7,425.00), for three (3) years",,"$7,425.00"
+"wyo-2016-health-pictometry/approved#2",wyo-2016-health-pictometry/approved,event_date,S-WYO-001,"(May 10, 2016)",,
+"wyo-2022-flyover/approved#1",wyo-2022-flyover/approved,amount,S-WYO-003,"($134,800.00); effective August 17, 2022 through completion of",,"$134,800.00"
+"wyo-2022-flyover/approved#2",wyo-2022-flyover/approved,vendor,S-WYO-003,NY 14623 for the update of Pictometry (Flyover) in an amount not to,,
+"wyo-2022-flyover/approved#3",wyo-2022-flyover/approved,event_date,S-WYO-003,"(August 16, 2022)",,
+"wyo-2022-flyover/approved#4",wyo-2022-flyover/approved,background,S-WYO-002,The last fly over was completed in 2014,,
+"wyo-pictometry-connect/approved-2024#1",wyo-pictometry-connect/approved-2024,amount,S-WYO-004,"($4,500.00), effective June 22, 2024 through June 21, 2025",,"$4,500.00"
+"wyo-pictometry-connect/approved-2024#2",wyo-pictometry-connect/approved-2024,event_date,S-WYO-004,"(April 9, 2024)",,
+"wyo-pictometry-connect/approved-2025#1",wyo-pictometry-connect/approved-2025,amount,S-WYO-005,"Pictometry Connect, in an amount not to exceed eight thousand dollars ($8,000.00)",,"$8,000.00"
+"wyo-pictometry-connect/approved-2025#2",wyo-pictometry-connect/approved-2025,event_date,S-WYO-005,"(May 13, 2025)",,
+"wyo-pictometry-connect/approved-2026#1",wyo-pictometry-connect/approved-2026,amount,S-WYO-006,"amount not to exceed $4,500.00; effective June 22, 2026",,"$4,500.00"
+"wyo-pictometry-connect/approved-2026#2",wyo-pictometry-connect/approved-2026,event_date,S-WYO-006,"Date: Tuesday, May 5, 2026",,

@@ -1,0 +1,16 @@
+# S-MAS-003: Massachusetts 2025 Aerial Imagery (MassGIS), eval/runs/2026-12-23-batch5/ma-state/raw/92ba762585181aef.json
+"guid": null,
+"name": "Massachusetts_Aerial_Imagery_2025",
+"title": "Massachusetts 2025 Aerial Imagery (Tile Service)",
+"type": "Map Service",
+"typeKeywords": [
+"Hosted Service"
+],
+"description": " Spring 2025 \"true color\" aerial imagery for Massachusetts, published as a tile layer at ArcGIS Online by MassGIS.  This layer is based on 8-bit, 4-band, 15 cm resolution (7.5 cm on Cape Cod) JPEG 2000 versions of GeoTiff imagery, using the Red-Green-Blue bands. Imagery was collected on 14 days, from 3/18/2025 to 4/23/2025, under conditions free from clouds and cloud shadows, smoke, fog, haze, light streaks, snow, ice on water bodies, flooding, excessive soil moisture, and foliage.  This digital orthoimagery was created to provide easily accessible geospatial data which are readily available to enhance the capability of federal, state, and local emergency responders, as well as to plan for homeland security efforts. These data also support  The National Map .  These images can serve a variety of purposes, from general planning to field reference for spatial analysis, to a tool for data development and revision of vector maps. The imagery can also serve as a reference layer or basemap for myriad applications inside geographic information system (GIS) software and web-based maps.  Also see the  Color-infrared (CIR) 2025 aerial imagery    View full metadata  ",
+"tags": [
+"imagery",
+"ImageryFramework"
+],
+"snippet": "Spring 2025 \"true color\" aerial imagery for Massachusetts. Published as a tile layer at ArcGIS Online by MassGIS.",
+"thumbnail": "thumbnail/thumbnail1778733954440.png",
+"documentation": null,

@@ -1,9 +1,12 @@
 org_id,name,kind,jurisdiction_id,notes
 org-albany-county,Albany County,local_government,ny-county-albany,
 org-allegany-county,Allegany County,local_government,ny-county-allegany,created by import
+org-cattaraugus-county,Cattaraugus County,local_government,ny-county-cattaraugus,
 org-chautauqua-county,Chautauqua County,local_government,ny-county-chautauqua,
 org-chemung-county,Chemung County,local_government,ny-county-chemung,created by import
 org-city-of-albany,City of Albany,local_government,ny-city-albany,
+org-city-of-cambridge-ma,City of Cambridge (Massachusetts),local_government,ma-city-cambridge,
+org-city-of-stamford-ct,City of Stamford (Connecticut),local_government,ct-city-stamford,
 org-cortland-county,Cortland County,local_government,ny-county-cortland,
 org-ct-opm,Connecticut Office of Policy and Management,state_agency,ct-state,
 org-dewberry,Dewberry Engineers Inc,vendor,,
@@ -12,14 +15,19 @@ org-eagleview,EagleView,vendor,,Named 'Eagleview' in Erie Resolution 26 of 2026;
 org-empire-electronics,"Empire Electronics, Inc.",vendor,,Reseller; named in a 2020 NYC DOT hearing notice for Nearmap
 org-erie-county,Erie County,local_government,ny-county-erie,
 org-greene-county,Greene County,local_government,ny-county-greene,
+org-insight-public-sector,"Insight Public Sector, Inc",vendor,,Reseller; named in Cambridge's contract list for Nearmap
 org-jamestown-bpu,City of Jamestown Board of Public Utilities,city_government,ny-city-jamestown,
 org-k-systems-solutions,K Systems Solutions LLC,vendor,,Reseller; named in a 2022 NYC Finance hearing notice for Nearmap
+org-ma-ago,Massachusetts Attorney General's Office,state_agency,ma-state,
+org-ma-eotss,Massachusetts Executive Office of Technology Services and Security (MassGIS),state_agency,ma-state,
+org-madison-county,Madison County,local_government,ny-county-madison,
 org-metrocog,MetroCOG (Connecticut Metropolitan Council of Governments),local_government,ct-region-greater-bridgeport,
 org-monroe-county,Monroe County,local_government,ny-county-monroe,
 org-nearmap,Nearmap US Inc,vendor,,
 org-new-york-city,New York City,local_government,ny-city-new-york,
 org-niagara-county,Niagara County,local_government,ny-county-niagara,
 org-north-chautauqua-lake-sewer-district,North Chautauqua Lake Sewer District,authority,,
+org-nv5,"NV5 Geospatial, Inc.",vendor,,
 org-nys-its,NYS Office of Information Technology Services,state_agency,ny-state,
 org-oneida-county,Oneida County,local_government,ny-county-oneida,
 org-ontario-county,Ontario County,local_government,ny-county-ontario,created by import
@@ -36,3 +44,5 @@ org-town-of-greenwich-ct,Town of Greenwich (Connecticut),local_government,ct-tow
 org-ulster-county,Ulster County,local_government,ny-county-ulster,created by import
 org-warren-county,Warren County,local_government,ny-county-warren,
 org-wayne-county,Wayne County,local_government,ny-county-wayne,
+org-westcog,WestCOG (Western Connecticut Council of Governments),local_government,ct-region-western-connecticut,
+org-wyoming-county,Wyoming County,local_government,ny-county-wyoming,

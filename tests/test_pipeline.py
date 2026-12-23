@@ -76,7 +76,8 @@ class TestRealData(Base):
     def test_no_payment_without_payment_record(self):
         # Paid events come only from spending records: Open Book "Spending to Date" pages (the state
         # paying its vendor) and, since batch 2, the Dutchess County capital expenditure report
-        # (S-DUT-003, "Expenditures to Date"). No award, approval or contract has been turned into a
+        # (S-DUT-003, "Expenditures to Date"). Batch 5 adds four "Actual" figures for Madison County's budget
+        # account named Pictometry. No award, approval or contract has been turned into a
         # payment. A new kind of payment record must be added here on purpose.
         db = shared_db()
         con = duckdb.connect(db, read_only=True)
@@ -85,13 +86,13 @@ class TestRealData(Base):
                               WHERE e.stage = 'paid' AND v.field = 'amount'""").fetchall()
         single = [r for r in paid if "/payment-" in r[0]]  # ledger payments have their own test below
         paid = [r for r in paid if r not in single]
-        self.assertEqual({r[3] for r in single}, {"S-CTS-001"})
-        self.assertEqual(len(paid), 3)
+        self.assertEqual({r[3] for r in single}, {"S-CTS-001", "S-MAS-001"})
+        self.assertEqual(len(paid), 7)
         for event_id, amount_type, title, source_id in paid:
             self.assertEqual(amount_type, "payment")
-            self.assertTrue("Spending to Date" in title or source_id == "S-DUT-003", event_id)
+            self.assertTrue("Spending to Date" in title or source_id in ("S-DUT-003", "S-MAD-001", "S-MAD-004", "S-MAD-005", "S-MAD-006"), event_id)
         county_paid = con.execute("""SELECT e.event_id FROM events e JOIN projects p USING (project_id)
-                                     WHERE e.stage = 'paid' AND p.buyer_org_id NOT IN ('org-nys-its', 'org-ct-opm')""").fetchall()
+                                     WHERE e.stage = 'paid' AND e.event_id NOT LIKE 'mad-%/spent-20__' AND p.buyer_org_id NOT IN ('org-nys-its', 'org-ct-opm', 'org-ma-eotss', 'org-ma-ago')""").fetchall()
         self.assertEqual(county_paid, [("dut-2020-orthophotography/spent-to-date-2020-08-31",)])
         # spending does not change contract amounts
         self.assertEqual(float(con.execute("SELECT original_amount + amendment_amount FROM contracts WHERE contract_number='C000567'").fetchone()[0]), 7580000.0)
@@ -105,6 +106,10 @@ class TestRealData(Base):
         self.assertEqual(counts["ny"], {"state": 1, "county": 62, "city": 62, "town": 933, "village": 532})
         # 169 Connecticut towns: 149 on their own, 20 that share their limits with a city or borough
         self.assertEqual(counts["ct"], {"state": 1, "planning_region": 9, "town": 149, "city": 20, "borough": 10})
+        # 351 Massachusetts cities and towns; 58 have a city government, 14 of them still named "Town of"
+        self.assertEqual(counts["ma"], {"state": 1, "county": 14, "city": 58, "town": 293})
+        self.assertEqual(con.execute("SELECT name FROM jurisdictions WHERE jurisdiction_id = 'ma-city-barnstable'").fetchone()[0],
+                         "Town of Barnstable (city government)")
         missing = con.execute("SELECT count(*) FROM jurisdictions WHERE kind <> 'state' AND boundary_source IS NULL").fetchone()[0]
         self.assertEqual(missing, 0)
 
@@ -117,10 +122,19 @@ class TestRealData(Base):
                                    AND event_date <= CAST(? AS DATE)""", [day]).fetchone()[0]
             self.assertAlmostEqual(float(total), printed, delta=1)
 
+    def test_massachusetts_flight_payments_are_marked_inferred(self):
+        # No document prints an NV5 contract reference beside a flight, so those payments must say so.
+        con = duckdb.connect(shared_db(), read_only=True)
+        rows = {r[0]: r[1:] for r in con.execute("""SELECT identifier, link, count(*), sum(amount) FROM events
+                                                   WHERE stage = 'paid' AND project_id LIKE 'ma-%' GROUP BY ALL""").fetchall()}
+        self.assertEqual({k: (v[0], v[1], float(v[2])) for k, v in rows.items()}, {
+            "2023NV5GEOSPATIAL661": ("inferred", 8, 553712.55), "2025NV5GEOSPATIA3361": ("inferred", 9, 669472.10),
+            "25NEARMAPGEODATAGOVT": ("documented", 1, 25000.0), "27NEARMAPGEODATAGOVT": ("documented", 1, 10100.0)})
+
     def test_states_are_never_mixed(self):
         con = duckdb.connect(shared_db(), read_only=True)
         self.assertEqual(con.execute("SELECT count(*) FROM project_states WHERE state IS NULL").fetchone()[0], 0)
-        self.assertEqual({r[0] for r in con.execute("SELECT DISTINCT state FROM contracts").fetchall()}, {"ny", "ct"})
+        self.assertEqual({r[0] for r in con.execute("SELECT DISTINCT state FROM contracts").fetchall()}, {"ny", "ct", "ma"})
         crossed = con.execute("""SELECT count(*) FROM jurisdictions a JOIN jurisdiction_within w USING (jurisdiction_id)
                                  JOIN jurisdictions b ON b.jurisdiction_id = w.within_id WHERE a.state <> b.state""").fetchone()[0]
         self.assertEqual(crossed, 0)
@@ -391,7 +405,7 @@ class TestSiteData(unittest.TestCase):
         cls.records = site_data.export(shared_db(), out_dir=cls.out)
         import json
         cls.boundaries = {}
-        for st in ("ny", "ct"):
+        for st in ("ny", "ct", "ma"):
             with open(os.path.join(cls.out, "boundaries", st + ".json")) as f:
                 cls.boundaries[st] = json.load(f)
         with open(os.path.join(cls.out, "region.json")) as f:
@@ -439,7 +453,7 @@ class TestSiteData(unittest.TestCase):
         self.assertEqual(self.records["summaries"]["upcoming_deadlines"]["rows"], [])
 
     def test_boundaries_have_one_shape_per_place(self):
-        for st, n in (("ny", 1589), ("ct", 188)):
+        for st, n in (("ny", 1589), ("ct", 188), ("ma", 365)):
             ids = [f["properties"]["id"] for f in self.boundaries[st]["features"]]
             self.assertEqual(len(ids), len(set(ids)))
             self.assertEqual(len(ids), n)
@@ -448,7 +462,7 @@ class TestSiteData(unittest.TestCase):
 
     def test_opening_map_shows_every_state_and_which_are_started(self):
         self.assertEqual([f["properties"]["id"] for f in self.region["features"]], list(self.records["meta"]["states"]))
-        self.assertEqual({k for k, s in self.records["meta"]["states"].items() if s["live"]}, {"ny", "ct"})
+        self.assertEqual({k for k, s in self.records["meta"]["states"].items() if s["live"]}, {"ny", "ct", "ma"})
 
     def test_same_name_in_two_states_keeps_its_own_records(self):
         # Greenwich is a town in both states; an open question about one must not show on the other.

@@ -1,0 +1,7 @@
+{
+ "https://www.pvpc.org": {
+  "status": 200,
+  "text": "# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://pvpc.org/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+  "read": "2026-12-23"
+ }
+}

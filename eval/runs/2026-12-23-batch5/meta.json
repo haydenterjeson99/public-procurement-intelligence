@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-23",
+ "names": {
+  "boston": "City of Boston, Massachusetts",
+  "cambridge": "City of Cambridge, Massachusetts",
+  "mapc": "Metropolitan Area Planning Council, Massachusetts",
+  "ma-state": "Commonwealth of Massachusetts",
+  "livingston": "Livingston County",
+  "orleans": "Orleans County",
+  "wyoming": "Wyoming County",
+  "cattaraugus": "Cattaraugus County",
+  "madison": "Madison County",
+  "westcog": "Western Connecticut Council of Governments, Connecticut",
+  "seccog": "Southeastern Connecticut Council of Governments, Connecticut",
+  "norwalk": "City of Norwalk, Connecticut",
+  "stamford": "City of Stamford, Connecticut",
+  "ctsource": "State of Connecticut (bid board)",
+  "ma-ledger": "Commonwealth of Massachusetts (payment ledger)",
+  "metrocog": "MetroCOG (Greater Bridgeport Planning Region), Connecticut"
+ },
+ "models": {
+  "discovery": "sonnet",
+  "baseline": "sonnet",
+  "check": "opus"
+ },
+ "prompt_versions": {
+  "discovery": "v2.3",
+  "baseline": "baseline.md background-clause rule",
+  "check": "v1.1"
+ },
+ "tokens": {
+  "orleans": 125955,
+  "mapc": 139854,
+  "boston": 142535,
+  "ma-state": 216350,
+  "seccog": 138530,
+  "cambridge": 127558,
+  "cattaraugus": 141135,
+  "westcog": 134270,
+  "norwalk": 126474,
+  "wyoming": 137746,
+  "madison": 160423,
+  "livingston": 125181,
+  "baseline": 156766,
+  "check": 170020
+ },
+ "minutes": {
+  "orleans": 2.2,
+  "mapc": 2.9,
+  "boston": 3.2,
+  "ma-state": 4.6,
+  "seccog": 4.7,
+  "cambridge": 4.8,
+  "cattaraugus": 4.9,
+  "westcog": 5.4,
+  "norwalk": 5.9,
+  "wyoming": 12.7,
+  "madison": 20.8,
+  "livingston": 21.6,
+  "baseline": 1.2,
+  "check": 1.6
+ },
+ "loaded": {
+  "Cattaraugus County": 5,
+  "Wyoming County": 5,
+  "Madison County": 9,
+  "City of Cambridge, Massachusetts": 4,
+  "Western Connecticut Council of Governments, Connecticut": 2
+ },
+ "new_purchases": {
+  "City of Boston, Massachusetts": 0,
+  "City of Cambridge, Massachusetts": 3,
+  "Metropolitan Area Planning Council, Massachusetts": 0,
+  "Commonwealth of Massachusetts": 4,
+  "Livingston County": 0,
+  "Orleans County": 0,
+  "Wyoming County": 3,
+  "Cattaraugus County": 3,
+  "Madison County": 2,
+  "Western Connecticut Council of Governments, Connecticut": 1,
+  "Southeastern Connecticut Council of Governments, Connecticut": 0,
+  "City of Norwalk, Connecticut": 0,
+  "City of Stamford, Connecticut": 1
+ },
+ "notes": {
+  "ma-state": "main session; three statewide flights and 19 ledger rows loaded from the state ledger and bid site, not through extraction",
+  "stamford": "main session; two requests for proposals from the state bid board",
+  "boston": "uses Nearmap; no price found",
+  "mapc": "no purchase from 2016 on",
+  "livingston": "nothing found in the 2016 to 2024 journals",
+  "orleans": "documents on a host that refuses AI tools",
+  "seccog": "nothing found",
+  "norwalk": "two approvals seen only in search snippets, not loaded",
+  "cattaraugus": "five approvals of Pictometry and EagleView agreements",
+  "wyoming": "2022 flight and yearly renewals",
+  "madison": "budget lines and yearly spending; the agreement not found",
+  "cambridge": "$100,000 budgeted; NV5 and Nearmap contracts with no price",
+  "westcog": "two mapping jobs, no price",
+  "ctsource": "main session; looking at the bid board before the weekly check was written",
+  "ma-ledger": "main session; the state payment rows",
+  "metrocog": "main session; the December 22, 2026 agenda is up, the vote and price are not"
+ }
+}

@@ -1,0 +1,76 @@
+# Massachusetts statewide imagery: the 2023 and 2025 flights and the 2027 purchase, plus the Attorney General's
+# Nearmap subscription. Payments are imported from the state ledger by data/verified/imports.yaml (ledger_payments).
+# Batch 5 (eval/runs/2026-12-23-batch5/ma-state and ma-ledger).
+checked: 2026-12-23
+
+projects:
+  - id: ma-2023-statewide-imagery
+    title: Massachusetts statewide aerial photos, spring 2023
+    buyer: org-ma-eotss
+    product_category: orthoimagery
+    product_description: "Statewide photos at 15 centimeters (6 inches), spring 2023"
+    service_areas: {full: [ma-state], source: S-MAS-002}
+    notes: "The state's description of the photos names three funders: MassDOT, the State 911 Department and the technology office. The payments to NV5 Geospatial, from June 2023 to May 2024, were made by the technology office from the 911 fund and a federal aid account. That match is why the payments are shown here. No document found names the company and the flight together, so the tie is marked as inferred, and the payments may cover other work (lead L-035)."
+    events:
+      - id: ma-2023-statewide-imagery/delivered
+        stage: delivered
+        date: "2023"
+        parties: {buyer: org-ma-eotss}
+        notes: "Dated by the flight year. The date the state received the photos was not found."
+        evidence:
+          - {field: stage, source: S-MAS-002, passage: "Funding for this imagery was provided by"}
+  - id: ma-2025-statewide-imagery
+    title: Massachusetts statewide aerial photos, spring 2025
+    buyer: org-ma-eotss
+    product_category: orthoimagery
+    product_description: "Statewide photos at 15 centimeters (6 inches), 7.5 centimeters on Cape Cod, flown March 18 to April 23, 2025"
+    service_areas: {full: [ma-state], source: S-MAS-003}
+    notes: "The payments to NV5 Geospatial began in May 2025, a month after the flight. The technology office paid from the 911 fund, a federal highway aid account and its own accounts. No document found names the company and the flight together, so the tie is marked as inferred, and the payments may cover other work (lead L-035)."
+    events:
+      - id: ma-2025-statewide-imagery/delivered
+        stage: delivered
+        date: "2025"
+        parties: {buyer: org-ma-eotss}
+        notes: "Dated by the flight year. The date the state received the photos was not found."
+        evidence:
+          - {field: stage, source: S-MAS-003, passage: "Imagery was collected on 14 days, from 3/18/2025 to 4/23/2025"}
+  - id: ma-2027-statewide-imagery
+    title: Massachusetts statewide aerial photos and lidar, from spring 2027
+    buyer: org-ma-eotss
+    product_category: imagery_and_lidar
+    product_description: "Statewide 15-centimeter (6-inch) photos in spring 2027, with sharper photos, summer photos and lidar as options"
+    area_value: 8835
+    area_unit: square miles (whole flight area, which runs past the state line)
+    area_source: S-MAS-005
+    service_areas: {full: [ma-state], source: S-MAS-005}
+    notes: "The state's transportation department, State 911 Department and map office are paying for the first flight. No price is in the bid papers, and the signed contract was not found (lead L-036)."
+    events:
+      - id: ma-2027-statewide-imagery/solicited
+        stage: solicited
+        date: 2026-04-30
+        deadline: 2026-05-28
+        identifier: RFQ-27-04833
+        parties: {buyer: org-ma-eotss}
+        notes: "Only companies already on the state's GIS contract list (ITS81, category 4) could bid."
+        evidence:
+          - {field: identifier, source: S-MAS-004, passage: "RFQ-27-04833 Massachusetts Statewide Remotely Sensed Data"}
+          - {field: event_date, source: S-MAS-004, passage: "Available Date : 04/30/2026"}
+          - {field: deadline, source: S-MAS-004, passage: "Bid Opening Date: 05/28/2026"}
+          - {field: stage, source: S-MAS-005, passage: "Initially, this aerial imagery will be collected in spring 2027"}
+      - id: ma-2027-statewide-imagery/awarded
+        stage: awarded
+        date: 2026-07-20
+        identifier: RFQ-27-04833
+        parties: {buyer: org-ma-eotss, vendor: org-nv5}
+        notes: "NV5 Geospatial was named the apparent successful bidder. The notice says this is not yet a contract, and gives no price."
+        evidence:
+          - {field: vendor, source: S-MAS-006, passage: "NV5 Geospatial, Inc."}
+          - {field: event_date, source: S-MAS-006, passage: "7/20/2026"}
+          - {field: stage, source: S-MAS-006, passage: "Nothing in this notice entitles the named bidder(s) to a contract with the Commonwealth"}
+  - id: ma-ago-nearmap
+    title: Massachusetts Attorney General's Office Nearmap payments
+    buyer: org-ma-ago
+    product_category: other
+    product_description: "Payments to Nearmap, a company that sells access to aerial photos"
+    notes: "Known only from the state ledger: $25,000 in August 2025 and $10,100 in August 2026, both from a clean water and air enforcement account. The ledger does not say what each payment covers or for how long."
+    events: []

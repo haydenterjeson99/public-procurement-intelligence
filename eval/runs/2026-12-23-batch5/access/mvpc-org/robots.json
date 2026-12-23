@@ -1,0 +1,7 @@
+{
+ "https://mvpc.org": {
+  "status": 200,
+  "text": "User-agent: *\r\nDisallow: /\r\n\r\nSitemap: https://mvpc.org/sitemap.xml",
+  "read": "2026-12-23"
+ }
+}

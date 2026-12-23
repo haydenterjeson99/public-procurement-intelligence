@@ -1,0 +1,23 @@
+# S-WCG-001: WestCOG projects page: Regional GIS Initiative, eval/runs/2026-12-23-batch5/westcog/raw/6e09d69c6156298b.html
+https://gis.westcog.org/
+Imagery Viewing.
+2019, 2018, 2016, 2012, and 1990
+imagery available for viewing.
+Updated Regularly.
+Regional GIS Initiative
+Initial Grant Award
+In 2012, WestCOG’s predecessor, SWRPA, received Regional Performance Incentive Program (RPIP) funds to develop a regional GIS program to develop a regional GIS Program which would host extensive data resources such as imagery, lidar, contours, and planimetric data. With consolidation of the State’s planning regions, the project was extended to the entire Western Connecticut Planning Region, and was expanded to cover additional tasks (in the areas of property assessment and records).
+GIS Data Acquisition
+Flight Data for Southern Towns:
+The project launched in 2014 when the vendor, Kucera, was selected to generate:
+High resolution imagery (3”)
+Oblique Imagery
+Lidar, Elevation Data
+Planimetrics
+This data collected was known as the 2014 Kucera Flight Data.
+Flight Data for Northern Towns:
+RPIP funds were utilized to develop planimetrics data for the 10 northern towns in the WestCOG Planning Region. This effort was performed in 2016 using data from a state flyover performed in 2016.
+Planimetrics Update for Developing Areas:
+In areas with high development activity (Stamford, Norwalk, and along Route 1), remaining grant funds were used to update planimetrics data to match 2016 state flight data. This work was completed by Sanborn in 2018.
+Axiomatic Reports
+Axiomatic, in partnership with WestCOG and its members, conducted a study of opportunities for regional cooperation in property assessment and records, including the viability of a regionalized Real Property Computer Assisted Mass Appraisal (CAMA) system.

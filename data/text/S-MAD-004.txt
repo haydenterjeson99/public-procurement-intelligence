@@ -1,0 +1,54 @@
+# S-MAD-004: 2022 adopted budget, eval/runs/2026-12-23-batch5/madison/raw/b7d711173bc95147.pdf
+----- [PDF page 163, layout text] -----
+                                                                                              Page: 149/195               12/7/2021
+
+MADISON COUNTY
+                                                                           2021            2022             2022                2022
+2022 Adopted Budget                                                       Modified      Department        Tentative            Adopted
+                                                    2020 Actual            Budget        Request           Budget              Budget
+A802080 - PLANNING
+  A802080 421890 - AQUATIC VEG HARVSTNG LAKE                $0.00        ($4,000.00)     ($4,000.00)      ($4,000.00)          ($4,000.00)
+  ASSN
+  A802080 426520 - SALE OF FOREST PRODUCTS                  $0.00        ($5,000.00)     ($5,000.00)      ($5,000.00)          ($5,000.00)
+  A802080 427061 - DONATIONS BUY MADISON                    $0.00             $0.00            $0.00             $0.00                $0.00
+  COUNTY
+  A802080 427063 - OEC WORKING GROUP DONATION               $0.00        ($1,042.00)     ($1,042.00)      ($1,042.00)          ($1,042.00)
+  A802080 427700 - OTHER UNCLASSIFIED REVENUE               $0.00             $0.00            $0.00             $0.00                $0.00
+  A802080 427720 - PZI TRAINING/ BANQUET                    $0.00             $0.00      ($4,800.00)      ($4,800.00)          ($4,800.00)
+  A802080 428051 - IR PLAN/HUD MICROENTERPR                 $0.00             $0.00            $0.00             $0.00                $0.00
+  ADMIN
+  A802080 428052 - IR PLAN/WIA                       ($43,600.00)       ($40,000.00)    ($40,000.00)     ($40,000.00)         ($40,000.00)
+  A802080 428053 - IR PLAN/HUD REVOLVING LOAN        ($10,000.00)       ($10,000.00)    ($10,000.00)     ($10,000.00)         ($10,000.00)
+  ADM
+  A802080 428054 - IR PLAN/AQUATIC VEGETATION         ($5,000.00)        ($5,000.00)     ($5,000.00)      ($5,000.00)          ($5,000.00)
+  ADM
+  A802080 428055 - IR PLAN/AQUATIC VEG                ($9,629.99)             $0.00            $0.00             $0.00                $0.00
+  HARVESTING
+  A802080 428057 - IR PLAN/FTHB ADMINISTRATION              $0.00             $0.00            $0.00             $0.00                $0.00
+  A802080 439100 - SA WATER QUAL COORDINATNG                $0.00             $0.00            $0.00             $0.00                $0.00
+  COMM
+  A802080 439120 - SA AG & FARMLAND GRANT            ($12,600.00)             $0.00            $0.00             $0.00                $0.00
+  A802080 439130 - SA CONSERVATION                          $0.00             $0.00            $0.00             $0.00                $0.00
+  A802080 439890 - SA OEC WATERFRONT REVITAL         ($17,371.15)       ($13,744.00)           $0.00             $0.00                $0.00
+  A802080 439891 - SA REIMAGINE THE CANALS           ($50,819.70)    ($1,422,311.00)           $0.00             $0.00                $0.00
+  A802080 439892 - SA OEC SIGNAGE                           $0.00             $0.00            $0.00             $0.00                $0.00
+  A802080 439896 - SA OLD ERIE CANAL BOAT LAUNCH            $0.00             $0.00            $0.00             $0.00                $0.00
+  A802080 450328 - TSF FROM CD FUND                  ($14,800.00)             $0.00            $0.00             $0.00                $0.00
+           TOTAL REVENUE                           ($163,820.84)    ($1,501,097.00)    ($69,842.00)    ($69,842.00)          ($69,842.00)
+  A802080 511000 - PERSONAL SERVICES FULL TIME        $363,081.90       $372,098.00      $385,886.00     $385,886.00           $385,886.00
+  A802080 512000 - PERSONAL SERVICES GRANTS                 $0.00             $0.00            $0.00             $0.00                $0.00
+  A802080 513000 - PERSONAL SERVICES PART TIME              $0.00         $4,000.00        $4,000.00          $4,000.00          $4,000.00
+  A802080 514000 - OVERTIME                                 $0.00             $0.00            $0.00             $0.00                $0.00
+  A802080 515000 - SEVERANCE                                $0.00             $0.00            $0.00             $0.00                $0.00
+  A802080 516000 - SUPPLEMENTAL PAY                         $0.00             $0.00            $0.00             $0.00                $0.00
+  A802080 529010 - PICTOMETRY                               $0.00             $0.00            $0.00             $0.00                $0.00
+  A802080 540010 - DUES & MEMBERSHIPS                    $100.00            $500.00         $500.00            $500.00            $500.00
+  A802080 540050 - BOOKS & PERIODICALS                      $0.00           $150.00         $150.00            $150.00            $150.00
+  A802080 540102 - COMPUTER SOFTWARE                    $2,908.00         $5,000.00        $5,000.00          $5,000.00          $5,000.00
+  A802080 540128 - PICTOMETRY                          $67,133.98        $67,134.00       $67,134.00      $67,134.00            $67,134.00
+  A802080 540243 - AG & FARMLAND GRANT EXPENSE              $0.00             $0.00            $0.00             $0.00                $0.00
+  A802080 540360 - MAPS & SUPPLIES                        $48.00            $500.00         $500.00            $500.00            $500.00
+  A802080 540405 - BUY LOCAL CAMPAIGN EXPENSE          $40,000.00        $40,000.00       $40,000.00      $40,000.00            $40,000.00
+  A802080 540420 - FOREST MANAGEMENT EXPENS                 $0.00           $300.00         $300.00            $300.00            $300.00
+  A802080 540940 - PZI TRAINING/BANQUET EXP                 $0.00         $1,000.00        $5,800.00          $5,800.00          $5,800.00
+

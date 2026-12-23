@@ -1,0 +1,92 @@
+{
+ "https://www.commbuys.com": {
+  "status": 200,
+  "text": "# Don't allow web crawlers to index Craft\nUser-agent: *\nDisallow: /craft\n",
+  "read": "2026-12-23"
+ },
+ "https://cthru.data.socrata.com": {
+  "status": 200,
+  "text": "Sitemap: https://sa-socrata-sitemaps-us-east-1-fedramp-prod.s3.us-east-1.amazonaws.com/sitemaps/sitemap-cthru.data.socrata.com.xml\n\n\nUser-agent: *\nCrawl-delay: 1\n\n\n\nDisallow: /browse?*&category=\nDisallow: /browse?*&federation_filter=\nDisallow: /browse?*&limitTo=\nDisallow: /browse?*&q=\nDisallow: /browse?*&sortBy=\nDisallow: /browse?*&tags=\nDisallow: /browse?*&view_type=\nDisallow: /browse/*?*&category=\nDisallow: /browse/*?*&federation_filter=\nDisallow: /browse/*?*&limitTo=\nDisallow: /browse/*?*&q=\nDisallow: /browse/*?*&sortBy=\nDisallow: /browse/*?*&tags=\nDisallow: /browse/*?*&view_type=\nDisallow: /*/browse?*&category=\nDisallow: /*/browse?*&federation_filter=\nDisallow: /*/browse?*&limitTo=\nDisallow: /*/browse?*&q=\nDisallow: /*/browse?*&sortBy=\nDisallow: /*/browse?*&tags=\nDisallow: /*/browse?*&view_type=\nDisallow: /page/*?*&category=\nDisallow: /page/*?*&federation_filter=\nDisallow: /page/*?*&limitTo=\nDisallow: /page/*?*&q=\nDisallow: /page/*?*&sortBy=\nDisallow: /page/*?*&tags=\nDisallow: /page/*?*&view_type=\nDisallow: /catalog/*?*&category=\nDisallow: /catalog/*?*&federation_filter=\nDisallow: /catalog/*?*&limitTo=\nDisallow: /catalog/*?*&q=\nDisallow: /catalog/*?*&sortBy=\nDisallow: /catalog/*?*&tags=\nDisallow: /catalog/*?*&view_type=\nDisallow: /facet/*?*&category=\nDisallow: /facet/*?*&federation_filter=\nDisallow: /facet/*?*&limitTo=\nDisallow: /facet/*?*&q=\nDisallow: /facet/*?*&sortBy=\nDisallow: /facet/*?*&tags=\nDisallow: /facet/*?*&view_type=\n\nDisallow: */alt$\nDisallow: */alt?\nDisallow: */edit$\nDisallow: /*/*/*/widget_preview\nDisallow: /OData.svc/\nDisallow: /api/odata/\nDisallow: /browse/embed\nDisallow: /login\nDisallow: /reset_password/\nDisallow: /tiles/\nDisallow: /views/INLINE/rows.json?*method=clustered2*\nDisallow: /api/collocate*\n\n",
+  "read": "2026-12-23"
+ },
+ "https://gis.massgis.state.ma.us": {
+  "status": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "text": null,
+  "read": "2026-12-23"
+ },
+ "https://massgis.maps.arcgis.com": {
+  "status": 200,
+  "text": "User-agent: *\n\nSitemap: http://static.arcgis.com/sitemap.xml\n",
+  "read": "2026-12-23"
+ },
+ "https://www.arcgis.com": {
+  "status": 200,
+  "text": "User-agent: *\n\nSitemap: http://static.arcgis.com/sitemap.xml\n",
+  "read": "2026-12-23"
+ },
+ "https://malegislature.gov": {
+  "status": 200,
+  "text": "User-agent: *\r\nDisallow: \r\n",
+  "read": "2026-12-23"
+ },
+ "https://budget.digital.mass.gov": {
+  "status": 403,
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "https://www.mass.gov": {
+  "status": 403,
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "https://www.nv5.com": {
+  "status": 200,
+  "text": "Crawl-delay: 10\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nUser-agent: GPTBot\nDisallow: /visualization-studio/\n\nUser-agent: ChatGPT-User\nDisallow: /visualization-studio/\n\nUser-agent: CCBot\nDisallow: /visualization-studio/\n\nUser-agent: Google-Extended\nDisallow: /visualization-studio/\n\nUser-agent: ClaudeBot\nDisallow: /visualization-studio/\n\nUser-agent: anthropic-ai\nDisallow: /visualization-studio/\n\nUser-agent: Bytespider\nDisallow: /visualization-studio/\n\nUser-agent: Amazonbot\nDisallow: /visualization-studio/\n\nUser-agent: Applebot-Extended\nDisallow: /visualization-studio/\n\nUser-agent: cohere-ai\nDisallow: /visualization-studio/\n\nSitemap: https://www.nv5.com/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+  "read": "2026-12-23"
+ },
+ "https://www.statewidecontractuserguide.mass.gov": {
+  "status": 404,
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "https://www.businesswire.com": {
+  "status": "The read operation timed out",
+  "text": null,
+  "read": "2026-12-23"
+ },
+ "https://docs.digital.mass.gov": {
+  "status": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "text": null,
+  "read": "2026-12-23"
+ },
+ "https://pubs.usgs.gov": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /archive/\n",
+  "read": "2026-12-23"
+ },
+ "https://lists.openstreetmap.org": {
+  "status": 403,
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "https://www.bidnetdirect.com": {
+  "status": 200,
+  "text": "# ==========================================================\r\n# METS Procurement Platform - robots.txt\r\n# Portal: BND / BidNet Direct (US)  -  portal code SSC\r\n# Deploy to: cms-portals/SSC/cms/public/robots/robots.txt\r\n#            (and an identical copy at robots.https.txt)\r\n# ==========================================================\r\n\r\n# Default policy: all well-behaved crawlers\r\nUser-agent: *\r\n\r\n# --- Authenticated areas (blocked) ---\r\nDisallow: /private/\r\nDisallow: /favorites\r\n\r\n# --- Public pages that are NOT indexable ---\r\n# Registration, authentication, and service flows are transactional,\r\n# not content - crawling them wastes budget and can trigger side effects.\r\nDisallow: /public/registration/\r\nDisallow: /public/authentication/\r\nDisallow: /public/info\r\nDisallow: /public/supplier/services/\r\nDisallow: /public/monitoring\r\nDisallow: /public/sendgrid/\r\nDisallow: /public/dev-tools/\r\n\r\n# --- Developer / internal tooling (blocked) ---\r\nDisallow: /dev-tools/\r\n\r\n# --- SOAP web services (blocked) ---\r\nDisallow: /ws/\r\n\r\n# --- Bundled static assets (blocked from crawl, not from rendering) ---\r\n# JAWR-bundled resources have cache-busting hashes; crawling them wastes budget.\r\nDisallow: /jawr/\r\n\r\n# --- Login / session management ---\r\nDisallow: /login\r\nDisallow: /logout\r\nDisallow: /saml/\r\n\r\n# --- Query-string traps ---\r\n# Prevent crawlers from following search facet permutations that\r\n# produce near-duplicate pages (common in procurement search UIs).\r\nDisallow: /*?*sort=\r\nDisallow: /*?*page=\r\nDisallow: /*?*pageSize=\r\nDisallow: /*?*jsessionid=\r\n\r\n# --- Crawl rate ---\r\n# Procurement sites can have expensive search pages; throttle politely.\r\n# (Respected by Bing; Googlebot uses Search Console instead.)\r\nCrawl-delay: 5\r\n\r\n# --- Sitemap ---\r\nSitemap: https://www.bidnetdirect.com/sitemap.xml\r\n\r\n# ==========================================================\r\n# Aggressive crawlers / AI scrapers - block entirely\r\n# ==========================================================\r\n\r\nUser-agent: GPTBot\r\nDisallow: /\r\n\r\nUser-agent: ChatGPT-User\r\nDisallow: /\r\n\r\nUser-agent: OAI-SearchBot\r\nDisallow: /\r\n\r\nUser-agent: CCBot\r\nDisallow: /\r\n\r\nUser-agent: anthropic-ai\r\nDisallow: /\r\n\r\nUser-agent: ClaudeBot\r\nDisallow: /\r\n\r\nUser-agent: Claude-Web\r\nDisallow: /\r\n\r\nUser-agent: Google-Extended\r\nDisallow: /\r\n\r\nUser-agent: PerplexityBot\r\nDisallow: /\r\n\r\nUser-agent: Bytespider\r\nDisallow: /\r\n\r\nUser-agent: AhrefsBot\r\nDisallow: /\r\n\r\nUser-agent: SemrushBot\r\nDisallow: /\r\n\r\nUser-agent: MJ12bot\r\nDisallow: /\r\n\r\nUser-agent: DotBot\r\nDisallow: /\r\n",
+  "read": "2026-12-23"
+ },
+ "https://archives.lib.state.ma.us": {
+  "status": 200,
+  "text": "# The URL to the DSpace sitemaps\n# XML sitemap is listed first as it is preferred by most search engines\nSitemap: https://archives.lib.state.ma.us/sitemap_index.xml\nSitemap: https://archives.lib.state.ma.us/sitemap_index.html\n\n##########################\n# Default Access Group\n# (NOTE: blank lines are not allowable in a group record)\n##########################\nUser-agent: *\n# Disable access to Discovery search and filters; admin pages; processes; submission; workspace; workflow & profile page\nDisallow: /search\nDisallow: /admin/*\nDisallow: /processes\nDisallow: /submit\nDisallow: /workspaceitems\nDisallow: /profile\nDisallow: /workflowitems\n# Crawlers should be able to access the main entity page, but not the individual tabs\nDisallow: /entities/*/*/*\n# Crawlers should be able to access entity pages, but not the facet search links present on entity pages\nDisallow: /entities/*/*/*?*\n\n# Optionally uncomment the following line ONLY if sitemaps are working\n# and you have verified that your site is being indexed correctly.\nDisallow: /browse/*\n#\n# If you have configured DSpace (Solr-based) Statistics to be publicly\n# accessible, then you may not want this content to be indexed\nDisallow: /statistics\n#\n# You also may wish to disallow access to the following paths, in order\n# to stop web spiders from accessing user-based content\nDisallow: /feedback\nDisallow: /forgot\nDisallow: /login\nDisallow: /register\n\nDisallow: /server/opensearch\n\n##############################\n# Section for misbehaving bots\n# The following directives to block specific robots were borrowed from Wikipedia's robots.txt\n##############################\n\n# advertising-related bots:\nUser-agent: Mediapartners-Google*\nDisallow: /\n\n# Crawlers that are kind enough to obey, but which we'd rather not have\n# unless they're feeding search engines.\nUser-agent: UbiCrawler\nDisallow: /\n\nUser-agent: DOC\nDisallow: /\n\nUser-agent: Zao\nDisallow: /\n\n# Some bots are known to be trouble, particularly those designed to copy\n# entire sites. Please obey robots.txt.\nUser-agent: sitecheck.internetseer.com\nDisallow: /\n\nUser-agent: Zealbot\nDisallow: /\n\nUser-agent: MSIECrawler\nDisallow: /\n\nUser-agent: SiteSnagger\nDisallow: /\n\nUser-agent: WebStripper\nDisallow: /\n\nUser-agent: WebCopier\nDisallow: /\n\nUser-agent: Fetch\nDisallow: /\n\nUser-agent: Offline Explorer\nDisallow: /\n\nUser-agent: Teleport\nDisallow: /\n\nUser-agent: TeleportPro\nDisallow: /\n\nUser-agent: WebZIP\nDisallow: /\n\nUser-agent: linko\nDisallow: /\n\nUser-agent: HTTrack\nDisallow: /\n\nUser-agent: Microsoft.URL.Control\nDisallow: /\n\nUser-agent: Xenu\nDisallow: /\n\nUser-agent: larbin\nDisallow: /\n\nUser-agent: libwww\nDisallow: /\n\nUser-agent: ZyBORG\nDisallow: /\n\nUser-agent: Download Ninja\nDisallow: /\n\n# Misbehaving: requests much too fast:\nUser-agent: fast\nDisallow: /\n\n#\n# If your DSpace is going down because of someone using recursive wget,\n# you can activate the following rule.\n#\n# If your own faculty is bringing down your dspace with recursive wget,\n# you can advise them to use the --wait option to set the delay between hits.\n#\n#User-agent: wget\n#Disallow: /\n\n#\n# The 'grub' distributed client has been *very* poorly behaved.\n#\nUser-agent: grub-client\nDisallow: /\n\n#\n# Doesn't follow robots.txt anyway, but...\n#\nUser-agent: k2spider\nDisallow: /\n\n#\n# Hits many times per second, not acceptable\n# http://www.nameprotect.com/botinfo.html\nUser-agent: NPBot\nDisallow: /\n\n# A capture bot, downloads gazillions of pages with no public benefit\n# http://www.webreaper.net/\nUser-agent: WebReaper\nDisallow: /\n",
+  "read": "2026-12-23"
+ },
+ "https://cf003.cdn.4science.cloud": {
+  "status": 403,
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "https://www.highergov.com": {
+  "status": 200,
+  "text": "\nUser-agent: * \nDisallow: /api/result_counter/\nDisallow: /sl/people/\nDisallow: /sl/contract/\nDisallow: /sl/contract-forecast/\nDisallow: /sl/document/\nDisallow: /document/\nAllow: /document/$\nAllow: /document/*industry\nAllow: /document/*conference\nAllow: /document/*sow\nAllow: /document/*rfp\nAllow: /document/*statement*of*work\nAllow: /document/*solicitation\nAllow: /document/*sources*sought\nAllow: /document/*pws\nAllow: /document/*forecast\nAllow: /document/*presentation\nAllow: /document/*nofo\nAllow: /document/*fundopp\nAllow: /document/*foa-\nAllow: /document/*funding*opportunity\nDisallow: /dibbs-opportunity/\nDisallow: /subgrant/\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: Yandex\nDisallow: /\n\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: SemrushBot\nDisallow: /\n\nUser-agent: AhrefsBot\nDisallow: /\n\nUser-agent: DataForSeoBot\nDisallow: /\n\nUser-agent: Neevabot\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: SERankingBacklinksBot\nDisallow: /\n\n\n\nSitemap: https://www.highergov.com/sitemaps/contract-announcement/index.xml\nSitemap: https://www.highergov.com/sitemaps/idv-announcement/index.xml\nSitemap: https://www.highergov.com/sitemaps/contract_sbir/index.xml\nSitemap: https://www.highergov.com/sitemaps/grant_sbir/index.xml\nSitemap: https://www.highergov.com/sitemaps/psc/index.xml\nSitemap: https://www.highergov.com/sitemaps/naics/index.xml\nSitemap: https://www.highergov.com/sitemaps/nsn/index.xml\nSitemap: https://www.highergov.com/sitemaps/dibbs-reports/index.xml\nSitemap: https://www.highergov.com/sitemaps/vehicle/index.xml\nSitemap: https://www.highergov.com/sitemaps/agency/index.xml\nSitemap: https://www.highergov.com/sitemaps/it-program/index.xml\nSitemap: https://www.highergov.com/sitemaps/defense-program/index.xml\nSitemap: https://www.highergov.com/sitemaps/assistance/index.xml\nSitemap: https://www.highergov.com/sitemaps/awardee_sb/index.xml\nSitemap: https://www.highergov.com/sitemaps/awardee/index.xml\nSitemap: https://www.highergov.com/sitemaps/awardee-new/index.xml\nSitemap: https://www.highergov.com/sitemaps/people/index.xml\nSitemap: https://www.highergov.com/sitemaps/contract-subs/index.xml\nSitemap: https://www.highergov.com/sitemaps/contract-lg/index.xml\nSitemap: https://www.highergov.com/sitemaps/contract-new/index.xml\nSitemap: https://www.highergov.com/sitemaps/grant-lg/index.xml\nSitemap: https://www.highergov.com/sitemaps/idv-mas/index.xml\nSitemap: https://www.highergov.com/sitemaps/idv-lg/index.xml\nSitemap: https://www.highergov.com/sitemaps/idv-new/index.xml\nSitemap: https://www.highergov.com/sitemaps/grant-opportunity/index.xml\nSitemap: https://www.highergov.com/sitemaps/grant-title/index.xml\nSitemap: https://www.highergov.com/sitemaps/sled/index.xml\nSitemap: https://www.highergov.com/sitemaps/sled_low/index.xml\nSitemap: https://www.highergov.com/sitemaps/contract-opportunity-new/index.xml\nSitemap: https://www.highergov.com/sitemaps/contract-opportunity-foia/index.xml\nSitemap: https://www.highergov.com/sitemaps/contract-opportunity-major/index.xml\nSitemap: https://www.highergov.com/sitemaps/contract-opportunity-today/index.xml\nSitemap: https://www.highergov.com/sitemaps/contract-opportunity-dla/index.xml\nSitemap: https://www.highergov.com/sitemaps/sl/contract-opportunities/index.xml\nSitemap: https://www.highergov.com/sitemaps/sl/agency/index.xml\nSitemap: https://www.highergov.com/sitemaps/contract-forecast/index.xml\nSitemap: https://www.highergov.com/sitemaps/news/index.xml\nSitemap: https://www.highergov.com/sitemaps/budget/index.xml\nSitemap: https://www.highergov.com/sitemaps/contract-opportunity-award/index.xml\n\n\n\n",
+  "read": "2026-12-23"
+ }
+}

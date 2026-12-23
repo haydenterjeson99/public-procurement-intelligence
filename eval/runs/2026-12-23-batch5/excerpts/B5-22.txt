@@ -1,0 +1,62 @@
+# B5-22: Western Connecticut Council of Governments, Connecticut, eval/runs/2026-12-23-batch5/westcog/raw/246ba328ae50b43d.pdf
+# 59 of 250 lines kept
+----- [excerpt from line 167] -----
+    -- Reminder to meet with department heads and key staff to discuss recommendations  
+    -- Reminder to communicate with respective Local Prevention Councils and Regional Action 
+Councils  
+ 
+GOALS FOR MUNICIPAL LEADERS 
+Reduce barriers within municipality to enable a more coordinated response between town 
+departments, with an emphasis on data sharing and communication. More presence at anti -
+drug abuse events. Legislative advocacy at the State level. 
+ 
+ACTION BY MUNICIPAL LEADERS 
+1. Facilitate discussions with department heads and key staff after Updates are published.  
+2. Directly support and empower the activities of your local prevention council and  
+     regional action council. 
+3. Legislative advocacy at the state for bills identified by the Drug Task Force.  
+4. Include drugs issues within the annual State of the Town address.  
+ 
+ACTION BY WESTCOG 
+1. Continue to enable staff to facilitate meetings and communications.  
+2. Schedule Task Force representatives as speakers at WestCOG meetings. 
+3. Use recommendations from Task Force to update the legislative agenda.  
+ 
+There was then a considerable discussion of aspects of the drug crisis. Andrea Rynn of 
+the Western CT Health Network participated in the discussion. 
+ 
+Regional GIS Update : Senior GIS Manager Carl Zimmerman presented on this topic. 
+Long awaited planimetric data, photo imagery and topography for the eight southern 
+municipalities have now been fully received from vendors.  
+ 
+A milestone for the Council, these communities now have a complete set of high 
+resolution imagery, one-foot contour topography, and extremely precise planimetric 
+features including roads, buildings, tree lines, sidewalks, etc., he said.  
+ 
+As for the ten northern WestCOG municipalities, the GIS staff is conducti ng quality 
+control and assessment reviews of draft imagery and topography. The thirty photo tiles 
+that did not conform to specifications were recently re-flown by the vendor. Curtis 
+Reed expressed his enthusiasm for GIS products being developed as they pertain to 
+Bridgewater. 
+ 
+On other GIS services Mr. Zimmerman reported that Stamford is being assisted with 
+MS4 stormwater analysis. And that a preliminary version of Web  GIS service will be 
+operational w ithin a few months.  Francis Pickering added that GI S capabilities are 
+being organized to assist the success of municipal applications submitted thru the 
+CTDOT Local Road Accident Reduction Program. 
+ 
+Regional Internet Technology Coordination :  Director Pickering cited his recent one 
+on one meetings with members regarding their regional service ideas, and that 
+regional leadership for municipal IT development was rated favorably.  
+ 
+Michael Pollard stated that students in the internet security spec ialty at WCSU could 
+be an asset  to the region . There was other discussion with members favoring 
+development of this service concept. 
+ 
+Summer Intern: Director Pickering stated that volunteer intern Soumya Sudhakar will 
+be joining the staff for the summer. She is a sophomore in Mechanical and Aerospace 
+Engineering at Princeton University, with minors in Environmental Policy and Urban 
+Studies. Ms. Sudhakar was valedictorian at her high school in Warren, NJ and has won 
+numerous awards. 
+ 
+DISCUSSION ITEMS

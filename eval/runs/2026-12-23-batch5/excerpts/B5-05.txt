@@ -1,0 +1,143 @@
+# B5-05: Cattaraugus County, eval/runs/2026-12-23-batch5/cattaraugus/raw/767f3a6d2223065b.pdf
+# 138 of 1978 lines kept
+----- [excerpt from line 1024] -----
+of which expired December 31, 2025, and 
+  WHEREAS, the County Department of Community Services is desirous of continuing the 
+placement of a social worker in the Gowanda Central School District, and 
+  WHEREAS, a contract is necessary with the Gowanda Central School District to outline the 
+mental health services to be provided by the County's mental health clinician, at no cost to the County, 
+and 
+  WHEREAS, the Gowanda Central School District shall provide an office, a family meeting 
+room, a phone line and furniture, as well as a family support staff to work in conjunction with the County 
+staff to meet the needs of families, and special equipment for the County's mental health clinician at no 
+cost to the County, now, therefore, be it 
+  RESOLVED, that the Chair of the Legislature be, and hereby is, authorized and directed to 
+execute a contract, between the Cattaraugus County Community Services Board and the Gowanda Central 
+School District, to signify the County's approval, for the provision of the above -described services, for a 
+term commencing January 1, 2026 and terminating December 31, 2026, according to the above-described 
+terms. 
+ 
+ Approved by 7 members of the Finance Committee and 4 members of the Human Services 
+Committee. 
+ 
+ Adopted February 25, 2026 by voice vote. 
+ 
+ 
+ACT NO. 92-2026 by Mr. Boberg and Mrs. Hunt 
+ 
+AUTHORIZING THE CHAIR TO EXECUTE CONTRACT WITH 
+ SCHNEIDER GEOSPATIAL, LLC FOR 
+BEACON PORTAL SUPPORT AND OTHER GIS-BASED SOFTWARE SOLUTIONS 
+ 
+Pursuant to Section 1532 of the Real Property Tax Law and 
+Section 450 of the County Law. 
+ 
+  WHEREAS, the County Office of Real Property Tax Services is in need of updating their 
+web-based delivery of real property information through the use of a new portal that will feature land 
+assessment, taxation, CAMA, and digital map data utilizing existing real estate and GIS datasets, and 
+98 PROCEEDINGS OF THE BOARD OF LEGISLATORS 
+ 
+  WHEREAS, Schneider Geospatial, LLC, 8901 Otis Avenue, Suite 300, Indianapolis, Indiana 
+46216, has agreed to provide the aforementioned services and to migrate the County’s existing Image 
+Mate Online (IMO) portal to the Beacon Portal, and 
+  WHEREAS, the Beacon Portal will offer additional optional components including account 
+management, comparable search, comparable search results export, comp report generator, document 
+access, forms and a custom module/to be developed, and 
+  WHEREAS, Schneider Geospatial, LLC, will setup and then provide annual hosting and 
+maintenance of the Beacon Portal for a three (3) year term, in an amount not to exceed $120,886.00, to 
+be paid as invoiced, and 
+  WHEREAS, sufficient funds are included in the budg et to cover the costs of the 
+aforementioned services, now, therefore, be it 
+  RESOLVED, that the Chair of the Legislature be, and hereby is, authorized and directed to 
+execute a contract, on behalf of Cattaraugus County, with Schneider Geospatial, LLC, for the provision of 
+the above-described portal and GIS-based software solutions, for a term commencing January 1, 2026 and 
+terminating December 31, 2028, according to the above-described terms. 
+ 
+ Approved by 7 members of the Finance Committee and 3 members of the County Operations/  
+Public Safety Committee. 
+ 
+ Adopted February 25, 2026 by voice vote. 
+ 
+ 
+ACT NO. 93-2026 by Mr. Boberg and Mrs. Hunt 
+ 
+AUTHORIZING THE CHAIR TO EXECUTE CONTRACT WITH 
+ENVIRONMENTAL SYSTEMS RESEARCH INSTITUTE, INC. 
+ FOR SMALL MUNICIPAL AND COUNTY GOVERNMENT  
+ENTERPRISE LICENSE AGREEMENT PROGRAM 
+ 
+Pursuant to Section 450 of the County Law. 
+ 
+  WHEREAS, Act 297 -2023 authorized a contract with Environmental Systems Research 
+Institute, Inc. (ESRI), 380 New York Street, Redlands, California 92373, for the provision of GIS software 
+through the Small Municipal and County Government Enterprise License Agreement (ELA) program, the 
+term of which expires August 9, 2026, and 
+  WHEREAS, the County Office of Real Property Tax Services is de sirous of renewing the 
+County's GIS software license agreement, and 
+  WHEREAS, ESRI can provide GIS software through the Small Municipal and County 
+
+----- [excerpt from line 1106] -----
+▪ ArcGIS server-based products – ArcGIS Server Basic, Standard, Advanced; 
+ FEBRUARY 25, 2026 99 
+ 
+▪ ArcGIS Server Extensions – 3D Analyst, Net work Analyst, Spatial Analyst, Image 
+Server, Workflow Manager, ArcGIS Monitor, ArcGIS Notebook; 
+▪ ArcGIS Engine Runtime Deployments; 
+▪ ESRI Developer Account – 1 annual subscription for ESRI Developer; and 
+▪ Instructor-Led Training – 5% discount on all courses at ESRI facilities, 
+and 
+  WHEREAS, sufficient funds are included in the budget to cover the costs of the 
+aforementioned services, now, therefore, be it 
+  RESOLVED, that the Chair of the Legislature be, and hereby is, authorized and directed to 
+execute a contract, on behalf of Cattaraugus County, with Environmental Systems Research Institute, Inc. 
+(ESRI), for the provision of the above -described services, for a term commencing August 10, 2026 and 
+terminating August 9, 2029, according to the above-described terms. 
+ 
+ Approved by 7 members of the Finance Committee and 3 members of the County Operations/  
+Public Safety Committee. 
+ 
+ Adopted February 25, 2026 by voice vote. 
+ 
+ 
+ACT NO. 94-2026 by Mr. Boberg and Mrs. Hunt 
+ 
+AUTHORIZING THE CHAIR TO EXECUTE CONTRACT WITH 
+ PICTOMETRY INTERNATIONAL CORP. d/b/a EAGLEVIEW FOR  
+AERIAL PHOTOGRAPHY SOFTWARE AND SUPPORT SERVICES  
+ 
+Pursuant to Section 450 of the County Law. 
+ 
+  WHEREAS, the County Office of Real Property Tax Services is in need of aerial photography 
+software and support services, and 
+  WHEREAS, Pictometry International Corp. d/b/a Eagleview, 25 Methodist Hill Drive, 
+Rochester, New York 14623, can provide software and support services for a nine (9) year term, in an 
+amount not to exceed $368,010.00, to be paid as invoiced, and 
+  WHEREAS, sufficient funds are included in the budget to cover the costs of the 
+aforementioned services, now, therefore, be it 
+  RESOLVED, that the Chair of the Legislature be, and hereby is, authorized and directed to 
+execute a contract, on behalf of Cattaraugus County, with Pictometry International Corp. d/b/a Eagleview, 
+for the provision of the above-described software and support services, for a term commencing January 
+1, 2026 and terminating December 31, 2034, according to the above-described terms. 
+ 
+ Approved by 7 members of the Finance Committee and 3 members of the County Operations/  
+Public Safety Committee. 
+ 
+ Adopted February 25, 2026 by voice vote. 
+   
+ 
+* * * * * * 
+ 
+ 
+100 PROCEEDINGS OF THE BOARD OF LEGISLATORS 
+ 
+Mr. Helmich moved, seconded by Mr. Boberg, to waive Rule 12, pursuant to Rule 33.1, regarding 
+Act No. 95-2026 through Act No. 108-2026.  Carried. 
+ 
+ 
+* * * * * * 
+ 
+ACT NO. 95-2026 by Mrs. Andreano, Mr. Benson, Mr. Boberg, Mr. Burr, 
+Mrs. Hanson, Mr. Helmich, Mr. Higgins, Mrs. Hunt, 
+Mr. Marsh, Mr. Nagle, Mr. Parker, Ms. Schröder, 
+Mr. Smith, Mr. Stoltenberg and Mr. Teachman 
+who ask immediate consideration

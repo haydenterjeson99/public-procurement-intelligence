@@ -1,6 +1,6 @@
 # Northeast expansion: plan
 
-Written 2026-12-21. Hayden approved stages 1 and 2 on 2026-12-22, and both are built: the site opens on the region, and Connecticut is live. Stages 3 to 7 wait for approval.
+Written 2026-12-21. Hayden approved stages 1 and 2 on 2026-12-22 and stage 3 on 2026-12-23. All three are built: the site opens on the region, and Connecticut and Massachusetts are live. Stages 4 to 7 wait for approval.
 
 ## The short version
 
@@ -30,7 +30,7 @@ Limits of these numbers: a payment to an imagery company is not proof the money 
 The local buyers differ, which decides what the map shows when someone clicks a state.
 
 - Connecticut: counties have no government. The state runs one flight for everyone (spring 2023 and spring 2026, Dewberry), and towns or regional councils of governments can buy extras. Map levels: state, planning region, town.
-- Massachusetts: a state program, paid from several state accounts, with NV5 Geospatial and Sanborn as the paid vendors. Which payments bought flights still has to be confirmed. A request for quotes for spring 2027 imagery (RFQ-27-04833) is [listed on a bid site](https://www.highergov.com/sl/contract-opportunity/ma-rfq-27-04833-massachusetts-statewide-rem-66843294/), so there may be a live bid to track. Map levels: state, town.
+- Massachusetts: a state program, paid from several agencies' accounts. NV5 Geospatial's payments line up with the spring 2023 and spring 2025 flights by company, account and month; no document found prints a contract reference beside a flight, so those ties are marked as inferred. Sanborn's payments and two to NV5 from the environmental agency are leads. NV5 was named apparent successful bidder for the spring 2027 flight (RFQ-27-04833) on 2026-07-20. Map levels: state, county (for grouping only), town.
 - New Jersey: [a bid notice](https://www.bidnetdirect.com/public/supplier/solicitations/statewide/443481942443/abstract) describes a five-year statewide orthoimagery program with first flights in spring 2026. Winner and price not found. Counties are real governments with their own purchasing. Map levels: state, county, municipality.
 - Vermont: see `vermont-scope.md`.
 - Pennsylvania: the closest match to New York. A state program plus 67 counties that buy their own (a search result names Greene County with EagleView; Perry County ran an [aerial photography RFP](https://perryco.org/wp-content/uploads/2024/10/aerial-photography-rfp.pdf) in 2024). Most county research of any state here, so it comes after the cheap ones.
@@ -53,7 +53,7 @@ Each stage ends with a working site and a stop for review.
 |---|---|---|
 | 1. Region-ready | Settings file, place kinds, projection, state picker, tests. New York only | New York looks and counts exactly as before |
 | 2. Connecticut | Boundaries, payments importer, the Dewberry contract from bid to payment, first three towns or councils | Every loaded payment matches the state ledger; map live |
-| 3. Massachusetts | Same importer, NV5 and Sanborn contracts, the 2027 flight request | Same |
+| 3. Massachusetts (built 2026-12-23) | Same importer, NV5 contracts, the 2027 flight request, Boston and Cambridge | Same |
 | 4. New Jersey | Yearly totals as leads, the statewide program award, first batch of counties | Same |
 | 5. Vermont | Payments already found, boundaries, legislature testimony | Same |
 | 6. Pennsylvania | Treasury contract library, then county batches | Same |

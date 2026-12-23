@@ -1,0 +1,17 @@
+{
+ "https://seccog.org": {
+  "status": 200,
+  "text": "Crawl-delay: 10\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://secogct.gov/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+  "read": "2026-12-23"
+ },
+ "https://secogct.gov": {
+  "status": 200,
+  "text": "Crawl-delay: 10\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://secogct.gov/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+  "read": "2026-12-23"
+ },
+ "https://maps.cteco.uconn.edu": {
+  "status": 200,
+  "text": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\nDisallow: /*?s=\nDisallow: /*?*&s=",
+  "read": "2026-12-23"
+ }
+}

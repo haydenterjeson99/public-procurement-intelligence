@@ -55,12 +55,14 @@ def coverage_label(kind, cov_rows, unreviewed_top):
 
 def payment_note_ledger(con, st):
     """States whose ledger lists single payments: count and add them, per contract."""
-    paid = con.execute("""SELECT e.identifier, count(*), sum(e.amount), min(e.event_date), max(e.event_date) FROM events e
+    paid = con.execute("""SELECT e.identifier, count(*), sum(e.amount), min(e.event_date), max(e.event_date), bool_or(e.link = 'inferred') FROM events e
                           JOIN project_states s USING (project_id) WHERE e.stage = 'paid' AND s.state = ?
                           GROUP BY e.identifier ORDER BY e.identifier""", [st]).fetchall()
     if not paid:
         return "No payment record has been found."
-    found = "; ".join(f"contract {r[0]}: {r[1]} payments, ${float(r[2]):,.2f} in all, {r[3]} to {r[4]}" for r in paid)
+    found = "; ".join(f"contract {r[0]}: {r[1]} payment{'' if r[1] == 1 else 's'}, ${float(r[2]):,.2f} in all, {r[3]} to {r[4]}" for r in paid)
+    if any(r[5] for r in paid):
+        found += "; a contract is tied to a flight by company, accounts and dates where no document names both"
     return (f"Payment records found in the state's own ledger ({found}). Every other amount is an estimate, "
             "authorization or contract amount, as labeled.")
 
@@ -70,12 +72,14 @@ def payment_note(con):
                           JOIN projects p USING (project_id) JOIN organizations o ON o.org_id = p.buyer_org_id
                           JOIN project_states s USING (project_id)
                           WHERE e.stage = 'paid' AND s.state = 'ny' ORDER BY e.identifier""").fetchall()
-    local = [r for r in paid if r[3] != "NYS Office of Information Technology Services"]
     if not paid:
         return "No payment record has been found. Amounts are estimates, authorizations or contract ceilings as labeled, never payments."
-    found = "; ".join(f"{r[0]}: ${float(r[1]):,.2f} paid to date as of {r[2]}" for r in paid)
-    return (f"Payment records found: the state's cumulative payments on its imagery contracts ({found}, Open Book). "
-            + ("" if local else "No payment by a county or city has been found. ")
+    its = "NYS Office of Information Technology Services"
+    state = "; ".join(f"{r[0]}: ${float(r[1]):,.2f} paid to date as of {r[2]}" for r in paid if r[3] == its)
+    local = sorted({r[3] for r in paid if r[3] != its})
+    return (f"Payment records found: the state's cumulative payments on its imagery contracts ({state}, Open Book). "
+            + (f"Spending records were also found for {' and '.join(local)}, from their own budget or finance reports. " if local
+               else "No payment by a county or city has been found. ")
             + "Every other amount is an estimate, authorization or contract ceiling, as labeled.")
 
 
@@ -92,7 +96,7 @@ TABLE_NOTES = {
     "leads": "Questions the records raise that are not answered yet.",
     "searches": "Every search run, including the ones that found nothing.",
     "project_service_areas": "The places a purchase covers, kept apart from who paid.",
-    "jurisdictions": "Every county, city, town and village in New York and every planning region, town, city and borough in Connecticut, from public boundary files.",
+    "jurisdictions": "Every county, city, town and village in New York every planning region, town, city and borough in Connecticut, and every county, city and town in Massachusetts, from public boundary files.",
     "jurisdiction_within": "Which towns and counties each place lies in.",
     "merges": "Records folded into another record (the only way an ID leaves the live tables), with the reason.",
 }

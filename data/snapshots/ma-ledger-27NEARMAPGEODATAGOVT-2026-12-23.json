@@ -1,0 +1,29 @@
+[
+ {
+  "base_id": "202700000108120",
+  "budget_fiscal_year": "2027",
+  "fiscal_period": "2",
+  "date": "2026-08-10T00:00:00.000",
+  "cabinet_secretariat": "ATTORNEY GENERAL",
+  "department": "ATTORNEY GENERAL OFFICE (AGO)",
+  "appropriation_type": "(1RN) RETAINED REVENUE/NON-SUBSIDIARIZED",
+  "appropriation_name": "(08100016) CLEAN WATER AND AIR ENFORCEMENT RETAINED REVENUE",
+  "object_class": "(UU) IT NON-PAYROLL EXPENSES",
+  "object_code": "(U12) INFORMATION TECH (IT) CLOUD SERVICES",
+  "encumbrance_id": "(CT) 27NEARMAPGEODATAGOVT",
+  "zip_code": "84043",
+  "amount": "10100.00",
+  "fund": "GENERAL FUND",
+  "fund_code": "0010",
+  "appropriation_code": "08100016",
+  "object": "U12",
+  "department_code": "AGO",
+  "vendor": "NEARMAP US, INC",
+  "vendor_id": "UNASSIGNED",
+  "payment_id": "08102600000000011919",
+  "payment_method": "AD",
+  "state": "UT",
+  "city": "LEHI",
+  "create_date": "2026-11-30T16:13:26.000"
+ }
+]

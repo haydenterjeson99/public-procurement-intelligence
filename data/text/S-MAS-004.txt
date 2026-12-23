@@ -1,0 +1,95 @@
+# S-MAS-004: COMMBUYS bid BD-26-1060-ITD00-ITD00-128836 (RFQ-27-04833), eval/runs/2026-12-23-batch5/ma-state/raw/7fc9c528d26a2b11.sdo
+COMMBUYS - Bid Solicitation - BD-26-1060-ITD00-ITD00-128836
+You already have an unfinished Quote for this Bid.  Would you like to continue working on that Quote?
+Bid Solicitation: BD-26-1060-ITD00-ITD00-128836
+Invitation Only Opportunity
+Header Information
+Bid Number:
+BD-26-1060-ITD00-ITD00-128836
+Description:
+RFQ-27-04833 Massachusetts Statewide Remotely Sensed Data
+Bid Opening Date:
+05/28/2026 03:00:00 PM
+Purchaser:
+Nelson Wong
+Organization:
+Executive Office of Technology Services and Security
+Department:
+ITD0001 - Executive Office of Technology Services and Security
+Location:
+ITD00 - TSS General
+Fiscal Year:
+26
+Type Code:
+Allow Electronic Quote:
+Yes
+Alternate Id:
+PCR-27-04833
+Required Date:
+Available Date
+:
+04/30/2026 01:53:26 PM
+Info Contact:
+Contact Nelson Wong at (617) 626-4553
+Bid Type:
+CLOSED
+Informal Bid Flag:
+Yes
+Purchase Method:
+Open Market
+Pre Bid Conference:
+Bulletin Desc:
+Ship-to Address:
+1 No Address See Item Section for specific information Vendors need to check the Items section   of the PO for ship to information  Boston,  MA 02108 US Email: seeitemsssection@xxx.com Phone: (617) 626-4400
+Bill-to Address:
+Attention: EOTSS Accounts Payable One Ashburton Place Room 804 Boston,  MA 02108 US Email: itdinvoices@mass.gov Phone: (617) 626-5626 Alt. Reference: Tiffany.Chen3@mass.gov
+Print Format:
+File Attachments:
+RFQ-27-04833 Massachusetts Statewide Remotely Sensed Data.docx
+RFQ-27-04833 Massachusetts Statewide Remotely Sensed Data Questions and Answers.xlsx
+ASB Notice for RFQ-27-04833 Massachusetts Statewide Remotely Sensed Data.docx
+Form Attachments:
+Required Quote Attachments
+Desired Attachment Name
+Description
+SBPP (Small Business Purchasing Program) Eligible?:
+NO
+See SBPP requirements and exceptions at www.mass.gov/sbpp  :
+Amendments:
+Amendment #
+Amendment Date
+Amendment Note
+1
+05/08/2026 01:58:13 PM
+To upload Questions and Answers document.  Attachment File Changes:   Header   1. File 'RFQ-27-04833 Massachusetts Statewide Remotely Sensed Data Questions and Answers.xlsx': File 'RFQ-27-04833 Massachusetts Statewide Remotely Sensed Data Questions and Answers.xlsx' added .
+2
+07/20/2026 12:38:54 PM
+To upload ASB Notice.  Attachment File Changes:   Header   1. File 'ASB Notice for RFQ-27-04833 Massachusetts Statewide Remotely Sensed Data.docx': File 'ASB Notice for RFQ-27-04833 Massachusetts Statewide Remotely Sensed Data.docx' added .
+Item Information
+Item # 1:
+(
+81-11
+-
+00
+)
+The purpose of this RFQ is to solicit quotes for Massachusetts Statewide Remotely Sensed Data. See attached RFQ document for complete detail. This RFQ is restricted to vendors on the Statewide Contracts ITS81 Category 4.
+U N S P S C Code:
+81-11-00
+Computer services
+Qty
+Unit Cost
+UOM
+Total Discount Amt.
+Total Cost
+1.0
+EA - Each
+Manufacturer:
+Brand:
+Model:
+Make:
+Packaging:
+Copyright © 2026 Periscope Holdings, Inc. - All Rights Reserved.
+Quote #
+Description
+Date Last Modified
+Status

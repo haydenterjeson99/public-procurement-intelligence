@@ -1,0 +1,7 @@
+{
+ "https://www.cthru.data.socrata.com": {
+  "status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.cthru.data.socrata.com'. (_ssl.c:1129)>",
+  "text": null,
+  "read": "2026-12-23"
+ }
+}

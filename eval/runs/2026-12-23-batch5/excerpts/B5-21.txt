@@ -1,0 +1,193 @@
+# B5-21: Western Connecticut Council of Governments, Connecticut, eval/runs/2026-12-23-batch5/westcog/raw/6e09d69c6156298b.html
+# 191 of 924 lines kept
+----- [excerpt from line 489] -----
+
+
+
+<p class="wp-block-paragraph">The Regional Viewer showcases WestCOG regional datasets which includes parcel, assessor, transportation, landuse, environmental, and topographical data. </p>
+
+
+
+<p class="wp-block-paragraph"><strong>Always Improving.</strong> The viewer is continually updated. WestCOG
+is happy to collect feedback to improve user experience and incorporate desired
+datasets. Leave feedback through the Viewer’s Dashboard or send directly to
+Mike Towle at <a href="mailto:mtowle@westcog.org">mtowle@westcog.org</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Stay Updated.</strong> Updates to the Regional Viewer will be announced via <a href="https://westcog.org/newsletter/">WestCOG’s newsletter</a>.  <a href="https://westcog.org/subscribe/">Subscribe</a> today!</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Host Locally.</strong> Interested communities can link directly
+to the regional viewer on their websites or even use it as their primary viewer
+(the latter may provide cost savings). <br>
+Regional Viewer Link: <a href="https://gis.westcog.org/">https://gis.westcog.org/</a></p>
+
+
+
+<p class="wp-block-paragraph"><strong>Imagery Viewing.</strong> 2019, 2018, 2016, 2012, and 1990
+imagery available for viewing.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Updated Regularly.</strong> Data is scheduled to be updated
+quarterly. WestCOG will manage data collection campaigns in March (Parcels
+&amp; CAMA), June (CAMA), September (CAMA), and December (CAMA). Communities
+interested in more frequent updates can contact Mike Towle for more information.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Abutters Tools.</strong> Users can <a href="https://help.mapgeo.io/abutters.html">generate a list of abutters</a> in
+the form of an excel list or mailing labels. The user can select the extent of
+the abutter ranger or perform an abutter selection based on a geometric shape
+(manually drawn).</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Map Printing.</strong> Users can select layers, draw shapes,
+add points and text to prepare for <a href="https://help.mapgeo.io/share.html">sharing
+and printing</a>.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Personalized Viewer.</strong> WestCOG can provide Power user access for municipal staff upon request. This would allow individual towns to view sensitive data in a protected space, host municipal specific layers, or other personalized requests. Contact Mike Towle with your requests.</p>
+
+
+----- [excerpt from line 606] -----
+<li>March 4<sup>th</sup>. WestCOG Kicks Off the Data Campaign.</li>
+
+
+
+<li>March 4<sup>th</sup> &#8211; April 10<sup>th</sup>. Assessors develop specialized reports for Data Extracts based on <a href="https://docs.google.com/spreadsheets/d/1ioxKFaG55c3TELSRFH2b8UmnNXa0eN5rcY7dNM4QYP8/edit?usp=sharing">WestCOG CAMA Data Schema</a>.</li>
+
+
+
+<li>March 20<sup>th</sup>. Assessors and/or GIS staff provide most current Data Extract and Parcel data for their respective community.</li>
+
+
+
+<li>March 4<sup>th</sup> &#8211; April 17<sup>th</sup> WestCOG reviews provided data as it arrives. WestCOG may request data keys for unidentified data fields.</li>
+
+
+
+<li>April 17<sup>th</sup>. WestCOG aims to have collected Parcel and CAMA data from all participating communities.</li>
+
+
+
+<li>WestCOG will continue to work with communities to collect Parcel and CAMA data.</li>
+</ol>
+
+
+
+<p class="wp-block-paragraph"><strong>Fun Fact!</strong> The data collected thus far is already being used for interesting applications such as <a href="https://westcogct.mapgeo.io/datasets/properties?abuttersDistance=100&amp;latlng=41.298093%2C-73.503768">WestCOG’s Regional Viewer</a> and  assisting First Responders through CT’s <a href="https://www.eagle-1.org/">Eagle-1 Program</a>. The latter is overlaying parcel and address information on their night vision imagery systems, very cool!</p>
+
+
+
+<h2 class="wp-block-heading" id="ps2id-id-parcel-target-parcel-cama-data-acquisition"><a id="parcel"></a>Parcel &amp; CAMA Data Acquisition</h2>
+
+
+<div class="wp-block-image is-style-rounded">
+<figure class="alignleft size-large is-resized"><img decoding="async" width="683" height="592" src="https://westcog.org/wp-content/uploads/2020/02/Parcels.png" alt="" class="wp-image-6742" style="width:171px;height:148px" srcset="https://westcog.org/wp-content/uploads/2020/02/Parcels.png 683w, https://westcog.org/wp-content/uploads/2020/02/Parcels-300x260.png 300w" sizes="(max-width: 683px) 100vw, 683px" /></figure>
+</div>
+
+
+<p class="wp-block-paragraph">State mandate, <a href="https://www.cga.ct.gov/2018/act/pa/pdf/2018PA-00175-R00HB-05517-PA.pdf">PA-1875</a>, requires communities to provide their respective COG with their latest Parcel and CAMA data by May 1<sup>st</sup>, 2019 and then annually thereafter. WestCOG coordinates this collection with its member communities. </p>
+
+
+
+<p class="wp-block-paragraph"><strong>Parcel Data Request: </strong>WestCOG is looking for the latest Parcel Data Set usable in a GIS</p>
+
+
+
+<ul class="wp-block-list">
+<li>A date for when it was last updated.</li>
+
+
+
+<li>A unique parcel ID attribute to link with the CAMA data.</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">If you have a third-party vendor and you provide a contact, WestCOG would be happy to collect the updated data on your behalf from the vendor.</p>
+
+
+
+<p class="wp-block-paragraph">If your community does not maintain a GIS Parcel Data set. WestCOG will defer to its oldest parcel data set</p>
+
+
+
+<p class="wp-block-paragraph"><strong>CAMA Data Request: </strong>WestCOG is looking for the most detailed CAMA extract it can recieve while maintaining a flat excel format. Many communities have used the extracts made for the Warren Reports. In the mean time, WestCOG is working with the state and CAMA vendors to have them develop a standardized CAMA report that communities can readily provide. </p>
+
+
+
+<h2 class="wp-block-heading" id="ps2id-id-gis-target-regional-gis-initiative"><a id="gis"></a>Regional GIS Initiative</h2>
+
+
+
+<h3 class="wp-block-heading" id="initial-grant-award">Initial Grant Award</h3>
+
+
+
+<p class="wp-block-paragraph">In 2012, WestCOG’s predecessor, SWRPA, received Regional Performance Incentive Program (RPIP) funds to develop a regional GIS program to develop a regional GIS Program which would host extensive data resources such as imagery, lidar, contours, and planimetric data. With consolidation of the State’s planning regions, the project was extended to the entire Western Connecticut Planning Region, and was expanded to cover additional tasks (in the areas of property assessment and records).</p>
+
+
+
+<h3 class="wp-block-heading" id="gis-data-acquisition">GIS Data Acquisition</h3>
+
+
+
+<p class="wp-block-paragraph"><strong>Flight Data for Southern Towns:</strong> The project launched in 2014 when the vendor, Kucera, was selected to generate:</p>
+
+
+
+<ul class="wp-block-list">
+<li>High resolution imagery (3”)</li>
+
+
+
+<li>Oblique Imagery</li>
+
+
+
+<li>Lidar, Elevation Data</li>
+
+
+
+<li>Planimetrics</li>
+</ul>
+
+
+
+<p class="wp-block-paragraph">This data collected was known as the 2014 Kucera Flight Data.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Flight Data for Northern Towns:</strong> RPIP funds were utilized to develop planimetrics data for the 10 northern towns in the WestCOG Planning Region. This effort was performed in 2016 using data from a state flyover performed in 2016.</p>
+
+
+
+<p class="wp-block-paragraph"><strong>Planimetrics Update for Developing Areas:</strong> In areas with high development activity (Stamford, Norwalk, and along Route 1), remaining grant funds were used to update planimetrics data to match 2016 state flight data. This work was completed by Sanborn in 2018.</p>
+
+
+
+<h3 class="wp-block-heading" id="axiomatic-reports">Axiomatic Reports</h3>
+
+
+
+<p class="wp-block-paragraph">Axiomatic, in partnership with WestCOG and its members, conducted a study of opportunities for regional cooperation in property assessment and records, including the viability of a regionalized Real Property Computer Assisted Mass Appraisal (CAMA) system.</p>
+
+
+
+<ul class="wp-block-list">
+<li><a href="https://westcog.org/wp-content/uploads/2018/09/Existing-Conditions.pdf">Existing Conditions &amp; Initial Recommendations Report</a> (aka Regional CAMA Study), <a href="https://westcog.org/wp-content/uploads/2018/09/Existing-Conditions-Appendix.pdf">Appendix</a></li>
+
+
+
+<li><a href="https://westcog.org/wp-content/uploads/2018/09/Regional-GIS.pdf">Regional GIS Web Application Recommendations Report</a>, <a href="https://westcog.org/wp-content/uploads/2018/09/Regional-GIS-Appendix.pdf">Appendix</a>, <a href="https://westcog.org/wp-content/uploads/2018/09/Nashua-RPC-GIS-Case-Study.pdf">Case Study</a></li>
+
+
+
+<li><a href="https://westcog.org/wp-content/uploads/2018/09/Regional-Recommendations.pdf">Regional Recommendation Prioritization Report</a></li>
+</ul>

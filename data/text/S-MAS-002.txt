@@ -1,0 +1,16 @@
+# S-MAS-002: Massachusetts 2023 Aerial Imagery (MassGIS), eval/runs/2026-12-23-batch5/ma-state/raw/968e4a0a51353513.json
+"guid": null,
+"name": "Layers",
+"title": "Massachusetts 2023 Aerial Imagery (Tile Service)",
+"type": "Map Service",
+"typeKeywords": [
+"Hosted Service"
+],
+"description": " Spring 2023 "true color" aerial imagery for Massachusetts, published as a tile layer at ArcGIS Online by MassGIS.  This layer is based on 8-bit, 15 cm resolution JPEG 2000 versions of GeoTiff imagery, using the Red-Green-Blue bands.  Funding for this imagery was provided by  MassDOT , the  State 911 Department , and the  Executive Office of Technology Services and Security  (EOTSS).  This digital orthoimagery was created to provide easily accessible geospatial data which are readily available to enhance the capability of federal, state, and local emergency responders, as well as to plan for homeland security efforts. These data also support  The National Map .  These images can serve a variety of purposes, from general planning to field reference for spatial analysis, to a tool for data development and revision of vector maps. The imagery can also serve as a reference layer or basemap for myriad applications inside geographic information system (GIS) software and web-based maps.   More details...   ",
+"tags": [
+"ortho",
+"ImageryFramework "
+],
+"snippet": "Spring 2023 \"true color\" aerial imagery for Massachusetts. Published as a tile layer at ArcGIS Online by MassGIS.",
+"thumbnail": "thumbnail/thumbnail1714708128352.png",
+"documentation": null,

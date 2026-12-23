@@ -1,6 +1,6 @@
 # Public procurement intelligence
 
-What New York public agencies buy in geospatial imagery, from whom, for how much, and what they plan to buy next. Every number links to the public record it came from.
+What Northeast public agencies buy in geospatial imagery, from whom, for how much, and what they plan to buy next. Every number links to the public record it came from.
 
 The database is the product; the map is a view of it. Where to read the database and how it is set up: [DATABASE.md](DATABASE.md).
 
@@ -24,19 +24,21 @@ The plan is in [docs/plan.md](docs/plan.md) (copied from the Google Doc "Public 
 
 - 2026-12-22: the database and map now hold more than one state. Connecticut added: its nine planning regions, 149 towns, 20 cities and 10 boroughs, the statewide imagery contract with its 11 payments, and purchases by MetroCOG and the Town of Greenwich. Batch 4 also searched Putnam, Oswego, Jefferson, Sullivan and Wayne counties ([review](eval/results/2026-12-22-batch4.md)).
 
-Now: 48 purchases by 24 governments (41 by 21 in New York, 7 by 3 in Connecticut, each state included), 111 recorded steps, 91 source documents and 34 open leads. Live map: https://public-procurement-intelligence.pages.dev (Cloudflare Pages, free plan; see [docs/publishing.md](docs/publishing.md)). Proposed, not built: county bid pages, seven more northeastern states.
+- 2026-12-23: Massachusetts added: 14 counties, 351 cities and towns, the state's 2023 and 2025 flights with $1,223,184.65 in payments, and the 2027 flight. Batch 5 also searched Livingston, Orleans, Wyoming, Cattaraugus and Madison counties, three Connecticut places and three Massachusetts ones ([review](eval/results/2026-12-23-batch5.md)). The weekly bid check now covers Connecticut's bid board.
+
+Now: 65 purchases by 32 governments (49 by 24 in New York, 9 by 5 in Connecticut, 7 by 3 in Massachusetts, each state included), 161 recorded steps, 119 source documents and 47 open leads. Live map: https://public-procurement-intelligence.pages.dev (Cloudflare Pages, free plan; see [docs/publishing.md](docs/publishing.md)). Proposed, not built: county bid pages, six more northeastern states.
 
 Details in [docs/run-log.md](docs/run-log.md).
 
 ## Coverage
 
-Reviewed in part in New York: 22 counties (Albany, Warren, Erie, Rockland, Chemung, St. Lawrence, Schuyler, Cortland, Greene, Saratoga, Dutchess, Monroe, Oneida, Steuben, Niagara, Chautauqua, Broome, Rensselaer, Putnam, Jefferson, Sullivan, Wayne), New York City, City of Albany and Town of Bethlehem. Oswego County's documents are on a host that refuses AI tools. In Connecticut: the state contract, the Greater Bridgeport and Naugatuck Valley councils and the Town of Greenwich. The gaps for each one are in [data/export/coverage.csv](data/export/coverage.csv). Every other place is labeled "Not reviewed" on the map.
+Reviewed in part in New York: 26 counties (Albany, Warren, Erie, Rockland, Chemung, St. Lawrence, Schuyler, Cortland, Greene, Saratoga, Dutchess, Monroe, Oneida, Steuben, Niagara, Chautauqua, Broome, Rensselaer, Putnam, Jefferson, Sullivan, Wayne, Livingston, Wyoming, Cattaraugus, Madison), New York City, City of Albany and Town of Bethlehem. Oswego's and Orleans's documents are on hosts that refuse AI tools. In Connecticut: the state contract, the Greater Bridgeport, Naugatuck Valley, Southeastern and Western councils, the Town of Greenwich and the City of Norwalk. In Massachusetts: the state, Boston and Cambridge. The gaps for each one are in [data/export/coverage.csv](data/export/coverage.csv). Every other place is labeled "Not reviewed" on the map.
 
 Statewide: Open Book (ITS revenue agreements over $25,000 and the named vendors) and the NYS Contract Reporter (open ads and the closed ads it still lists). Upgrades of $25,000 or less are not in Open Book, so they turn up only in county records, as Chautauqua's did.
 
-Of 41 county sites checked on 2026-12-21, 26 allow AI tools, 13 refuse and 2 could not be reached from this Mac. Ulster, Westchester and Suffolk also refuse. Those counties need a person to read their pages.
+Of 41 county sites checked on 2026-12-21, 26 allow AI tools, 13 refuse and 2 could not be reached from this Mac. Ulster, Westchester, Suffolk and Nassau also refuse. Those counties need a person to read their pages.
 
-Payments are rare: the state's payments to Sanborn on C000567 and C000835, and one Dutchess County spending total. Approvals to pay, such as Steuben's, are recorded as approvals.
+Payments are rare outside the state ledgers. Connecticut and Massachusetts publish single payments. New York shows the state's running totals to Sanborn on C000567 and C000835. Two counties print spending: Dutchess on one project, Madison on a budget account named Pictometry. Approvals to pay, such as Steuben's, are recorded as approvals.
 
 ## Setup and refresh
 
