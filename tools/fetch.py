@@ -16,7 +16,6 @@ Usage:
   .venv/bin/python tools/fetch.py log --run <run_dir> --tool "web search" --query "..." --results N --useful yes|no [--note "..."]
 """
 import argparse, datetime as dt, hashlib, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
-from urllib import robotparser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "ppi-research/0.1 (Claude Code)"
@@ -36,6 +35,60 @@ def _cache(run):
     os.makedirs(run, exist_ok=True)
     path = os.path.join(run, "robots.json")
     return path, (json.load(open(path)) if os.path.exists(path) else {})
+
+
+class Rules:
+    """robots.txt read by RFC 9309: the longest matching rule wins, an equal Allow beats a Disallow, and * and $ work.
+
+    Python's own robotparser takes the first match and ignores wildcards, so until 2026-12-23 this tool
+    could refuse a page the site allows ("Allow: /*.pdf") or fetch one it refuses ("Disallow: /*?print=")."""
+
+    def __init__(self, text):
+        self.groups, agents, open_group = [], [], False
+        for line in text.lstrip("\ufeff").splitlines():
+            key, sep, value = line.split("#", 1)[0].partition(":")
+            key, value = key.strip().lower(), value.strip()
+            if not sep:
+                continue
+            if key == "user-agent":
+                if not open_group:
+                    agents, open_group = [], True
+                    self.groups.append((agents, [], []))
+                agents.append(value.lower())
+            elif key in ("allow", "disallow", "crawl-delay") and self.groups:
+                open_group = False
+                if key == "crawl-delay":
+                    try:
+                        self.groups[-1][2].append(float(value))
+                    except ValueError:
+                        pass
+                elif value:
+                    self.groups[-1][1].append((key == "allow", value))
+
+    def _mine(self, agent):
+        name = agent.split("/")[0].lower()
+        named = [g for g in self.groups if any(a != "*" and a and a.split("/")[0] in name for a in g[0])]
+        return named or [g for g in self.groups if "*" in g[0]]
+
+    @staticmethod
+    def _norm(s):
+        return urllib.parse.quote(urllib.parse.unquote(s), safe="/*$?=&%:;,+@!'()~")
+
+    def can_fetch(self, agent, url):
+        u = urllib.parse.urlsplit(url)
+        target = self._norm((u.path or "/") + ("?" + u.query if u.query else ""))
+        best = (-1, True)
+        for _, rules, _ in self._mine(agent):
+            for allow, rule in rules:
+                rule = self._norm(rule)
+                body = rule[:-1] if rule.endswith("$") else rule
+                pattern = ".*".join(re.escape(part) for part in body.split("*")) + ("$" if rule.endswith("$") else "")
+                if re.match(pattern, target, re.S):
+                    best = max(best, (len(rule), allow))
+        return best[1]
+
+    def crawl_delay(self, agent):
+        return max((d for g in self._mine(agent) for d in g[2]), default=None)
 
 
 def robots(url, run):
@@ -64,8 +117,7 @@ def robots(url, run):
         return False, f"robots.txt returned {c['status']}; treated as a refusal", 0
     if not c["text"].strip():
         return True, f"no robots.txt ({c['status']})", 0
-    rp = robotparser.RobotFileParser()
-    rp.parse(c["text"].splitlines())
+    rp = Rules(c["text"])
     blocked = [a for a in AI_AGENTS if not rp.can_fetch(a, url)]
     if blocked:
         return False, f"robots.txt disallows {', '.join(blocked)} for this path", 0

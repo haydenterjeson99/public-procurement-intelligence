@@ -38,6 +38,22 @@ class TestFetchRules(unittest.TestCase):
         self.assertTrue(ok)
         self.assertIn("GPTBot", reason)
 
+    def test_wildcards_and_longest_match(self):
+        r = fetch.Rules("User-agent: Twitterbot\nAllow: /\n\nUser-agent: *\nAllow: /*.pdf\nDisallow: /*?print=\nDisallow: /a$\nDisallow: /b\nAllow: /b/open\n")
+        yes = lambda path: r.can_fetch("ClaudeBot", "https://a.gov" + path)
+        self.assertFalse(yes("/page?print=1"))
+        self.assertFalse(yes("/a"))
+        self.assertTrue(yes("/a/more"))
+        self.assertFalse(yes("/b/x"))
+        self.assertTrue(yes("/b/open/x"))
+        only_pdf = fetch.Rules("User-agent: *\nAllow: /*.pdf\nDisallow: /")
+        self.assertTrue(only_pdf.can_fetch("ClaudeBot", "https://a.gov/x/minutes.pdf"))
+        self.assertFalse(only_pdf.can_fetch("ClaudeBot", "https://a.gov/x/minutes.php"))
+        named = fetch.Rules("User-agent: GPTBot\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: *\nAllow: /\nCrawl-delay: 10")
+        self.assertFalse(named.can_fetch("ClaudeBot", "https://a.gov/x"))
+        self.assertTrue(named.can_fetch("SomethingElse", "https://a.gov/x"))
+        self.assertEqual(named.crawl_delay("SomethingElse"), 10)
+
     def test_403_on_robots_is_a_refusal(self):
         cached(self.run, "https://a.gov", "", status=403)
         self.assertFalse(fetch.robots("https://a.gov/x", self.run)[0])
@@ -88,6 +104,26 @@ class TestConnecticutBidCheck(unittest.TestCase):
         self.assertEqual(bid["description"], "Call [phone] or [phone], or write [email] today")
         self.assertNotIn("secret", str(bid))
         self.assertEqual((bid["issued"], bid["due"]), ("2024-01-11", "2024-02-01"))
+
+
+class TestCommbuys(unittest.TestCase):
+    ROW = ('<tr data-ri="0"><td><a href="/x">BD-27-1-A-1</a></td><td>BD-27-1-A-1</td><td>Town of A</td><td></td><td></td>'
+           '<td>Staff Name</td><td>{}</td><td>01/27/2027 2:00 PM</td><td></td><td>Sent</td><td></td></tr>')
+
+    def test_row_is_read_without_the_buyers_name(self):
+        import check_commbuys
+        bid = check_commbuys.parse(self.ROW.format("GIS &amp; Aerial Mapping"))[0]
+        self.assertEqual((bid["bid_id"], bid["agency"], bid["title"], bid["opens"]), ("BD-27-1-A-1", "Town of A", "GIS & Aerial Mapping", "2027-01-27"))
+        self.assertNotIn("Staff Name", str(bid))
+        self.assertTrue(check_commbuys.is_imagery(bid))
+
+    def test_medical_and_police_words_are_not_imagery(self):
+        import check_commbuys
+        flag = lambda t: check_commbuys.is_imagery({"title": t})
+        self.assertFalse(flag("MRC Prosthetic and Orthopedic devices"))
+        self.assertFalse(flag("SP27-RADARLIDAR-X66 Radar and Lidar Equip and Calibration"))
+        self.assertTrue(flag("Orthophotography and planimetric mapping"))
+        self.assertTrue(flag("Statewide LiDAR"))
 
 
 class TestExcerptHeaders(unittest.TestCase):
