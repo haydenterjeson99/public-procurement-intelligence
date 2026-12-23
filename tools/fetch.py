@@ -107,6 +107,8 @@ def robots(url, run):
             text, status = "", e.code
         except (urllib.error.URLError, TimeoutError, OSError) as e:
             text, status = None, str(e)
+        if text and re.match(r"\s*<(!doctype|html)", text, re.I):  # the site answers with a web page: no rules to read
+            text, status = "", f"{status}, but the answer is a web page"
         cache[origin] = {"status": status, "text": text, "read": dt.date.today().isoformat()}
         json.dump(cache, open(path, "w"), indent=1)
         log(run, {"tool": "robots.txt", "url": rurl, "status": status})
