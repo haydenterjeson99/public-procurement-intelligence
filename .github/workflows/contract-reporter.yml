@@ -1,6 +1,6 @@
-# Weekly check of three state bid boards for imagery bids: the NYS Contract Reporter
-# (tools/check_contract_reporter.py), Connecticut's CTsource (tools/check_ctsource.py) and
-# Massachusetts's COMMBUYS (tools/check_commbuys.py).
+# Weekly check of four state bid boards for imagery bids: the NYS Contract Reporter
+# (tools/check_contract_reporter.py), Connecticut's CTsource (tools/check_ctsource.py),
+# Massachusetts's COMMBUYS and New Jersey's NJSTART (both tools/check_commbuys.py).
 # Free: GitHub Actions minutes on a public repo. Closed ads leave the list after about two months,
 # so this keeps a dated copy each week. If one board fails, the others are still checked. New ads that look like imagery work open an issue,
 # which emails the repo owner. Nothing is added to the database without a person checking it.
@@ -31,12 +31,16 @@ jobs:
       - name: Read the open bids on COMMBUYS
         if: ${{ !cancelled() }}
         run: python tools/check_commbuys.py --report new-ma-bids.md
+      - name: Read the open bids on NJSTART
+        if: ${{ !cancelled() }}
+        run: python tools/check_commbuys.py --board njstart --report new-nj-bids.md
       - name: Save the snapshots and the seen lists
         if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/snapshots/nyscr-*.json data/watch/nyscr-seen.csv data/snapshots/ctsource-*.json data/watch/ctsource-seen.csv data/snapshots/commbuys-*.json data/watch/commbuys-seen.csv
+          git add data/snapshots/njstart-*.json data/watch/njstart-seen.csv || true
           git diff --cached --quiet || git commit -m "Weekly bid check $(date -u +%F)"
           git push
       - name: Open an issue for new imagery ads
@@ -54,3 +58,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh issue create --title "New imagery bid on COMMBUYS ($(date -u +%F))" --body-file new-ma-bids.md
+      - name: Open an issue for new New Jersey imagery bids
+        if: ${{ !cancelled() && hashFiles('new-nj-bids.md') != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "New imagery bid on NJSTART ($(date -u +%F))" --body-file new-nj-bids.md

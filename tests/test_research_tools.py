@@ -58,6 +58,12 @@ class TestFetchRules(unittest.TestCase):
         cached(self.run, "https://a.gov", "", status=403)
         self.assertFalse(fetch.robots("https://a.gov/x", self.run)[0])
 
+    def test_server_error_on_robots_stays_out_and_is_asked_again(self):
+        cached(self.run, "https://a.gov", "", 503)
+        self.assertFalse(fetch.robots("https://a.gov/x", self.run)[0])
+        with open(os.path.join(self.run, "robots.json")) as f:
+            self.assertNotIn("https://a.gov", json.load(f))
+
     def test_missing_robots_allows(self):
         cached(self.run, "https://a.gov", "", status=404)
         self.assertTrue(fetch.robots("https://a.gov/x", self.run)[0])
@@ -116,6 +122,14 @@ class TestCommbuys(unittest.TestCase):
         self.assertEqual((bid["bid_id"], bid["agency"], bid["title"], bid["opens"]), ("BD-27-1-A-1", "Town of A", "GIS & Aerial Mapping", "2027-01-27"))
         self.assertNotIn("Staff Name", str(bid))
         self.assertTrue(check_commbuys.is_imagery(bid))
+
+    def test_njstart_opening_date_is_not_the_posting_date(self):
+        import check_commbuys
+        row = ('<tr data-ri="0"><td>26X</td><td>26X</td><td>Division A</td><td></td><td></td><td>Staff Name</td><td>Aerial photos</td>'
+               '<td>06/25/2026 5:00 AM</td><td>01/05/2027 2:00 PM</td><td></td><td>Sent</td></tr>')
+        bid = check_commbuys.parse(row, check_commbuys.SITES["njstart"][1])[0]
+        self.assertEqual(bid["opens"], "2027-01-05")
+        self.assertTrue(bid["url"].startswith("https://www.njstart.gov/"))
 
     def test_medical_and_police_words_are_not_imagery(self):
         import check_commbuys

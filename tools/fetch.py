@@ -117,6 +117,10 @@ def robots(url, run):
         return False, f"robots.txt could not be read ({c['status']}); not fetching", 0
     if c["status"] in (401, 403):
         return False, f"robots.txt returned {c['status']}; treated as a refusal", 0
+    if str(c["status"])[:1] == "5" or c["status"] == 429:  # RFC 9309: a server error means the rules are unknown, so stay out
+        cache.pop(origin)  # ask again next time instead of remembering a passing error
+        json.dump(cache, open(path, "w"), indent=1)
+        return False, f"robots.txt could not be read (server error {c['status']}); not fetching, try again later", 0
     if not c["text"].strip():
         return True, f"no robots.txt ({c['status']})", 0
     rp = Rules(c["text"])
