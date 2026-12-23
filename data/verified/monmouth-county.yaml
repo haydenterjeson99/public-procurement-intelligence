@@ -1,0 +1,24 @@
+# Monmouth County, New Jersey: county Nearmap service, known from a town's resolution.
+# Batch 6 of the research loop (eval/runs/2026-12-23-batch6).
+checked: 2026-12-23
+
+projects:
+  - id: mon-nearmap-towns
+    title: Monmouth County Nearmap photos for all 53 towns
+    buyer: org-monmouth-county-nj
+    product_category: other
+    product_description: "Sharing the county's Nearmap aerial photo service, updated three times a year, with every municipality for two years"
+    notes: "The county already had Nearmap in 2021. It planned to ask the state for a $250,000 shared services grant to give the towns access. Whether the grant was won, and what the county pays Nearmap, was not found (lead L-049)."
+    events:
+      - id: mon-nearmap-towns/planned
+        stage: planned
+        date: 2021-08-19
+        amount: 250000
+        amount_type: other
+        identifier: Township of Aberdeen Resolution 2021-110
+        parties: {buyer: org-monmouth-county-nj, vendor: org-nearmap}
+        notes: "The amount is a grant request, dated by the town meeting that agreed to join it. It is not a price or an award."
+        evidence:
+          - {field: amount, source: S-MNM-001, passage: "Implementation Grant in the amount of $250,000.00 to support implementation of this shared service", original_value: "$250,000.00"}
+          - {field: vendor, source: S-MNM-001, passage: "receives through our high resolution aerial imagery service (Nearmap) to all fifty-three (53) municipalities"}
+          - {field: event_date, source: S-MNM-001, passage: "a regular council meeting held on August 19, 2021"}

@@ -1,0 +1,90 @@
+# S-NJS-002: Geospatial Forum minutes, December 4, 2019, eval/runs/2026-12-23-batch6/nj-state/raw/7dd7ab98aefebe9e.pdf
+----- [excerpt from line 1] -----
+ 
+New Jersey Geospatial Forum 
+General Meeting Minutes 
+ 
+   
+Date:   December 4, 2019 
+Time:  10:00 a.m. – 12:00 p.m.  
+Location:  300 Riverview Plaza, ITC Room, Trenton, NJ 
+ 
+ 
+Election Results 
+ 
+Dave Kunz, NJGF Chair 
+Executive Committee election results: 
+• Federal – Trish Long, USDA NRCS 
+• Land Surveyor – Gary Veenstra, Neglia Engineering Associates 
+• NGO – Mike Shanahan, The Nature Conservancy 
+• Regional Authority – Dom Elefante, Passaic Valley Sewerage Commission 
+ 
+ 
+Constituency & Task Force Reports 
+ 
+Roger Barlow, Elevation Taskforce Chair 
+1) Final deliverables of the South Jersey LiDAR collection are expected to be available in the 
+spring.  
+2) Elevation Taskforce will be meeting January 8, 2020 10 a.m. at NJOIT, 300 Riverview Plaza, 
+ITC Room, Trenton, NJ 
+ 
+Doug Schleifer, Office of GIS 
+1) Aerial photography will be collected late winter, early spring. NJDEP is the lead on the 
+contract. It is expected that the imagery will be available by the end of 2020 or early 2021. The 
+collection will have 1 ft. resolution, 4-band, +/- 4 ft. 
+2) Current parcels under review include: Cape May, Cumberland, Gloucester, Bergen, and 
+Warren. There is no timetable for completion. 
+3) Next Generation 911 
+• Finalizing NENA data model and template for NJ road centerlines, address points and 
+landmarks 
+• Address points will be moved to within building footprints this month 
+• Working on validation processes and tools 
+• County-by-County correction of known issues will begin January 2020 
+• Overall NG911 GIS standards development will begin 2020 
+4) State Boundary Reconciliation Project NJ/NY/PA 
+• Determination of state jurisdiction down to one island (Punkey’s Island) in the Delaware 
+
+----- [excerpt from line 46] -----
+5) School location updates are under final QA/QC review. 
+ 
+ 
+ 
+ 
+Nathan MacLean, Trails Task Force 
+1) The taskforce has been making progress on the trails database and will be making the draft 
+schema available for review. It looks like there may be a potential funding source to move 
+forward with the project. The taskforce will be seeking trails and trailhead data.  
+2) The Trails Taskforce will be meeting on January 22 in Trenton. Exact location is TBD.  
+ 
+Trish Long, Federal Constituency Group 
+2019 National Agriculture Imagery Program (NAIP) imagery will soon be available from the 
+USDA. It is 60 cm resolution, 4 bands, leaf-on imagery. 
+ 
+Justin Cusick, Esri 
+1) December release of ArcGIS Online is coming soon. 
+2) Map Viewer Beta was released in ArcGIS Online. 
+3) Location tracking abilities are coming to ArcGIS Online. 
+4) Esri Mid-Atlantic Users Conference is being held December 10 and 11 in Philadelphia. 
+ 
+Dawn McCall, MAC URISA 
+MAC URISA is hosting Mappy Hours after RCBC GIS Day on Thursday, December 5 at 4:30 
+p.m. and after the pre-conference seminars at the Esri Mid-Atlantic Users Conference on 
+Monday, December 9 at 5:00 p.m. 
+ 
+
+----- [excerpt from line 78] -----
+ Dan Martin, National Geodetic Survey 
+ 
+ 
+Future Meeting Dates 
+ 
+General Meeting Dates:  
+• March 19, 2020 10:00 a.m. – 12:00 p.m.  
+ 
+General meetings are held at NJ Office of Information Technology, ITC Room, 1st Floor, 300 
+Riverview Plaza, Trenton, NJ 
+ 
+Executive Meeting Dates:  
+• December 4, 2019 1:00 p.m. – 3:00 p.m. 
+• January 9, 2020 10:00 a.m. – 12:00 p.m. 
+• March 19, 2020 1:00 p.m. – 3:00 p.m.

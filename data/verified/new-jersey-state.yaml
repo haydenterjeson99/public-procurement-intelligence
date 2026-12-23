@@ -1,0 +1,41 @@
+# New Jersey statewide aerial photos: the 2020 and 2025 flights. The state pools agency money and the US Geological
+# Survey hires the company, so no state award or price was found. Batch 6 (eval/runs/2026-12-23-batch6/nj-state).
+checked: 2026-12-23
+
+projects:
+  - id: nj-2020-statewide-imagery
+    title: New Jersey statewide aerial photos, spring 2020
+    buyer: org-nj-dep
+    product_category: orthoimagery
+    product_description: "Statewide photos at 1 foot, four-band, planned for late winter or early spring 2020"
+    service_areas: {full: [nj-state], source: S-NJS-003}
+    notes: "Five state agencies promised money: the technology office, Environmental Protection, Transportation, NJ Transit, and Military and Veterans Affairs. Environmental Protection led the contract and the US Geological Survey was to hire the companies. The state's news page later says Quantum Spatial sent corrected 2020 tiles (S-NJS-004). Counties could get 6-inch photos by paying the difference (S-NJS-003). No price was found (lead L-051)."
+    events:
+      - id: nj-2020-statewide-imagery/planned
+        stage: planned
+        date: 2019-10-02
+        parties: {buyer: org-nj-dep}
+        notes: "The state mapping forum was told that funding commitments were adequate. No amount is given."
+        evidence:
+          - {field: stage, source: S-NJS-001, passage: "There is Adequate funding commitments for the 2020 imagery collection from state agencies"}
+          - {field: event_date, source: S-NJS-001, passage: "October 2, 2019"}
+          - {field: buyer, source: S-NJS-002, passage: "NJDEP is the lead on the contract"}
+          - {field: background, source: S-NJS-003, passage: "Counties/Regional agencies can get 6-inch resolution if they pay the difference"}
+          - {field: background, source: S-NJS-004, passage: "The following tiles were redelivered by Quantum Spatial, Inc."}
+  - id: nj-2025-statewide-imagery
+    title: New Jersey statewide aerial photos, 2025
+    buyer: org-nj-oit
+    product_category: orthoimagery
+    product_description: "Statewide leaf-off photos at 6 inches, 2025"
+    service_areas: {full: [nj-state], source: S-NJS-006}
+    notes: "Which agencies paid, and how much, was not found (lead L-051). The technology office is shown as buyer because its Office of GIS publishes the photos."
+    events:
+      - id: nj-2025-statewide-imagery/delivered
+        stage: delivered
+        date: 2026-11
+        link: inferred
+        parties: {buyer: org-nj-oit, vendor: org-nv5}
+        notes: "The month the state first offered the files. In March 2026 NV5 Geospatial and the US Geological Survey were booked to present the state's newest statewide photo project to the mapping forum. The agenda does not print the flight year, so the tie between NV5 and the 2025 photos is inferred."
+        evidence:
+          - {field: stage, source: S-NJS-005, passage: "November 2026 2025 aerial orthoimagery COGs available for download"}
+          - {field: vendor, source: S-NJS-006, passage: "NV5 will do a deep dive on the orthoimagery project"}

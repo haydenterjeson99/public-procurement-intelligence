@@ -1,0 +1,23 @@
+{
+ "service": "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2025",
+ "publisher": "US Census Bureau, generalized cartographic boundaries",
+ "url": "https://tigerweb.geo.census.gov/",
+ "publication_date": "ACS 2025",
+ "retrieved_on": "2026-12-23",
+ "max_allowable_offset_degrees": 0.0004,
+ "use_limitation": "Generalized for display; not a legal boundary.",
+ "layers": {
+  "counties": {
+   "layer_id": 11,
+   "features": 21
+  },
+  "subdivisions": {
+   "layer_id": 7,
+   "features": 564
+  },
+  "places": {
+   "layer_id": 10,
+   "features": 323
+  }
+ }
+}

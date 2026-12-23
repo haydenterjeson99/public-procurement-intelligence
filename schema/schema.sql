@@ -7,7 +7,7 @@ CREATE TABLE schema_version (version INTEGER, built_at TIMESTAMP, notes VARCHAR)
 CREATE TABLE jurisdictions (
     jurisdiction_id   VARCHAR PRIMARY KEY,      -- e.g. ny-county-albany, ny-town-bethlehem
     name              VARCHAR NOT NULL,
-    kind              VARCHAR NOT NULL CHECK (kind IN ('state','county','planning_region','city','town','village','borough')),
+    kind              VARCHAR NOT NULL CHECK (kind IN ('state','county','planning_region','city','town','township','village','borough')),
     county_id         VARCHAR,                  -- county or planning region the place lies in (NULL for states and those)
     contained_in_id   VARCHAR,                  -- town that contains a village or borough; NULL otherwise
     fips              VARCHAR,

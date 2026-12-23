@@ -1,0 +1,42 @@
+# City of Springfield, Massachusetts: Nearmap payments from the city's Open Checkbook files.
+# Batch 6 of the research loop (eval/runs/2026-12-23-batch6/springfield and springfield-pay).
+checked: 2026-12-23
+
+projects:
+  - id: spr-nearmap
+    title: Springfield Board of Assessors Nearmap payments
+    buyer: org-city-of-springfield-ma
+    product_category: other
+    product_description: "Payments to Nearmap, a company that sells access to aerial photos. The first two are dated by the end of the city's fiscal year, the third by its invoice"
+    notes: "Known only from the city's yearly payment files. The files for fiscal 2018 to 2023 have no Nearmap row. The contract was not found (lead L-053)."
+    events:
+      - id: spr-nearmap/spent-2024
+        stage: paid
+        date: 2024-06-30
+        amount: 24000
+        amount_type: payment
+        parties: {buyer: org-city-of-springfield-ma, vendor: org-nearmap}
+        notes: "Paid during fiscal 2024. Dated by the end of the fiscal year, since the file gives no payment date."
+        evidence:
+          - {field: amount, source: S-SPR-001, passage: "NEARMAP US INC | BOARD OF ASSESSORS | 01141    530105 | PROFESSIONAL SERVICES | 24000", original_value: "24000"}
+          - {field: event_date, source: S-SPR-001, passage: "FY 2024 FINAL as of 6/30/2024"}
+      - id: spr-nearmap/spent-2025
+        stage: paid
+        date: 2025-06-30
+        amount: 26280
+        amount_type: payment
+        parties: {buyer: org-city-of-springfield-ma, vendor: org-nearmap}
+        notes: "Paid during fiscal 2025. Dated by the end of the fiscal year. The file's heading says FY 2024, but its name and its June 30, 2025 date are for fiscal 2025."
+        evidence:
+          - {field: amount, source: S-SPR-002, passage: "NEARMAP US INC | BOARD OF ASSESSORS | 01141    530105 | PROFESSIONAL SERVICES | 26280", original_value: "26280"}
+          - {field: event_date, source: S-SPR-002, passage: "FINAL as of 6/30/2025"}
+      - id: spr-nearmap/spent-2026
+        stage: paid
+        date: 2025-09-09
+        amount: 28645.20
+        amount_type: payment
+        parties: {buyer: org-city-of-springfield-ma, vendor: org-nearmap}
+        notes: "Fiscal 2026. Dated by the invoice."
+        evidence:
+          - {field: amount, source: S-SPR-003, passage: "NEARMAP US INC | BOARD OF ASSESSORS | 01141    542300 | SOFTWARE | 28645.20", original_value: "28645.20"}
+          - {field: event_date, source: S-SPR-003, passage: "invoice date 2025-09-09"}

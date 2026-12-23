@@ -1,0 +1,64 @@
+# Bergen County, New Jersey: Nearmap contracts from the Board of Commissioners' resolutions (Legistar).
+# Batch 6 of the research loop (eval/runs/2026-12-23-batch6).
+checked: 2026-12-23
+
+projects:
+  - id: brg-nearmap
+    title: Bergen County Nearmap aerial photo subscription
+    buyer: org-bergen-county-nj
+    product_category: orthoimagery_and_oblique
+    product_description: "Access to Nearmap's straight-down and angled aerial photos for the county's mapping system"
+    notes: "The first resolution says the photos the county used until then were from 2013. The board's records system gives each resolution a passed date; it does not show the vote. Payments were not found (lead L-048)."
+    events:
+      - id: brg-nearmap/approved-2020
+        stage: approved
+        date: 2020-10-07
+        amount: 40000
+        amount_type: authorization_ceiling
+        identifier: Resolution 692-20
+        parties: {buyer: org-bergen-county-nj, vendor: org-nearmap}
+        notes: "$20,000 a year for two years."
+        evidence:
+          - {field: amount, source: S-BRG-001, passage: "$20,000 per year for two years (total of $40,000)", original_value: "$40,000"}
+          - {field: event_date, source: S-BRG-001, passage: "Meeting Date: 10/7/2020"}
+          - {field: background, source: S-BRG-001, passage: "the current imagery used by the County is dated 2013"}
+      - id: brg-nearmap/approved-2022
+        stage: approved
+        date: 2022-10-06
+        amount: 22000
+        amount_type: authorization_ceiling
+        identifier: Resolution 904-22
+        parties: {buyer: org-bergen-county-nj, vendor: org-nearmap}
+        evidence:
+          - {field: amount, source: S-BRG-002, passage: "Dollar Amount: $22,000.00  NOT TO EXCEED", original_value: "$22,000.00"}
+          - {field: event_date, source: S-BRG-002, passage: "Meeting Date: 10/6/2022"}
+      - id: brg-nearmap/awarded-2023
+        stage: awarded
+        date: 2023-11-29
+        amount: 23000
+        amount_type: authorization_ceiling
+        identifier: Resolution 1399-23
+        parties: {buyer: org-bergen-county-nj, vendor: org-nearmap}
+        evidence:
+          - {field: amount, source: S-BRG-003, passage: "for a total value not to exceed $23,000.00", original_value: "$23,000.00"}
+          - {field: event_date, source: S-BRG-003, passage: "Meeting Date:  11/29/2023"}
+      - id: brg-nearmap/awarded-2024
+        stage: awarded
+        date: 2024-12-04
+        amount: 25070
+        amount_type: authorization_ceiling
+        identifier: Resolution 1439-24
+        parties: {buyer: org-bergen-county-nj, vendor: org-nearmap}
+        evidence:
+          - {field: amount, source: S-BRG-004, passage: "for a total value not to exceed $25,070.00", original_value: "$25,070.00"}
+          - {field: event_date, source: S-BRG-004, passage: "Meeting Date:  12/4/2024"}
+      - id: brg-nearmap/awarded-2025
+        stage: awarded
+        date: 2025-11-12
+        amount: 27326.30
+        amount_type: authorization_ceiling
+        identifier: Resolution 1527-25
+        parties: {buyer: org-bergen-county-nj, vendor: org-nearmap}
+        evidence:
+          - {field: amount, source: S-BRG-005, passage: "for a total value not to exceed $27,326.30", original_value: "$27,326.30"}
+          - {field: event_date, source: S-BRG-005, passage: "Meeting Date:  11/12/2025"}

@@ -554,6 +554,592 @@ ma-town-windsor,Town of Windsor,town,ma-county-berkshire,,2500380685,"US Census 
 ma-town-worthington,Town of Worthington,town,ma-county-hampshire,,2501582175,"US Census Bureau generalized boundaries, GEOID 2501582175",ACS 2025 (retrieved 2026-12-23),,ma
 ma-town-wrentham,Town of Wrentham,town,ma-county-norfolk,,2502182315,"US Census Bureau generalized boundaries, GEOID 2502182315",ACS 2025 (retrieved 2026-12-23),,ma
 ma-town-yarmouth,Town of Yarmouth,town,ma-county-barnstable,,2500182525,"US Census Bureau generalized boundaries, GEOID 2500182525",ACS 2025 (retrieved 2026-12-23),,ma
+nj-borough-allendale,Borough of Allendale,borough,nj-county-bergen,,3400300700,"US Census Bureau generalized boundaries, GEOID 3400300700",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-allenhurst,Borough of Allenhurst,borough,nj-county-monmouth,,3402500730,"US Census Bureau generalized boundaries, GEOID 3402500730",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-allentown,Borough of Allentown,borough,nj-county-monmouth,,3402500760,"US Census Bureau generalized boundaries, GEOID 3402500760",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-alpha,Borough of Alpha,borough,nj-county-warren,,3404101030,"US Census Bureau generalized boundaries, GEOID 3404101030",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-alpine,Borough of Alpine,borough,nj-county-bergen,,3400301090,"US Census Bureau generalized boundaries, GEOID 3400301090",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-andover,Borough of Andover,borough,nj-county-sussex,,3403701330,"US Census Bureau generalized boundaries, GEOID 3403701330",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-atlantic-highlands,Borough of Atlantic Highlands,borough,nj-county-monmouth,,3402502110,"US Census Bureau generalized boundaries, GEOID 3402502110",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-audubon,Borough of Audubon,borough,nj-county-camden,,3400702200,"US Census Bureau generalized boundaries, GEOID 3400702200",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-audubon-park,Borough of Audubon Park,borough,nj-county-camden,,3400702230,"US Census Bureau generalized boundaries, GEOID 3400702230",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-avalon,Borough of Avalon,borough,nj-county-cape-may,,3400902320,"US Census Bureau generalized boundaries, GEOID 3400902320",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-avon-by-the-sea,Borough of Avon-by-the-Sea,borough,nj-county-monmouth,,3402502440,"US Census Bureau generalized boundaries, GEOID 3402502440",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-barnegat-light,Borough of Barnegat Light,borough,nj-county-ocean,,3402903130,"US Census Bureau generalized boundaries, GEOID 3402903130",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-barrington,Borough of Barrington,borough,nj-county-camden,,3400703250,"US Census Bureau generalized boundaries, GEOID 3400703250",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-bay-head,Borough of Bay Head,borough,nj-county-ocean,,3402903520,"US Census Bureau generalized boundaries, GEOID 3402903520",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-beach-haven,Borough of Beach Haven,borough,nj-county-ocean,,3402903940,"US Census Bureau generalized boundaries, GEOID 3402903940",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-beachwood,Borough of Beachwood,borough,nj-county-ocean,,3402904180,"US Census Bureau generalized boundaries, GEOID 3402904180",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-bellmawr,Borough of Bellmawr,borough,nj-county-camden,,3400704750,"US Census Bureau generalized boundaries, GEOID 3400704750",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-belmar,Borough of Belmar,borough,nj-county-monmouth,,3402504930,"US Census Bureau generalized boundaries, GEOID 3402504930",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-bergenfield,Borough of Bergenfield,borough,nj-county-bergen,,3400305170,"US Census Bureau generalized boundaries, GEOID 3400305170",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-berlin,Borough of Berlin,borough,nj-county-camden,,3400705440,"US Census Bureau generalized boundaries, GEOID 3400705440",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-bernardsville,Borough of Bernardsville,borough,nj-county-somerset,,3403505590,"US Census Bureau generalized boundaries, GEOID 3403505590",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-bloomingdale,Borough of Bloomingdale,borough,nj-county-passaic,,3403106340,"US Census Bureau generalized boundaries, GEOID 3403106340",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-bloomsbury,Borough of Bloomsbury,borough,nj-county-hunterdon,,3401906370,"US Census Bureau generalized boundaries, GEOID 3401906370",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-bogota,Borough of Bogota,borough,nj-county-bergen,,3400306490,"US Census Bureau generalized boundaries, GEOID 3400306490",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-bound-brook,Borough of Bound Brook,borough,nj-county-somerset,,3403506790,"US Census Bureau generalized boundaries, GEOID 3403506790",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-bradley-beach,Borough of Bradley Beach,borough,nj-county-monmouth,,3402506970,"US Census Bureau generalized boundaries, GEOID 3402506970",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-branchville,Borough of Branchville,borough,nj-county-sussex,,3403707300,"US Census Bureau generalized boundaries, GEOID 3403707300",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-brielle,Borough of Brielle,borough,nj-county-monmouth,,3402507750,"US Census Bureau generalized boundaries, GEOID 3402507750",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-brooklawn,Borough of Brooklawn,borough,nj-county-camden,,3400708170,"US Census Bureau generalized boundaries, GEOID 3400708170",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-buena,Borough of Buena,borough,nj-county-atlantic,,3400108680,"US Census Bureau generalized boundaries, GEOID 3400108680",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-butler,Borough of Butler,borough,nj-county-morris,,3402709040,"US Census Bureau generalized boundaries, GEOID 3402709040",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-caldwell,Borough of Caldwell,borough,nj-county-essex,,3401309250,"US Census Bureau generalized boundaries, GEOID 3401309250",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-califon,Borough of Califon,borough,nj-county-hunterdon,,3401909280,"US Census Bureau generalized boundaries, GEOID 3401909280",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-cape-may-point,Borough of Cape May Point,borough,nj-county-cape-may,,3400910330,"US Census Bureau generalized boundaries, GEOID 3400910330",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-carlstadt,Borough of Carlstadt,borough,nj-county-bergen,,3400310480,"US Census Bureau generalized boundaries, GEOID 3400310480",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-carteret,Borough of Carteret,borough,nj-county-middlesex,,3402310750,"US Census Bureau generalized boundaries, GEOID 3402310750",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-chatham,Borough of Chatham,borough,nj-county-morris,,3402712100,"US Census Bureau generalized boundaries, GEOID 3402712100",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-chesilhurst,Borough of Chesilhurst,borough,nj-county-camden,,3400712550,"US Census Bureau generalized boundaries, GEOID 3400712550",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-chester,Borough of Chester,borough,nj-county-morris,,3402712580,"US Census Bureau generalized boundaries, GEOID 3402712580",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-clayton,Borough of Clayton,borough,nj-county-gloucester,,3401513360,"US Census Bureau generalized boundaries, GEOID 3401513360",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-clementon,Borough of Clementon,borough,nj-county-camden,,3400713420,"US Census Bureau generalized boundaries, GEOID 3400713420",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-cliffside-park,Borough of Cliffside Park,borough,nj-county-bergen,,3400313570,"US Census Bureau generalized boundaries, GEOID 3400313570",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-closter,Borough of Closter,borough,nj-county-bergen,,3400313810,"US Census Bureau generalized boundaries, GEOID 3400313810",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-collingswood,Borough of Collingswood,borough,nj-county-camden,,3400714260,"US Census Bureau generalized boundaries, GEOID 3400714260",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-cresskill,Borough of Cresskill,borough,nj-county-bergen,,3400315820,"US Census Bureau generalized boundaries, GEOID 3400315820",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-deal,Borough of Deal,borough,nj-county-monmouth,,3402516660,"US Census Bureau generalized boundaries, GEOID 3402516660",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-demarest,Borough of Demarest,borough,nj-county-bergen,,3400317530,"US Census Bureau generalized boundaries, GEOID 3400317530",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-dumont,Borough of Dumont,borough,nj-county-bergen,,3400318400,"US Census Bureau generalized boundaries, GEOID 3400318400",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-dunellen,Borough of Dunellen,borough,nj-county-middlesex,,3402318490,"US Census Bureau generalized boundaries, GEOID 3402318490",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-east-newark,Borough of East Newark,borough,nj-county-hudson,,3401719360,"US Census Bureau generalized boundaries, GEOID 3401719360",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-east-rutherford,Borough of East Rutherford,borough,nj-county-bergen,,3400319510,"US Census Bureau generalized boundaries, GEOID 3400319510",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-eatontown,Borough of Eatontown,borough,nj-county-monmouth,,3402519840,"US Census Bureau generalized boundaries, GEOID 3402519840",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-edgewater,Borough of Edgewater,borough,nj-county-bergen,,3400320020,"US Census Bureau generalized boundaries, GEOID 3400320020",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-elmer,Borough of Elmer,borough,nj-county-salem,,3403321240,"US Census Bureau generalized boundaries, GEOID 3403321240",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-elmwood-park,Borough of Elmwood Park,borough,nj-county-bergen,,3400321300,"US Census Bureau generalized boundaries, GEOID 3400321300",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-emerson,Borough of Emerson,borough,nj-county-bergen,,3400321450,"US Census Bureau generalized boundaries, GEOID 3400321450",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-englewood-cliffs,Borough of Englewood Cliffs,borough,nj-county-bergen,,3400321510,"US Census Bureau generalized boundaries, GEOID 3400321510",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-englishtown,Borough of Englishtown,borough,nj-county-monmouth,,3402521570,"US Census Bureau generalized boundaries, GEOID 3402521570",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-essex-fells,Borough of Essex Fells,borough,nj-county-essex,,3401321840,"US Census Bureau generalized boundaries, GEOID 3401321840",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-fair-haven,Borough of Fair Haven,borough,nj-county-monmouth,,3402522440,"US Census Bureau generalized boundaries, GEOID 3402522440",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-fair-lawn,Borough of Fair Lawn,borough,nj-county-bergen,,3400322470,"US Census Bureau generalized boundaries, GEOID 3400322470",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-fairview,Borough of Fairview,borough,nj-county-bergen,,3400322560,"US Census Bureau generalized boundaries, GEOID 3400322560",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-fanwood,Borough of Fanwood,borough,nj-county-union,,3403922860,"US Census Bureau generalized boundaries, GEOID 3403922860",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-far-hills,Borough of Far Hills,borough,nj-county-somerset,,3403522890,"US Census Bureau generalized boundaries, GEOID 3403522890",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-farmingdale,Borough of Farmingdale,borough,nj-county-monmouth,,3402522950,"US Census Bureau generalized boundaries, GEOID 3402522950",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-fieldsboro,Borough of Fieldsboro,borough,nj-county-burlington,,3400523250,"US Census Bureau generalized boundaries, GEOID 3400523250",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-flemington,Borough of Flemington,borough,nj-county-hunterdon,,3401923700,"US Census Bureau generalized boundaries, GEOID 3401923700",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-florham-park,Borough of Florham Park,borough,nj-county-morris,,3402723910,"US Census Bureau generalized boundaries, GEOID 3402723910",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-folsom,Borough of Folsom,borough,nj-county-atlantic,,3400123940,"US Census Bureau generalized boundaries, GEOID 3400123940",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-fort-lee,Borough of Fort Lee,borough,nj-county-bergen,,3400324420,"US Census Bureau generalized boundaries, GEOID 3400324420",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-franklin,Borough of Franklin,borough,nj-county-sussex,,3403724930,"US Census Bureau generalized boundaries, GEOID 3403724930",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-franklin-lakes,Borough of Franklin Lakes,borough,nj-county-bergen,,3400324990,"US Census Bureau generalized boundaries, GEOID 3400324990",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-freehold,Borough of Freehold,borough,nj-county-monmouth,,3402525200,"US Census Bureau generalized boundaries, GEOID 3402525200",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-frenchtown,Borough of Frenchtown,borough,nj-county-hunterdon,,3401925350,"US Census Bureau generalized boundaries, GEOID 3401925350",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-garwood,Borough of Garwood,borough,nj-county-union,,3403925800,"US Census Bureau generalized boundaries, GEOID 3403925800",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-gibbsboro,Borough of Gibbsboro,borough,nj-county-camden,,3400726070,"US Census Bureau generalized boundaries, GEOID 3400726070",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-glassboro,Borough of Glassboro,borough,nj-county-gloucester,,3401526340,"US Census Bureau generalized boundaries, GEOID 3401526340",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-glen-gardner,Borough of Glen Gardner,borough,nj-county-hunterdon,,3401926550,"US Census Bureau generalized boundaries, GEOID 3401926550",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-glen-ridge,Borough of Glen Ridge,borough,nj-county-essex,,3401326610,"US Census Bureau generalized boundaries, GEOID 3401326610",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-glen-rock,Borough of Glen Rock,borough,nj-county-bergen,,3400326640,"US Census Bureau generalized boundaries, GEOID 3400326640",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-haddon-heights,Borough of Haddon Heights,borough,nj-county-camden,,3400728800,"US Census Bureau generalized boundaries, GEOID 3400728800",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-haddonfield,Borough of Haddonfield,borough,nj-county-camden,,3400728770,"US Census Bureau generalized boundaries, GEOID 3400728770",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-haledon,Borough of Haledon,borough,nj-county-passaic,,3403129070,"US Census Bureau generalized boundaries, GEOID 3403129070",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-hamburg,Borough of Hamburg,borough,nj-county-sussex,,3403729220,"US Census Bureau generalized boundaries, GEOID 3403729220",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-hampton,Borough of Hampton,borough,nj-county-hunterdon,,3401929460,"US Census Bureau generalized boundaries, GEOID 3401929460",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-harrington-park,Borough of Harrington Park,borough,nj-county-bergen,,3400330150,"US Census Bureau generalized boundaries, GEOID 3400330150",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-harvey-cedars,Borough of Harvey Cedars,borough,nj-county-ocean,,3402930390,"US Census Bureau generalized boundaries, GEOID 3402930390",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-hasbrouck-heights,Borough of Hasbrouck Heights,borough,nj-county-bergen,,3400330420,"US Census Bureau generalized boundaries, GEOID 3400330420",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-haworth,Borough of Haworth,borough,nj-county-bergen,,3400330540,"US Census Bureau generalized boundaries, GEOID 3400330540",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-hawthorne,Borough of Hawthorne,borough,nj-county-passaic,,3403130570,"US Census Bureau generalized boundaries, GEOID 3403130570",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-helmetta,Borough of Helmetta,borough,nj-county-middlesex,,3402330840,"US Census Bureau generalized boundaries, GEOID 3402330840",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-hi-nella,Borough of Hi-Nella,borough,nj-county-camden,,3400732220,"US Census Bureau generalized boundaries, GEOID 3400732220",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-high-bridge,Borough of High Bridge,borough,nj-county-hunterdon,,3401931320,"US Census Bureau generalized boundaries, GEOID 3401931320",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-highland-park,Borough of Highland Park,borough,nj-county-middlesex,,3402331470,"US Census Bureau generalized boundaries, GEOID 3402331470",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-highlands,Borough of Highlands,borough,nj-county-monmouth,,3402531500,"US Census Bureau generalized boundaries, GEOID 3402531500",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-hightstown,Borough of Hightstown,borough,nj-county-mercer,,3402131620,"US Census Bureau generalized boundaries, GEOID 3402131620",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-hillsdale,Borough of Hillsdale,borough,nj-county-bergen,,3400331920,"US Census Bureau generalized boundaries, GEOID 3400331920",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-ho-ho-kus,Borough of Ho-Ho-Kus,borough,nj-county-bergen,,3400332310,"US Census Bureau generalized boundaries, GEOID 3400332310",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-hopatcong,Borough of Hopatcong,borough,nj-county-sussex,,3403732910,"US Census Bureau generalized boundaries, GEOID 3403732910",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-hopewell,Borough of Hopewell,borough,nj-county-mercer,,3402133150,"US Census Bureau generalized boundaries, GEOID 3402133150",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-interlaken,Borough of Interlaken,borough,nj-county-monmouth,,3402534200,"US Census Bureau generalized boundaries, GEOID 3402534200",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-island-heights,Borough of Island Heights,borough,nj-county-ocean,,3402934530,"US Census Bureau generalized boundaries, GEOID 3402934530",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-jamesburg,Borough of Jamesburg,borough,nj-county-middlesex,,3402334890,"US Census Bureau generalized boundaries, GEOID 3402334890",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-keansburg,Borough of Keansburg,borough,nj-county-monmouth,,3402536480,"US Census Bureau generalized boundaries, GEOID 3402536480",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-kenilworth,Borough of Kenilworth,borough,nj-county-union,,3403936690,"US Census Bureau generalized boundaries, GEOID 3403936690",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-keyport,Borough of Keyport,borough,nj-county-monmouth,,3402536810,"US Census Bureau generalized boundaries, GEOID 3402536810",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-kinnelon,Borough of Kinnelon,borough,nj-county-morris,,3402737110,"US Census Bureau generalized boundaries, GEOID 3402737110",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-lake-como,Borough of Lake Como,borough,nj-county-monmouth,,3402537560,"US Census Bureau generalized boundaries, GEOID 3402537560",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-lakehurst,Borough of Lakehurst,borough,nj-county-ocean,,3402937770,"US Census Bureau generalized boundaries, GEOID 3402937770",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-laurel-springs,Borough of Laurel Springs,borough,nj-county-camden,,3400739210,"US Census Bureau generalized boundaries, GEOID 3400739210",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-lavallette,Borough of Lavallette,borough,nj-county-ocean,,3402939390,"US Census Bureau generalized boundaries, GEOID 3402939390",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-lawnside,Borough of Lawnside,borough,nj-county-camden,,3400739420,"US Census Bureau generalized boundaries, GEOID 3400739420",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-lebanon,Borough of Lebanon,borough,nj-county-hunterdon,,3401939630,"US Census Bureau generalized boundaries, GEOID 3401939630",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-leonia,Borough of Leonia,borough,nj-county-bergen,,3400340020,"US Census Bureau generalized boundaries, GEOID 3400340020",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-lincoln-park,Borough of Lincoln Park,borough,nj-county-morris,,3402740290,"US Census Bureau generalized boundaries, GEOID 3402740290",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-lindenwold,Borough of Lindenwold,borough,nj-county-camden,,3400740440,"US Census Bureau generalized boundaries, GEOID 3400740440",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-little-ferry,Borough of Little Ferry,borough,nj-county-bergen,,3400340680,"US Census Bureau generalized boundaries, GEOID 3400340680",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-little-silver,Borough of Little Silver,borough,nj-county-monmouth,,3402540770,"US Census Bureau generalized boundaries, GEOID 3402540770",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-lodi,Borough of Lodi,borough,nj-county-bergen,,3400341100,"US Census Bureau generalized boundaries, GEOID 3400341100",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-longport,Borough of Longport,borough,nj-county-atlantic,,3400141370,"US Census Bureau generalized boundaries, GEOID 3400141370",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-madison,Borough of Madison,borough,nj-county-morris,,3402742510,"US Census Bureau generalized boundaries, GEOID 3402742510",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-magnolia,Borough of Magnolia,borough,nj-county-camden,,3400742630,"US Census Bureau generalized boundaries, GEOID 3400742630",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-manasquan,Borough of Manasquan,borough,nj-county-monmouth,,3402543050,"US Census Bureau generalized boundaries, GEOID 3402543050",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-mantoloking,Borough of Mantoloking,borough,nj-county-ocean,,3402943380,"US Census Bureau generalized boundaries, GEOID 3402943380",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-manville,Borough of Manville,borough,nj-county-somerset,,3403543620,"US Census Bureau generalized boundaries, GEOID 3403543620",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-matawan,Borough of Matawan,borough,nj-county-monmouth,,3402544520,"US Census Bureau generalized boundaries, GEOID 3402544520",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-maywood,Borough of Maywood,borough,nj-county-bergen,,3400344880,"US Census Bureau generalized boundaries, GEOID 3400344880",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-medford-lakes,Borough of Medford Lakes,borough,nj-county-burlington,,3400545210,"US Census Bureau generalized boundaries, GEOID 3400545210",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-mendham,Borough of Mendham,borough,nj-county-morris,,3402745330,"US Census Bureau generalized boundaries, GEOID 3402745330",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-merchantville,Borough of Merchantville,borough,nj-county-camden,,3400745510,"US Census Bureau generalized boundaries, GEOID 3400745510",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-metuchen,Borough of Metuchen,borough,nj-county-middlesex,,3402345690,"US Census Bureau generalized boundaries, GEOID 3402345690",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-middlesex,Borough of Middlesex,borough,nj-county-middlesex,,3402345900,"US Census Bureau generalized boundaries, GEOID 3402345900",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-midland-park,Borough of Midland Park,borough,nj-county-bergen,,3400346110,"US Census Bureau generalized boundaries, GEOID 3400346110",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-milford,Borough of Milford,borough,nj-county-hunterdon,,3401946260,"US Census Bureau generalized boundaries, GEOID 3401946260",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-millstone,Borough of Millstone,borough,nj-county-somerset,,3403546590,"US Census Bureau generalized boundaries, GEOID 3403546590",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-milltown,Borough of Milltown,borough,nj-county-middlesex,,3402346620,"US Census Bureau generalized boundaries, GEOID 3402346620",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-monmouth-beach,Borough of Monmouth Beach,borough,nj-county-monmouth,,3402547130,"US Census Bureau generalized boundaries, GEOID 3402547130",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-montvale,Borough of Montvale,borough,nj-county-bergen,,3400347610,"US Census Bureau generalized boundaries, GEOID 3400347610",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-moonachie,Borough of Moonachie,borough,nj-county-bergen,,3400347700,"US Census Bureau generalized boundaries, GEOID 3400347700",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-morris-plains,Borough of Morris Plains,borough,nj-county-morris,,3402748210,"US Census Bureau generalized boundaries, GEOID 3402748210",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-mount-arlington,Borough of Mount Arlington,borough,nj-county-morris,,3402748690,"US Census Bureau generalized boundaries, GEOID 3402748690",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-mount-ephraim,Borough of Mount Ephraim,borough,nj-county-camden,,3400748750,"US Census Bureau generalized boundaries, GEOID 3400748750",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-mountain-lakes,Borough of Mountain Lakes,borough,nj-county-morris,,3402748480,"US Census Bureau generalized boundaries, GEOID 3402748480",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-mountainside,Borough of Mountainside,borough,nj-county-union,,3403948510,"US Census Bureau generalized boundaries, GEOID 3403948510",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-national-park,Borough of National Park,borough,nj-county-gloucester,,3401549680,"US Census Bureau generalized boundaries, GEOID 3401549680",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-neptune-city,Borough of Neptune City,borough,nj-county-monmouth,,3402549920,"US Census Bureau generalized boundaries, GEOID 3402549920",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-netcong,Borough of Netcong,borough,nj-county-morris,,3402750130,"US Census Bureau generalized boundaries, GEOID 3402750130",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-new-milford,Borough of New Milford,borough,nj-county-bergen,,3400351660,"US Census Bureau generalized boundaries, GEOID 3400351660",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-new-providence,Borough of New Providence,borough,nj-county-union,,3403951810,"US Census Bureau generalized boundaries, GEOID 3403951810",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-newfield,Borough of Newfield,borough,nj-county-gloucester,,3401551390,"US Census Bureau generalized boundaries, GEOID 3401551390",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-north-arlington,Borough of North Arlington,borough,nj-county-bergen,,3400352320,"US Census Bureau generalized boundaries, GEOID 3400352320",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-north-caldwell,Borough of North Caldwell,borough,nj-county-essex,,3401352620,"US Census Bureau generalized boundaries, GEOID 3401352620",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-north-haledon,Borough of North Haledon,borough,nj-county-passaic,,3403153040,"US Census Bureau generalized boundaries, GEOID 3403153040",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-north-plainfield,Borough of North Plainfield,borough,nj-county-somerset,,3403553280,"US Census Bureau generalized boundaries, GEOID 3403553280",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-northvale,Borough of Northvale,borough,nj-county-bergen,,3400353430,"US Census Bureau generalized boundaries, GEOID 3400353430",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-norwood,Borough of Norwood,borough,nj-county-bergen,,3400353610,"US Census Bureau generalized boundaries, GEOID 3400353610",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-oakland,Borough of Oakland,borough,nj-county-bergen,,3400353850,"US Census Bureau generalized boundaries, GEOID 3400353850",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-oaklyn,Borough of Oaklyn,borough,nj-county-camden,,3400753880,"US Census Bureau generalized boundaries, GEOID 3400753880",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-ocean-gate,Borough of Ocean Gate,borough,nj-county-ocean,,3402954450,"US Census Bureau generalized boundaries, GEOID 3402954450",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-oceanport,Borough of Oceanport,borough,nj-county-monmouth,,3402554570,"US Census Bureau generalized boundaries, GEOID 3402554570",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-ogdensburg,Borough of Ogdensburg,borough,nj-county-sussex,,3403754660,"US Census Bureau generalized boundaries, GEOID 3403754660",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-old-tappan,Borough of Old Tappan,borough,nj-county-bergen,,3400354870,"US Census Bureau generalized boundaries, GEOID 3400354870",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-oradell,Borough of Oradell,borough,nj-county-bergen,,3400354990,"US Census Bureau generalized boundaries, GEOID 3400354990",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-palisades-park,Borough of Palisades Park,borough,nj-county-bergen,,3400355770,"US Census Bureau generalized boundaries, GEOID 3400355770",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-palmyra,Borough of Palmyra,borough,nj-county-burlington,,3400555800,"US Census Bureau generalized boundaries, GEOID 3400555800",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-paramus,Borough of Paramus,borough,nj-county-bergen,,3400355950,"US Census Bureau generalized boundaries, GEOID 3400355950",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-park-ridge,Borough of Park Ridge,borough,nj-county-bergen,,3400356130,"US Census Bureau generalized boundaries, GEOID 3400356130",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-paulsboro,Borough of Paulsboro,borough,nj-county-gloucester,,3401557150,"US Census Bureau generalized boundaries, GEOID 3401557150",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-peapack-and-gladstone,Borough of Peapack and Gladstone,borough,nj-county-somerset,,3403557300,"US Census Bureau generalized boundaries, GEOID 3403557300",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-pemberton,Borough of Pemberton,borough,nj-county-burlington,,3400557480,"US Census Bureau generalized boundaries, GEOID 3400557480",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-pennington,Borough of Pennington,borough,nj-county-mercer,,3402157600,"US Census Bureau generalized boundaries, GEOID 3402157600",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-penns-grove,Borough of Penns Grove,borough,nj-county-salem,,3403357750,"US Census Bureau generalized boundaries, GEOID 3403357750",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-pine-beach,Borough of Pine Beach,borough,nj-county-ocean,,3402958590,"US Census Bureau generalized boundaries, GEOID 3402958590",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-pine-hill,Borough of Pine Hill,borough,nj-county-camden,,3400758770,"US Census Bureau generalized boundaries, GEOID 3400758770",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-pitman,Borough of Pitman,borough,nj-county-gloucester,,3401559070,"US Census Bureau generalized boundaries, GEOID 3401559070",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-point-pleasant,Borough of Point Pleasant,borough,nj-county-ocean,,3402959880,"US Census Bureau generalized boundaries, GEOID 3402959880",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-point-pleasant-beach,Borough of Point Pleasant Beach,borough,nj-county-ocean,,3402959910,"US Census Bureau generalized boundaries, GEOID 3402959910",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-pompton-lakes,Borough of Pompton Lakes,borough,nj-county-passaic,,3403160090,"US Census Bureau generalized boundaries, GEOID 3403160090",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-princeton,Princeton,borough,nj-county-mercer,,3402160900,"US Census Bureau generalized boundaries, GEOID 3402160900",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-prospect-park,Borough of Prospect Park,borough,nj-county-passaic,,3403161170,"US Census Bureau generalized boundaries, GEOID 3403161170",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-ramsey,Borough of Ramsey,borough,nj-county-bergen,,3400361680,"US Census Bureau generalized boundaries, GEOID 3400361680",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-raritan,Borough of Raritan,borough,nj-county-somerset,,3403561980,"US Census Bureau generalized boundaries, GEOID 3403561980",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-red-bank,Borough of Red Bank,borough,nj-county-monmouth,,3402562430,"US Census Bureau generalized boundaries, GEOID 3402562430",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-ridgefield,Borough of Ridgefield,borough,nj-county-bergen,,3400362910,"US Census Bureau generalized boundaries, GEOID 3400362910",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-ringwood,Borough of Ringwood,borough,nj-county-passaic,,3403163150,"US Census Bureau generalized boundaries, GEOID 3403163150",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-river-edge,Borough of River Edge,borough,nj-county-bergen,,3400363360,"US Census Bureau generalized boundaries, GEOID 3400363360",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-riverdale,Borough of Riverdale,borough,nj-county-morris,,3402763300,"US Census Bureau generalized boundaries, GEOID 3402763300",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-riverton,Borough of Riverton,borough,nj-county-burlington,,3400563660,"US Census Bureau generalized boundaries, GEOID 3400563660",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-rockaway,Borough of Rockaway,borough,nj-county-morris,,3402764050,"US Census Bureau generalized boundaries, GEOID 3402764050",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-rockleigh,Borough of Rockleigh,borough,nj-county-bergen,,3400364170,"US Census Bureau generalized boundaries, GEOID 3400364170",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-rocky-hill,Borough of Rocky Hill,borough,nj-county-somerset,,3403564320,"US Census Bureau generalized boundaries, GEOID 3403564320",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-roosevelt,Borough of Roosevelt,borough,nj-county-monmouth,,3402564410,"US Census Bureau generalized boundaries, GEOID 3402564410",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-roseland,Borough of Roseland,borough,nj-county-essex,,3401364590,"US Census Bureau generalized boundaries, GEOID 3401364590",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-roselle,Borough of Roselle,borough,nj-county-union,,3403964620,"US Census Bureau generalized boundaries, GEOID 3403964620",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-roselle-park,Borough of Roselle Park,borough,nj-county-union,,3403964650,"US Census Bureau generalized boundaries, GEOID 3403964650",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-rumson,Borough of Rumson,borough,nj-county-monmouth,,3402565130,"US Census Bureau generalized boundaries, GEOID 3402565130",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-runnemede,Borough of Runnemede,borough,nj-county-camden,,3400765160,"US Census Bureau generalized boundaries, GEOID 3400765160",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-rutherford,Borough of Rutherford,borough,nj-county-bergen,,3400365280,"US Census Bureau generalized boundaries, GEOID 3400365280",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-saddle-river,Borough of Saddle River,borough,nj-county-bergen,,3400365400,"US Census Bureau generalized boundaries, GEOID 3400365400",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-sayreville,Borough of Sayreville,borough,nj-county-middlesex,,3402365790,"US Census Bureau generalized boundaries, GEOID 3402365790",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-sea-bright,Borough of Sea Bright,borough,nj-county-monmouth,,3402566240,"US Census Bureau generalized boundaries, GEOID 3402566240",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-sea-girt,Borough of Sea Girt,borough,nj-county-monmouth,,3402566330,"US Census Bureau generalized boundaries, GEOID 3402566330",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-seaside-heights,Borough of Seaside Heights,borough,nj-county-ocean,,3402966450,"US Census Bureau generalized boundaries, GEOID 3402966450",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-seaside-park,Borough of Seaside Park,borough,nj-county-ocean,,3402966480,"US Census Bureau generalized boundaries, GEOID 3402966480",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-shiloh,Borough of Shiloh,borough,nj-county-cumberland,,3401167020,"US Census Bureau generalized boundaries, GEOID 3401167020",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-ship-bottom,Borough of Ship Bottom,borough,nj-county-ocean,,3402967110,"US Census Bureau generalized boundaries, GEOID 3402967110",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-shrewsbury,Borough of Shrewsbury,borough,nj-county-monmouth,,3402567350,"US Census Bureau generalized boundaries, GEOID 3402567350",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-somerdale,Borough of Somerdale,borough,nj-county-camden,,3400768340,"US Census Bureau generalized boundaries, GEOID 3400768340",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-somerville,Borough of Somerville,borough,nj-county-somerset,,3403568460,"US Census Bureau generalized boundaries, GEOID 3403568460",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-south-bound-brook,Borough of South Bound Brook,borough,nj-county-somerset,,3403568730,"US Census Bureau generalized boundaries, GEOID 3403568730",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-south-plainfield,Borough of South Plainfield,borough,nj-county-middlesex,,3402369390,"US Census Bureau generalized boundaries, GEOID 3402369390",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-south-river,Borough of South River,borough,nj-county-middlesex,,3402369420,"US Census Bureau generalized boundaries, GEOID 3402369420",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-south-toms-river,Borough of South Toms River,borough,nj-county-ocean,,3402969510,"US Census Bureau generalized boundaries, GEOID 3402969510",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-spotswood,Borough of Spotswood,borough,nj-county-middlesex,,3402369810,"US Census Bureau generalized boundaries, GEOID 3402369810",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-spring-lake,Borough of Spring Lake,borough,nj-county-monmouth,,3402570110,"US Census Bureau generalized boundaries, GEOID 3402570110",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-spring-lake-heights,Borough of Spring Lake Heights,borough,nj-county-monmouth,,3402570140,"US Census Bureau generalized boundaries, GEOID 3402570140",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-stanhope,Borough of Stanhope,borough,nj-county-sussex,,3403770380,"US Census Bureau generalized boundaries, GEOID 3403770380",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-stockton,Borough of Stockton,borough,nj-county-hunterdon,,3401970980,"US Census Bureau generalized boundaries, GEOID 3401970980",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-stone-harbor,Borough of Stone Harbor,borough,nj-county-cape-may,,3400971010,"US Census Bureau generalized boundaries, GEOID 3400971010",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-stratford,Borough of Stratford,borough,nj-county-camden,,3400771220,"US Census Bureau generalized boundaries, GEOID 3400771220",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-surf-city,Borough of Surf City,borough,nj-county-ocean,,3402971640,"US Census Bureau generalized boundaries, GEOID 3402971640",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-sussex,Borough of Sussex,borough,nj-county-sussex,,3403771670,"US Census Bureau generalized boundaries, GEOID 3403771670",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-swedesboro,Borough of Swedesboro,borough,nj-county-gloucester,,3401571850,"US Census Bureau generalized boundaries, GEOID 3401571850",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-tavistock,Borough of Tavistock,borough,nj-county-camden,,3400772240,"US Census Bureau generalized boundaries, GEOID 3400772240",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-tenafly,Borough of Tenafly,borough,nj-county-bergen,,3400372420,"US Census Bureau generalized boundaries, GEOID 3400372420",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-teterboro,Borough of Teterboro,borough,nj-county-bergen,,3400372480,"US Census Bureau generalized boundaries, GEOID 3400372480",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-tinton-falls,Borough of Tinton Falls,borough,nj-county-monmouth,,3402573020,"US Census Bureau generalized boundaries, GEOID 3402573020",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-totowa,Borough of Totowa,borough,nj-county-passaic,,3403173140,"US Census Bureau generalized boundaries, GEOID 3403173140",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-tuckerton,Borough of Tuckerton,borough,nj-county-ocean,,3402974210,"US Census Bureau generalized boundaries, GEOID 3402974210",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-union-beach,Borough of Union Beach,borough,nj-county-monmouth,,3402574540,"US Census Bureau generalized boundaries, GEOID 3402574540",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-upper-saddle-river,Borough of Upper Saddle River,borough,nj-county-bergen,,3400375140,"US Census Bureau generalized boundaries, GEOID 3400375140",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-victory-gardens,Borough of Victory Gardens,borough,nj-county-morris,,3402775890,"US Census Bureau generalized boundaries, GEOID 3402775890",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-waldwick,Borough of Waldwick,borough,nj-county-bergen,,3400376400,"US Census Bureau generalized boundaries, GEOID 3400376400",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-wallington,Borough of Wallington,borough,nj-county-bergen,,3400376490,"US Census Bureau generalized boundaries, GEOID 3400376490",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-wanaque,Borough of Wanaque,borough,nj-county-passaic,,3403176730,"US Census Bureau generalized boundaries, GEOID 3403176730",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-washington,Borough of Washington,borough,nj-county-warren,,3404177270,"US Census Bureau generalized boundaries, GEOID 3404177270",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-watchung,Borough of Watchung,borough,nj-county-somerset,,3403577600,"US Census Bureau generalized boundaries, GEOID 3403577600",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-wenonah,Borough of Wenonah,borough,nj-county-gloucester,,3401578110,"US Census Bureau generalized boundaries, GEOID 3401578110",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-west-cape-may,Borough of West Cape May,borough,nj-county-cape-may,,3400978530,"US Census Bureau generalized boundaries, GEOID 3400978530",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-west-long-branch,Borough of West Long Branch,borough,nj-county-monmouth,,3402579310,"US Census Bureau generalized boundaries, GEOID 3402579310",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-west-wildwood,Borough of West Wildwood,borough,nj-county-cape-may,,3400980210,"US Census Bureau generalized boundaries, GEOID 3400980210",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-westville,Borough of Westville,borough,nj-county-gloucester,,3401580120,"US Census Bureau generalized boundaries, GEOID 3401580120",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-westwood,Borough of Westwood,borough,nj-county-bergen,,3400380270,"US Census Bureau generalized boundaries, GEOID 3400380270",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-wharton,Borough of Wharton,borough,nj-county-morris,,3402780390,"US Census Bureau generalized boundaries, GEOID 3402780390",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-wildwood-crest,Borough of Wildwood Crest,borough,nj-county-cape-may,,3400981200,"US Census Bureau generalized boundaries, GEOID 3400981200",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-wood-ridge,Borough of Wood-Ridge,borough,nj-county-bergen,,3400382570,"US Census Bureau generalized boundaries, GEOID 3400382570",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-woodbine,Borough of Woodbine,borough,nj-county-cape-may,,3400981890,"US Census Bureau generalized boundaries, GEOID 3400981890",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-woodbury-heights,Borough of Woodbury Heights,borough,nj-county-gloucester,,3401582180,"US Census Bureau generalized boundaries, GEOID 3401582180",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-woodcliff-lake,Borough of Woodcliff Lake,borough,nj-county-bergen,,3400382300,"US Census Bureau generalized boundaries, GEOID 3400382300",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-woodland-park,Borough of Woodland Park,borough,nj-county-passaic,,3403182423,"US Census Bureau generalized boundaries, GEOID 3403182423",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-woodlynne,Borough of Woodlynne,borough,nj-county-camden,,3400782450,"US Census Bureau generalized boundaries, GEOID 3400782450",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-woodstown,Borough of Woodstown,borough,nj-county-salem,,3403382720,"US Census Bureau generalized boundaries, GEOID 3403382720",ACS 2025 (retrieved 2026-12-23),,nj
+nj-borough-wrightstown,Borough of Wrightstown,borough,nj-county-burlington,,3400582960,"US Census Bureau generalized boundaries, GEOID 3400582960",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-absecon,City of Absecon,city,nj-county-atlantic,,3400100100,"US Census Bureau generalized boundaries, GEOID 3400100100",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-asbury-park,City of Asbury Park,city,nj-county-monmouth,,3402501960,"US Census Bureau generalized boundaries, GEOID 3402501960",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-atlantic-city,City of Atlantic City,city,nj-county-atlantic,,3400102080,"US Census Bureau generalized boundaries, GEOID 3400102080",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-bayonne,City of Bayonne,city,nj-county-hudson,,3401703580,"US Census Bureau generalized boundaries, GEOID 3401703580",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-beverly,City of Beverly,city,nj-county-burlington,,3400505740,"US Census Bureau generalized boundaries, GEOID 3400505740",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-bordentown,City of Bordentown,city,nj-county-burlington,,3400506670,"US Census Bureau generalized boundaries, GEOID 3400506670",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-bridgeton,City of Bridgeton,city,nj-county-cumberland,,3401107600,"US Census Bureau generalized boundaries, GEOID 3401107600",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-brigantine,City of Brigantine,city,nj-county-atlantic,,3400107810,"US Census Bureau generalized boundaries, GEOID 3400107810",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-burlington,City of Burlington,city,nj-county-burlington,,3400508920,"US Census Bureau generalized boundaries, GEOID 3400508920",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-camden,City of Camden,city,nj-county-camden,,3400710000,"US Census Bureau generalized boundaries, GEOID 3400710000",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-cape-may,City of Cape May,city,nj-county-cape-may,,3400910270,"US Census Bureau generalized boundaries, GEOID 3400910270",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-clifton,City of Clifton,city,nj-county-passaic,,3403113690,"US Census Bureau generalized boundaries, GEOID 3403113690",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-corbin-city,City of Corbin City,city,nj-county-atlantic,,3400115160,"US Census Bureau generalized boundaries, GEOID 3400115160",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-east-orange,City of East Orange,city,nj-county-essex,,3401319390,"US Census Bureau generalized boundaries, GEOID 3401319390",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-egg-harbor-city,City of Egg Harbor City,city,nj-county-atlantic,,3400120350,"US Census Bureau generalized boundaries, GEOID 3400120350",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-elizabeth,City of Elizabeth,city,nj-county-union,,3403921000,"US Census Bureau generalized boundaries, GEOID 3403921000",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-englewood,City of Englewood,city,nj-county-bergen,,3400321480,"US Census Bureau generalized boundaries, GEOID 3400321480",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-estell-manor,City of Estell Manor,city,nj-county-atlantic,,3400121870,"US Census Bureau generalized boundaries, GEOID 3400121870",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-garfield,City of Garfield,city,nj-county-bergen,,3400325770,"US Census Bureau generalized boundaries, GEOID 3400325770",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-gloucester-city,City of Gloucester City,city,nj-county-camden,,3400726820,"US Census Bureau generalized boundaries, GEOID 3400726820",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-hackensack,City of Hackensack,city,nj-county-bergen,,3400328680,"US Census Bureau generalized boundaries, GEOID 3400328680",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-hoboken,City of Hoboken,city,nj-county-hudson,,3401732250,"US Census Bureau generalized boundaries, GEOID 3401732250",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-jersey-city,City of Jersey City,city,nj-county-hudson,,3401736000,"US Census Bureau generalized boundaries, GEOID 3401736000",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-lambertville,City of Lambertville,city,nj-county-hunterdon,,3401938610,"US Census Bureau generalized boundaries, GEOID 3401938610",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-linden,City of Linden,city,nj-county-union,,3403940350,"US Census Bureau generalized boundaries, GEOID 3403940350",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-linwood,City of Linwood,city,nj-county-atlantic,,3400140530,"US Census Bureau generalized boundaries, GEOID 3400140530",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-long-branch,City of Long Branch,city,nj-county-monmouth,,3402541310,"US Census Bureau generalized boundaries, GEOID 3402541310",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-margate-city,City of Margate City,city,nj-county-atlantic,,3400143890,"US Census Bureau generalized boundaries, GEOID 3400143890",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-millville,City of Millville,city,nj-county-cumberland,,3401146680,"US Census Bureau generalized boundaries, GEOID 3401146680",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-new-brunswick,City of New Brunswick,city,nj-county-middlesex,,3402351210,"US Census Bureau generalized boundaries, GEOID 3402351210",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-newark,City of Newark,city,nj-county-essex,,3401351000,"US Census Bureau generalized boundaries, GEOID 3401351000",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-north-wildwood,City of North Wildwood,city,nj-county-cape-may,,3400953490,"US Census Bureau generalized boundaries, GEOID 3400953490",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-northfield,City of Northfield,city,nj-county-atlantic,,3400152950,"US Census Bureau generalized boundaries, GEOID 3400152950",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-ocean-city,City of Ocean City,city,nj-county-cape-may,,3400954360,"US Census Bureau generalized boundaries, GEOID 3400954360",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-passaic,City of Passaic,city,nj-county-passaic,,3403156550,"US Census Bureau generalized boundaries, GEOID 3403156550",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-paterson,City of Paterson,city,nj-county-passaic,,3403157000,"US Census Bureau generalized boundaries, GEOID 3403157000",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-perth-amboy,City of Perth Amboy,city,nj-county-middlesex,,3402358200,"US Census Bureau generalized boundaries, GEOID 3402358200",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-plainfield,City of Plainfield,city,nj-county-union,,3403959190,"US Census Bureau generalized boundaries, GEOID 3403959190",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-pleasantville,City of Pleasantville,city,nj-county-atlantic,,3400159640,"US Census Bureau generalized boundaries, GEOID 3400159640",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-port-republic,City of Port Republic,city,nj-county-atlantic,,3400160600,"US Census Bureau generalized boundaries, GEOID 3400160600",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-rahway,City of Rahway,city,nj-county-union,,3403961530,"US Census Bureau generalized boundaries, GEOID 3403961530",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-salem,City of Salem,city,nj-county-salem,,3403365490,"US Census Bureau generalized boundaries, GEOID 3403365490",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-sea-isle-city,City of Sea Isle City,city,nj-county-cape-may,,3400966390,"US Census Bureau generalized boundaries, GEOID 3400966390",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-somers-point,City of Somers Point,city,nj-county-atlantic,,3400168430,"US Census Bureau generalized boundaries, GEOID 3400168430",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-south-amboy,City of South Amboy,city,nj-county-middlesex,,3402368550,"US Census Bureau generalized boundaries, GEOID 3402368550",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-summit,City of Summit,city,nj-county-union,,3403971430,"US Census Bureau generalized boundaries, GEOID 3403971430",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-trenton,City of Trenton,city,nj-county-mercer,,3402174000,"US Census Bureau generalized boundaries, GEOID 3402174000",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-union-city,City of Union City,city,nj-county-hudson,,3401774630,"US Census Bureau generalized boundaries, GEOID 3401774630",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-ventnor-city,City of Ventnor City,city,nj-county-atlantic,,3400175620,"US Census Bureau generalized boundaries, GEOID 3400175620",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-vineland,City of Vineland,city,nj-county-cumberland,,3401176070,"US Census Bureau generalized boundaries, GEOID 3401176070",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-wildwood,City of Wildwood,city,nj-county-cape-may,,3400981170,"US Census Bureau generalized boundaries, GEOID 3400981170",ACS 2025 (retrieved 2026-12-23),,nj
+nj-city-woodbury,City of Woodbury,city,nj-county-gloucester,,3401582120,"US Census Bureau generalized boundaries, GEOID 3401582120",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-atlantic,Atlantic County,county,,,34001,"US Census Bureau generalized boundaries, GEOID 34001",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-bergen,Bergen County,county,,,34003,"US Census Bureau generalized boundaries, GEOID 34003",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-burlington,Burlington County,county,,,34005,"US Census Bureau generalized boundaries, GEOID 34005",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-camden,Camden County,county,,,34007,"US Census Bureau generalized boundaries, GEOID 34007",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-cape-may,Cape May County,county,,,34009,"US Census Bureau generalized boundaries, GEOID 34009",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-cumberland,Cumberland County,county,,,34011,"US Census Bureau generalized boundaries, GEOID 34011",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-essex,Essex County,county,,,34013,"US Census Bureau generalized boundaries, GEOID 34013",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-gloucester,Gloucester County,county,,,34015,"US Census Bureau generalized boundaries, GEOID 34015",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-hudson,Hudson County,county,,,34017,"US Census Bureau generalized boundaries, GEOID 34017",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-hunterdon,Hunterdon County,county,,,34019,"US Census Bureau generalized boundaries, GEOID 34019",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-mercer,Mercer County,county,,,34021,"US Census Bureau generalized boundaries, GEOID 34021",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-middlesex,Middlesex County,county,,,34023,"US Census Bureau generalized boundaries, GEOID 34023",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-monmouth,Monmouth County,county,,,34025,"US Census Bureau generalized boundaries, GEOID 34025",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-morris,Morris County,county,,,34027,"US Census Bureau generalized boundaries, GEOID 34027",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-ocean,Ocean County,county,,,34029,"US Census Bureau generalized boundaries, GEOID 34029",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-passaic,Passaic County,county,,,34031,"US Census Bureau generalized boundaries, GEOID 34031",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-salem,Salem County,county,,,34033,"US Census Bureau generalized boundaries, GEOID 34033",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-somerset,Somerset County,county,,,34035,"US Census Bureau generalized boundaries, GEOID 34035",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-sussex,Sussex County,county,,,34037,"US Census Bureau generalized boundaries, GEOID 34037",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-union,Union County,county,,,34039,"US Census Bureau generalized boundaries, GEOID 34039",ACS 2025 (retrieved 2026-12-23),,nj
+nj-county-warren,Warren County,county,,,34041,"US Census Bureau generalized boundaries, GEOID 34041",ACS 2025 (retrieved 2026-12-23),,nj
+nj-state,State of New Jersey,state,,,34,,,,nj
+nj-town-belvidere,Town of Belvidere,town,nj-county-warren,,3404104990,"US Census Bureau generalized boundaries, GEOID 3404104990",ACS 2025 (retrieved 2026-12-23),,nj
+nj-town-boonton,Town of Boonton,town,nj-county-morris,,3402706610,"US Census Bureau generalized boundaries, GEOID 3402706610",ACS 2025 (retrieved 2026-12-23),,nj
+nj-town-clinton,Town of Clinton,town,nj-county-hunterdon,,3401913720,"US Census Bureau generalized boundaries, GEOID 3401913720",ACS 2025 (retrieved 2026-12-23),,nj
+nj-town-dover,Town of Dover,town,nj-county-morris,,3402718070,"US Census Bureau generalized boundaries, GEOID 3402718070",ACS 2025 (retrieved 2026-12-23),,nj
+nj-town-guttenberg,Town of Guttenberg,town,nj-county-hudson,,3401728650,"US Census Bureau generalized boundaries, GEOID 3401728650",ACS 2025 (retrieved 2026-12-23),,nj
+nj-town-hackettstown,Town of Hackettstown,town,nj-county-warren,,3404128710,"US Census Bureau generalized boundaries, GEOID 3404128710",ACS 2025 (retrieved 2026-12-23),,nj
+nj-town-hammonton,Town of Hammonton,town,nj-county-atlantic,,3400129430,"US Census Bureau generalized boundaries, GEOID 3400129430",ACS 2025 (retrieved 2026-12-23),,nj
+nj-town-harrison,Town of Harrison,town,nj-county-hudson,,3401730210,"US Census Bureau generalized boundaries, GEOID 3401730210",ACS 2025 (retrieved 2026-12-23),,nj
+nj-town-kearny,Town of Kearny,town,nj-county-hudson,,3401736510,"US Census Bureau generalized boundaries, GEOID 3401736510",ACS 2025 (retrieved 2026-12-23),,nj
+nj-town-morristown,Town of Morristown,town,nj-county-morris,,3402748300,"US Census Bureau generalized boundaries, GEOID 3402748300",ACS 2025 (retrieved 2026-12-23),,nj
+nj-town-newton,Town of Newton,town,nj-county-sussex,,3403751930,"US Census Bureau generalized boundaries, GEOID 3403751930",ACS 2025 (retrieved 2026-12-23),,nj
+nj-town-phillipsburg,Town of Phillipsburg,town,nj-county-warren,,3404158350,"US Census Bureau generalized boundaries, GEOID 3404158350",ACS 2025 (retrieved 2026-12-23),,nj
+nj-town-secaucus,Town of Secaucus,town,nj-county-hudson,,3401766570,"US Census Bureau generalized boundaries, GEOID 3401766570",ACS 2025 (retrieved 2026-12-23),,nj
+nj-town-west-new-york,Town of West New York,town,nj-county-hudson,,3401779610,"US Census Bureau generalized boundaries, GEOID 3401779610",ACS 2025 (retrieved 2026-12-23),,nj
+nj-town-westfield,Town of Westfield,town,nj-county-union,,3403979040,"US Census Bureau generalized boundaries, GEOID 3403979040",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-aberdeen,Township of Aberdeen,township,nj-county-monmouth,,3402500070,"US Census Bureau generalized boundaries, GEOID 3402500070",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-alexandria,Township of Alexandria,township,nj-county-hunterdon,,3401900550,"US Census Bureau generalized boundaries, GEOID 3401900550",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-allamuchy,Township of Allamuchy,township,nj-county-warren,,3404100670,"US Census Bureau generalized boundaries, GEOID 3404100670",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-alloway,Township of Alloway,township,nj-county-salem,,3403300880,"US Census Bureau generalized boundaries, GEOID 3403300880",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-andover,Township of Andover,township,nj-county-sussex,,3403701360,"US Census Bureau generalized boundaries, GEOID 3403701360",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-barnegat,Township of Barnegat,township,nj-county-ocean,,3402903050,"US Census Bureau generalized boundaries, GEOID 3402903050",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-bass-river,Township of Bass River,township,nj-county-burlington,,3400503370,"US Census Bureau generalized boundaries, GEOID 3400503370",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-bedminster,Township of Bedminster,township,nj-county-somerset,,3403504450,"US Census Bureau generalized boundaries, GEOID 3403504450",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-belleville,Township of Belleville,township,nj-county-essex,,3401304695,"US Census Bureau generalized boundaries, GEOID 3401304695",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-berkeley,Township of Berkeley,township,nj-county-ocean,,3402905305,"US Census Bureau generalized boundaries, GEOID 3402905305",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-berkeley-heights,Township of Berkeley Heights,township,nj-county-union,,3403905320,"US Census Bureau generalized boundaries, GEOID 3403905320",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-berlin,Township of Berlin,township,nj-county-camden,,3400705470,"US Census Bureau generalized boundaries, GEOID 3400705470",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-bernards,Township of Bernards,township,nj-county-somerset,,3403505560,"US Census Bureau generalized boundaries, GEOID 3403505560",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-bethlehem,Township of Bethlehem,township,nj-county-hunterdon,,3401905650,"US Census Bureau generalized boundaries, GEOID 3401905650",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-blairstown,Township of Blairstown,township,nj-county-warren,,3404106160,"US Census Bureau generalized boundaries, GEOID 3404106160",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-bloomfield,Township of Bloomfield,township,nj-county-essex,,3401306260,"US Census Bureau generalized boundaries, GEOID 3401306260",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-boonton,Township of Boonton,township,nj-county-morris,,3402706640,"US Census Bureau generalized boundaries, GEOID 3402706640",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-bordentown,Township of Bordentown,township,nj-county-burlington,,3400506700,"US Census Bureau generalized boundaries, GEOID 3400506700",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-branchburg,Township of Branchburg,township,nj-county-somerset,,3403507180,"US Census Bureau generalized boundaries, GEOID 3403507180",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-brick,Township of Brick,township,nj-county-ocean,,3402907420,"US Census Bureau generalized boundaries, GEOID 3402907420",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-bridgewater,Township of Bridgewater,township,nj-county-somerset,,3403507720,"US Census Bureau generalized boundaries, GEOID 3403507720",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-buena-vista,Township of Buena Vista,township,nj-county-atlantic,,3400108710,"US Census Bureau generalized boundaries, GEOID 3400108710",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-burlington,Township of Burlington,township,nj-county-burlington,,3400508950,"US Census Bureau generalized boundaries, GEOID 3400508950",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-byram,Township of Byram,township,nj-county-sussex,,3403709160,"US Census Bureau generalized boundaries, GEOID 3403709160",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-carneys-point,Township of Carneys Point,township,nj-county-salem,,3403310610,"US Census Bureau generalized boundaries, GEOID 3403310610",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-cedar-grove,Township of Cedar Grove,township,nj-county-essex,,3401311200,"US Census Bureau generalized boundaries, GEOID 3401311200",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-chatham,Township of Chatham,township,nj-county-morris,,3402712130,"US Census Bureau generalized boundaries, GEOID 3402712130",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-cherry-hill,Township of Cherry Hill,township,nj-county-camden,,3400712280,"US Census Bureau generalized boundaries, GEOID 3400712280",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-chester,Township of Chester,township,nj-county-morris,,3402712610,"US Census Bureau generalized boundaries, GEOID 3402712610",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-chesterfield,Township of Chesterfield,township,nj-county-burlington,,3400512670,"US Census Bureau generalized boundaries, GEOID 3400512670",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-cinnaminson,Township of Cinnaminson,township,nj-county-burlington,,3400512940,"US Census Bureau generalized boundaries, GEOID 3400512940",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-city-of-orange,City of Orange Township,township,nj-county-essex,,3401313045,"US Census Bureau generalized boundaries, GEOID 3401313045",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-clark,Township of Clark,township,nj-county-union,,3403913150,"US Census Bureau generalized boundaries, GEOID 3403913150",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-clinton,Township of Clinton,township,nj-county-hunterdon,,3401913750,"US Census Bureau generalized boundaries, GEOID 3401913750",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-colts-neck,Township of Colts Neck,township,nj-county-monmouth,,3402514560,"US Census Bureau generalized boundaries, GEOID 3402514560",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-commercial,Township of Commercial,township,nj-county-cumberland,,3401114710,"US Census Bureau generalized boundaries, GEOID 3401114710",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-cranbury,Township of Cranbury,township,nj-county-middlesex,,3402315550,"US Census Bureau generalized boundaries, GEOID 3402315550",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-cranford,Township of Cranford,township,nj-county-union,,3403915640,"US Census Bureau generalized boundaries, GEOID 3403915640",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-deerfield,Township of Deerfield,township,nj-county-cumberland,,3401116900,"US Census Bureau generalized boundaries, GEOID 3401116900",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-delanco,Township of Delanco,township,nj-county-burlington,,3400517080,"US Census Bureau generalized boundaries, GEOID 3400517080",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-delaware,Township of Delaware,township,nj-county-hunterdon,,3401917170,"US Census Bureau generalized boundaries, GEOID 3401917170",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-delran,Township of Delran,township,nj-county-burlington,,3400517440,"US Census Bureau generalized boundaries, GEOID 3400517440",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-dennis,Township of Dennis,township,nj-county-cape-may,,3400917560,"US Census Bureau generalized boundaries, GEOID 3400917560",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-denville,Township of Denville,township,nj-county-morris,,3402717650,"US Census Bureau generalized boundaries, GEOID 3402717650",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-deptford,Township of Deptford,township,nj-county-gloucester,,3401517710,"US Census Bureau generalized boundaries, GEOID 3401517710",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-downe,Township of Downe,township,nj-county-cumberland,,3401118220,"US Census Bureau generalized boundaries, GEOID 3401118220",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-eagleswood,Township of Eagleswood,township,nj-county-ocean,,3402918670,"US Census Bureau generalized boundaries, GEOID 3402918670",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-east-amwell,Township of East Amwell,township,nj-county-hunterdon,,3401918820,"US Census Bureau generalized boundaries, GEOID 3401918820",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-east-brunswick,Township of East Brunswick,township,nj-county-middlesex,,3402319000,"US Census Bureau generalized boundaries, GEOID 3402319000",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-east-greenwich,Township of East Greenwich,township,nj-county-gloucester,,3401519180,"US Census Bureau generalized boundaries, GEOID 3401519180",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-east-hanover,Township of East Hanover,township,nj-county-morris,,3402719210,"US Census Bureau generalized boundaries, GEOID 3402719210",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-east-windsor,Township of East Windsor,township,nj-county-mercer,,3402119780,"US Census Bureau generalized boundaries, GEOID 3402119780",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-eastampton,Township of Eastampton,township,nj-county-burlington,,3400518790,"US Census Bureau generalized boundaries, GEOID 3400518790",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-edgewater-park,Township of Edgewater Park,township,nj-county-burlington,,3400520050,"US Census Bureau generalized boundaries, GEOID 3400520050",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-edison,Township of Edison,township,nj-county-middlesex,,3402320230,"US Census Bureau generalized boundaries, GEOID 3402320230",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-egg-harbor,Township of Egg Harbor,township,nj-county-atlantic,,3400120290,"US Census Bureau generalized boundaries, GEOID 3400120290",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-elk,Township of Elk,township,nj-county-gloucester,,3401521060,"US Census Bureau generalized boundaries, GEOID 3401521060",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-elsinboro,Township of Elsinboro,township,nj-county-salem,,3403321330,"US Census Bureau generalized boundaries, GEOID 3403321330",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-evesham,Township of Evesham,township,nj-county-burlington,,3400522110,"US Census Bureau generalized boundaries, GEOID 3400522110",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-ewing,Township of Ewing,township,nj-county-mercer,,3402122185,"US Census Bureau generalized boundaries, GEOID 3402122185",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-fairfield-cumberland,Township of Fairfield (Cumberland County),township,nj-county-cumberland,,3401122350,"US Census Bureau generalized boundaries, GEOID 3401122350",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-fairfield-essex,Township of Fairfield (Essex County),township,nj-county-essex,,3401322385,"US Census Bureau generalized boundaries, GEOID 3401322385",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-florence,Township of Florence,township,nj-county-burlington,,3400523850,"US Census Bureau generalized boundaries, GEOID 3400523850",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-frankford,Township of Frankford,township,nj-county-sussex,,3403724810,"US Census Bureau generalized boundaries, GEOID 3403724810",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-franklin-gloucester,Township of Franklin (Gloucester County),township,nj-county-gloucester,,3401524840,"US Census Bureau generalized boundaries, GEOID 3401524840",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-franklin-hunterdon,Township of Franklin (Hunterdon County),township,nj-county-hunterdon,,3401924870,"US Census Bureau generalized boundaries, GEOID 3401924870",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-franklin-somerset,Township of Franklin (Somerset County),township,nj-county-somerset,,3403524900,"US Census Bureau generalized boundaries, GEOID 3403524900",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-franklin-warren,Township of Franklin (Warren County),township,nj-county-warren,,3404124960,"US Census Bureau generalized boundaries, GEOID 3404124960",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-fredon,Township of Fredon,township,nj-county-sussex,,3403725140,"US Census Bureau generalized boundaries, GEOID 3403725140",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-freehold,Township of Freehold,township,nj-county-monmouth,,3402525230,"US Census Bureau generalized boundaries, GEOID 3402525230",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-frelinghuysen,Township of Frelinghuysen,township,nj-county-warren,,3404125320,"US Census Bureau generalized boundaries, GEOID 3404125320",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-galloway,Township of Galloway,township,nj-county-atlantic,,3400125560,"US Census Bureau generalized boundaries, GEOID 3400125560",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-gloucester,Township of Gloucester,township,nj-county-camden,,3400726760,"US Census Bureau generalized boundaries, GEOID 3400726760",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-green,Township of Green,township,nj-county-sussex,,3403727420,"US Census Bureau generalized boundaries, GEOID 3403727420",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-green-brook,Township of Green Brook,township,nj-county-somerset,,3403527510,"US Census Bureau generalized boundaries, GEOID 3403527510",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-greenwich-cumberland,Township of Greenwich (Cumberland County),township,nj-county-cumberland,,3401128170,"US Census Bureau generalized boundaries, GEOID 3401128170",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-greenwich-gloucester,Township of Greenwich (Gloucester County),township,nj-county-gloucester,,3401528185,"US Census Bureau generalized boundaries, GEOID 3401528185",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-greenwich-warren,Township of Greenwich (Warren County),township,nj-county-warren,,3404128260,"US Census Bureau generalized boundaries, GEOID 3404128260",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-haddon,Township of Haddon,township,nj-county-camden,,3400728740,"US Census Bureau generalized boundaries, GEOID 3400728740",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-hainesport,Township of Hainesport,township,nj-county-burlington,,3400529010,"US Census Bureau generalized boundaries, GEOID 3400529010",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-hamilton-atlantic,Township of Hamilton (Atlantic County),township,nj-county-atlantic,,3400129280,"US Census Bureau generalized boundaries, GEOID 3400129280",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-hamilton-mercer,Township of Hamilton (Mercer County),township,nj-county-mercer,,3402129310,"US Census Bureau generalized boundaries, GEOID 3402129310",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-hampton,Township of Hampton,township,nj-county-sussex,,3403729490,"US Census Bureau generalized boundaries, GEOID 3403729490",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-hanover,Township of Hanover,township,nj-county-morris,,3402729550,"US Census Bureau generalized boundaries, GEOID 3402729550",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-harding,Township of Harding,township,nj-county-morris,,3402729700,"US Census Bureau generalized boundaries, GEOID 3402729700",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-hardwick,Township of Hardwick,township,nj-county-warren,,3404129820,"US Census Bureau generalized boundaries, GEOID 3404129820",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-hardyston,Township of Hardyston,township,nj-county-sussex,,3403729850,"US Census Bureau generalized boundaries, GEOID 3403729850",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-harmony,Township of Harmony,township,nj-county-warren,,3404130090,"US Census Bureau generalized boundaries, GEOID 3404130090",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-harrison,Township of Harrison,township,nj-county-gloucester,,3401530180,"US Census Bureau generalized boundaries, GEOID 3401530180",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-hazlet,Township of Hazlet,township,nj-county-monmouth,,3402530690,"US Census Bureau generalized boundaries, GEOID 3402530690",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-hillsborough,Township of Hillsborough,township,nj-county-somerset,,3403531890,"US Census Bureau generalized boundaries, GEOID 3403531890",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-hillside,Township of Hillside,township,nj-county-union,,3403931980,"US Census Bureau generalized boundaries, GEOID 3403931980",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-holland,Township of Holland,township,nj-county-hunterdon,,3401932460,"US Census Bureau generalized boundaries, GEOID 3401932460",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-holmdel,Township of Holmdel,township,nj-county-monmouth,,3402532640,"US Census Bureau generalized boundaries, GEOID 3402532640",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-hope,Township of Hope,township,nj-county-warren,,3404133060,"US Census Bureau generalized boundaries, GEOID 3404133060",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-hopewell-cumberland,Township of Hopewell (Cumberland County),township,nj-county-cumberland,,3401133120,"US Census Bureau generalized boundaries, GEOID 3401133120",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-hopewell-mercer,Township of Hopewell (Mercer County),township,nj-county-mercer,,3402133180,"US Census Bureau generalized boundaries, GEOID 3402133180",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-howell,Township of Howell,township,nj-county-monmouth,,3402533300,"US Census Bureau generalized boundaries, GEOID 3402533300",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-independence,Township of Independence,township,nj-county-warren,,3404133930,"US Census Bureau generalized boundaries, GEOID 3404133930",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-irvington,Township of Irvington,township,nj-county-essex,,3401334450,"US Census Bureau generalized boundaries, GEOID 3401334450",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-jackson,Township of Jackson,township,nj-county-ocean,,3402934680,"US Census Bureau generalized boundaries, GEOID 3402934680",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-jefferson,Township of Jefferson,township,nj-county-morris,,3402734980,"US Census Bureau generalized boundaries, GEOID 3402734980",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-kingwood,Township of Kingwood,township,nj-county-hunterdon,,3401937065,"US Census Bureau generalized boundaries, GEOID 3401937065",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-knowlton,Township of Knowlton,township,nj-county-warren,,3404137320,"US Census Bureau generalized boundaries, GEOID 3404137320",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-lacey,Township of Lacey,township,nj-county-ocean,,3402937380,"US Census Bureau generalized boundaries, GEOID 3402937380",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-lafayette,Township of Lafayette,township,nj-county-sussex,,3403737440,"US Census Bureau generalized boundaries, GEOID 3403737440",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-lakewood,Township of Lakewood,township,nj-county-ocean,,3402938550,"US Census Bureau generalized boundaries, GEOID 3402938550",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-lawrence-cumberland,Township of Lawrence (Cumberland County),township,nj-county-cumberland,,3401139450,"US Census Bureau generalized boundaries, GEOID 3401139450",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-lawrence-mercer,Township of Lawrence (Mercer County),township,nj-county-mercer,,3402139510,"US Census Bureau generalized boundaries, GEOID 3402139510",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-lebanon,Township of Lebanon,township,nj-county-hunterdon,,3401939660,"US Census Bureau generalized boundaries, GEOID 3401939660",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-liberty,Township of Liberty,township,nj-county-warren,,3404140110,"US Census Bureau generalized boundaries, GEOID 3404140110",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-little-egg-harbor,Township of Little Egg Harbor,township,nj-county-ocean,,3402940560,"US Census Bureau generalized boundaries, GEOID 3402940560",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-little-falls,Township of Little Falls,township,nj-county-passaic,,3403140620,"US Census Bureau generalized boundaries, GEOID 3403140620",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-livingston,Township of Livingston,township,nj-county-essex,,3401340890,"US Census Bureau generalized boundaries, GEOID 3401340890",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-logan,Township of Logan,township,nj-county-gloucester,,3401541160,"US Census Bureau generalized boundaries, GEOID 3401541160",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-long-beach,Township of Long Beach,township,nj-county-ocean,,3402941250,"US Census Bureau generalized boundaries, GEOID 3402941250",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-long-hill,Township of Long Hill,township,nj-county-morris,,3402741362,"US Census Bureau generalized boundaries, GEOID 3402741362",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-lopatcong,Township of Lopatcong,township,nj-county-warren,,3404141490,"US Census Bureau generalized boundaries, GEOID 3404141490",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-lower,Township of Lower,township,nj-county-cape-may,,3400941610,"US Census Bureau generalized boundaries, GEOID 3400941610",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-lower-alloways-creek,Township of Lower Alloways Creek,township,nj-county-salem,,3403341640,"US Census Bureau generalized boundaries, GEOID 3403341640",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-lumberton,Township of Lumberton,township,nj-county-burlington,,3400542060,"US Census Bureau generalized boundaries, GEOID 3400542060",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-lyndhurst,Township of Lyndhurst,township,nj-county-bergen,,3400342090,"US Census Bureau generalized boundaries, GEOID 3400342090",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-mahwah,Township of Mahwah,township,nj-county-bergen,,3400342750,"US Census Bureau generalized boundaries, GEOID 3400342750",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-manalapan,Township of Manalapan,township,nj-county-monmouth,,3402542990,"US Census Bureau generalized boundaries, GEOID 3402542990",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-manchester,Township of Manchester,township,nj-county-ocean,,3402943140,"US Census Bureau generalized boundaries, GEOID 3402943140",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-mannington,Township of Mannington,township,nj-county-salem,,3403343200,"US Census Bureau generalized boundaries, GEOID 3403343200",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-mansfield-burlington,Township of Mansfield (Burlington County),township,nj-county-burlington,,3400543290,"US Census Bureau generalized boundaries, GEOID 3400543290",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-mansfield-warren,Township of Mansfield (Warren County),township,nj-county-warren,,3404143320,"US Census Bureau generalized boundaries, GEOID 3404143320",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-mantua,Township of Mantua,township,nj-county-gloucester,,3401543440,"US Census Bureau generalized boundaries, GEOID 3401543440",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-maple-shade,Township of Maple Shade,township,nj-county-burlington,,3400543740,"US Census Bureau generalized boundaries, GEOID 3400543740",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-maplewood,Township of Maplewood,township,nj-county-essex,,3401343800,"US Census Bureau generalized boundaries, GEOID 3401343800",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-marlboro,Township of Marlboro,township,nj-county-monmouth,,3402544070,"US Census Bureau generalized boundaries, GEOID 3402544070",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-maurice-river,Township of Maurice River,township,nj-county-cumberland,,3401144580,"US Census Bureau generalized boundaries, GEOID 3401144580",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-medford,Township of Medford,township,nj-county-burlington,,3400545120,"US Census Bureau generalized boundaries, GEOID 3400545120",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-mendham,Township of Mendham,township,nj-county-morris,,3402745360,"US Census Bureau generalized boundaries, GEOID 3402745360",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-middle,Township of Middle,township,nj-county-cape-may,,3400945810,"US Census Bureau generalized boundaries, GEOID 3400945810",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-middletown,Township of Middletown,township,nj-county-monmouth,,3402545990,"US Census Bureau generalized boundaries, GEOID 3402545990",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-millburn,Township of Millburn,township,nj-county-essex,,3401346380,"US Census Bureau generalized boundaries, GEOID 3401346380",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-millstone,Township of Millstone,township,nj-county-monmouth,,3402546560,"US Census Bureau generalized boundaries, GEOID 3402546560",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-mine-hill,Township of Mine Hill,township,nj-county-morris,,3402746860,"US Census Bureau generalized boundaries, GEOID 3402746860",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-monroe-gloucester,Township of Monroe (Gloucester County),township,nj-county-gloucester,,3401547250,"US Census Bureau generalized boundaries, GEOID 3401547250",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-monroe-middlesex,Township of Monroe (Middlesex County),township,nj-county-middlesex,,3402347280,"US Census Bureau generalized boundaries, GEOID 3402347280",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-montague,Township of Montague,township,nj-county-sussex,,3403747430,"US Census Bureau generalized boundaries, GEOID 3403747430",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-montclair,Township of Montclair,township,nj-county-essex,,3401347500,"US Census Bureau generalized boundaries, GEOID 3401347500",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-montgomery,Township of Montgomery,township,nj-county-somerset,,3403547580,"US Census Bureau generalized boundaries, GEOID 3403547580",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-montville,Township of Montville,township,nj-county-morris,,3402747670,"US Census Bureau generalized boundaries, GEOID 3402747670",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-moorestown,Township of Moorestown,township,nj-county-burlington,,3400547880,"US Census Bureau generalized boundaries, GEOID 3400547880",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-morris,Township of Morris,township,nj-county-morris,,3402748090,"US Census Bureau generalized boundaries, GEOID 3402748090",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-mount-holly,Township of Mount Holly,township,nj-county-burlington,,3400548900,"US Census Bureau generalized boundaries, GEOID 3400548900",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-mount-laurel,Township of Mount Laurel,township,nj-county-burlington,,3400549020,"US Census Bureau generalized boundaries, GEOID 3400549020",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-mount-olive,Township of Mount Olive,township,nj-county-morris,,3402749080,"US Census Bureau generalized boundaries, GEOID 3402749080",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-mullica,Township of Mullica,township,nj-county-atlantic,,3400149410,"US Census Bureau generalized boundaries, GEOID 3400149410",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-neptune,Township of Neptune,township,nj-county-monmouth,,3402549890,"US Census Bureau generalized boundaries, GEOID 3402549890",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-new-hanover,Township of New Hanover,township,nj-county-burlington,,3400551510,"US Census Bureau generalized boundaries, GEOID 3400551510",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-north-bergen,Township of North Bergen,township,nj-county-hudson,,3401752470,"US Census Bureau generalized boundaries, GEOID 3401752470",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-north-brunswick,Township of North Brunswick,township,nj-county-middlesex,,3402352560,"US Census Bureau generalized boundaries, GEOID 3402352560",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-north-hanover,Township of North Hanover,township,nj-county-burlington,,3400553070,"US Census Bureau generalized boundaries, GEOID 3400553070",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-nutley,Township of Nutley,township,nj-county-essex,,3401353680,"US Census Bureau generalized boundaries, GEOID 3401353680",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-ocean-monmouth,Township of Ocean (Monmouth County),township,nj-county-monmouth,,3402554270,"US Census Bureau generalized boundaries, GEOID 3402554270",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-ocean-ocean,Township of Ocean (Ocean County),township,nj-county-ocean,,3402954300,"US Census Bureau generalized boundaries, GEOID 3402954300",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-old-bridge,Township of Old Bridge,township,nj-county-middlesex,,3402354705,"US Census Bureau generalized boundaries, GEOID 3402354705",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-oldmans,Township of Oldmans,township,nj-county-salem,,3403354810,"US Census Bureau generalized boundaries, GEOID 3403354810",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-oxford,Township of Oxford,township,nj-county-warren,,3404155530,"US Census Bureau generalized boundaries, GEOID 3404155530",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-parsippany-troy-hills,Township of Parsippany-Troy Hills,township,nj-county-morris,,3402756460,"US Census Bureau generalized boundaries, GEOID 3402756460",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-pemberton,Township of Pemberton,township,nj-county-burlington,,3400557510,"US Census Bureau generalized boundaries, GEOID 3400557510",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-pennsauken,Township of Pennsauken,township,nj-county-camden,,3400757660,"US Census Bureau generalized boundaries, GEOID 3400757660",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-pennsville,Township of Pennsville,township,nj-county-salem,,3403357870,"US Census Bureau generalized boundaries, GEOID 3403357870",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-pequannock,Township of Pequannock,township,nj-county-morris,,3402758110,"US Census Bureau generalized boundaries, GEOID 3402758110",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-pilesgrove,Township of Pilesgrove,township,nj-county-salem,,3403358530,"US Census Bureau generalized boundaries, GEOID 3403358530",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-piscataway,Township of Piscataway,township,nj-county-middlesex,,3402359010,"US Census Bureau generalized boundaries, GEOID 3402359010",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-pittsgrove,Township of Pittsgrove,township,nj-county-salem,,3403359130,"US Census Bureau generalized boundaries, GEOID 3403359130",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-plainsboro,Township of Plainsboro,township,nj-county-middlesex,,3402359280,"US Census Bureau generalized boundaries, GEOID 3402359280",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-plumsted,Township of Plumsted,township,nj-county-ocean,,3402959790,"US Census Bureau generalized boundaries, GEOID 3402959790",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-pohatcong,Township of Pohatcong,township,nj-county-warren,,3404159820,"US Census Bureau generalized boundaries, GEOID 3404159820",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-quinton,Township of Quinton,township,nj-county-salem,,3403361470,"US Census Bureau generalized boundaries, GEOID 3403361470",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-randolph,Township of Randolph,township,nj-county-morris,,3402761890,"US Census Bureau generalized boundaries, GEOID 3402761890",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-raritan,Township of Raritan,township,nj-county-hunterdon,,3401961920,"US Census Bureau generalized boundaries, GEOID 3401961920",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-readington,Township of Readington,township,nj-county-hunterdon,,3401962250,"US Census Bureau generalized boundaries, GEOID 3401962250",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-river-vale,Township of River Vale,township,nj-county-bergen,,3400363690,"US Census Bureau generalized boundaries, GEOID 3400363690",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-riverside,Township of Riverside,township,nj-county-burlington,,3400563510,"US Census Bureau generalized boundaries, GEOID 3400563510",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-robbinsville,Township of Robbinsville,township,nj-county-mercer,,3402163850,"US Census Bureau generalized boundaries, GEOID 3402163850",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-rochelle-park,Township of Rochelle Park,township,nj-county-bergen,,3400363990,"US Census Bureau generalized boundaries, GEOID 3400363990",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-rockaway,Township of Rockaway,township,nj-county-morris,,3402764080,"US Census Bureau generalized boundaries, GEOID 3402764080",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-roxbury,Township of Roxbury,township,nj-county-morris,,3402764980,"US Census Bureau generalized boundaries, GEOID 3402764980",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-saddle-brook,Township of Saddle Brook,township,nj-county-bergen,,3400365340,"US Census Bureau generalized boundaries, GEOID 3400365340",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-sandyston,Township of Sandyston,township,nj-county-sussex,,3403765700,"US Census Bureau generalized boundaries, GEOID 3403765700",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-scotch-plains,Township of Scotch Plains,township,nj-county-union,,3403966060,"US Census Bureau generalized boundaries, GEOID 3403966060",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-shamong,Township of Shamong,township,nj-county-burlington,,3400566810,"US Census Bureau generalized boundaries, GEOID 3400566810",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-shrewsbury,Township of Shrewsbury,township,nj-county-monmouth,,3402567365,"US Census Bureau generalized boundaries, GEOID 3402567365",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-south-brunswick,Township of South Brunswick,township,nj-county-middlesex,,3402368790,"US Census Bureau generalized boundaries, GEOID 3402368790",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-south-hackensack,Township of South Hackensack,township,nj-county-bergen,,3400368970,"US Census Bureau generalized boundaries, GEOID 3400368970",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-south-harrison,Township of South Harrison,township,nj-county-gloucester,,3401569030,"US Census Bureau generalized boundaries, GEOID 3401569030",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-south-orange-village,Township of South Orange Village,township,nj-county-essex,,3401369274,"US Census Bureau generalized boundaries, GEOID 3401369274",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-southampton,Township of Southampton,township,nj-county-burlington,,3400568610,"US Census Bureau generalized boundaries, GEOID 3400568610",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-sparta,Township of Sparta,township,nj-county-sussex,,3403769690,"US Census Bureau generalized boundaries, GEOID 3403769690",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-springfield-burlington,Township of Springfield (Burlington County),township,nj-county-burlington,,3400569990,"US Census Bureau generalized boundaries, GEOID 3400569990",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-springfield-union,Township of Springfield (Union County),township,nj-county-union,,3403970020,"US Census Bureau generalized boundaries, GEOID 3403970020",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-stafford,Township of Stafford,township,nj-county-ocean,,3402970320,"US Census Bureau generalized boundaries, GEOID 3402970320",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-stillwater,Township of Stillwater,township,nj-county-sussex,,3403770890,"US Census Bureau generalized boundaries, GEOID 3403770890",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-stow-creek,Township of Stow Creek,township,nj-county-cumberland,,3401171160,"US Census Bureau generalized boundaries, GEOID 3401171160",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-tabernacle,Township of Tabernacle,township,nj-county-burlington,,3400572060,"US Census Bureau generalized boundaries, GEOID 3400572060",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-teaneck,Township of Teaneck,township,nj-county-bergen,,3400372360,"US Census Bureau generalized boundaries, GEOID 3400372360",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-tewksbury,Township of Tewksbury,township,nj-county-hunterdon,,3401972510,"US Census Bureau generalized boundaries, GEOID 3401972510",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-toms-river,Township of Toms River,township,nj-county-ocean,,3402973125,"US Census Bureau generalized boundaries, GEOID 3402973125",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-union-hunterdon,Township of Union (Hunterdon County),township,nj-county-hunterdon,,3401974420,"US Census Bureau generalized boundaries, GEOID 3401974420",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-union-union,Township of Union (Union County),township,nj-county-union,,3403974480,"US Census Bureau generalized boundaries, GEOID 3403974480",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-upper,Township of Upper,township,nj-county-cape-may,,3400974810,"US Census Bureau generalized boundaries, GEOID 3400974810",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-upper-deerfield,Township of Upper Deerfield,township,nj-county-cumberland,,3401174870,"US Census Bureau generalized boundaries, GEOID 3401174870",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-upper-freehold,Township of Upper Freehold,township,nj-county-monmouth,,3402574900,"US Census Bureau generalized boundaries, GEOID 3402574900",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-upper-pittsgrove,Township of Upper Pittsgrove,township,nj-county-salem,,3403375110,"US Census Bureau generalized boundaries, GEOID 3403375110",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-vernon,Township of Vernon,township,nj-county-sussex,,3403775740,"US Census Bureau generalized boundaries, GEOID 3403775740",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-verona,Township of Verona,township,nj-county-essex,,3401375815,"US Census Bureau generalized boundaries, GEOID 3401375815",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-voorhees,Township of Voorhees,township,nj-county-camden,,3400776220,"US Census Bureau generalized boundaries, GEOID 3400776220",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-wall,Township of Wall,township,nj-county-monmouth,,3402576460,"US Census Bureau generalized boundaries, GEOID 3402576460",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-walpack,Township of Walpack,township,nj-county-sussex,,3403776640,"US Census Bureau generalized boundaries, GEOID 3403776640",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-wantage,Township of Wantage,township,nj-county-sussex,,3403776790,"US Census Bureau generalized boundaries, GEOID 3403776790",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-warren,Township of Warren,township,nj-county-somerset,,3403576940,"US Census Bureau generalized boundaries, GEOID 3403576940",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-washington-bergen,Township of Washington (Bergen County),township,nj-county-bergen,,3400377135,"US Census Bureau generalized boundaries, GEOID 3400377135",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-washington-burlington,Township of Washington (Burlington County),township,nj-county-burlington,,3400577150,"US Census Bureau generalized boundaries, GEOID 3400577150",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-washington-gloucester,Township of Washington (Gloucester County),township,nj-county-gloucester,,3401577180,"US Census Bureau generalized boundaries, GEOID 3401577180",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-washington-morris,Township of Washington (Morris County),township,nj-county-morris,,3402777240,"US Census Bureau generalized boundaries, GEOID 3402777240",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-washington-warren,Township of Washington (Warren County),township,nj-county-warren,,3404177300,"US Census Bureau generalized boundaries, GEOID 3404177300",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-waterford,Township of Waterford,township,nj-county-camden,,3400777630,"US Census Bureau generalized boundaries, GEOID 3400777630",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-wayne,Township of Wayne,township,nj-county-passaic,,3403177840,"US Census Bureau generalized boundaries, GEOID 3403177840",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-weehawken,Township of Weehawken,township,nj-county-hudson,,3401777930,"US Census Bureau generalized boundaries, GEOID 3401777930",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-west-amwell,Township of West Amwell,township,nj-county-hunterdon,,3401978230,"US Census Bureau generalized boundaries, GEOID 3401978230",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-west-caldwell,Township of West Caldwell,township,nj-county-essex,,3401378510,"US Census Bureau generalized boundaries, GEOID 3401378510",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-west-deptford,Township of West Deptford,township,nj-county-gloucester,,3401578800,"US Census Bureau generalized boundaries, GEOID 3401578800",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-west-milford,Township of West Milford,township,nj-county-passaic,,3403179460,"US Census Bureau generalized boundaries, GEOID 3403179460",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-west-orange,Township of West Orange,township,nj-county-essex,,3401379800,"US Census Bureau generalized boundaries, GEOID 3401379800",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-west-windsor,Township of West Windsor,township,nj-county-mercer,,3402180240,"US Census Bureau generalized boundaries, GEOID 3402180240",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-westampton,Township of Westampton,township,nj-county-burlington,,3400578200,"US Census Bureau generalized boundaries, GEOID 3400578200",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-weymouth,Township of Weymouth,township,nj-county-atlantic,,3400180330,"US Census Bureau generalized boundaries, GEOID 3400180330",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-white,Township of White,township,nj-county-warren,,3404180570,"US Census Bureau generalized boundaries, GEOID 3404180570",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-willingboro,Township of Willingboro,township,nj-county-burlington,,3400581440,"US Census Bureau generalized boundaries, GEOID 3400581440",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-winfield,Township of Winfield,township,nj-county-union,,3403981650,"US Census Bureau generalized boundaries, GEOID 3403981650",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-winslow,Township of Winslow,township,nj-county-camden,,3400781740,"US Census Bureau generalized boundaries, GEOID 3400781740",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-woodbridge,Township of Woodbridge,township,nj-county-middlesex,,3402382000,"US Census Bureau generalized boundaries, GEOID 3402382000",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-woodland,Township of Woodland,township,nj-county-burlington,,3400582420,"US Census Bureau generalized boundaries, GEOID 3400582420",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-woolwich,Township of Woolwich,township,nj-county-gloucester,,3401582840,"US Census Bureau generalized boundaries, GEOID 3401582840",ACS 2025 (retrieved 2026-12-23),,nj
+nj-township-wyckoff,Township of Wyckoff,township,nj-county-bergen,,3400383050,"US Census Bureau generalized boundaries, GEOID 3400383050",ACS 2025 (retrieved 2026-12-23),,nj
+nj-village-loch-arbour,Village of Loch Arbour,village,nj-county-monmouth,,3402541010,"US Census Bureau generalized boundaries, GEOID 3402541010",ACS 2025 (retrieved 2026-12-23),,nj
+nj-village-ridgefield-park,Village of Ridgefield Park,village,nj-county-bergen,,3400362940,"US Census Bureau generalized boundaries, GEOID 3400362940",ACS 2025 (retrieved 2026-12-23),,nj
+nj-village-ridgewood,Village of Ridgewood,village,nj-county-bergen,,3400363000,"US Census Bureau generalized boundaries, GEOID 3400363000",ACS 2025 (retrieved 2026-12-23),,nj
 ny-city-albany,City of Albany,city,ny-county-albany,,3600101000,"NYS Civil Boundaries, Cities Towns layer, SWIS 010100",March 2026 (retrieved 2026-12-06),,ny
 ny-city-amsterdam,City of Amsterdam,city,ny-county-montgomery,,3605702066,"NYS Civil Boundaries, Cities Towns layer, SWIS 270100",March 2026 (retrieved 2026-12-06),,ny
 ny-city-auburn,City of Auburn,city,ny-county-cayuga,,3601103078,"NYS Civil Boundaries, Cities Towns layer, SWIS 050100",March 2026 (retrieved 2026-12-06),,ny

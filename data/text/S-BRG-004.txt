@@ -1,0 +1,71 @@
+# S-BRG-004: Resolution 1439-24, December 4, 2024, eval/runs/2026-12-23-batch6/bergen/raw/a023c7e310444641.json
+----- [excerpt from line 1] -----
+..Title
+Planning & Engineering/ Division of Engineering
+Meeting Date:  12/4/2024
+Purpose: Provide Renewal Agreement
+Dollar Amount: $25,070.00	  NOT TO EXCEED
+Account No.: 04-215-20-11-1900-486   CAPITAL
+Requisition No.: 309226
+Vendor No.: 26071
+Name: Nearmap U.S. Inc. 
+Address: 1850 W Ashton Blvd., Suite 500, Lehi, UT 84043
+Prepared By: PJG:jh
+
+..body
+BERGEN COUNTY
+ BOARD OF COUNTY COMMISSIONERS
+RESOLUTION
+
+WHEREAS, it has been determined by Joseph Femia, Director of Engineering, that the need exists for renewal agreement, required by the Agency; and,
+
+WHEREAS, this procurement is being made pursuant to N.J.S.A. Title 40A:11-5(1)(dd) as an exception to the bidding requirements for the provision, support and maintenance of proprietary computer hardware and software; and,
+
+WHEREAS, the attached / below schedule outlining the details of the purchase is hereby incorporated herein to the body of the resolution by reference; and, 
+
+WHEREAS, the Qualified Purchasing Agent has determined and certified that the value of the acquisition will exceed $17,500.00; and,
+
+WHEREAS, Nearmap U.S. Inc., 1850 W Ashton Blvd., Suite 500, Lehi, UT 84043, completed and submitted a Business Entity Disclosure Certification which certifies that Nearmap U.S. Inc. has not made any reportable contributions to a political or candidate committee in the County of Bergen in the previous one year, and that the contract will prohibit Nearmap U.S. Inc. from making any reportable contributions through the term of the contract.
+
+NOW, THEREFORE BE IT RESOLVED, on the recommendation of Joseph A. Femia, County Engineer, with the concurrence of Peter J. Gerrity, QPA, Purchasing Agent, that a contract be and is hereby awarded to:
+
+NEARMAP U.S. INC., 1850 W ASHTON BLVD., SUITE 500, LEHI, UT 84043, TO FURNISH AND PROVIDE NEARMAP - GIS IMAGERY, REQUIRED BY THE BERGEN COUNTY ENGINEERING DIVISION, ONE BERGEN COUNTY PLAZA, HACKENSACK, NJ 07601, for a total value not to exceed $25,070.00, to be charged to 04-215-20-11-1900-486. 
+
+This sum will be paid upon the rendering of goods and services, receipt of a signed County purchase order and vendor invoice, certification from the County Treasurer to the Board of County Commissioners, which will be attached to the original of this Resolution, that sufficient legally appropriated funds are available for this purpose in accordance with N.J.A.C. 5:30-5.1et seq.; and, be it further
+
+RESOLVED, Nearmap U.S. Inc. has completed and submitted its Chapter 271 Political Contribution Disclosure Form, a copy of which is on file with the Division of Purchasing and attached to this Resolution; and, be it further
+
+RESOLVED, that this procurement is being made pursuant to N.J.S.A. Title 40A:11-5(1)(dd) as an exception to the bidding requirements for the provision, support and maintenance of proprietary computer hardware and software; and, be it further
+
+RESOLVED, that the award of this contract shall be in accordance with, and subject to, compliance with the Affirmative Action Regulations of the State of New Jersey and requirements of Public Law 1975, Chapter 127, N.J.S.A. 10:5-31 et seq., N.J.A.C. 17:27 et seq.; and, be it further
+	
+RESOLVED, that the County Executive or his designee is hereby authorized to execute such documents as are necessary to effectuate the purpose of this resolution including, but not limited to, an agreement as prepared by County Counsel on behalf of the County of Bergen and/or the issuance of a Purchase Order by the Purchasing Agent.
+
+Schedule 
+Resolution:
+Renewal Agreement 
+
+Requisition:
+309226
+
+Agency:
+Public Works / Engineering 
+
+Vendor:
+#26071
+Nearmap U.S. Inc. 
+1850 W Ashton Blvd. 
+
+Source of Funds:
+04-215-20-11-1900-486
+
+Description:
+NearMap - GIS Imagery 
+As per Quote #104325 
+
+Total Cost: $25,070.00 (purchase order) 
+
+To be awarded without competitive bidding as a direct award under N.J.S.A. 19:44A-20.4 et seq N.J.S.A. 19:40A:11-5(1)(dd)
+
+Prepared by 
+John Carroll Buyer

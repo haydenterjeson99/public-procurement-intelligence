@@ -1,0 +1,25 @@
+# Oswego County: the 2022 and 2023 Pictometry photos, from the legislature's resolutions and the capital plan.
+# Batch 6 of the research loop (eval/runs/2026-12-23-batch6). Batch 4 could not open these files.
+checked: 2026-12-23
+
+projects:
+  - id: osw-2022-pictometry
+    title: Oswego County Pictometry photos, 2022 and 2023
+    buyer: org-oswego-county
+    product_category: other
+    product_description: "Updated digital aerial photos in 2022 and 2023 (image types not stated)"
+    notes: "The county was already under contract with Pictometry when it set up this capital project. The contract itself and the payments were not found (lead L-033). The 2024 capital plan lists the project as complete, closed in March 2024."
+    events:
+      - id: osw-2022-pictometry/approved
+        stage: approved
+        date: 2022-06-09
+        amount: 131000
+        amount_type: authorization_ceiling
+        identifier: Resolution 131 of 2022
+        parties: {buyer: org-oswego-county, vendor: org-eagleview}
+        notes: "To be funded from the county's technology reserve and covering both years."
+        evidence:
+          - {field: amount, source: S-OSW-001, passage: "maximum authorization of $131,000, and be it further", original_value: "$131,000"}
+          - {field: event_date, source: S-OSW-001, passage: "ADOPTED BY VOICE VOTE ON JUNE 9, 2022"}
+          - {field: vendor, source: S-OSW-001, passage: "the county is under contract with Pictometry to provide new updated digital aerial photography images in 2022 and 2023"}
+          - {field: amount, source: S-OSW-002, passage: "Authorization Level: $131,000 Source of Funds: CR#145 Status: Project is complete", original_value: "$131,000"}

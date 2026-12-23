@@ -265,7 +265,7 @@ def inside(pt, geom):
 
 
 def load_census_places(st):
-    """Places of a New England state from Census boundaries (tools/fetch_census_boundaries.py).
+    """Places of a state outside New York from Census boundaries (tools/fetch_census_boundaries.py).
 
     Level 1 is top_kind in pipeline/states.yaml (planning region in Connecticut, county in Massachusetts),
     level 2 the town. A town that shares its limits with a city or borough (FUNCSTAT C or F) is listed
@@ -290,6 +290,26 @@ def load_census_places(st):
         pr = f["properties"]
         region[pr["COUNTY"]] = f"{st}-{'region' if top == 'planning_region' else top}-{slug(pr['BASENAME'])}"
         add(f, region[pr["COUNTY"]], pr["NAME"], top, None, None)
+    if states()[st].get("flat"):
+        # New Jersey: every city, borough, town, township and village is its own municipality and none lies
+        # inside another, so the subdivisions file is the whole list. Twelve township names repeat across
+        # counties, and those carry the county in their name and ID.
+        subs = [f["properties"] for f in layer["subdivisions"]]
+        county_name = {f["properties"]["COUNTY"]: f["properties"]["BASENAME"] for f in layer["counties"]}
+        kinds = {"21": "borough", "25": "city", "43": "town", "44": "township", "47": "village", "00": "borough"}
+        seen = [(pr["BASENAME"], kinds[pr["LSADC"]]) for pr in subs]
+        for f in layer["subdivisions"]:
+            pr = f["properties"]
+            kind, b = kinds[pr["LSADC"]], pr["BASENAME"]
+            twin = seen.count((b, kind)) > 1
+            jid = f"{st}-{kind}-{slug(b)}" + (f"-{slug(county_name[pr['COUNTY']])}" if twin else "")
+            name = b if pr["LSADC"] == "00" else "City of Orange Township" if b == "City of Orange" else f"{kind.capitalize()} of {b}"
+            add(f, jid, name + (f" ({county_name[pr['COUNTY']]} County)" if twin else ""), kind, region[pr["COUNTY"]], None)
+            within.append((jid, region[pr["COUNTY"]]))
+        ids = [r["id"] for r in rows]
+        if len(ids) != len(set(ids)):
+            raise BuildError(f"{st}: boundary IDs are not unique")
+        return rows, within, meta, feats
     base = lambda pr: pr["BASENAME"].replace(" city (balance)", "")
     place_kind = lambda pr: "borough" if pr["NAME"].endswith("borough") else "city"
     label = {"city": "City of {}", "borough": "Borough of {}", "town": "Town of {}"}

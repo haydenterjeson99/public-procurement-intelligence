@@ -4,6 +4,7 @@
 
 jurisdictions:
   - {id: ny-state, name: New York State, kind: state}
+  - {id: nj-state, name: State of New Jersey, kind: state}
   - {id: ny-county-albany, name: Albany County, kind: county}
   - {id: ny-county-warren, name: Warren County, kind: county}
   - {id: ny-city-albany, name: City of Albany, kind: city, county: ny-county-albany}
@@ -64,6 +65,15 @@ organizations:
   - {id: org-city-of-cambridge-ma, name: City of Cambridge (Massachusetts), kind: local_government, jurisdiction: ma-city-cambridge}
   - {id: org-insight-public-sector, name: "Insight Public Sector, Inc", kind: vendor, notes: "Reseller; named in Cambridge's contract list for Nearmap"}
   - {id: org-westcog, name: "WestCOG (Western Connecticut Council of Governments)", kind: local_government, jurisdiction: ct-region-western-connecticut}
+  - {id: org-bergen-county-nj, name: Bergen County (New Jersey), kind: local_government, jurisdiction: nj-county-bergen}
+  - {id: org-monmouth-county-nj, name: Monmouth County (New Jersey), kind: local_government, jurisdiction: nj-county-monmouth}
+  - {id: org-ocean-county-nj, name: Ocean County (New Jersey), kind: local_government, jurisdiction: nj-county-ocean}
+  - {id: org-nj-dep, name: New Jersey Department of Environmental Protection, kind: state_agency, jurisdiction: nj-state}
+  - {id: org-nj-oit, name: "New Jersey Office of Information Technology (Office of GIS)", kind: state_agency, jurisdiction: nj-state}
+  - {id: org-dell-marketing, name: "Dell Marketing, LP", kind: vendor, notes: "Named in Ocean County's 2016 agenda for Pictometry software"}
+  - {id: org-orleans-county, name: Orleans County, kind: local_government, jurisdiction: ny-county-orleans}
+  - {id: org-oswego-county, name: Oswego County, kind: local_government, jurisdiction: ny-county-oswego}
+  - {id: org-city-of-springfield-ma, name: City of Springfield (Massachusetts), kind: local_government, jurisdiction: ma-city-springfield}
 
 aliases:
   "ALBANY COUNTY OF": org-albany-county
@@ -117,7 +127,7 @@ coverage:
   - {jurisdiction: ct-town-greenwich, source_type: "capital budgets, budget minutes and reports", date_from: 2017-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: seven capital budgets read; the 2020-21 capital budget, contracts and payments not found"}
   - {jurisdiction: ct-town-greenwich, source_type: town bid page, last_success: 2026-12-22, status: blocked, gaps: "The bid page refuses AI tools"}
   - {jurisdiction: ny-county-putnam, source_type: "legislature minutes, budgets and capital plan", date_from: 2016-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: 24 sets of minutes and two budgets, no purchase found; 2017 to 2019, 2022, 2023 and most of 2016 not read"}
-  - {jurisdiction: ny-county-oswego, source_type: county documents, last_success: 2026-12-22, status: blocked, gaps: "Budgets, reports and minutes are stored at cms3.revize.com, which refuses AI tools; the county's web pages name Pictometry software and flights every few years, with no price"}
+  - {jurisdiction: ny-county-oswego, source_type: "resolutions, capital plan and budget", date_from: 2018-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: reopened after a bug in the fetch tool was fixed; the 2022 project found; the Pictometry contract, payments and other flight years not found"}
   - {jurisdiction: ny-county-jefferson, source_type: "board minutes, budgets and capital plans", date_from: 2019-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: some months of 2019, 2020, 2022 and 2023, no purchase found; 2016 to 2018, 2021 and 2024 on not read; the 2016 and 2017 budgets are on a host that refuses AI tools"}
   - {jurisdiction: ny-county-sullivan, source_type: "legislature minutes, resolution titles and budgets", date_from: 2015-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: resolution titles searched through the county's Legistar data; committee minutes after 2019 and payments not read; Real Property reports are on a host that refuses AI tools"}
   - {jurisdiction: ny-county-wayne, source_type: "board proceedings, committee minutes and budgets", date_from: 2020-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: nothing from 2016 to 2019 is online; $72,549.46 a year of account spending found for 2023 and 2024 with no payee named, so no payment is recorded"}
@@ -128,7 +138,7 @@ coverage:
   - {jurisdiction: ct-region-southeastern-connecticut, source_type: "council of governments audits, reports and work programs", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: no purchase found; board minutes from 2015 and 2016 not found"}
   - {jurisdiction: ct-city-norwalk, source_type: "city budgets and web search", date_from: 2018-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: four budget books read, no imagery named; two council approvals seen only in web search snippets are not loaded"}
   - {jurisdiction: ct-city-norwalk, source_type: "council minutes portal", last_success: 2026-12-23, status: blocked, gaps: "The meeting portal refuses AI tools"}
-  - {jurisdiction: ny-county-orleans, source_type: "county documents", last_success: 2026-12-23, status: blocked, gaps: "Minutes and budgets are stored on a host that refuses AI tools; a 2018 news story names a Pictometry contract with no amount"}
+  - {jurisdiction: ny-county-orleans, source_type: "budgets and legislature minutes", date_from: 2018-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: reopened after a bug in the fetch tool was fixed; budgets for 2018 to 2027 and 15 sets of minutes read; 2016 to 2020 minutes not found"}
   - {jurisdiction: ny-county-nassau, source_type: "county website", last_success: 2026-12-23, status: blocked, gaps: "nassaucountyny.gov refuses AI tools"}
   - {jurisdiction: ny-county-schenectady, source_type: "county website", last_success: 2026-12-23, status: blocked, gaps: "schenectadycountyny.gov refuses AI tools"}
   - {jurisdiction: ny-county-cattaraugus, source_type: "legislature minutes", date_from: 2016-11-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: five approvals found; most minutes from 2020 to 2025 and some from 2016 not read; payments not found"}
@@ -138,3 +148,19 @@ coverage:
   - {jurisdiction: ny-county-livingston, source_type: "board journals and agenda search", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: 2016 to 2024 journals searched, no purchase found; budgets and 2025 and 2026 minutes not read"}
   - {jurisdiction: ma-city-cambridge, source_type: "city budget and open data", date_from: 2018-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: the fiscal 2026 budget, contract list and bid list read; council orders, prices and payments not found"}
   - {jurisdiction: ct-region-western-connecticut, source_type: "council of governments projects page, minutes and reports", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 5: two mapping jobs named with no price; minutes for several years not read"}
+  - {jurisdiction: nj-county-bergen, source_type: "board resolutions (Legistar titles)", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: found by title; bill lists, budgets and the capital ordinance behind the account not read"}
+  - {jurisdiction: nj-county-monmouth, source_type: "town resolutions and web search", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: the county's records search needs a form, which was not submitted; county resolutions and prices not found"}
+  - {jurisdiction: nj-county-monmouth, source_type: "county website (monmouthcountynj.gov)", last_success: 2026-12-23, status: blocked, gaps: "The site refuses AI tools"}
+  - {jurisdiction: nj-county-ocean, source_type: "board agendas and 2026 budget", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: 15 sampled agendas and the 2026 budget read; minutes and most agendas not read"}
+  - {jurisdiction: nj-state, source_type: "mapping forum minutes, news pages and payment totals", date_from: 2015-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: no price or award found; the yearly payment totals show no imagery company paid for a statewide flight"}
+  - {jurisdiction: ny-county-clinton, source_type: "resolutions and budgets", date_from: 2017-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: 2018 to 2023 resolution books and four budgets read, no purchase found; 2016 and 2017 resolutions and most 2024 to 2026 meetings not read"}
+  - {jurisdiction: ny-county-otsego, source_type: "budgets and board minutes", date_from: 2018-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: 2018 to 2023 budgets and 19 sets of minutes read, no purchase found; 2024 to 2027 budgets and most minutes not read"}
+  - {jurisdiction: ny-county-herkimer, source_type: "legislature minutes and 2025 budget", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: no purchase found from 2016 on; most sessions not read"}
+  - {jurisdiction: ny-county-montgomery, source_type: "resolution list and budgets", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: the resolution list names a 2018 Pictometry contract, no amount; the 2026 budget is a scan not read"}
+  - {jurisdiction: ny-county-montgomery, source_type: "resolution text pages", last_success: 2026-12-23, status: blocked, gaps: "The site refuses automated reading of these pages"}
+  - {jurisdiction: ny-county-delaware, source_type: "web search and town minutes", date_from: 2012-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: only records from 2012 found"}
+  - {jurisdiction: ny-county-delaware, source_type: "county website (delcony.gov)", last_success: 2026-12-23, status: blocked, gaps: "The site refuses AI tools"}
+  - {jurisdiction: ma-city-worcester, source_type: "city operating and capital budgets", date_from: 2020-07-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: the fiscal 2026 budget names Nearmap software with no amount; payments not read"}
+  - {jurisdiction: ma-city-worcester, source_type: "council records and checkbook data", last_success: 2026-12-23, status: blocked, gaps: "The meeting portal and the data host refuse AI tools"}
+  - {jurisdiction: ma-city-springfield, source_type: "yearly payment files and budgets", date_from: 2017-07-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: payment files for fiscal 2018 to 2026 searched by company name; contracts not found"}
+  - {jurisdiction: ma-city-quincy, source_type: "city budgets and web search", date_from: 2017-07-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 6: fiscal 2018 to 2027 budgets searched, no purchase found; most of the 2022 budget is a scan not read"}

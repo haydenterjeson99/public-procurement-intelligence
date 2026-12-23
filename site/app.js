@@ -84,7 +84,7 @@ const S_ = (st) => R.meta.states[st];
 const liveStates = () => Object.keys(R.meta.states).filter((st) => S_(st).live);
 const shownStates = () => (state.st ? [state.st] : liveStates());
 const isTop = (p) => p.kind === "county" || p.kind === "planning_region";
-const isNested = (p) => p.kind === "village" || !!p.contained_in;  // drawn over the town it lies in
+const isNested = (p) => (p.kind === "village" && p.state === "ny") || !!p.contained_in;  // drawn over the town it lies in
 const topWord = (st) => S_(st).top_label.toLowerCase();
 
 // the parts of the page around the map that change with the open state
@@ -320,7 +320,7 @@ function eventItem(e) {
   const kind = amountLabel(e);
   const contributors = [...new Set((e.parties || []).filter((x) => x.role === "contributor").map((x) => x.org))];
   return `<li class="ev">
-    <div class="ev-top"><span class="ev-stage">${esc(e.single_payment ? "Payment" : e.stage === "paid" && e.date_precision === "year" ? "Spent that year" : STAGE[e.stage] || e.stage)}</span><span class="ev-amt">${e.amount == null ? "" : money(e.amount)}</span></div>
+    <div class="ev-top"><span class="ev-stage">${esc(e.revenue ? "Income expected in a budget" : e.single_payment ? "Payment" : e.stage === "paid" && e.date_precision === "year" ? "Spent that year" : STAGE[e.stage] || e.stage)}</span><span class="ev-amt">${e.amount == null ? "" : money(e.amount)}</span></div>
     <div class="ev-sub">${esc(fmtDate(e))}${kind && e.amount != null ? ` · ${esc(kind)}` : ""}${num ? ` · ${num}` : ""}</div>
     ${contributors.length ? `<div class="ev-sub">Share from ${esc(contributors.join(", "))}</div>` : ""}
     <div class="ev-sub">Source: ${srcs || "none"} · checked ${esc(e.last_checked)}</div>
@@ -366,8 +366,8 @@ function coverageBlock(p) {
 
 function municipalityList(cid) {
   const ids = placesInCounty(cid);
-  const cities = ids.filter((i) => ["city", "borough"].includes(R.places[i].kind) && !isNested(R.places[i])).sort(byName);
-  const towns = ids.filter((i) => R.places[i].kind === "town").sort(byName);
+  const cities = ids.filter((i) => ["city", "borough", "village"].includes(R.places[i].kind) && !isNested(R.places[i])).sort(byName);
+  const towns = ids.filter((i) => ["town", "township"].includes(R.places[i].kind)).sort(byName);
   const villages = ids.filter((i) => isNested(R.places[i]));
   const ny = state.st === "ny";
   const mark = (i) => { const p = R.places[i]; return [p.buyer_of.length && "buyer", p.contributor_of.length && "contributor", p.service_area_of.length && "service area"].filter(Boolean).map((x) => ` (${x})`).join(""); };
@@ -377,8 +377,8 @@ function municipalityList(cid) {
     return li(t) + (vs.length ? `<ul>${vs.map((v) => li(v) + "</li>").join("")}</ul>` : "") + "</li>";
   }).join("");
   return `<h3>Places in this ${topWord(state.st)}</h3>
-    ${cities.length ? `<p class="meta">${cities.some((c) => R.places[c].kind === "borough") ? "Cities and boroughs" : "Cities"}</p><ul class="munis">${cities.map((c) => li(c) + "</li>").join("")}</ul>` : ""}
-    <p class="meta">${ny ? "Towns, with their villages" : "Towns"}</p><ul class="munis">${townItems}</ul>`;
+    ${cities.length ? `<p class="meta">${cities.some((c) => R.places[c].kind === "village") ? "Cities, boroughs and villages" : cities.some((c) => R.places[c].kind === "borough") ? "Cities and boroughs" : "Cities"}</p><ul class="munis">${cities.map((c) => li(c) + "</li>").join("")}</ul>` : ""}
+    <p class="meta">${ny ? "Towns, with their villages" : towns.some((t) => R.places[t].kind === "township") ? "Towns and townships" : "Towns"}</p><ul class="munis">${townItems}</ul>`;
 }
 const byName = (a, b) => R.places[a].name.localeCompare(R.places[b].name);
 

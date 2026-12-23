@@ -1,0 +1,4 @@
+# S-SPR-001: Open Checkbook, non-payroll payments, fiscal 2024, eval/runs/2026-12-23-batch6/springfield-pay/raw/03fc734a93b9fcfa.xlsx
+[Excel row 1] City of Springfield, MA Non-Payroll Disbursements FY 2024 FINAL as of 6/30/2024
+[Excel row 2] VENDOR NAME | ORG DESC | ACCOUNT | ACCOUNT DESC | AMOUNT
+[Excel row 470] NEARMAP US INC | BOARD OF ASSESSORS | 01141    530105 | PROFESSIONAL SERVICES | 24000

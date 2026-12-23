@@ -1,0 +1,20 @@
+# Ocean County, New Jersey: Pictometry software for the Tax Board, from a 2016 agenda.
+# Batch 6 of the research loop (eval/runs/2026-12-23-batch6).
+checked: 2026-12-23
+
+projects:
+  - id: ocn-2016-pictometry
+    title: Ocean County Tax Board Pictometry software
+    buyer: org-ocean-county-nj
+    product_category: other
+    product_description: Pictometry imagery software for the county Tax Board
+    notes: "An agenda item only. The minutes, the amount and the original agreement were not found (lead L-050)."
+    events:
+      - id: ocn-2016-pictometry/planned
+        stage: planned
+        date: 2016-03-02
+        parties: {buyer: org-ocean-county-nj, seller: org-dell-marketing, vendor: org-eagleview}
+        notes: "On the board's agenda as an amendment to an agreement with Dell Marketing for Pictometry International software. No amount is printed."
+        evidence:
+          - {field: seller, source: S-OCN-001, passage: "Authorizing an Amendment to an Agreement with Dell Marketing, LP to provide Pictometry International Imagery Software for the OC Tax Board"}
+          - {field: event_date, source: S-OCN-001, passage: "March 2, 2016"}

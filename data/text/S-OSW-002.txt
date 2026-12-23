@@ -1,0 +1,29 @@
+# S-OSW-002: Capital Improvement Program 2024, eval/runs/2026-12-23-batch6/oswego/raw/1e4ea14977aa55e6.pdf
+----- [excerpt from line 1223] -----
+Department: Buildings and Grounds 
+Description: This project provides the funding necessary to replace the 2014 Dodge Caravan, a 2006 Chevrolet Pickup Truck with snowplow and a 
+Bobcat Skid Steer. These vehicle replacements were included in the Buildings and Grounds 5-year plan. 
+Authorization: Resolution No. 041, February 2022 - $80,000 
+ Resolution No. 099, April 2022 - $55,000 
+ Resolution No. 313, November 2022 - $2,500 
+Authorization Level: $137,500   
+Source of Funds  CR#146  
+Status: Project is complete. Closed March 2024 Resolution No. 80 
+ 
+ 
+ 
+Project: Pictometry Digital Imagery – CP#T0222 
+Department: Multiple Departments   
+Description: This project provides the funding necessary for updated digital aerial photography images in 2022 and 2023, which is used by multiple 
+county departments, local municipalities, and the general public through technology interfaces.  
+Authorization: Resolution No. 131, June 2022 
+Authorization Level: $131,000 
+Source of Funds: CR#145 
+Status: Project is complete. Closed March 2024 Resolution No. 80 
+ 
+ 
+ 
+Project: Central Services Backup Storage – CP#T0422   
+Department: Information Technology – Central Services 
+Description: This project provides the funding necessary to upgrade the County’s disaster recovery related server backup storage infrastructure, 
+including enhanced security mechanisms to guard against contemporary and evolving cybersecurity threats.

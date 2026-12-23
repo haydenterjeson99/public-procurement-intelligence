@@ -1,0 +1,43 @@
+# Orleans County: a nine-year EagleView agreement (2026) and the earlier program's budget lines.
+# Batch 6 of the research loop (eval/runs/2026-12-23-batch6).
+checked: 2026-12-23
+
+projects:
+  - id: orl-2026-pictometry
+    title: Orleans County EagleView flights, nine-year agreement of 2026
+    buyer: org-orleans-county
+    product_category: other
+    product_description: "Three flights over nine years at $39,140 a year (image types not stated). The county pays $10,000 of that each year and the towns share the rest"
+    service_areas: {full: [ny-county-orleans], source: S-ORL-001}
+    notes: "$39,140 a year for nine years comes to $352,260; the resolution does not print a total. The county pays $10,000 a year and the towns share the rest. The signed agreement and the towns' shares were not found (lead L-052)."
+    events:
+      - id: orl-2026-pictometry/approved
+        stage: approved
+        date: 2026-01-27
+        amount: 39140
+        amount_type: contract_amount
+        identifier: Resolution 71-126
+        parties: {buyer: org-orleans-county, vendor: org-eagleview}
+        notes: "The amount is for one year of a nine-year agreement."
+        evidence:
+          - {field: amount, source: S-ORL-001, passage: "a series of 3 flyovers over a period of nine years at  a cost of $39,140.00 per year", original_value: "$39,140.00"}
+          - {field: event_date, source: S-ORL-001, passage: "January 27, 2026"}
+          - {field: background, source: S-ORL-001, passage: "Costs to be divided among the County and Towns.  County cost $10,000.00 per year"}
+  - id: orl-earlier-pictometry
+    title: Orleans County Pictometry program, before 2024
+    buyer: org-orleans-county
+    product_category: other
+    product_description: "Pictometry imagery (flight years and image types not stated). The amount is money the county expected to collect, so it is not the price"
+    notes: "Known only from a revenue line named Pictometry: money the county expected to collect, $29,309 in the 2018 and 2019 budgets and $31,155 in the 2020 and 2021 budgets. What the county paid the company was not found (lead L-041)."
+    events:
+      - id: orl-earlier-pictometry/budgeted-2021
+        stage: budgeted
+        date: "2021"
+        amount: 31155
+        amount_type: other
+        identifier: Account 01.1355.2211
+        parties: {buyer: org-orleans-county}
+        notes: "Expected revenue in the 2021 adopted budget. It is money coming in, so it is not a price."
+        evidence:
+          - {field: amount, source: S-ORL-002, passage: "($29,309.00) ($29,309.00) ($31,155.00) ($31,155.00) ($31,155.00) ($31,155.00)", original_value: "($31,155.00)"}
+          - {field: identifier, source: S-ORL-002, passage: "01.1355.2211.0000 REAL PROPERTY - PICTOMETRY"}

@@ -14,6 +14,17 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "alb-2024-ortho-upgrade/contracted#2",alb-2024-ortho-upgrade/contracted,identifier,S-ALB-006,"Contract # X000827",title block (unsigned draft),
 "alb-2024-ortho-upgrade/planned#1",alb-2024-ortho-upgrade/planned,amount,S-ALB-003,"Total estimated cost of requested option $41,000",page 1,
 "alb-2024-ortho-upgrade/planned#2",alb-2024-ortho-upgrade/planned,event_date,S-ALB-003,"February, 29th 2024",page 1,
+"brg-nearmap/approved-2020#1",brg-nearmap/approved-2020,amount,S-BRG-001,"$20,000 per year for two years (total of $40,000)",,"$40,000"
+"brg-nearmap/approved-2020#2",brg-nearmap/approved-2020,event_date,S-BRG-001,Meeting Date: 10/7/2020,,
+"brg-nearmap/approved-2020#3",brg-nearmap/approved-2020,background,S-BRG-001,the current imagery used by the County is dated 2013,,
+"brg-nearmap/approved-2022#1",brg-nearmap/approved-2022,amount,S-BRG-002,"Dollar Amount: $22,000.00  NOT TO EXCEED",,"$22,000.00"
+"brg-nearmap/approved-2022#2",brg-nearmap/approved-2022,event_date,S-BRG-002,Meeting Date: 10/6/2022,,
+"brg-nearmap/awarded-2023#1",brg-nearmap/awarded-2023,amount,S-BRG-003,"for a total value not to exceed $23,000.00",,"$23,000.00"
+"brg-nearmap/awarded-2023#2",brg-nearmap/awarded-2023,event_date,S-BRG-003,Meeting Date:  11/29/2023,,
+"brg-nearmap/awarded-2024#1",brg-nearmap/awarded-2024,amount,S-BRG-004,"for a total value not to exceed $25,070.00",,"$25,070.00"
+"brg-nearmap/awarded-2024#2",brg-nearmap/awarded-2024,event_date,S-BRG-004,Meeting Date:  12/4/2024,,
+"brg-nearmap/awarded-2025#1",brg-nearmap/awarded-2025,amount,S-BRG-005,"for a total value not to exceed $27,326.30",,"$27,326.30"
+"brg-nearmap/awarded-2025#2",brg-nearmap/awarded-2025,event_date,S-BRG-005,Meeting Date:  11/12/2025,,
 "cam-2018-basemap/solicited#1",cam-2018-basemap/solicited,identifier,S-CAM-003,00007910,,
 "cam-2018-basemap/solicited#2",cam-2018-basemap/solicited,event_date,S-CAM-003,2018-01-25T00:00:00.000,,
 "cam-2018-basemap/solicited#3",cam-2018-basemap/solicited,deadline,S-CAM-003,2018-02-15T00:00:00.000,,
@@ -161,11 +172,21 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "met-2027-eagleview/on-agenda#1",met-2027-eagleview/on-agenda,stage,S-MET-006,b. Regional Pictometry Flight,,
 "met-2027-eagleview/planned#1",met-2027-eagleview/planned,stage,S-MET-005,2027 Eagleview Flight (Pictometry),,
 "met-2027-eagleview/planned#2",met-2027-eagleview/planned,stage,S-MET-005,"The next flight is scheduled for next spring, and the data will be available to the towns for the following three years",,
+"mon-nearmap-towns/planned#1",mon-nearmap-towns/planned,amount,S-MNM-001,"Implementation Grant in the amount of $250,000.00 to support implementation of this shared service",,"$250,000.00"
+"mon-nearmap-towns/planned#2",mon-nearmap-towns/planned,vendor,S-MNM-001,receives through our high resolution aerial imagery service (Nearmap) to all fifty-three (53) municipalities,,
+"mon-nearmap-towns/planned#3",mon-nearmap-towns/planned,event_date,S-MNM-001,"a regular council meeting held on August 19, 2021",,
 "nia-2024-eagleview/approved#1",nia-2024-eagleview/approved,stage,S-NIA-001,Niagara County Real Property Department is hereby authorized to purchase the flight without the need to solicit for alternate proposals or sealed bids,,
 "nia-2024-eagleview/approved#2",nia-2024-eagleview/approved,identifier,S-NIA-001,Resolution No. AD-002-24,,
 "nia-2024-eagleview/approved#3",nia-2024-eagleview/approved,event_date,S-NIA-001,"Dated: January 23, 2024",,
 "nia-2024-eagleview/requested#1",nia-2024-eagleview/requested,amount,S-NIA-001,"WHEREAS, the flight, training, maintenance and support for the Eagle View system are in an amount not to annually exceed $76,000",,
 "nia-2024-eagleview/requested#2",nia-2024-eagleview/requested,event_date,S-NIA-001,"Dated: January 23, 2024",,
+"nj-2020-statewide-imagery/planned#1",nj-2020-statewide-imagery/planned,stage,S-NJS-001,There is Adequate funding commitments for the 2020 imagery collection from state agencies,,
+"nj-2020-statewide-imagery/planned#2",nj-2020-statewide-imagery/planned,event_date,S-NJS-001,"October 2, 2019",,
+"nj-2020-statewide-imagery/planned#3",nj-2020-statewide-imagery/planned,buyer,S-NJS-002,NJDEP is the lead on the contract,,
+"nj-2020-statewide-imagery/planned#4",nj-2020-statewide-imagery/planned,background,S-NJS-003,Counties/Regional agencies can get 6-inch resolution if they pay the difference,,
+"nj-2020-statewide-imagery/planned#5",nj-2020-statewide-imagery/planned,background,S-NJS-004,"The following tiles were redelivered by Quantum Spatial, Inc.",,
+"nj-2025-statewide-imagery/delivered#1",nj-2025-statewide-imagery/delivered,stage,S-NJS-005,November 2026 2025 aerial orthoimagery COGs available for download,,
+"nj-2025-statewide-imagery/delivered#2",nj-2025-statewide-imagery/delivered,vendor,S-NJS-006,NV5 will do a deep dive on the orthoimagery project,,
 "nyc-2016-pictometry/awarded#1",nyc-2016-pictometry/awarded,amount,S-NYC-001,"AMT: $464,555.52 - TO: Pictometry International Corp.",,
 "nyc-2016-pictometry/awarded#2",nyc-2016-pictometry/awarded,identifier,S-NYC-001,"PIN# 85816O0023001",,
 "nyc-2016-pictometry/awarded#3",nyc-2016-pictometry/awarded,event_date,S-NYC-001,start_date: 2016-04-20,,
@@ -205,6 +226,17 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "ob-x000891/contracted-1#1",ob-x000891/contracted-1,amount,S-NYS-001,NEW YORK CITY OF | Office of Information Technology Services | X000891 | 1681300 | 11/14/2025 | 01/09/2027 | Digital orthoimagery upgrade for higher resolution and alternate imagery | 11/14/2025,Open Book CSV row (openbook-its-revenue-contracts-2026-12-06.csv),
 "ob-x000939/contracted-1#1",ob-x000939/contracted-1,amount,S-NYS-001,SCHUYLER COUNTY OF | Office of Information Technology Services | X000939 | 31627.12 | 03/04/2026 | 12/31/2026 | Digital orthoimagery upgrade for higher resolution and alternate imagery | 06/29/2026,Open Book CSV row (openbook-its-revenue-contracts-2026-12-06.csv),
 "ob-x000940/contracted-1#1",ob-x000940/contracted-1,amount,S-NYS-001,CHEMUNG COUNTY OF | Office of Information Technology Services | X000940 | 37583.37 | 06/23/2026 | 12/31/2026 | Digital orthoimagery upgrade for higher resolution and alternate imagery | 06/23/2026,Open Book CSV row (openbook-its-revenue-contracts-2026-12-06.csv),
+"ocn-2016-pictometry/planned#1",ocn-2016-pictometry/planned,seller,S-OCN-001,"Authorizing an Amendment to an Agreement with Dell Marketing, LP to provide Pictometry International Imagery Software for the OC Tax Board",,
+"ocn-2016-pictometry/planned#2",ocn-2016-pictometry/planned,event_date,S-OCN-001,"March 2, 2016",,
+"orl-2026-pictometry/approved#1",orl-2026-pictometry/approved,amount,S-ORL-001,"a series of 3 flyovers over a period of nine years at  a cost of $39,140.00 per year",,"$39,140.00"
+"orl-2026-pictometry/approved#2",orl-2026-pictometry/approved,event_date,S-ORL-001,"January 27, 2026",,
+"orl-2026-pictometry/approved#3",orl-2026-pictometry/approved,background,S-ORL-001,"Costs to be divided among the County and Towns.  County cost $10,000.00 per year",,
+"orl-earlier-pictometry/budgeted-2021#1",orl-earlier-pictometry/budgeted-2021,amount,S-ORL-002,"($29,309.00) ($29,309.00) ($31,155.00) ($31,155.00) ($31,155.00) ($31,155.00)",,"($31,155.00)"
+"orl-earlier-pictometry/budgeted-2021#2",orl-earlier-pictometry/budgeted-2021,identifier,S-ORL-002,01.1355.2211.0000 REAL PROPERTY - PICTOMETRY,,
+"osw-2022-pictometry/approved#1",osw-2022-pictometry/approved,amount,S-OSW-001,"maximum authorization of $131,000, and be it further",,"$131,000"
+"osw-2022-pictometry/approved#2",osw-2022-pictometry/approved,event_date,S-OSW-001,"ADOPTED BY VOICE VOTE ON JUNE 9, 2022",,
+"osw-2022-pictometry/approved#3",osw-2022-pictometry/approved,vendor,S-OSW-001,the county is under contract with Pictometry to provide new updated digital aerial photography images in 2022 and 2023,,
+"osw-2022-pictometry/approved#4",osw-2022-pictometry/approved,amount,S-OSW-002,"Authorization Level: $131,000 Source of Funds: CR#145 Status: Project is complete",,"$131,000"
 "rck-2026-aerial-imagery/solicited#1",rck-2026-aerial-imagery/solicited,identifier,S-NYS-009,High Resolution Aerial Imagery & Geospatial Data Products,closed opportunities list,
 "rck-2026-aerial-imagery/solicited#2",rck-2026-aerial-imagery/solicited,deadline,S-NYS-009,"CR#: 2140294 Agency: Rockland County Division: General Services Issue date: 10/27/2026 Due date: 11/23/2026",closed opportunities list,
 "rck-2026-street-level/solicited#1",rck-2026-street-level/solicited,identifier,S-NYS-009,"Street Level Panoramic Imagery, LiDAR and GIS Asset Inventory Services",closed opportunities list,
@@ -223,6 +255,12 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "sch-2025-ortho-upgrade/approved#3",sch-2025-ortho-upgrade/approved,event_date,S-SCH-001,"The January 12, 2026",,
 "sch-2025-ortho-upgrade/commitment#1",sch-2025-ortho-upgrade/commitment,amount,S-SCH-002,"is listed to be $49,400.00 for Schuyler",,
 "sch-2025-ortho-upgrade/commitment#2",sch-2025-ortho-upgrade/commitment,event_date,S-SCH-002,"The February 10, 2025",,
+"spr-nearmap/spent-2024#1",spr-nearmap/spent-2024,amount,S-SPR-001,NEARMAP US INC | BOARD OF ASSESSORS | 01141    530105 | PROFESSIONAL SERVICES | 24000,,24000
+"spr-nearmap/spent-2024#2",spr-nearmap/spent-2024,event_date,S-SPR-001,FY 2024 FINAL as of 6/30/2024,,
+"spr-nearmap/spent-2025#1",spr-nearmap/spent-2025,amount,S-SPR-002,NEARMAP US INC | BOARD OF ASSESSORS | 01141    530105 | PROFESSIONAL SERVICES | 26280,,26280
+"spr-nearmap/spent-2025#2",spr-nearmap/spent-2025,event_date,S-SPR-002,FINAL as of 6/30/2025,,
+"spr-nearmap/spent-2026#1",spr-nearmap/spent-2026,amount,S-SPR-003,NEARMAP US INC | BOARD OF ASSESSORS | 01141    542300 | SOFTWARE | 28645.20,,28645.20
+"spr-nearmap/spent-2026#2",spr-nearmap/spent-2026,event_date,S-SPR-003,invoice date 2025-09-09,,
 "ste-2019-eagleview/approved-2021-payment#1",ste-2019-eagleview/approved-2021-payment,amount,S-STE-002,"This is part of a multi -year contract and the amount is $122,256.27.",,
 "ste-2019-eagleview/approved-2021-payment#2",ste-2019-eagleview/approved-2021-payment,event_date,S-STE-002,"Monday, June 7, 2021",,
 "ste-2019-eagleview/approved-second-payment#1",ste-2019-eagleview/approved-second-payment,amount,S-STE-001,"ANNUAL LICENSE PAYMENT OF $122,831.13 FOR THE PICTOMETRY IMAGERY",,

@@ -56,14 +56,17 @@ def coverage_label(kind, cov_rows, unreviewed_top):
 def payment_note_ledger(con, st):
     """States whose ledger lists single payments: count and add them, per contract."""
     paid = con.execute("""SELECT e.identifier, count(*), sum(e.amount), min(e.event_date), max(e.event_date), bool_or(e.link = 'inferred') FROM events e
-                          JOIN project_states s USING (project_id) WHERE e.stage = 'paid' AND s.state = ?
+                          JOIN project_states s USING (project_id) WHERE e.stage = 'paid' AND s.state = ? AND e.event_id LIKE '%/payment-%'
                           GROUP BY e.identifier ORDER BY e.identifier""", [st]).fetchall()
     if not paid:
         return "No payment record has been found."
     found = "; ".join(f"contract {r[0]}: {r[1]} payment{'' if r[1] == 1 else 's'}, ${float(r[2]):,.2f} in all, {r[3]} to {r[4]}" for r in paid)
     if any(r[5] for r in paid):
         found += "; a contract is tied to a flight by company, accounts and dates where no document names both"
-    return (f"Payment records found in the state's own ledger ({found}). Every other amount is an estimate, "
+    local = [r[0] for r in con.execute("""SELECT DISTINCT o.name FROM events e JOIN projects p USING (project_id) JOIN organizations o ON o.org_id = p.buyer_org_id
+                 JOIN project_states s USING (project_id) WHERE e.stage = 'paid' AND s.state = ? AND e.event_id NOT LIKE '%/payment-%' ORDER BY 1""", [st]).fetchall()]
+    also = f" Payments were also found in the published payment files of: {', '.join(local)}." if local else ""
+    return (f"Payment records found in the state's own ledger ({found}).{also} Every other amount is an estimate, "
             "authorization or contract amount, as labeled.")
 
 
@@ -96,7 +99,7 @@ TABLE_NOTES = {
     "leads": "Questions the records raise that are not answered yet.",
     "searches": "Every search run, including the ones that found nothing.",
     "project_service_areas": "The places a purchase covers, kept apart from who paid.",
-    "jurisdictions": "Every county, city, town and village in New York every planning region, town, city and borough in Connecticut, and every county, city and town in Massachusetts, from public boundary files.",
+    "jurisdictions": "Every county, city, town and village in New York, every planning region, town, city and borough in Connecticut, every county, city and town in Massachusetts, and every county and municipality in New Jersey, from public boundary files.",
     "jurisdiction_within": "Which towns and counties each place lies in.",
     "merges": "Records folded into another record (the only way an ID leaves the live tables), with the reason.",
 }
@@ -166,7 +169,8 @@ def export(db_path, out_dir=None, site_yaml=None):
             ob = OPENBOOK_CONTRACT.format(e["identifier"]) if from_openbook and its and e["identifier"] \
                 and re.fullmatch(r"[A-Z]\d{6}", e["identifier"]) else None
             evs.append(dict(e, evidence=ev, parties=pts, openbook_url=ob,
-                            single_payment=e["stage"] == "paid" and "/payment-" in e["event_id"]))
+                            single_payment=e["stage"] == "paid" and ("/payment-" in e["event_id"] or e["event_id"].startswith("spr-nearmap/")),
+                            revenue=e["stage"] == "budgeted" and "expected revenue" in (e["notes"] or "").lower()))
         projects[pr["project_id"]] = {
             "state": state_of[pr["project_id"]],
             "title": pr["title"], "buyer": buyer["name"], "buyer_jurisdiction": buyer["jurisdiction_id"],

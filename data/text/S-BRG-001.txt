@@ -1,0 +1,27 @@
+# S-BRG-001: Resolution 692-20, October 7, 2020, eval/runs/2026-12-23-batch6/bergen/raw/b983fb75ab1927a7.json
+----- [excerpt from line 1] -----
+..Title
+Planning and Engineering
+Meeting Date: 10/7/2020
+Purpose: Authorize Contract with NearMap U.S. Inc. to provide Imagery for Geographic Information System (GIS)
+Dollar Amount: $40,000.00  NOT TO EXCEED
+Account No.:	 04-215-20-11-1900-486  CAPITAL
+Contract No.: 2000163
+Vendor No.: 26071
+Name:  NearMap U.S., Inc.
+Address:  10897 South River Front Parkway, Suite 150, South Jordan, UT 84095
+Prepared By: JAF:sa 
+
+..body
+BERGEN COUNTY BOARD OF CHOSEN FREEHOLDERS
+RESOLUTION
+
+WHEREAS, The County of Bergen maintains a Geographic Information System (GIS) to serve various departments with GIS data and mapping needs; and
+
+WHEREAS, updated geo-referenced ortho and oblique aerial images are important component of GIS system; and 
+
+WHEREAS, the current imagery used by the County is dated 2013; and
+
+WHEREAS, the Department of Planning and Engineering has done comprehensive research and consultation with the NJ Office of GIS and determined the NearMap U.S. Inc. product and services to be state of art and cost effective.
+
+NOW, THEREFORE, BE IT RESOLVED, that NearMap aerial imagery as detailed in vendor's proposal be acquired by the County for the cost of $20,000 per year for two years (total of $40,000).
