@@ -135,6 +135,19 @@ def robots(url, run):
     return True, note, float(delay)
 
 
+def true_ext(ext, body):
+    """The file type its first bytes show, where a site's address or label says otherwise."""
+    if body[:5] == b"%PDF-":
+        return ".pdf"
+    if body[:4] in (b"II*\0", b"MM\0*"):
+        return ".tif"
+    if body[:4] == b"PK\x03\x04" and ext in (".html", ".pdf"):
+        return ".docx" if b"word/" in body else ".xlsx" if b"xl/" in body else ".zip"
+    if ext == ".pdf" and b"%PDF-" not in body[:1024]:
+        return ".html"
+    return ext
+
+
 class RobotsRefused(Exception):
     pass
 
@@ -149,7 +162,10 @@ class CheckedRedirect(urllib.request.HTTPRedirectHandler):
         ok, reason, _ = robots(newurl, self.run)
         if not ok:
             raise RobotsRefused(f"redirects to {newurl}: {reason}")
-        return super().redirect_request(req, fp, code, msg, headers, newurl)
+        # Python 3.9 does not know 308 (permanent redirect); it works like 307 for a GET.
+        return super().redirect_request(req, fp, 307 if code == 308 else code, msg, headers, newurl)
+
+    http_error_308 = urllib.request.HTTPRedirectHandler.http_error_302
 
 
 def open_checked(url, run, timeout=90):
@@ -192,6 +208,7 @@ def get(url, run, note=None):
     ext = os.path.splitext(urllib.parse.urlsplit(url).path)[1].lower()
     if not ext or len(ext) > 6:
         ext = ".pdf" if "pdf" in ctype else ".json" if "json" in ctype else ".html"
+    ext = true_ext(ext, body)
     raw = os.path.join(run, "raw")
     os.makedirs(raw, exist_ok=True)
     out = os.path.join(raw, sha[:16] + ext)

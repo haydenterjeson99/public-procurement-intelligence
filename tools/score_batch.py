@@ -59,6 +59,8 @@ def amount_in(amount, passage):
     if a >= 1000 and a % 1000 == 0 and re.search(rf"(?<![\d,.])\$?{int(a / 1000):,}k\b", passage, re.I):  # "$125k"
         return True
     flat = passage.replace(" ", "")
+    if a >= 1000 and a % 1000 == 0 and "inthousands" in flat.lower() and re.search(rf"\$({int(a / 1000):,}|{int(a / 1000)})(?![\d,.])", flat):
+        return True
     return any(f.replace(" ", "") in flat for f in forms)
 
 
