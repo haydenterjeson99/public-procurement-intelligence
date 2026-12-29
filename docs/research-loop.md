@@ -1,5 +1,7 @@
 # The research loop
 
+In Claude Code, `/keep-searching` runs this loop from wherever it stopped. `tools/where_we_are.py` shows the state of it, and `docs/next.md` says what comes next.
+
 Each batch of counties is researched with the current prompts and tools, scored the same way every time, and reviewed. The review picks one change to the process, says what it should improve, and the next batch measures whether it did. The aim is a research process whose accuracy is measured, not assumed.
 
 ## One batch

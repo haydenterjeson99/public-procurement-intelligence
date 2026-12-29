@@ -1,49 +1,85 @@
-jurisdiction,priority,reason,site_check_2026_12_06,status,batch
-St. Lawrence County,1,Open Book imagery agreement X000829 ($166751.89; 2024),allowed,done,2026-12-06-batch1
-Greene County,1,Open Book imagery agreement X000705 ($44556.96; 2021),allowed,done,2026-12-06-batch1
-Schuyler County,1,Open Book imagery agreement X000939 ($31627.12; 2026),allowed (crawl delay 10 s),done,2026-12-06-batch1
-Cortland County,1,Open Book imagery agreement X000737 ($33790.25; 2022),domain not known,done,2026-12-06-batch1
-Allegany County,2,Open Book imagery agreement X000773 ($66403.82; 2024),refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
-Ontario County,2,Open Book imagery agreement X000495 ($53400; 2018),refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
-New York City,2,Largest buyer: X000891 ($1681300) and five more ITS agreements; Checkbook NYC is its own source,checkbooknyc.com robots.txt returns 403 (2026-12-07),done,2026-12-21 City Record search
-Warren County,3,Partly reviewed; leads L-010 and L-011,partly reviewed,queued,
-Albany County,3,Partly reviewed; Legistar API down 2026-12-06,partly reviewed,queued,
-Erie County,3,Partly reviewed; lead L-014 (signed contract and payments),partly reviewed,queued,
-Chemung County,3,Discovery v1 run; legislature portal blocks agents,partly reviewed,queued,
-Schenectady County,4,No imagery agreement in Open Book; check for direct purchases,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
-Dutchess County,2,No imagery agreement in Open Book; look for direct purchases,allowed,done,2026-12-07-batch2
-Every other county,5,No imagery agreement over $25000 in Open Book; check for direct purchases (EagleView) and smaller ITS upgrades,see registry/county-sites.csv (41 sites checked 2026-12-21),queued,
-Monroe County,2,No imagery agreement in Open Book; large county; look for direct purchases,allowed,done,2026-12-07-batch2
-Saratoga County,2,No imagery agreement in Open Book; look for direct purchases,allowed,done,2026-12-07-batch2
-Oneida County,2,No imagery agreement in Open Book; look for direct purchases,allowed,done,2026-12-07-batch2
-Broome County,3,No imagery agreement in Open Book,allowed,done,2026-12-21-batch3
-Westchester County,4,No imagery agreement in Open Book,robots.txt disallows ClaudeBot,blocked,
-Suffolk County,4,No imagery agreement in Open Book,robots.txt disallows ClaudeBot and anthropic-ai,blocked,
-Onondaga County,4,No imagery agreement in Open Book,unreachable from this Mac (old TLS in Python); retry with a newer Python,queued,
-Orange County,4,No imagery agreement in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
-Tompkins County,4,No imagery agreement in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
-Steuben County,3,No imagery agreement in Open Book; look for direct purchases and small ITS upgrades,allowed,done,2026-12-21-batch3
-Niagara County,3,No imagery agreement in Open Book; look for direct purchases and small ITS upgrades,allowed,done,2026-12-21-batch3
-Chautauqua County,3,No imagery agreement in Open Book; look for direct purchases and small ITS upgrades,allowed,done,2026-12-21-batch3
-Rensselaer County,3,No imagery agreement in Open Book; look for direct purchases and small ITS upgrades,allowed,done,2026-12-21-batch3
-Putnam County,4,"Small, near Dutchess and Westchester; both neighbors have imagery records or are closed to us",allowed (2026-12-21),done,2026-12-22-batch4
-Oswego County,4,No imagery agreement in Open Book,allowed (2026-12-21),done,2026-12-23-batch6
-Jefferson County,4,"Next to St. Lawrence, which bought a 2024 upgrade",allowed (2026-12-21),done,2026-12-22-batch4
-Sullivan County,4,No imagery agreement in Open Book,allowed (2026-12-21),done,2026-12-22-batch4
-Wayne County,4,"Next to Monroe, which uses Pictometry",allowed (2026-12-21),done,2026-12-22-batch4
-Livingston County,5,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch5
-Orleans County,5,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch6
-Wyoming County,5,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch5
-Cattaraugus County,5,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch5
-Madison County,5,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch5
-Nassau County,5,No imagery agreement in Open Book,refuses AI tools (2026-12-23),blocked,
-Clinton County,6,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch6
-Delaware County,6,No imagery agreement in Open Book,current site refuses AI tools (2026-12-23),done,2026-12-23-batch6
-Herkimer County,6,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch6
-Montgomery County,6,No imagery agreement in Open Book,resolution pages refuse AI tools (2026-12-23),done,2026-12-23-batch6
-Otsego County,6,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch6
-Tioga County,7,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch7
-Essex County,7,No imagery agreement in Open Book,county site offline (2026-12-23),done,2026-12-23-batch7
-Franklin County,7,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch7
-Lewis County,7,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch7
-Schoharie County,7,No imagery agreement in Open Book,one of two county sites answered with an error,done,2026-12-23-batch7
+jurisdiction,state,priority,reason,site_check_2026_12_06,status,batch
+St. Lawrence County,ny,1,Open Book imagery agreement X000829 ($166751.89; 2024),allowed,done,2026-12-06-batch1
+Greene County,ny,1,Open Book imagery agreement X000705 ($44556.96; 2021),allowed,done,2026-12-06-batch1
+Schuyler County,ny,1,Open Book imagery agreement X000939 ($31627.12; 2026),allowed (crawl delay 10 s),done,2026-12-06-batch1
+Cortland County,ny,1,Open Book imagery agreement X000737 ($33790.25; 2022),domain not known,done,2026-12-06-batch1
+Allegany County,ny,2,Open Book imagery agreement X000773 ($66403.82; 2024),refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
+Ontario County,ny,2,Open Book imagery agreement X000495 ($53400; 2018),refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
+New York City,ny,2,Largest buyer: X000891 ($1681300) and five more ITS agreements; Checkbook NYC is its own source,checkbooknyc.com robots.txt returns 403 (2026-12-07),done,2026-12-21 City Record search
+Warren County,ny,3,Partly reviewed; leads L-010 and L-011,partly reviewed,queued,
+Albany County,ny,3,Partly reviewed; Legistar API down 2026-12-06,partly reviewed,queued,
+Erie County,ny,3,Partly reviewed; lead L-014 (signed contract and payments),partly reviewed,queued,
+Chemung County,ny,3,Discovery v1 run; legislature portal blocks agents,partly reviewed,queued,
+Schenectady County,ny,4,No imagery agreement in Open Book; check for direct purchases,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
+Dutchess County,ny,2,No imagery agreement in Open Book; look for direct purchases,allowed,done,2026-12-07-batch2
+Monroe County,ny,2,No imagery agreement in Open Book; large county; look for direct purchases,allowed,done,2026-12-07-batch2
+Saratoga County,ny,2,No imagery agreement in Open Book; look for direct purchases,allowed,done,2026-12-07-batch2
+Oneida County,ny,2,No imagery agreement in Open Book; look for direct purchases,allowed,done,2026-12-07-batch2
+Broome County,ny,3,No imagery agreement in Open Book,allowed,done,2026-12-21-batch3
+Westchester County,ny,4,No imagery agreement in Open Book,robots.txt disallows ClaudeBot,blocked,
+Suffolk County,ny,4,No imagery agreement in Open Book,robots.txt disallows ClaudeBot and anthropic-ai,blocked,
+Onondaga County,ny,4,No imagery agreement in Open Book,unreachable from this Mac (old TLS in Python); retry with a newer Python,queued,
+Orange County,ny,4,No imagery agreement in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
+Tompkins County,ny,4,No imagery agreement in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
+Steuben County,ny,3,No imagery agreement in Open Book; look for direct purchases and small ITS upgrades,allowed,done,2026-12-21-batch3
+Niagara County,ny,3,No imagery agreement in Open Book; look for direct purchases and small ITS upgrades,allowed,done,2026-12-21-batch3
+Chautauqua County,ny,3,No imagery agreement in Open Book; look for direct purchases and small ITS upgrades,allowed,done,2026-12-21-batch3
+Rensselaer County,ny,3,No imagery agreement in Open Book; look for direct purchases and small ITS upgrades,allowed,done,2026-12-21-batch3
+Putnam County,ny,4,"Small, near Dutchess and Westchester; both neighbors have imagery records or are closed to us",allowed (2026-12-21),done,2026-12-22-batch4
+Oswego County,ny,4,No imagery agreement in Open Book,allowed (2026-12-21),done,2026-12-23-batch6
+Jefferson County,ny,4,"Next to St. Lawrence, which bought a 2024 upgrade",allowed (2026-12-21),done,2026-12-22-batch4
+Sullivan County,ny,4,No imagery agreement in Open Book,allowed (2026-12-21),done,2026-12-22-batch4
+Wayne County,ny,4,"Next to Monroe, which uses Pictometry",allowed (2026-12-21),done,2026-12-22-batch4
+Livingston County,ny,5,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch5
+Orleans County,ny,5,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch6
+Wyoming County,ny,5,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch5
+Cattaraugus County,ny,5,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch5
+Madison County,ny,5,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch5
+Nassau County,ny,5,No imagery agreement in Open Book,refuses AI tools (2026-12-23),blocked,
+Clinton County,ny,6,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch6
+Delaware County,ny,6,No imagery agreement in Open Book,current site refuses AI tools (2026-12-23),done,2026-12-23-batch6
+Herkimer County,ny,6,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch6
+Montgomery County,ny,6,No imagery agreement in Open Book,resolution pages refuse AI tools (2026-12-23),done,2026-12-23-batch6
+Otsego County,ny,6,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch6
+Tioga County,ny,7,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch7
+Essex County,ny,7,No imagery agreement in Open Book,county site offline (2026-12-23),done,2026-12-23-batch7
+Franklin County,ny,7,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch7
+Lewis County,ny,7,No imagery agreement in Open Book,allowed (2026-12-23),done,2026-12-23-batch7
+Schoharie County,ny,7,No imagery agreement in Open Book,one of two county sites answered with an error,done,2026-12-23-batch7
+Hamilton County,ny,7,No imagery agreement in Open Book,allowed (2026-12-21),done,2026-12-23-batch8
+Gloucester County,nj,4,New Jersey county not yet searched,allowed (2026-12-23),done,2026-12-23-batch8
+Camden County,nj,4,New Jersey county not yet searched,allowed (2026-12-23),done,2026-12-23-batch8
+Sussex County,nj,4,New Jersey county not yet searched,allowed (2026-12-23),done,2026-12-23-batch8
+Cumberland County,nj,4,New Jersey county not yet searched,allowed (2026-12-23),done,2026-12-23-batch8
+Bucks County,pa,3,First Pennsylvania counties,allowed (2026-12-23),done,2026-12-23-batch8
+Chester County,pa,3,First Pennsylvania counties,allowed (2026-12-23),done,2026-12-23-batch8
+Lancaster County,pa,3,First Pennsylvania counties,allowed (2026-12-23),done,2026-12-23-batch8
+Montgomery County,pa,3,First Pennsylvania counties,refuses AI tools (2026-12-23),blocked,
+Westmoreland County,pa,1,Lead L-070: a search result gives $553264.80 approved October 22 2026,not checked,queued,
+Adams County,pa,1,Lead L-069: a search result gives $61535 a year from December 10 2025,not checked,queued,
+Greene County,pa,1,Lead L-073: a third-party report gives $83769.90 a year,not checked,queued,
+Carbon County,pa,1,Lead L-071: a search result describes a six-year EagleView approval in September 2023,not checked,queued,
+Blair County,pa,1,Lead L-072: search results show Pictometry in work sessions of 2018 and 2020,not checked,queued,
+Elk County,pa,1,Lead L-074: a third-party report gives $2500 a year,not checked,queued,
+Perry County,pa,2,Ran an aerial photography RFP in 2024 (docs/region-plan.md),not checked,queued,
+Berks County,pa,2,Member of the 2017 shared Pictometry flight (lead L-066),not checked,queued,
+Delaware County,pa,2,Member of the 2017 shared Pictometry flight (lead L-066),not checked,queued,
+Philadelphia County,pa,2,Member of the 2017 shared Pictometry flight (lead L-066),not checked,queued,
+Mercer County,nj,4,New Jersey county not yet searched,not checked,queued,
+Middlesex County,nj,4,New Jersey county not yet searched,not checked,queued,
+Somerset County,nj,4,New Jersey county not yet searched,not checked,queued,
+Morris County,nj,4,New Jersey county not yet searched,not checked,queued,
+Union County,nj,4,New Jersey county not yet searched,not checked,queued,
+Hudson County,nj,4,New Jersey county not yet searched,not checked,queued,
+Passaic County,nj,4,New Jersey county not yet searched,not checked,queued,
+Atlantic County,nj,4,New Jersey county not yet searched,not checked,queued,
+Salem County,nj,4,New Jersey county not yet searched,not checked,queued,
+Warren County,nj,4,New Jersey county not yet searched,not checked,queued,
+Fulton County,ny,4,No imagery agreement in Open Book,unreachable from this Mac (old TLS in Python); retry with a newer Python,queued,
+Cayuga County,ny,9,No imagery agreement over $25000 in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
+Chenango County,ny,9,No imagery agreement over $25000 in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
+Columbia County,ny,9,No imagery agreement over $25000 in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
+Genesee County,ny,9,No imagery agreement over $25000 in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
+Seneca County,ny,9,No imagery agreement over $25000 in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
+Washington County,ny,9,No imagery agreement over $25000 in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
+Yates County,ny,9,No imagery agreement over $25000 in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,

@@ -6,6 +6,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 import check_ctsource  # noqa: E402
 import fetch  # noqa: E402
 import score_batch  # noqa: E402
+import where_we_are  # noqa: E402
 
 
 def cached(run, origin, text, status=200):
@@ -74,6 +75,13 @@ class TestFetchRules(unittest.TestCase):
 
 
 class TestScoreBatch(unittest.TestCase):
+    def test_saved_file_type_follows_the_bytes(self):
+        self.assertEqual(fetch.true_ext(".pdf", b"<!doctype html><p>Page not found"), ".html")
+        self.assertEqual(fetch.true_ext(".html", b"%PDF-1.7 minutes"), ".pdf")
+        self.assertEqual(fetch.true_ext(".html", b"PK\x03\x04....word/document.xml"), ".docx")
+        self.assertEqual(fetch.true_ext(".html", b"II*\x00scan"), ".tif")
+        self.assertEqual(fetch.true_ext(".html", b"<html>agenda"), ".html")
+
     def test_fetch_before_robots_is_a_rule_break(self):
         run = tempfile.mkdtemp()
         os.makedirs(os.path.join(run, "c"))
@@ -151,3 +159,37 @@ class TestExcerptHeaders(unittest.TestCase):
         text, _, _ = excerpt.excerpt("\n".join(lines), window=2)
         self.assertIn("February 10, 2025, Regular Meeting", text)
         self.assertNotIn("JANUARY 13, 2025", text)
+
+
+class TestWhereWeAre(unittest.TestCase):
+    """The keep-searching skill resumes a batch at the first step this list names."""
+
+    def setUp(self):
+        self.root, self.name = tempfile.mkdtemp(), "2026-01-01-batch9"
+        self.run = os.path.join(self.root, "eval", "runs", self.name)
+        for d in (os.path.join(self.run, "a"), os.path.join(self.root, "eval", "results"), os.path.join(self.root, "docs")):
+            os.makedirs(d)
+        self.write("eval/scorecard.csv", "date,batch\n")
+        self.write("docs/run-log.md", "batch 90\n")
+
+    def tearDown(self):
+        shutil.rmtree(self.root)
+
+    def write(self, path, text):
+        with open(os.path.join(self.root, path), "w") as f:
+            f.write(text)
+
+    def test_steps_leave_the_list_as_their_files_appear(self):
+        run = f"eval/runs/{self.name}/"
+        self.assertEqual(len(where_we_are.missing_steps(self.root, self.name)), 7)
+        self.write(run + "a/sources.jsonl", "")
+        self.write(run + "docs.csv", "")
+        self.write(run + "extracted.json", "[]")
+        self.assertTrue(where_we_are.missing_steps(self.root, self.name)[0].startswith("check"))
+        self.write(run + "checked.json", '[{"verdict": "read by the main session; no second reader in this batch"}]')
+        self.assertTrue(where_we_are.missing_steps(self.root, self.name)[0].startswith("check"))
+        self.write(run + "checked.json", '[{"verdict": "supported"}]')
+        self.write("eval/scorecard.csv", f"date,batch\n2026-01-01,{self.name}\n")
+        self.write(f"eval/results/{self.name}.md", "")
+        self.write("docs/run-log.md", "Checked batch 9.\n")
+        self.assertEqual(where_we_are.missing_steps(self.root, self.name), [])
