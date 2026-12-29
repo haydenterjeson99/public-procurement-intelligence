@@ -10,4 +10,4 @@ JOIN events e ON e.project_id = c.project_id AND e.identifier = c.contract_numbe
 JOIN event_parties ep ON ep.event_id = e.event_id AND ep.role IN ('seller', 'vendor')
 JOIN organizations o ON o.org_id = ep.org_id
 GROUP BY c.state, o.name, ep.role
-ORDER BY contract_amount_total DESC, seller_or_vendor;
+ORDER BY contract_amount_total DESC, seller_or_vendor, c.state, ep.role;

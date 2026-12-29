@@ -5,4 +5,4 @@ SELECT c.state, c.product_category,
        CASE WHEN count(*) < 5 THEN 'small sample' ELSE '' END AS sample_note
 FROM contracts c
 GROUP BY c.state, c.product_category
-ORDER BY contracts DESC, c.product_category;
+ORDER BY contracts DESC, c.product_category, c.state;

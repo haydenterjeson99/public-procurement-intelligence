@@ -8,4 +8,4 @@ SELECT c.state, o.name AS buyer,
        CASE WHEN count(*) < 5 THEN 'small sample' ELSE '' END AS sample_note
 FROM contracts c JOIN organizations o ON o.org_id = c.buyer_org_id
 GROUP BY c.state, o.name
-ORDER BY contract_amount_total DESC, buyer;
+ORDER BY contract_amount_total DESC, buyer, c.state;

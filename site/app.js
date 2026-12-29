@@ -320,7 +320,7 @@ function eventItem(e) {
   const kind = amountLabel(e);
   const contributors = [...new Set((e.parties || []).filter((x) => x.role === "contributor").map((x) => x.org))];
   return `<li class="ev">
-    <div class="ev-top"><span class="ev-stage">${esc(e.revenue ? "Income expected in a budget" : e.single_payment ? "Payment" : e.stage === "paid" && e.date_precision === "year" ? "Spent that year" : STAGE[e.stage] || e.stage)}</span><span class="ev-amt">${e.amount == null ? "" : money(e.amount)}</span></div>
+    <div class="ev-top"><span class="ev-stage">${esc(e.revenue ? "Income expected in a budget" : e.committed ? "Money committed, not a payment" : e.single_payment ? "Payment" : e.stage === "paid" && e.date_precision === "year" ? "Spent that year" : STAGE[e.stage] || e.stage)}</span><span class="ev-amt">${e.amount == null ? "" : money(e.amount)}</span></div>
     <div class="ev-sub">${esc(fmtDate(e))}${kind && e.amount != null ? ` · ${esc(kind)}` : ""}${num ? ` · ${num}` : ""}</div>
     ${contributors.length ? `<div class="ev-sub">Share from ${esc(contributors.join(", "))}</div>` : ""}
     <div class="ev-sub">Source: ${srcs || "none"} · checked ${esc(e.last_checked)}</div>
