@@ -1,0 +1,60 @@
+# S-PAS-002: Annual report with 2021 and 2022 photo deliveries, eval/runs/2026-12-23-batch8/pasda/raw/a114f968165cdaaa.pdf
+PENNSYLVANIA DATA ACCESS
+PASDA ANNUAL REPORT 
+2021-2022
+
+2 
+PASDA Users
+PASDA was accessed by over 6 million users in FY 21/22. Users 
+come from a broad spectrum of organizations and backgrounds, from 
+teachers and citizens to businesses and government agencies. 
+PASDA serves a diverse software user community as well and the 
+staff work diligently
+[...]
+naged the effort and provided QC. 
+ 
+PEMA Imagery
+The PEMA Statewide Aerial Imagery 
+Program continued throughout 2021/2022. 
+As data was delivered, it was 
+backed up, uploaded to pre-staging 
+site, map services were created (or 
+mosaics), then data was added where 
+applicable to the statewide cache. 
+Data received: Luzerne County, Adams 
+County, Susquehanna County, Franklin 
+County, Wyoming County, Cumberland 
+County, Perry County, Dauphin County, 
+Y ork County, Wayne County, Columbia 
+County, Montour County, Pike County, 
+Carbon County, Lackawanna County, 
+Monroe County, Luzerne County. 
+New Data Partners
+In 2021/2022, PASDA worked with 
+the Service Delivery Task Force of 
+the PA GeoBoard to bring more local 
+data partners on board. This involved 
+meetings and Zoom sessions with 
+a number of PA state data sharing 
+agreement signatories and resulted in 
+several new data partners including 
+Huntingdon, Fulton, Perry, Blair, Somerset, 
+Wyoming, and Luzerne counties.
+Figure 1. Western PA LiDAR
+6 
+PA GeoBoard 
+PASDA continued to be an active member 
+of the PA GeoBoard in 2021/2022. 
+PASDA once again supported the 
+development of the Annual Report of 
+the GeoBoard by contributing both 
+content and design support. PASDA 
+staff also served as members of all 
+of the task forces and several of the 
+working groups and subcommittees 
+including: Governance Task Force, 
+Data Task Force, Se
+[...]
+[PDF page 6, table heading, read from the page image]
+PEMA Cycle 1 Imagery (at project completion) - July 2021
+Mosaics: 67 counties

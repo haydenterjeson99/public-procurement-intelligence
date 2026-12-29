@@ -299,12 +299,16 @@ def load_census_places(st):
         region[pr["COUNTY"]] = f"{st}-{'region' if top == 'planning_region' else top}-{slug(pr['BASENAME'])}"
         add(f, region[pr["COUNTY"]], pr["NAME"], top, None, None)
     if states()[st].get("flat"):
-        # New Jersey: every city, borough, town, township and village is its own municipality and none lies
-        # inside another, so the subdivisions file is the whole list. Twelve township names repeat across
-        # counties, and those carry the county in their name and ID.
+        # New Jersey and Pennsylvania: every city, borough, town, township and village is its own municipality
+        # and none lies inside another, so the subdivisions file is the whole list. Names that repeat across
+        # counties carry the county in their name and ID. In Pennsylvania 12 of them are one borough or city
+        # that crosses a county line: the Census lists the part in each county, and so does this map.
+        layer["subdivisions"] = [f for f in layer["subdivisions"] if f["properties"]["BASENAME"] != "County subdivisions not defined"]
         subs = [f["properties"] for f in layer["subdivisions"]]
+        whole = [(f["properties"]["BASENAME"], f["properties"]["LSADC"]) for f in layer["places"]]
+        parts = [(pr["BASENAME"], pr["LSADC"]) for pr in subs]
         county_name = {f["properties"]["COUNTY"]: f["properties"]["BASENAME"] for f in layer["counties"]}
-        kinds = {"21": "borough", "25": "city", "43": "town", "44": "township", "47": "village", "00": "borough"}
+        kinds = {"21": "borough", "25": "city", "43": "town", "44": "township", "47": "village", "37": "municipality", "00": "borough"}
         seen = [(pr["BASENAME"], kinds[pr["LSADC"]]) for pr in subs]
         for f in layer["subdivisions"]:
             pr = f["properties"]
@@ -312,7 +316,9 @@ def load_census_places(st):
             twin = seen.count((b, kind)) > 1
             jid = f"{st}-{kind}-{slug(b)}" + (f"-{slug(county_name[pr['COUNTY']])}" if twin else "")
             name = b if pr["LSADC"] == "00" else "City of Orange Township" if b == "City of Orange" else f"{kind.capitalize()} of {b}"
-            add(f, jid, name + (f" ({county_name[pr['COUNTY']]} County)" if twin else ""), kind, region[pr["COUNTY"]], None)
+            key = (b, pr["LSADC"])
+            part = "part in " if st == "pa" and pr["FUNCSTAT"] == "F" and whole.count(key) < parts.count(key) else ""
+            add(f, jid, name + (f" ({part}{county_name[pr['COUNTY']]} County)" if twin else ""), kind, region[pr["COUNTY"]], None)
             within.append((jid, region[pr["COUNTY"]]))
         ids = [r["id"] for r in rows]
         if len(ids) != len(set(ids)):
@@ -492,7 +498,7 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
         jur_ids.add(b["id"])
     con.executemany("INSERT INTO jurisdiction_within VALUES (?,?,?)", within)
     for o in ref["organizations"]:
-        con.execute("INSERT INTO organizations VALUES (?,?,?,?,?)", [o["id"], o["name"], o["kind"], o.get("jurisdiction"), o.get("notes")])
+        con.execute("INSERT INTO organizations VALUES (?,?,?,?,?,?)", [o["id"], o["name"], o["kind"], o.get("jurisdiction"), o.get("notes"), o.get("state")])
         org_ids.add(o["id"])
     aliases = dict(ref.get("aliases", {}))
     for c in ref.get("coverage", []):
@@ -513,7 +519,7 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
         else:
             oid = f"org-{slug(name)}"
             if oid not in org_ids:
-                con.execute("INSERT INTO organizations VALUES (?,?,?,?,?)", [oid, name.title(), "other", None, "created by import"])
+                con.execute("INSERT INTO organizations VALUES (?,?,?,?,?,NULL)", [oid, name.title(), "other", None, "created by import"])
                 org_ids.add(oid)
             aliases[name] = oid
             return oid
@@ -521,7 +527,7 @@ def build(db_path, export=True, verbose=True, verified_dir=None):
             con.execute("INSERT INTO jurisdictions VALUES (?,?,?,?,?,?,?,?,?,?)", [jid, jname, kind, None, None, None, None, None, "created by import", "ny"])
             jur_ids.add(jid)
         if oid not in org_ids:
-            con.execute("INSERT INTO organizations VALUES (?,?,?,?,?)", [oid, jname, "local_government", jid, "created by import"])
+            con.execute("INSERT INTO organizations VALUES (?,?,?,?,?,NULL)", [oid, jname, "local_government", jid, "created by import"])
             org_ids.add(oid)
         aliases[name] = oid
         return oid

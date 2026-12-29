@@ -182,3 +182,19 @@ What failed
 
 Open questions worth a sentence
 - Burlington County's photos are bought by a regional commission that also covers Pennsylvania. Is that commission the better place to start Pennsylvania?
+
+## For 2026-12-29 (Pennsylvania, batch 8)
+
+What the sources showed
+- Pennsylvania's emergency agency had photos of all 67 counties by July 2021, then kept going. The pages that described the contract are gone.
+- Five counties and Philadelphia bought one Pictometry flight together in 2017.
+- Gloucester County, New Jersey approved $36,190 for 2018 and the same for 2019. The agenda calls it software. The order form in the same packet shows $29,400 of it was for photos.
+- Greater Bridgeport's council voted unanimously on December 22 for a 2027 flight. The planned total is $71,495.91.
+
+What failed
+- No price turned up for any of the three Pennsylvania purchases.
+- The batch stopped before anyone but the session that wrote the facts had checked them. A second reader found the Gloucester mistake six days later.
+- Gloucester's own archive search misses documents that contain the word being searched.
+
+Open questions worth a sentence
+- How many other purchases labeled as software are mostly photos?

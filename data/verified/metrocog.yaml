@@ -1,6 +1,6 @@
 # MetroCOG (Greater Bridgeport, Connecticut): a shared Pictometry/EagleView flight every three years.
-# Batch 4 of the research loop (eval/runs/2026-12-22-batch4).
-checked: 2026-12-22
+# Batch 4 of the research loop (eval/runs/2026-12-22-batch4); the vote of December 22, 2026 was added in batch 8.
+checked: 2026-12-29
 
 projects:
   - id: met-2019-pictometry
@@ -66,7 +66,7 @@ projects:
     buyer: org-metrocog
     product_category: oblique_imagery
     product_description: Next flight in the three-year cycle, with three years of access for the towns
-    notes: "On the council's agenda for December 22, 2026 as an action item. The result and the price were not posted when checked (lead L-029)."
+    notes: "MetroCOG's share is $23,831.97 and the towns split the rest by the council's dues formula. The posted copy of the resolution has blank signature lines; the vote is in the draft minutes. No payment record was found (lead L-029)."
     events:
       - id: met-2027-eagleview/planned
         stage: planned
@@ -82,3 +82,22 @@ projects:
         parties: {buyer: org-metrocog}
         evidence:
           - {field: stage, source: S-MET-006, passage: "b. Regional Pictometry Flight"}
+      - id: met-2027-eagleview/requested
+        stage: planned
+        date: 2026-12-22
+        amount: 71495.91
+        amount_type: estimate
+        parties: {buyer: org-metrocog, vendor: org-eagleview}
+        notes: "Total for the project, $23,831.97 of it from MetroCOG. The figure is only in the background (WHEREAS) clauses, so it is recorded as planned."
+        evidence:
+          - {field: amount, source: S-MET-008, passage: "$71,495.91 with MetroCOG contributing $23,831.97 and the remainder divided among", original_value: "$71,495.91"}
+          - {field: event_date, source: S-MET-008, passage: "Date at Bridgeport, Connecticut, on December 22, 2026"}
+      - id: met-2027-eagleview/approved
+        stage: approved
+        date: 2026-12-22
+        parties: {buyer: org-metrocog, vendor: org-eagleview}
+        notes: "Extension of the Pictometry agreement authorized, unanimous. The vote is from draft minutes. Neither they nor the authorizing clause give an amount."
+        evidence:
+          - {field: stage, source: S-MET-009, passage: "The motion carried unanimously for the Pictometry flight in Spring 2027"}
+          - {field: background, source: S-MET-008, passage: "extend its current agreement with Pictometry International Corporation, to conduct a regional photography flight"}
+          - {field: event_date, source: S-MET-008, passage: "Governments on December 22, 2026, Bridgeport, Connecticut, a quorum being present"}

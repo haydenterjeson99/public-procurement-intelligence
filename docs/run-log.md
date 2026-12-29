@@ -217,3 +217,18 @@ What was done:
 6. The weekly bid check reads New Jersey's bid site. A run started by hand on 2026-12-23 passed.
 7. `tools/fetch.py` now stays out of a site whose robots.txt answers with a server error.
 8. MetroCOG's vote and price for the 2027 flight are still not posted (L-029 stays open). New leads L-057 to L-064. Review: `eval/results/2026-12-23-batch7.md`.
+
+## 2026-12-23 and 2026-12-29: Pennsylvania, batch 8, the keep-searching skill
+
+Model: Claude Opus 5.6 (main session, which also did discovery and extraction); the check by a separate agent on `opus`. Hayden approved publishing on 2026-12-29.
+
+What was done:
+1. Pennsylvania: Census boundaries (67 counties, 963 boroughs, 56 cities, 1 town, 1,545 townships, 6 home rule municipalities). Twelve boroughs and cities cross a county line and are listed once in each county.
+2. Purchases by a group that governs no single place now count under the group's home state (`state` on organizations).
+3. Loaded: the state emergency agency's photo program, the 2017 shared Pictometry flight around Philadelphia, the Delaware Valley commission's 2025 photos, and Gloucester County, New Jersey's 2018 and 2019 Pictometry approvals ($36,190 each).
+4. Chester, Lancaster, Camden, Sussex, Cumberland, Hamilton and Tioga: no new purchase. Montgomery County, Pennsylvania refuses AI tools.
+5. Greater Bridgeport: draft minutes posted by 2026-12-29 record a unanimous vote on December 22, 2026 for the spring 2027 flight. Planned total $71,495.91.
+6. The work stopped on 2026-12-23 before a second reader had checked it. The check on 2026-12-29 changed the product on Gloucester's two facts and led to fixes in the Pennsylvania records. Review: `eval/results/2026-12-23-batch8.md`. New leads L-065 to L-074.
+7. One test expected Hamilton County to be unreviewed. It now picks any New York county with no coverage row. 60 tests pass.
+8. The weekly bid check ran on 2026-12-28: no new imagery bid.
+9. New: `tools/where_we_are.py`, `docs/next.md` and the `keep-searching` skill (`.claude/skills/keep-searching/`). `registry/queue.csv` has a state column, ten Pennsylvania counties and the ten New Jersey counties not yet searched.

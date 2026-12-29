@@ -1,0 +1,66 @@
+# S-PAS-001: Annual report, July 2018 to June 2019, eval/runs/2026-12-23-batch8/pasda/raw/ff96335334464670.pdf
+Pennsylvania Data Access  
+PASDA  
+2018-2019 Annual Report 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+July 1, 2018-June 30, 2019 
+Completed 
+by 
+Maurie Caitlin Kelly 
+Penn State Institutes of Energy and the Environment 
+The Pennsylvania State University 
+August 1st, 2019 
+
+OVERVIEW  
+ 
+Pennsylvania Spatial Data Access (PASDA—http://www.pasda.psu.edu), th
+[...]
+Boat Commission with almost 1 million views.  
+PASDA FY 2018/2019 Activities 
+ 
+PEMA Imagery 
+ 
+The PEMA Statewide Aerial Imagery Program is needed to foster Pennsylvania’s Next 
+Generation 9-1-1 (NG911) initiative. The imagery and other remote sensed data 
+collected will be used to support the tools for routing and computer-aided dispatch 
+(CAD) systems located in county based Public Safety Answering Points (PSAPs) and GIS 
+systems across the state to safely and accurately send response crews in the event of an 
+emergency.  The specific goals of the aerial imagery program for Pennsylvania call for 
+the collection of the entire Commonwealth in year 2018 (45,540 square miles), and then 
+to initiate a three-year cycle by acquiring approximately a third of the state each in 
+years 2019 to 2021.  The central portion of the state would come first in 2019, followed 
+by the east portion in 2020, and the west portion in 2021. The project is being 
+undertaken by Quantum Spatial. 
+ 
+PASDA is working with PEMA and Quantum Spatial to process and provide access to 
+this vital data.  
+ 
+Due to weather issues, the entire state was not able to be flown in 2018 and the first half 
+of 2019. The data now available on PASDA includes Adams, Crawford, Cumberland, Erie, 
+Green, and York counties as well as a cached service of all the data.  
+ 
+PA GeoBoard  
+ 
+PASDA was an active participant in the PA GeoBoard again this year. PASDA supported 
+the development of the Annual Report of the GeoBoard by contributing both content 
+and design support. PASDA staff also served as members of all of the task forces and 
+several of the working groups and subcommittees including: Governance Task Force, 
+Data Task Force, Services Delivery Task Force, Lidar Working Group, Procedures 
+Subcommittee, Strategic Plan Subcommittee.  
+ 
+PASDA staff created a PA Parcel Mapping service, a Data Sharing application, and 
+worked with the Data Task Force and Services Task Force to refine the PA Base Map 
+data layer a

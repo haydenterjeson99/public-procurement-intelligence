@@ -1,0 +1,91 @@
+# Pennsylvania: the state emergency agency's photo program and two regional purchases around Philadelphia.
+# Batch 8 of the research loop (eval/runs/2026-12-23-batch8).
+checked: 2026-12-23
+
+projects:
+  - id: pa-pema-imagery
+    title: Pennsylvania statewide aerial photos for 911 mapping, from 2018
+    buyer: org-pema
+    product_category: other
+    product_description: "Aerial photos of the whole state, then about a third of it each year, for 911 dispatch maps (image types not stated)"
+    service_areas: {full: [pa-state], source: S-PAS-001}
+    notes: "The plan was the whole state in 2018 and a third a year from 2019 to 2021. Weather stopped the full 2018 flight. The first round was finished in July 2021 and more counties followed in the next two report years. The state pages that described the contract are gone, so no contract or price is recorded (lead L-065)."
+    events:
+      - id: pa-pema-imagery/delivered-2019
+        stage: delivered
+        date: 2019-08-01
+        parties: {buyer: org-pema, vendor: org-nv5}
+        notes: "First part only. The date is the date of the report. The report spells Greene County as Green."
+        evidence:
+          - {field: stage, source: S-PAS-001, passage: "The data now available on PASDA includes Adams, Crawford, Cumberland, Erie, Green, and York counties"}
+          - {field: vendor, source: S-PAS-001, passage: "The project is being undertaken by Quantum Spatial"}
+          - {field: event_date, source: S-PAS-001, passage: "August 1st, 2019"}
+      - id: pa-pema-imagery/delivered-2021
+        stage: delivered
+        date: 2021-07
+        parties: {buyer: org-pema}
+        notes: "First round finished, with photos of all 67 counties. Read from a table in the 2021-2022 report."
+        evidence:
+          - {field: stage, source: S-PAS-002, passage: "PEMA Cycle 1 Imagery (at project completion) - July 2021"}
+          - {field: event_date, source: S-PAS-002, passage: "PEMA Cycle 1 Imagery (at project completion) - July 2021"}
+      - id: pa-pema-imagery/delivered-2022
+        stage: delivered
+        date: 2022
+        parties: {buyer: org-pema}
+        notes: "Photos of 16 counties received in the report year 2021-2022. The report does not name the company that flew them."
+        evidence:
+          - {field: stage, source: S-PAS-002, passage: "Program continued throughout 2021/2022"}
+          - {field: background, source: S-PAS-002, passage: "Data received: Luzerne County, Adams County, Susquehanna County, Franklin County"}
+      - id: pa-pema-imagery/delivered-2023
+        stage: delivered
+        date: 2023
+        parties: {buyer: org-pema}
+        notes: "Photos of 26 counties received in the report year 2022-2023. The report says faults in the files were sent to NV5 (the later name of Quantum Spatial) and fixed; it does not say who flew the photos."
+        evidence:
+          - {field: stage, source: S-PAS-003, passage: "Data received: Cumberland, Perry, Y ork, Wayne, Pike, Dauphin, Lebanon, Montour"}
+          - {field: event_date, source: S-PAS-003, passage: "throughout 2022/2023"}
+          - {field: background, source: S-PAS-003, passage: "All three issues were communicated to NV5 and addressed within 24 hours"}
+  - id: sepa-2017-pictometry
+    title: Southeastern Pennsylvania shared Pictometry flight, spring 2017
+    buyer: org-sepa-shared-gis
+    product_category: orthoimagery_and_oblique
+    product_description: "Straight-down and angled aerial photos, bought together by five counties and Philadelphia"
+    service_areas: {unknown: [pa-county-bucks, pa-county-berks, pa-county-chester, pa-county-delaware, pa-county-montgomery, pa-county-philadelphia], source: S-BUC-002}
+    notes: "The places listed are the group's members; the area flown is not stated. No agreement or price was found, and no later flight (lead L-066)."
+    events:
+      - id: sepa-2017-pictometry/contracted
+        stage: contracted
+        date: 2017-03-01
+        parties: {buyer: org-sepa-shared-gis, vendor: org-eagleview}
+        notes: "Signed by this date, the day of the Bucks County planning meeting that reported it. The June 7 report says the flight was finished and delivery was expected that summer."
+        evidence:
+          - {field: stage, source: S-BUC-002, passage: "has now signed and finalized an agreement to acquire aerial and oblique imagery from Pictometry"}
+          - {field: event_date, source: S-BUC-002, passage: "March 01, 2017"}
+          - {field: background, source: S-BUC-003, passage: "The 2017 spring flight is completed and we expect delivery sometime this summer"}
+          - {field: background, source: S-BUC-001, passage: "the group has finalized an agreement to acquire aerial imagery from Pictometry"}
+  - id: dvrpc-2025-imagery
+    title: Delaware Valley regional aerial photos, 2025
+    buyer: org-dvrpc
+    product_category: orthoimagery
+    product_description: "Straight-down color photos of the Philadelphia region at one foot per pixel, made from Nearmap photos"
+    service_areas: {unknown: [pa-county-bucks, pa-county-chester, pa-county-delaware, pa-county-montgomery, pa-county-philadelphia, nj-county-burlington, nj-county-camden, nj-county-gloucester, nj-county-mercer], source: S-DVR-003}
+    notes: "The counties listed are the ones the commission serves; the area the photos cover was not checked. The commission has bought photos every five years since 1965. Its agreement with Nearmap and the price were not found (lead L-060)."
+    events:
+      - id: dvrpc-2025-imagery/budgeted
+        stage: budgeted
+        date: 2025
+        amount: 200000
+        amount_type: appropriation
+        parties: {buyer: org-dvrpc}
+        notes: "Fiscal year 2025. The Pennsylvania part only; the page says work for New Jersey is paid from that state's program. The page prints amounts in thousands. It covers every task of the project on the Pennsylvania side, so it is not Nearmap's price."
+        evidence:
+          - {field: amount, source: S-DVR-001, passage: "Program Years (in Thousands) Phase Fund FY 25 FY 26 FY 27 FY 28 FY 29 - 36 STUDY STU $ 200", original_value: "$ 200 (in thousands)"}
+          - {field: event_date, source: S-DVR-001, passage: "FY2025 TIP for PA Program Years (in Thousands) Phase Fund FY 25"}
+          - {field: background, source: S-DVR-001, passage: "Any work done in or for New Jersey is funded via the New Jersey TIP"}
+      - id: dvrpc-2025-imagery/delivered
+        stage: delivered
+        date: 2025
+        parties: {buyer: org-dvrpc, vendor: org-nearmap}
+        notes: "Flown in late winter or early spring 2025. The year is the year of the photos."
+        evidence:
+          - {field: stage, source: S-DVR-002, passage: "derived from downsampled Nearmap imagery acquired in the late winter/early spring of 2025"}

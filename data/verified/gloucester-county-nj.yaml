@@ -1,0 +1,40 @@
+# Gloucester County, New Jersey: Pictometry (EagleView) aerial photos and software access approved in 2018 and 2019.
+# Batch 8 of the research loop (eval/runs/2026-12-23-batch8).
+checked: 2026-12-23
+
+projects:
+  - id: glo-2018-pictometry
+    title: Gloucester County Pictometry aerial photos, 2018 and 2019
+    buyer: org-gloucester-county-nj
+    product_category: orthoimagery_and_oblique
+    product_description: "Angled and straight-down aerial photos at nine inches per pixel, with online access, for the county's Office of Assessment to use with ChangeFindr software"
+    notes: "The county approved the same price for each year. The order forms in both agenda packets price the photos at $29,400 of the $36,190. The board's resolutions call the purchase ChangeFindr software, and the order forms have no separate price for it. The packet copies are not signed. No approval was found for 2020 or later, and no payment record was found (lead L-068)."
+    events:
+      - id: glo-2018-pictometry/approved-2018
+        stage: approved
+        date: 2018-03-28
+        amount: 36190
+        amount_type: contract_amount
+        identifier: Resolution 51069
+        parties: {buyer: org-gloucester-county-nj, vendor: org-eagleview}
+        notes: "Covers January 1 to December 31, 2018. All members voted yes."
+        evidence:
+          - {field: amount, source: S-GLO-001, passage: "$36,190.00 FROM JANUARY 1, 2018 TO DECEMBER 31, 2018", original_value: "$36,190.00"}
+          - {field: event_date, source: S-GLO-002, passage: "6:30 p.m. Wednesday, March 28, 2018"}
+          - {field: identifier, source: S-GLO-002, passage: "51069 RESOLUTION TO CONTRACT WITH PICTOMETRY INTERNATIONAL CORPORATION"}
+          - {field: product, source: S-GLO-001, passage: "Product includes 9-inch GSD oblique frame images (4-way), 9-inch GSD orthogonal frame images"}
+          - {field: background, source: S-GLO-001, passage: "services known as ChangeFindr"}
+      - id: glo-2018-pictometry/approved-2019
+        stage: approved
+        date: 2019-03-06
+        amount: 36190
+        amount_type: contract_amount
+        identifier: Resolution 51737
+        parties: {buyer: org-gloucester-county-nj, vendor: org-eagleview}
+        notes: "Covers January 1 to December 31, 2019. Five members voted yes and two were absent. The treasurer had certified $9,047.50 of it, the first deposit; that is not a payment record."
+        evidence:
+          - {field: amount, source: S-GLO-003, passage: "$36,190.00 FROM JANUARY 1, 2019 TO DECEMBER 31, 2019", original_value: "$36,190.00"}
+          - {field: event_date, source: S-GLO-004, passage: "6:00 p.m. Wednesday, March 6, 2019"}
+          - {field: identifier, source: S-GLO-004, passage: "51737 RESOLUTION TO CONTRACT WITH PICTOMETRY INTERNATIONAL CORPORATION"}
+          - {field: product, source: S-GLO-003, passage: "Product includes 9-inch GSD oblique frame images (4-way), 9-inch GSD orthogonal frame images"}
+          - {field: background, source: S-GLO-003, passage: "services known as ChangeFindr"}

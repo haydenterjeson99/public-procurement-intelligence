@@ -1,0 +1,22 @@
+{
+ "https://pema.pa.gov": {
+  "status": 308,
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "https://www.pema.pa.gov": {
+  "status": "200, but the answer is a web page",
+  "text": "",
+  "read": "2026-12-23"
+ },
+ "https://www.pa.gov": {
+  "status": 200,
+  "text": "#****************************************************************************\r\n# robots.txt\r\n#     : Robots, spiders, and search engines use this file to detmine which \r\n#       content they should *not* crawl while indexing your website.\r\n#     : This system is called \"The Robots Exclusion Standard.\"\r\n#     : It is strongly encouraged to use a robots.txt validator to check\r\n#       for valid syntax before any robots read it!\r\n#\r\n# Examples:\r\n#\r\n# Instruct all robots to stay out of the admin area.\r\n#     : User-agent: *\r\n#     : Disallow:   /admin/\r\n#\r\n# Restrict Google and MSN from indexing your images.\r\n#     : User-agent: Googlebot\r\n#     : Disallow:   /images/\r\n#     : User-agent: MSNBot\r\n#     : Disallow:   /images/\r\n#****************************************************************************\r\n\r\nUser-agent: *\r\nDisallow: /form/ksca-form/ksca.html\r\nDisallow: /content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/directives-and-guidance/archived/\r\nDisallow: /content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/voting-and-election-statistics/\r\n\r\nSitemap: https://www.pa.gov/en.sitemap.xml\r\nSitemap: https://www.pa.gov/content/dam/copapwp-pagov/en/seo/sitemap_images.xml",
+  "read": "2026-12-23"
+ },
+ "https://www.oa.pa.gov": {
+  "status": "200, but the answer is a web page",
+  "text": "",
+  "read": "2026-12-23"
+ }
+}

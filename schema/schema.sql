@@ -7,7 +7,7 @@ CREATE TABLE schema_version (version INTEGER, built_at TIMESTAMP, notes VARCHAR)
 CREATE TABLE jurisdictions (
     jurisdiction_id   VARCHAR PRIMARY KEY,      -- e.g. ny-county-albany, ny-town-bethlehem
     name              VARCHAR NOT NULL,
-    kind              VARCHAR NOT NULL CHECK (kind IN ('state','county','planning_region','city','town','township','gore','village','borough')),
+    kind              VARCHAR NOT NULL CHECK (kind IN ('state','county','planning_region','city','town','township','gore','village','borough','municipality')),
     county_id         VARCHAR,                  -- county or planning region the place lies in (NULL for states and those)
     contained_in_id   VARCHAR,                  -- town that contains a village or borough; NULL otherwise
     fips              VARCHAR,
@@ -31,7 +31,8 @@ CREATE TABLE organizations (
     name              VARCHAR NOT NULL,
     kind              VARCHAR NOT NULL CHECK (kind IN ('local_government','state_agency','city_government','vendor','authority','other')),
     jurisdiction_id   VARCHAR,                  -- the place a government governs
-    notes             VARCHAR
+    notes             VARCHAR,
+    state             VARCHAR                   -- home state of a regional group that governs no single place
 );
 
 -- Names as they appear in sources, mapped to one organization.
@@ -152,9 +153,9 @@ CREATE TABLE leads (
     why_it_matters VARCHAR, next_source VARCHAR, foil_only VARCHAR, status VARCHAR, state VARCHAR NOT NULL
 );
 
--- The state each purchase belongs to: the state its buyer governs in.
+-- The state each purchase belongs to: the state its buyer governs in, or a regional group's home state.
 CREATE VIEW project_states AS
-SELECT p.project_id, j.state
+SELECT p.project_id, coalesce(j.state, o.state) AS state
 FROM projects p JOIN organizations o ON o.org_id = p.buyer_org_id LEFT JOIN jurisdictions j ON j.jurisdiction_id = o.jurisdiction_id;
 
 -- Each contract counted once, however many documents mention it.

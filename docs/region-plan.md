@@ -1,6 +1,6 @@
 # Northeast expansion: plan
 
-Written 2026-12-21. Hayden approved stages 1 and 2 on 2026-12-22 and stages 3 to 5 on 2026-12-23. All five are built: the site opens on the region, and Connecticut, Massachusetts, New Jersey and Vermont are live. Stages 6 and 7 wait for approval.
+Written 2026-12-21. Hayden approved stages 1 and 2 on 2026-12-22 and stages 3 to 5 on 2026-12-23. He approved publishing Pennsylvania (stage 6) on 2026-12-29. The site opens on the region, and Connecticut, Massachusetts, New Jersey, Vermont and Pennsylvania are live. Stage 7 waits for approval.
 
 ## The short version
 
@@ -54,9 +54,9 @@ Each stage ends with a working site and a stop for review.
 | 1. Region-ready | Settings file, place kinds, projection, state picker, tests. New York only | New York looks and counts exactly as before |
 | 2. Connecticut | Boundaries, payments importer, the Dewberry contract from bid to payment, first three towns or councils | Every loaded payment matches the state ledger; map live |
 | 3. Massachusetts (built 2026-12-23) | Same importer, NV5 contracts, the 2027 flight request, Boston and Cambridge | Same |
-| 4. New Jersey (map, state and first seven counties built 2026-12-23) | Yearly totals as leads, the statewide program award, first batch of counties | Same |
+| 4. New Jersey (map, state and 11 of 21 counties built 2026-12-23) | Yearly totals as leads, the statewide program award, first batch of counties | Same |
 | 5. Vermont (map, payments and testimony built 2026-12-23; towns not searched) | Payments already found, boundaries, legislature testimony | Same |
-| 6. Pennsylvania | Treasury contract library, then county batches | Same |
+| 6. Pennsylvania (map, state program and first counties built 2026-12-29) | County batches. The Treasury contract library has a robot check, so it is not used | Same |
 | 7. The rest | Maine's checkbook; what little Rhode Island and New Hampshire allow | Gaps labeled on the map |
 
 New York keeps going alongside: one county batch between stages, from `registry/queue.csv`.

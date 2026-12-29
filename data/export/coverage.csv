@@ -5,7 +5,7 @@ ct-city-norwalk,city budgets and web search,2018-01-01,2026-12-23,2026-12-23,par
 ct-city-norwalk,council minutes portal,,,2026-12-23,blocked,The meeting portal refuses AI tools
 ct-city-stamford,city website and bid portal,,,2026-12-23,blocked,stamfordct.gov and the city bid portal refuse AI tools; two requests for proposals are shown from the state bid board
 ct-region-capitol,council of governments website,,,2026-12-22,blocked,crcog.org refuses AI tools
-ct-region-greater-bridgeport,council of governments minutes and resolutions,2018-01-01,2026-12-22,2026-12-22,partial,"Batch 4: board, GIS committee and some transportation board minutes; the signed agreements, council budgets and the towns' own payments not found"
+ct-region-greater-bridgeport,council of governments minutes and resolutions,2018-01-01,2026-12-29,2026-12-29,partial,"Batches 4 and 8: board, GIS committee and some transportation board minutes; the signed agreements, council budgets and the towns' own payments not found"
 ct-region-naugatuck-valley,"council of governments minutes, packets and work programs",2016-01-01,2026-12-22,2026-12-22,partial,"Batch 4: a sample from 2016, 2022, 2023, 2025 and 2026, no purchase found; 2017 to 2021 and 2024 not read"
 ct-region-south-central-connecticut,council of governments website,,,2026-12-22,blocked,scrcog.org refuses AI tools
 ct-region-southeastern-connecticut,"council of governments audits, reports and work programs",2016-01-01,2026-12-23,2026-12-23,partial,Batch 5: no purchase found; board minutes from 2015 and 2016 not found
@@ -24,12 +24,16 @@ ma-state,state imagery web pages (mass.gov),,,2026-12-23,blocked,mass.gov refuse
 ma-state,"state payment ledger, bid site and imagery descriptions",2023-06-01,2026-12-23,2026-12-23,partial,"Batch 5: the ledger was read for NV5 Geospatial, Sanborn and Nearmap only; signed contracts and flights before 2023 not found"
 nj-county-bergen,board resolutions (Legistar titles),2016-01-01,2026-12-23,2026-12-23,partial,"Batch 6: found by title; bill lists, budgets and the capital ordinance behind the account not read"
 nj-county-burlington,"map guide, budgets and county pages",2023-01-01,2026-12-23,2026-12-23,partial,Batch 7: the county uses Nearmap through the Delaware Valley Regional Planning Commission; no price found
+nj-county-camden,commissioners' minutes,2024-01-01,2025-12-31,2026-12-23,partial,"Batch 8: 26 sets of minutes read, no imagery purchase; minutes of October to December 2024 were not found and the 2026 papers are scans that were not read"
 nj-county-cape-may,commissioners' agendas and tax board minutes,2020-11-01,2026-12-23,2026-12-23,partial,Batch 7: the December 2026 award found; the contract before it and payments not found
+nj-county-cumberland,contract list and notices,2023-01-01,2026-12-23,2026-12-23,partial,Batch 8: the October 2023 contract list has no imagery company; several notices would not open
 nj-county-essex,"budgets, bid list and tax board minutes",2016-01-01,2026-12-23,2026-12-23,partial,Batch 7: no purchase found; commissioners' resolutions not read
+nj-county-gloucester,commissioners' agendas and minutes,2018-01-01,2026-12-23,2026-12-23,partial,"Batch 8: approvals of 2018 and 2019 found. The archive search found none for 2020 to 2026, but it also missed the 2018 one, so later years are open; payments not read"
 nj-county-hunterdon,"budgets, minutes search and map pages",2020-01-01,2026-12-23,2026-12-23,partial,Batch 7: no purchase found; most years not searched
 nj-county-monmouth,county website (monmouthcountynj.gov),,,2026-12-23,blocked,The site refuses AI tools
 nj-county-monmouth,town resolutions and web search,2016-01-01,2026-12-23,2026-12-23,partial,"Batch 6: the county's records search needs a form, which was not submitted; county resolutions and prices not found"
 nj-county-ocean,board agendas and 2026 budget,2016-01-01,2026-12-23,2026-12-23,partial,Batch 6: 15 sampled agendas and the 2026 budget read; minutes and most agendas not read
+nj-county-sussex,commissioners' archive search,2020-01-01,2026-12-23,2026-12-23,partial,Batch 8: no purchase found by company name; only two 2026 agendas read in full
 nj-state,"mapping forum minutes, news pages and payment totals",2015-01-01,2026-12-23,2026-12-23,partial,Batch 6: no price or award found; the yearly payment totals show no imagery company paid for a statewide flight
 ny-city-albany,council agendas (CivicPlus),2016-01-01,2026-12-06,2026-12-06,partial,Keyword search only; 'aerial' hits unread
 ny-city-new-york,Checkbook NYC payments,,,2026-12-21,blocked,"checkbooknyc.com answers 403 for robots.txt, treated as a refusal; city payments not read"
@@ -54,6 +58,7 @@ ny-county-essex,county budgets,2021-01-01,2026-12-23,2026-12-23,partial,Batch 7:
 ny-county-franklin,budgets and resolution titles,2017-01-01,2026-12-23,2026-12-23,partial,Batch 7: no purchase found; resolution texts and 2016 to 2019 titles not read
 ny-county-greene,legislature agendas and minutes (IQM2),,,2026-12-06,blocked,"greenecountyny.iqm2.com robots.txt could not be read (timed out twice), so tools/fetch.py did not fetch"
 ny-county-greene,real property tax services reports,2020-01-01,2021-12-31,2026-12-06,partial,"Batch 1: the 2021 report confirms a county-funded 2021 upgrade with no amount; the 2020 report mentions an EagleView presentation, no purchase"
+ny-county-hamilton,"budgets, agendas and minutes",2024-01-01,2026-12-23,2026-12-23,partial,"Batch 8: 2024 and 2027 budgets and three meeting files read, no imagery purchase; other years not read"
 ny-county-herkimer,legislature minutes and 2025 budget,2016-01-01,2026-12-23,2026-12-23,partial,Batch 6: no purchase found from 2016 on; most sessions not read
 ny-county-jefferson,"board minutes, budgets and capital plans",2019-01-01,2026-12-22,2026-12-22,partial,"Batch 4: some months of 2019, 2020, 2022 and 2023, no purchase found; 2016 to 2018, 2021 and 2024 on not read; the 2016 and 2017 budgets are on a host that refuses AI tools"
 ny-county-lewis,"board minutes, capital plans and budgets",2022-01-01,2026-12-23,2026-12-23,partial,Batch 7: one agreement found; most 2025 and 2026 minutes and payments not read
@@ -80,7 +85,7 @@ ny-county-schuyler,legislature minutes,2016-01-01,2026-12-06,2026-12-06,partial,
 ny-county-st-lawrence,certified resolutions and minutes,2017-01-01,2026-12-06,2026-12-06,partial,"Batch 1: 2017 and 2020 to 2024 certified resolutions keyword-searched; 2016, 2018, 2019, 2025 and 2026 files not read"
 ny-county-steuben,Public Safety & Corrections Committee minutes,2020-01-01,2024-08-05,2026-12-21,partial,"Batch 3: 2014, 2020 and 2021 volumes and August 2024 minutes read; 2015 to 2019, 2022, 2023, 2025 and 2026 and the Finance Committee not read"
 ny-county-sullivan,"legislature minutes, resolution titles and budgets",2015-01-01,2026-12-22,2026-12-22,partial,Batch 4: resolution titles searched through the county's Legistar data; committee minutes after 2019 and payments not read; Real Property reports are on a host that refuses AI tools
-ny-county-tioga,legislature journals and budgets,2016-01-01,2026-12-23,2026-12-23,partial,Batch 7: one agreement found; late 2026 committee papers and payments not read
+ny-county-tioga,legislature journals and budgets,2016-01-01,2026-12-23,2026-12-23,partial,Batch 7: one agreement found; committee papers of August to December 2026 (batch 8) do not mention imagery; payments not read
 ny-county-ulster,county website,,,2026-12-06,blocked,ulstercountyny.gov robots.txt blocks AI agents (S-ULS-001); the Open Book agreement X000706 is shown from state records
 ny-county-warren,board resolutions,2021-01-01,2026-12-06,2026-12-06,partial,Three resolutions found by web search; index not browsed
 ny-county-wayne,"board proceedings, committee minutes and budgets",2020-01-01,2026-12-22,2026-12-22,partial,"Batch 4: nothing from 2016 to 2019 is online; $72,549.46 a year of account spending found for 2023 and 2024 with no payee named, so no payment is recorded"
@@ -88,6 +93,12 @@ ny-county-wyoming,board journals and Finance Committee minutes,2016-01-01,2026-1
 ny-state,NYS Contract Reporter,2026-10-01,2026-12-06,2026-12-06,partial,Title keyword search of open ads and of closed ads still listed (about two months); ad details need a free login
 ny-state,Open Book contracts,2014-01-01,2026-12-06,2026-12-06,partial,ITS revenue contracts and named vendors only; agreements at or under $25000 are not in Open Book
 ny-town-bethlehem,town board agendas (CivicPlus),2016-01-01,2026-12-06,2026-12-06,partial,Keyword search returned nothing
+pa-county-bucks,planning commission packets and county archive,2017-01-01,2026-12-23,2026-12-23,partial,"Batch 8: shared 2017 flight found, no price; commissioners' agendas are in a portal the tools cannot read"
+pa-county-chester,county archive search and 2020 budget,2020-01-01,2026-12-23,2026-12-23,partial,Batch 8: no purchase in the county's own papers; contracts not read
+pa-county-lancaster,commissioners' agendas and archive search,2020-01-01,2026-12-23,2026-12-23,partial,"Batch 8: 2016 photos by Pictometry are mentioned, but no approval or price was found"
+pa-county-montgomery,county website,2026-12-23,2026-12-23,2026-12-23,blocked,"The site asks AI tools to stay out, so it was not read"
+pa-state,Treasury contract library,2018-01-01,2026-12-23,2026-12-23,blocked,"Its search form is guarded by a robot check, so it was not used"
+pa-state,state photo library reports,2018-07-01,2023-06-30,2026-12-23,partial,"Batch 8: the emergency agency's program found, with no contract or price; its older pages are gone and the state bid site was not checked"
 vt-state,legislature testimony and capital bills,2017-01-01,2026-12-23,2026-12-23,partial,Batch 7: capital money found through fiscal 2023; no photo line found in the 2023 and 2025 bills
 vt-state,"state map office, purchasing and finance websites",,,2026-12-23,blocked,"vcgi.vermont.gov, bgs.vermont.gov and finance.vermont.gov refuse AI tools"
 vt-state,"state payment, contract and purchase order data",2016-01-01,2026-12-23,2026-12-23,partial,Batch 7: payments read for the imagery companies found by purpose line; payments data ends September 2026

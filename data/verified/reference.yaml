@@ -6,6 +6,7 @@ jurisdictions:
   - {id: ny-state, name: New York State, kind: state}
   - {id: nj-state, name: State of New Jersey, kind: state}
   - {id: vt-state, name: State of Vermont, kind: state}
+  - {id: pa-state, name: Commonwealth of Pennsylvania, kind: state}
   - {id: ny-county-albany, name: Albany County, kind: county}
   - {id: ny-county-warren, name: Warren County, kind: county}
   - {id: ny-city-albany, name: City of Albany, kind: city, county: ny-county-albany}
@@ -80,6 +81,10 @@ organizations:
   - {id: org-cape-may-county-nj, name: Cape May County (New Jersey), kind: local_government, jurisdiction: nj-county-cape-may}
   - {id: org-vt-ads, name: "Vermont Agency of Digital Services (Center for Geographic Information)", kind: state_agency, jurisdiction: vt-state}
   - {id: org-vt-accd, name: Vermont Agency of Commerce and Community Development, kind: state_agency, jurisdiction: vt-state}
+  - {id: org-gloucester-county-nj, name: Gloucester County (New Jersey), kind: local_government, jurisdiction: nj-county-gloucester}
+  - {id: org-pema, name: Pennsylvania Emergency Management Agency, kind: state_agency, jurisdiction: pa-state}
+  - {id: org-dvrpc, name: Delaware Valley Regional Planning Commission, kind: authority, state: pa, notes: "Serves five counties in Pennsylvania and four in New Jersey; its purchases are counted under Pennsylvania"}
+  - {id: org-sepa-shared-gis, name: Southeastern Pennsylvania Shared Services GIS group, kind: other, state: pa, notes: "Bucks, Berks, Chester, Delaware and Montgomery counties and Philadelphia"}
   - {id: org-appgeo, name: AppGeo, kind: vendor, notes: "Listed in Vermont's ledger under the same vendor number as Sanborn"}
   - {id: org-aerial-services, name: Aerial Services Inc, kind: vendor}
   - {id: org-greenman-pedersen, name: Greenman-Pedersen Inc, kind: vendor}
@@ -131,7 +136,7 @@ coverage:
   - {jurisdiction: ct-city-stamford, source_type: city website and bid portal, last_success: 2026-12-23, status: blocked, gaps: "stamfordct.gov and the city bid portal refuse AI tools; two requests for proposals are shown from the state bid board"}
   - {jurisdiction: ct-city-new-haven, source_type: city website, last_success: 2026-12-22, status: blocked, gaps: "newhavenct.gov refuses AI tools"}
   - {jurisdiction: ct-city-hartford, source_type: city website, last_success: 2026-12-22, status: blocked, gaps: "hartfordct.gov refuses AI tools"}
-  - {jurisdiction: ct-region-greater-bridgeport, source_type: council of governments minutes and resolutions, date_from: 2018-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: board, GIS committee and some transportation board minutes; the signed agreements, council budgets and the towns' own payments not found"}
+  - {jurisdiction: ct-region-greater-bridgeport, source_type: council of governments minutes and resolutions, date_from: 2018-01-01, date_to: 2026-12-29, last_success: 2026-12-29, status: partial, gaps: "Batches 4 and 8: board, GIS committee and some transportation board minutes; the signed agreements, council budgets and the towns' own payments not found"}
   - {jurisdiction: ct-region-naugatuck-valley, source_type: "council of governments minutes, packets and work programs", date_from: 2016-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: a sample from 2016, 2022, 2023, 2025 and 2026, no purchase found; 2017 to 2021 and 2024 not read"}
   - {jurisdiction: ct-town-greenwich, source_type: "capital budgets, budget minutes and reports", date_from: 2017-01-01, date_to: 2026-12-22, last_success: 2026-12-22, status: partial, gaps: "Batch 4: seven capital budgets read; the 2020-21 capital budget, contracts and payments not found"}
   - {jurisdiction: ct-town-greenwich, source_type: town bid page, last_success: 2026-12-22, status: blocked, gaps: "The bid page refuses AI tools"}
@@ -177,7 +182,7 @@ coverage:
   - {jurisdiction: vt-state, source_type: "legislature testimony and capital bills", date_from: 2017-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: capital money found through fiscal 2023; no photo line found in the 2023 and 2025 bills"}
   - {jurisdiction: vt-state, source_type: "state map office, purchasing and finance websites", last_success: 2026-12-23, status: blocked, gaps: "vcgi.vermont.gov, bgs.vermont.gov and finance.vermont.gov refuse AI tools"}
   - {jurisdiction: ny-county-lewis, source_type: "board minutes, capital plans and budgets", date_from: 2022-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: one agreement found; most 2025 and 2026 minutes and payments not read"}
-  - {jurisdiction: ny-county-tioga, source_type: "legislature journals and budgets", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: one agreement found; late 2026 committee papers and payments not read"}
+  - {jurisdiction: ny-county-tioga, source_type: "legislature journals and budgets", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: one agreement found; committee papers of August to December 2026 (batch 8) do not mention imagery; payments not read"}
   - {jurisdiction: ny-county-essex, source_type: "county budgets", date_from: 2021-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: no purchase named; a Real Property license account changes size with no company named"}
   - {jurisdiction: ny-county-essex, source_type: "board minutes and bids (co.essex.ny.us)", last_success: 2026-12-23, status: blocked, gaps: "The site was offline for maintenance"}
   - {jurisdiction: ny-county-franklin, source_type: "budgets and resolution titles", date_from: 2017-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: no purchase found; resolution texts and 2016 to 2019 titles not read"}
@@ -187,3 +192,14 @@ coverage:
   - {jurisdiction: nj-county-hunterdon, source_type: "budgets, minutes search and map pages", date_from: 2020-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: no purchase found; most years not searched"}
   - {jurisdiction: nj-county-cape-may, source_type: "commissioners' agendas and tax board minutes", date_from: 2020-11-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: the December 2026 award found; the contract before it and payments not found"}
   - {jurisdiction: nj-county-essex, source_type: "budgets, bid list and tax board minutes", date_from: 2016-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 7: no purchase found; commissioners' resolutions not read"}
+  - {jurisdiction: pa-state, source_type: "state photo library reports", date_from: 2018-07-01, date_to: 2023-06-30, last_success: 2026-12-23, status: partial, gaps: "Batch 8: the emergency agency's program found, with no contract or price; its older pages are gone and the state bid site was not checked"}
+  - {jurisdiction: pa-state, source_type: "Treasury contract library", date_from: 2018-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: blocked, gaps: "Its search form is guarded by a robot check, so it was not used"}
+  - {jurisdiction: pa-county-bucks, source_type: "planning commission packets and county archive", date_from: 2017-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 8: shared 2017 flight found, no price; commissioners' agendas are in a portal the tools cannot read"}
+  - {jurisdiction: pa-county-chester, source_type: "county archive search and 2020 budget", date_from: 2020-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 8: no purchase in the county's own papers; contracts not read"}
+  - {jurisdiction: pa-county-lancaster, source_type: "commissioners' agendas and archive search", date_from: 2020-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 8: 2016 photos by Pictometry are mentioned, but no approval or price was found"}
+  - {jurisdiction: pa-county-montgomery, source_type: "county website", date_from: 2026-12-23, date_to: 2026-12-23, last_success: 2026-12-23, status: blocked, gaps: "The site asks AI tools to stay out, so it was not read"}
+  - {jurisdiction: nj-county-gloucester, source_type: "commissioners' agendas and minutes", date_from: 2018-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 8: approvals of 2018 and 2019 found. The archive search found none for 2020 to 2026, but it also missed the 2018 one, so later years are open; payments not read"}
+  - {jurisdiction: nj-county-camden, source_type: "commissioners' minutes", date_from: 2024-01-01, date_to: 2025-12-31, last_success: 2026-12-23, status: partial, gaps: "Batch 8: 26 sets of minutes read, no imagery purchase; minutes of October to December 2024 were not found and the 2026 papers are scans that were not read"}
+  - {jurisdiction: nj-county-sussex, source_type: "commissioners' archive search", date_from: 2020-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 8: no purchase found by company name; only two 2026 agendas read in full"}
+  - {jurisdiction: nj-county-cumberland, source_type: "contract list and notices", date_from: 2023-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 8: the October 2023 contract list has no imagery company; several notices would not open"}
+  - {jurisdiction: ny-county-hamilton, source_type: "budgets, agendas and minutes", date_from: 2024-01-01, date_to: 2026-12-23, last_success: 2026-12-23, status: partial, gaps: "Batch 8: 2024 and 2027 budgets and three meeting files read, no imagery purchase; other years not read"}

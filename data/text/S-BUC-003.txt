@@ -1,0 +1,41 @@
+# S-BUC-003: Board packet, June 7, 2017, eval/runs/2026-12-23-batch8/bucks/raw/73cb005b8c2d8e89.pdf
+BUCKS COUNTY PLANNING COMMISSION 
+MEETING 
+Robert H. Grunmeier Room 
+1260 Almshouse Road 
+Doylestown, PA 18901 
+AGENDA 
+1. Call to Order
+2. Pledge of Allegiance
+3. Approval of Minutes of May 3, 2017
+4. Executive Director’s Report
+5. Presentation:  2016 Annual Report of Review Activity
+Michael Roedig, Senior Planner 
+6. Act 247 Reviews
+7. Old Busine
+[...]
+ to our Consortium members when 
+requested.  
+The Southeastern Pennsylvania Shared 
+Services GIS project  is a collaborative effort of 
+the counties of Bucks, Berks, Chester, Delaware, 
+Montgomery, and the City of Philadelphia. The 
+group meets monthly and is currently utilizing a 
+cloud hosted infrastructure that supports a 
+centralized and shared regional GIS database. 
+Earlier this year the group contracted with 
+Pictometry to acquire both aerial and oblique 
+imagery. The 2017 spring flight is completed and 
+we expect delivery sometime this summer. The 
+May meeting was cancelled due to the Memorial 
+Day holiday.  The June meeting will be held at the 
+Chester County Government Center in West 
+Chester. 
+The Delaware Valley Regional Planning 
+Commission (DVRPC) delivered the updated  
+impervious surface data  for Bucks, Chester, 
+Delaware and Montgomery counties. The dataset 
+includes both building footprints and roads. 
+Building attributes incl ude both building heights 
+and number of floors.  These datasets are currently 
+being used

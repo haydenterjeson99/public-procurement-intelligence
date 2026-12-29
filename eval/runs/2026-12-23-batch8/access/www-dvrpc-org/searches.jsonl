@@ -1,0 +1,2 @@
+{"at": "2026-12-23T09:01:43", "tool": "robots.txt", "url": "https://www.dvrpc.org/robots.txt", "status": 404}
+{"at": "2026-12-23T09:01:44", "tool": "fetch", "url": "https://www.dvrpc.org/", "status": 200, "bytes": 255162, "robots": "no robots.txt (404)", "note": "batch 8 access check", "saved": "eval/runs/2026-12-23-batch8/access/www-dvrpc-org/raw/749b7c4be7b47e31.html", "sha256_16": "749b7c4be7b47e31"}

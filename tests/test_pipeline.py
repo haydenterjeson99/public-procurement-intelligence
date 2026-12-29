@@ -7,6 +7,7 @@ import os, shutil, sys, tempfile, textwrap, unittest
 from unittest import mock
 
 import duckdb
+import yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "pipeline"))
@@ -112,6 +113,9 @@ class TestRealData(Base):
         self.assertEqual(counts["nj"], {"state": 1, "county": 21, "borough": 253, "city": 52, "town": 15, "township": 241, "village": 3})
         # Vermont: 237 organized towns and 5 without a government, 10 cities, 4 gores and grants
         self.assertEqual(counts["vt"], {"state": 1, "county": 14, "city": 10, "town": 242, "village": 30, "gore": 4})
+        # Pennsylvania: 12 boroughs and cities cross a county line, so each of those is two places here
+        self.assertEqual(counts["pa"], {"state": 1, "county": 67, "borough": 963, "city": 56, "town": 1, "township": 1545, "municipality": 6})
+        self.assertEqual(con.execute("SELECT count(*) FROM jurisdictions WHERE state = 'pa' AND name LIKE '%(part in %'").fetchone()[0], 24)
         self.assertEqual(con.execute("SELECT name FROM jurisdictions WHERE jurisdiction_id = 'ma-city-barnstable'").fetchone()[0],
                          "Town of Barnstable (city government)")
         missing = con.execute("SELECT count(*) FROM jurisdictions WHERE kind <> 'state' AND boundary_source IS NULL").fetchone()[0]
@@ -421,7 +425,7 @@ class TestSiteData(unittest.TestCase):
         cls.records = site_data.export(shared_db(), out_dir=cls.out)
         import json
         cls.boundaries = {}
-        for st in ("ny", "ct", "ma", "nj", "vt"):
+        for st in ("ny", "ct", "ma", "nj", "vt", "pa"):
             with open(os.path.join(cls.out, "boundaries", st + ".json")) as f:
                 cls.boundaries[st] = json.load(f)
         with open(os.path.join(cls.out, "region.json")) as f:
@@ -440,7 +444,11 @@ class TestSiteData(unittest.TestCase):
         self.assertIn("ny-town-colonie", places["ny-village-menands"]["within"])
 
     def test_empty_state_for_unreviewed_county(self):
-        h = self.records["places"]["ny-county-hamilton"]
+        # Any New York county with no coverage row, so reviewing one more county does not break this test.
+        with open(os.path.join(ROOT, "data", "verified", "reference.yaml")) as f:
+            reviewed = {c["jurisdiction"] for c in yaml.safe_load(f)["coverage"]}
+        h = next(p for pid, p in sorted(self.records["places"].items())
+                 if p["state"] == "ny" and p["kind"] == "county" and pid not in reviewed and not p["buyer_of"])
         self.assertEqual(h["buyer_of"], [])
         self.assertEqual(h["service_area_of"], [])
         self.assertEqual(h["coverage_label"], "Not reviewed (statewide Open Book list only)")
@@ -469,16 +477,23 @@ class TestSiteData(unittest.TestCase):
         self.assertEqual(self.records["summaries"]["upcoming_deadlines"]["rows"], [])
 
     def test_boundaries_have_one_shape_per_place(self):
-        for st, n in (("ny", 1589), ("ct", 188), ("ma", 365), ("nj", 585), ("vt", 300)):
+        for st, n in (("ny", 1589), ("ct", 188), ("ma", 365), ("nj", 585), ("vt", 300), ("pa", 2638)):
             ids = [f["properties"]["id"] for f in self.boundaries[st]["features"]]
             self.assertEqual(len(ids), len(set(ids)))
             self.assertEqual(len(ids), n)
             places = {pid for pid, p in self.records["places"].items() if p["state"] == st and p["kind"] != "state"}
             self.assertEqual(set(ids), places)
 
+    def test_regional_groups_count_under_their_home_state(self):
+        # A planning commission governs no single place, so its purchase must still land in one state's totals.
+        for pid in ("dvrpc-2025-imagery", "sepa-2017-pictometry"):
+            pr = self.records["projects"][pid]
+            self.assertEqual((pr["state"], pr["buyer_jurisdiction"]), ("pa", None))
+        self.assertIn("dvrpc-2025-imagery", self.records["places"]["nj-county-gloucester"]["service_area_of"])
+
     def test_opening_map_shows_every_state_and_which_are_started(self):
         self.assertEqual([f["properties"]["id"] for f in self.region["features"]], list(self.records["meta"]["states"]))
-        self.assertEqual({k for k, s in self.records["meta"]["states"].items() if s["live"]}, {"ny", "ct", "ma", "nj", "vt"})
+        self.assertEqual({k for k, s in self.records["meta"]["states"].items() if s["live"]}, {"ny", "ct", "ma", "nj", "vt", "pa"})
 
     def test_same_name_in_two_states_keeps_its_own_records(self):
         # Greenwich is a town in both states; an open question about one must not show on the other.

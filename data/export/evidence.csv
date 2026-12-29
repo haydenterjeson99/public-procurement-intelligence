@@ -97,6 +97,10 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "dut-2020-orthophotography/transfer#1",dut-2020-orthophotography/transfer,amount,S-DUT-001,"4401.105 Professional Services Consultants - $100,000",,
 "dut-2020-orthophotography/transfer#2",dut-2020-orthophotography/transfer,identifier,S-DUT-001,RESOLUTION NO. 2020020,,
 "dut-2020-orthophotography/transfer#3",dut-2020-orthophotography/transfer,event_date,S-DUT-001,"Tuesday, January 21, 2020",,
+"dvrpc-2025-imagery/budgeted#1",dvrpc-2025-imagery/budgeted,amount,S-DVR-001,Program Years (in Thousands) Phase Fund FY 25 FY 26 FY 27 FY 28 FY 29 - 36 STUDY STU $ 200,,$ 200 (in thousands)
+"dvrpc-2025-imagery/budgeted#2",dvrpc-2025-imagery/budgeted,event_date,S-DVR-001,FY2025 TIP for PA Program Years (in Thousands) Phase Fund FY 25,,
+"dvrpc-2025-imagery/budgeted#3",dvrpc-2025-imagery/budgeted,background,S-DVR-001,Any work done in or for New Jersey is funded via the New Jersey TIP,,
+"dvrpc-2025-imagery/delivered#1",dvrpc-2025-imagery/delivered,stage,S-DVR-002,derived from downsampled Nearmap imagery acquired in the late winter/early spring of 2025,,
 "erie-2026-ortho-oblique/approved#1",erie-2026-ortho-oblique/approved,amount,S-ERI-003,"enter into contract with Eagleview for a five-year, three flight orthoimagery and oblique imagery acquisition project in an amount not to exceed $811,668",minutes p. 110,
 "erie-2026-ortho-oblique/approved#2",erie-2026-ortho-oblique/approved,identifier,S-ERI-003,RESOLUTION NO. 26,minutes p. 109,
 "erie-2026-ortho-oblique/approved#3",erie-2026-ortho-oblique/approved,event_date,S-ERI-003,"FEBRUARY 26, 2026",minutes page header,
@@ -105,6 +109,16 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "erie-2026-ortho-oblique/solicited#1",erie-2026-ortho-oblique/solicited,identifier,S-ERI-001,"RFP #2025-050VF",cover page,
 "erie-2026-ortho-oblique/solicited#2",erie-2026-ortho-oblique/solicited,event_date,S-ERI-001,"RFP Issue Date: December 5, 2025",cover page,
 "erie-2026-ortho-oblique/solicited#3",erie-2026-ortho-oblique/solicited,deadline,S-ERI-001,"Due Date: December 22, 2025 at or before 3:00pm",cover page,
+"glo-2018-pictometry/approved-2018#1",glo-2018-pictometry/approved-2018,amount,S-GLO-001,"$36,190.00 FROM JANUARY 1, 2018 TO DECEMBER 31, 2018",,"$36,190.00"
+"glo-2018-pictometry/approved-2018#2",glo-2018-pictometry/approved-2018,event_date,S-GLO-002,"6:30 p.m. Wednesday, March 28, 2018",,
+"glo-2018-pictometry/approved-2018#3",glo-2018-pictometry/approved-2018,identifier,S-GLO-002,51069 RESOLUTION TO CONTRACT WITH PICTOMETRY INTERNATIONAL CORPORATION,,
+"glo-2018-pictometry/approved-2018#4",glo-2018-pictometry/approved-2018,product,S-GLO-001,"Product includes 9-inch GSD oblique frame images (4-way), 9-inch GSD orthogonal frame images",,
+"glo-2018-pictometry/approved-2018#5",glo-2018-pictometry/approved-2018,background,S-GLO-001,services known as ChangeFindr,,
+"glo-2018-pictometry/approved-2019#1",glo-2018-pictometry/approved-2019,amount,S-GLO-003,"$36,190.00 FROM JANUARY 1, 2019 TO DECEMBER 31, 2019",,"$36,190.00"
+"glo-2018-pictometry/approved-2019#2",glo-2018-pictometry/approved-2019,event_date,S-GLO-004,"6:00 p.m. Wednesday, March 6, 2019",,
+"glo-2018-pictometry/approved-2019#3",glo-2018-pictometry/approved-2019,identifier,S-GLO-004,51737 RESOLUTION TO CONTRACT WITH PICTOMETRY INTERNATIONAL CORPORATION,,
+"glo-2018-pictometry/approved-2019#4",glo-2018-pictometry/approved-2019,product,S-GLO-003,"Product includes 9-inch GSD oblique frame images (4-way), 9-inch GSD orthogonal frame images",,
+"glo-2018-pictometry/approved-2019#5",glo-2018-pictometry/approved-2019,background,S-GLO-003,services known as ChangeFindr,,
 "gwt-2017-planimetrics/budgeted#1",gwt-2017-planimetrics/budgeted,amount,S-GWT-001,904 GIS Map Update                                   68,,68 (thousands)
 "gwt-2017-planimetrics/budgeted#2",gwt-2017-planimetrics/budgeted,amount,S-GWT-001,"asking for an additional $68,000 to complete this 2016 layer",,"$68,000"
 "gwt-2017-planimetrics/budgeted#3",gwt-2017-planimetrics/budgeted,event_date,S-GWT-001,"May 9, 2017",,
@@ -187,9 +201,14 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "met-2023-eagleview/approved#3",met-2023-eagleview/approved,stage,S-MET-004,another three years of funding for a new flight in 2024,,
 "met-2023-eagleview/requested#1",met-2023-eagleview/requested,amount,S-MET-003,"$69,226.92 with MetroCOG contributing $23,075.64 and the remainder divided among municipalities",,"$69,226.92"
 "met-2023-eagleview/requested#2",met-2023-eagleview/requested,event_date,S-MET-003,"Date at Bridgeport, Connecticut, on March 30, 2023",,
+"met-2027-eagleview/approved#1",met-2027-eagleview/approved,stage,S-MET-009,The motion carried unanimously for the Pictometry flight in Spring 2027,,
+"met-2027-eagleview/approved#2",met-2027-eagleview/approved,background,S-MET-008,"extend its current agreement with Pictometry International Corporation, to conduct a regional photography flight",,
+"met-2027-eagleview/approved#3",met-2027-eagleview/approved,event_date,S-MET-008,"Governments on December 22, 2026, Bridgeport, Connecticut, a quorum being present",,
 "met-2027-eagleview/on-agenda#1",met-2027-eagleview/on-agenda,stage,S-MET-006,b. Regional Pictometry Flight,,
 "met-2027-eagleview/planned#1",met-2027-eagleview/planned,stage,S-MET-005,2027 Eagleview Flight (Pictometry),,
 "met-2027-eagleview/planned#2",met-2027-eagleview/planned,stage,S-MET-005,"The next flight is scheduled for next spring, and the data will be available to the towns for the following three years",,
+"met-2027-eagleview/requested#1",met-2027-eagleview/requested,amount,S-MET-008,"$71,495.91 with MetroCOG contributing $23,831.97 and the remainder divided among",,"$71,495.91"
+"met-2027-eagleview/requested#2",met-2027-eagleview/requested,event_date,S-MET-008,"Date at Bridgeport, Connecticut, on December 22, 2026",,
 "mon-nearmap-towns/planned#1",mon-nearmap-towns/planned,amount,S-MNM-001,"Implementation Grant in the amount of $250,000.00 to support implementation of this shared service",,"$250,000.00"
 "mon-nearmap-towns/planned#2",mon-nearmap-towns/planned,vendor,S-MNM-001,receives through our high resolution aerial imagery service (Nearmap) to all fifty-three (53) municipalities,,
 "mon-nearmap-towns/planned#3",mon-nearmap-towns/planned,event_date,S-MNM-001,"a regular council meeting held on August 19, 2021",,
@@ -258,6 +277,16 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "osw-2022-pictometry/approved#2",osw-2022-pictometry/approved,event_date,S-OSW-001,"ADOPTED BY VOICE VOTE ON JUNE 9, 2022",,
 "osw-2022-pictometry/approved#3",osw-2022-pictometry/approved,vendor,S-OSW-001,the county is under contract with Pictometry to provide new updated digital aerial photography images in 2022 and 2023,,
 "osw-2022-pictometry/approved#4",osw-2022-pictometry/approved,amount,S-OSW-002,"Authorization Level: $131,000 Source of Funds: CR#145 Status: Project is complete",,"$131,000"
+"pa-pema-imagery/delivered-2019#1",pa-pema-imagery/delivered-2019,stage,S-PAS-001,"The data now available on PASDA includes Adams, Crawford, Cumberland, Erie, Green, and York counties",,
+"pa-pema-imagery/delivered-2019#2",pa-pema-imagery/delivered-2019,vendor,S-PAS-001,The project is being undertaken by Quantum Spatial,,
+"pa-pema-imagery/delivered-2019#3",pa-pema-imagery/delivered-2019,event_date,S-PAS-001,"August 1st, 2019",,
+"pa-pema-imagery/delivered-2021#1",pa-pema-imagery/delivered-2021,stage,S-PAS-002,PEMA Cycle 1 Imagery (at project completion) - July 2021,,
+"pa-pema-imagery/delivered-2021#2",pa-pema-imagery/delivered-2021,event_date,S-PAS-002,PEMA Cycle 1 Imagery (at project completion) - July 2021,,
+"pa-pema-imagery/delivered-2022#1",pa-pema-imagery/delivered-2022,stage,S-PAS-002,Program continued throughout 2021/2022,,
+"pa-pema-imagery/delivered-2022#2",pa-pema-imagery/delivered-2022,background,S-PAS-002,"Data received: Luzerne County, Adams County, Susquehanna County, Franklin County",,
+"pa-pema-imagery/delivered-2023#1",pa-pema-imagery/delivered-2023,stage,S-PAS-003,"Data received: Cumberland, Perry, Y ork, Wayne, Pike, Dauphin, Lebanon, Montour",,
+"pa-pema-imagery/delivered-2023#2",pa-pema-imagery/delivered-2023,event_date,S-PAS-003,throughout 2022/2023,,
+"pa-pema-imagery/delivered-2023#3",pa-pema-imagery/delivered-2023,background,S-PAS-003,All three issues were communicated to NV5 and addressed within 24 hours,,
 "rck-2026-aerial-imagery/solicited#1",rck-2026-aerial-imagery/solicited,identifier,S-NYS-009,High Resolution Aerial Imagery & Geospatial Data Products,closed opportunities list,
 "rck-2026-aerial-imagery/solicited#2",rck-2026-aerial-imagery/solicited,deadline,S-NYS-009,"CR#: 2140294 Agency: Rockland County Division: General Services Issue date: 10/27/2026 Due date: 11/23/2026",closed opportunities list,
 "rck-2026-street-level/solicited#1",rck-2026-street-level/solicited,identifier,S-NYS-009,"Street Level Panoramic Imagery, LiDAR and GIS Asset Inventory Services",closed opportunities list,
@@ -276,6 +305,10 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "sch-2025-ortho-upgrade/approved#3",sch-2025-ortho-upgrade/approved,event_date,S-SCH-001,"The January 12, 2026",,
 "sch-2025-ortho-upgrade/commitment#1",sch-2025-ortho-upgrade/commitment,amount,S-SCH-002,"is listed to be $49,400.00 for Schuyler",,
 "sch-2025-ortho-upgrade/commitment#2",sch-2025-ortho-upgrade/commitment,event_date,S-SCH-002,"The February 10, 2025",,
+"sepa-2017-pictometry/contracted#1",sepa-2017-pictometry/contracted,stage,S-BUC-002,has now signed and finalized an agreement to acquire aerial and oblique imagery from Pictometry,,
+"sepa-2017-pictometry/contracted#2",sepa-2017-pictometry/contracted,event_date,S-BUC-002,"March 01, 2017",,
+"sepa-2017-pictometry/contracted#3",sepa-2017-pictometry/contracted,background,S-BUC-003,The 2017 spring flight is completed and we expect delivery sometime this summer,,
+"sepa-2017-pictometry/contracted#4",sepa-2017-pictometry/contracted,background,S-BUC-001,the group has finalized an agreement to acquire aerial imagery from Pictometry,,
 "spr-nearmap/spent-2024#1",spr-nearmap/spent-2024,amount,S-SPR-001,NEARMAP US INC | BOARD OF ASSESSORS | 01141    530105 | PROFESSIONAL SERVICES | 24000,,24000
 "spr-nearmap/spent-2024#2",spr-nearmap/spent-2024,event_date,S-SPR-001,FY 2024 FINAL as of 6/30/2024,,
 "spr-nearmap/spent-2025#1",spr-nearmap/spent-2025,amount,S-SPR-002,NEARMAP US INC | BOARD OF ASSESSORS | 01141    530105 | PROFESSIONAL SERVICES | 26280,,26280

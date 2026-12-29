@@ -1,0 +1,64 @@
+# S-PAS-003: Annual report, 2022-2023, eval/runs/2026-12-23-batch8/pasda/raw/f8b00667cddcf210.pdf
+PENNSYLVANIA DATA ACCESS
+PASDA ANNUAL REPORT 
+2022-2023
+
+2 
+Overview of PASDA
+Pennsylvania Spatial Data Access (PASDA—pasda.psu.edu), the official public 
+geospatial data clearinghouse for the Commonwealth of Pennsylvania marked 
+its 28th year in 2023. PASDA, which has grown from a small website offering 
+35 data sets in 1995 to the expansive user-
+[...]
+ews. 
+PASDA FY 2022/2023 
+Activities
+PEMA Imagery
+The PEMA Statewide Aerial 
+Imagery Program continued 
+throughout 2022/2023.
+Data received: Cumberland, Perry, Y ork, 
+Wayne, Pike, Dauphin, Lebanon, Montour, 
+Carbon, Columbia, Lackawanna, Luzerne, 
+Monroe, Northumberland, Philadelphia, 
+Lancaster, Delaware, Chester, Lehigh, 
+Northampton, Schuylkill, Berks, Bucks, 
+Montgomery, Crawford, and Erie. 
+Erie PA/Presque Isle
+6 
+In addition, we received flightline 
+data which is often requested. 
+Several issues were identified 
+by PASDA staff including:
+• Luzerne County: we did not receive 
+the full delivery for the metric JP2 
+imagery. There should be 227 
+images composed of 908 files 
+(227 each of .aux, .aux.xml, .jp2, 
+and .j2w file types). Instead, there 
+were only 296 files composed of 
+152 .jp2 files and 144 .j2w files. 
+• Northumberland County: 4 tiles that 
+were updated, staff noticed that 
+when working with the data, the SID 
+tiles were twice the normal size. 
+• Crawford County: Metadata included 
+with Crawford County and noticed 
+systemic errors with dates. They 
+mainly were related to with title dates. 
+All three issues were communicated to 
+NV5 and addressed within 24 hours. 
+PA GeoBoard
+PASDA continued to be an active member 
+of the PA GeoBoard in 2022/2023. 
+PASDA once again supported the 
+development of the Annual Report of 
+the GeoBoard by contributing both 
+content and design support. PASDA 
+staff also served as members of all 
+of the task forces and several of the 
+working groups and subcommittees 
+including: Governance Task Force, 
+Data Task Force, Services Delivery Task 
+Force, and Elevation Working Group. 
+PASD

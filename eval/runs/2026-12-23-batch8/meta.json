@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-23",
+ "names": {
+  "pa-state": "Commonwealth of Pennsylvania",
+  "treasury": "Pennsylvania Treasury contract library",
+  "dvrpc": "Delaware Valley Regional Planning Commission",
+  "pasda": "Commonwealth of Pennsylvania (photo library)",
+  "chester": "Chester County, Pennsylvania",
+  "bucks": "Bucks County, Pennsylvania",
+  "lancaster": "Lancaster County, Pennsylvania",
+  "gloucester": "Gloucester County, New Jersey",
+  "camden": "Camden County, New Jersey",
+  "sussex": "Sussex County, New Jersey",
+  "cumberland": "Cumberland County, New Jersey",
+  "hamilton": "Hamilton County",
+  "tioga": "Tioga County",
+  "metrocog": "MetroCOG (Greater Bridgeport Planning Region), Connecticut"
+ },
+ "models": {
+  "discovery": "opus (main session)",
+  "check": "opus",
+  "baseline": "opus (main session)"
+ },
+ "prompt_versions": {
+  "discovery": "BRIEF.md of batch 8",
+  "check": "v1.2",
+  "baseline": "none"
+ },
+ "loaded": {
+  "MetroCOG (Greater Bridgeport Planning Region), Connecticut": 2,
+  "Gloucester County, New Jersey": 2,
+  "Bucks County, Pennsylvania": 1,
+  "Delaware Valley Regional Planning Commission": 2,
+  "Commonwealth of Pennsylvania": 4
+ },
+ "new_purchases": {
+  "Gloucester County, New Jersey": 1,
+  "Bucks County, Pennsylvania": 1,
+  "Delaware Valley Regional Planning Commission": 1,
+  "Commonwealth of Pennsylvania": 1,
+  "Pennsylvania Treasury contract library": 0,
+  "Chester County, Pennsylvania": 0,
+  "Lancaster County, Pennsylvania": 0,
+  "Camden County, New Jersey": 0,
+  "Sussex County, New Jersey": 0,
+  "Cumberland County, New Jersey": 0,
+  "Hamilton County": 0,
+  "Tioga County": 0,
+  "MetroCOG (Greater Bridgeport Planning Region), Connecticut": 0
+ },
+ "notes": {
+  "all": "discovery done in one session, so its tokens were not measured per place; checked by a separate agent on 2026-12-29"
+ },
+ "tokens": {
+  "check": 279855
+ },
+ "minutes": {
+  "check": 5.3
+ }
+}

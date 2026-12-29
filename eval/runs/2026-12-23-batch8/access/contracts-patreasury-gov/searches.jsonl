@@ -1,0 +1,2 @@
+{"at": "2026-12-23T09:01:43", "tool": "robots.txt", "url": "https://contracts.patreasury.gov/robots.txt", "status": 404}
+{"at": "2026-12-23T09:01:44", "tool": "fetch", "url": "https://contracts.patreasury.gov/", "status": 200, "bytes": 670, "robots": "no robots.txt (404)", "note": "batch 8 access check", "saved": "eval/runs/2026-12-23-batch8/access/contracts-patreasury-gov/raw/20bbd11647c3286c.html", "sha256_16": "20bbd11647c3286c"}

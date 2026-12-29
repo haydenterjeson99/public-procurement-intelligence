@@ -346,7 +346,7 @@ function projectCard(pid, role) {
     <h4>${esc(p.title)}</h4>
     <p class="meta">${partyLine(p)}</p>
     ${showDesc ? `<p class="meta">${esc(p.product_description)}</p>` : ""}
-    <p class="meta">Area covered: ${areas}</p>
+    <p class="meta">${p.service_areas.some((a) => a.coverage === "unknown") ? "Places the buyer serves (area photographed not confirmed)" : "Area covered"}: ${areas}</p>
     ${contracts ? `<p class="meta">Contract ${contracts}</p>` : ""}
     ${paidLine}
     ${p.area ? `<p class="meta">Area documented: <span class="num">${esc(p.area.value.toLocaleString())}</span> ${esc(p.area.unit)}</p>` : ""}
@@ -366,7 +366,7 @@ function coverageBlock(p) {
 
 function municipalityList(cid) {
   const ids = placesInCounty(cid);
-  const cities = ids.filter((i) => ["city", "borough", "village"].includes(R.places[i].kind) && !isNested(R.places[i])).sort(byName);
+  const cities = ids.filter((i) => ["city", "borough", "municipality", "village"].includes(R.places[i].kind) && !isNested(R.places[i])).sort(byName);
   const towns = ids.filter((i) => ["town", "township", "gore"].includes(R.places[i].kind)).sort(byName);
   const villages = ids.filter((i) => isNested(R.places[i]));
   const withVillages = villages.some((v) => R.places[v].kind === "village");
@@ -378,8 +378,8 @@ function municipalityList(cid) {
     return li(t) + (vs.length ? `<ul>${vs.map((v) => li(v) + "</li>").join("")}</ul>` : "") + "</li>";
   }).join("");
   return `<h3>Places in this ${topWord(state.st)}</h3>
-    ${cities.length ? `<p class="meta">${cities.some((c) => R.places[c].kind === "village") ? "Cities, boroughs and villages" : cities.some((c) => R.places[c].kind === "borough") ? "Cities and boroughs" : "Cities"}</p><ul class="munis">${cities.map((c) => li(c) + "</li>").join("")}</ul>` : ""}
-    <p class="meta">${withVillages ? `Towns${gores}, with their villages` : towns.some((t) => R.places[t].kind === "township") ? "Towns and townships" : `Towns${gores}`}</p><ul class="munis">${townItems}</ul>`;
+    ${cities.length ? `<p class="meta">${cities.some((c) => R.places[c].kind === "village") ? "Cities, boroughs and villages" : cities.some((c) => R.places[c].kind === "municipality") ? "Cities, boroughs and home rule municipalities" : cities.some((c) => R.places[c].kind === "borough") ? "Cities and boroughs" : "Cities"}</p><ul class="munis">${cities.map((c) => li(c) + "</li>").join("")}</ul>` : ""}
+    ${towns.length ? `<p class="meta">${withVillages ? `Towns${gores}, with their villages` : towns.some((t) => R.places[t].kind === "township") ? "Towns and townships" : `Towns${gores}`}</p><ul class="munis">${townItems}</ul>` : ""}`;
 }
 const byName = (a, b) => R.places[a].name.localeCompare(R.places[b].name);
 
@@ -426,6 +426,7 @@ function statePanel() {
   const sid = `${state.st}-state`, s = S_(state.st);
   const its = R.places[sid];
   const stateProjects = Object.entries(R.projects).filter(([, p]) => p.buyer_jurisdiction === sid).map(([pid]) => pid);
+  const groupProjects = Object.entries(R.projects).filter(([, p]) => p.state === state.st && !p.buyer_jurisdiction).map(([pid]) => pid);
   const c = s.counts;
   return `<h2>${esc(its.name)}</h2>
     <p>Choose a ${topWord(state.st)} on the map or in the list to see its records.</p>
@@ -433,6 +434,7 @@ function statePanel() {
     <p class="note">${esc(s.payment_note)}</p>
     <p class="meta">In the database: ${c.projects} purchases, ${c.verified_events} steps, ${c.contracts} contracts and ${c.sources} source documents. <button class="linklike" data-view-go="database">See the database</button></p>
     <h3>The state's own imagery contracts</h3>${stateProjects.map((pid) => projectCard(pid, "buyer")).join("")}
+    ${groupProjects.length ? `<h3>Bought by regional groups</h3>${groupProjects.map((pid) => projectCard(pid, "buyer")).join("")}` : ""}
     ${coverageBlock(its)}`;
 }
 

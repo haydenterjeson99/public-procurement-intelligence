@@ -78,7 +78,22 @@ region:
     unreviewed_top: Not reviewed
     next_top: The cities and towns inside it, and the regional planning commission
     next_place: Select board or council minutes and the town report
-  pa: {name: Pennsylvania, fips: "42", live: false}
+  pa:
+    name: Pennsylvania
+    full_name: Commonwealth of Pennsylvania
+    fips: "42"
+    live: true
+    top_kind: county
+    top_label: County
+    top_plural: counties
+    places_line: counties, cities, boroughs, townships and home rule municipalities
+    flat: true   # no municipality lies inside another
+    how_it_buys: "How Pennsylvania buys imagery: the state emergency agency (PEMA) ran a statewide photo program for 911 mapping from 2018, with Quantum Spatial as its first company. Counties also buy in groups: Philadelphia and its neighbors bought Pictometry photos together in 2017. Search results point to counties that buy alone, not yet checked. The Delaware Valley Regional Planning Commission covers five Pennsylvania counties and four in New Jersey."
+    no_bids: "Pennsylvania's bid site has not been checked, so an open bid would be missed."
+    coverage_note: The rest have not been searched.
+    unreviewed_top: Not reviewed
+    next_top: Board of Commissioners minutes and the adopted budget
+    next_place: Council or supervisors' minutes and the adopted budget
   ri: {name: Rhode Island, fips: "44", live: false}
   nh: {name: New Hampshire, fips: "33", live: false}
   me: {name: Maine, fips: "23", live: false}
