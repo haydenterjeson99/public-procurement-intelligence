@@ -2,6 +2,8 @@
 
 Four roles, each a separate subagent with its own model so cost and quality can be measured per role. The single-pass baseline does extraction, checking and grouping in one agent.
 
+Since 2026-12-06 the research batches use Sonnet for discovery, one Sonnet pass over the documents (`baseline.md`, written to `extracted.json`) and an Opus check (`check.md`, written to `checked.json`). The table below is the Session 2 comparison setup.
+
 | Role | Default model | Reads | Writes |
 |---|---|---|---|
 | Discovery | Haiku | a jurisdiction and the vocabulary in docs/pilot.md | `sources.jsonl`, `searches.jsonl` |

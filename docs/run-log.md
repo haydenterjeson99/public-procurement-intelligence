@@ -229,6 +229,7 @@ What was done:
 4. Chester, Lancaster, Camden, Sussex, Cumberland, Hamilton and Tioga: no new purchase. Montgomery County, Pennsylvania refuses AI tools.
 5. Greater Bridgeport: draft minutes posted by 2026-12-29 record a unanimous vote on December 22, 2026 for the spring 2027 flight. Planned total $71,495.91.
 6. The work stopped on 2026-12-23 before a second reader had checked it. The check on 2026-12-29 changed the product on Gloucester's two facts and led to fixes in the Pennsylvania records. Review: `eval/results/2026-12-23-batch8.md`. New leads L-065 to L-074.
-7. One test expected Hamilton County to be unreviewed. It now picks any New York county with no coverage row. 60 tests pass.
+7. One test expected Hamilton County to be unreviewed. It now picks any New York county with no coverage row. 61 tests pass.
 8. The weekly bid check ran on 2026-12-28: no new imagery bid.
 9. New: `tools/where_we_are.py`, `docs/next.md` and the `keep-searching` skill (`.claude/skills/keep-searching/`). `registry/queue.csv` has a state column, ten Pennsylvania counties and the ten New Jersey counties not yet searched.
+10. A fresh agent followed the skill's first steps as a test. It found a command that failed as written and missing file details, now fixed. It also found that both Westmoreland County sites refuse AI tools, so that county is marked blocked. `tools/score_batch.py` now replaces a batch's rows when run again.

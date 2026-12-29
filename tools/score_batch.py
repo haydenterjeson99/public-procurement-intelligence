@@ -1,4 +1,4 @@
-"""Score one research batch and append its rows to eval/scorecard.csv.
+"""Score one research batch and write its rows to eval/scorecard.csv (a rerun replaces them).
 
 Reads, in eval/runs/<batch>/:
 - <slug>/searches.jsonl, <slug>/sources.jsonl   (discovery, written through tools/fetch.py)
@@ -95,6 +95,16 @@ def fact_rows(run):
     return out
 
 
+def save(path, batch, rows):
+    """Write this batch's rows, in place of any it already has, so scoring twice does not count it twice."""
+    with open(path, newline="") as f:
+        kept = [r for r in csv.DictReader(f) if r["batch"] != batch]
+    with open(path, "w", newline="") as f:
+        w = csv.DictWriter(f, COLS)
+        w.writeheader()
+        w.writerows(kept + rows)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("run")
@@ -130,8 +140,7 @@ def main():
     w.writeheader()
     w.writerows(rows)
     if not a.dry_run:
-        with open(os.path.join(ROOT, "eval", "scorecard.csv"), "a", newline="") as f:
-            csv.DictWriter(f, COLS).writerows(rows)
+        save(os.path.join(ROOT, "eval", "scorecard.csv"), batch, rows)
 
 
 if __name__ == "__main__":

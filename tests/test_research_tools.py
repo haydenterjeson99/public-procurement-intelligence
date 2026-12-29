@@ -82,6 +82,16 @@ class TestScoreBatch(unittest.TestCase):
         self.assertEqual(fetch.true_ext(".html", b"II*\x00scan"), ".tif")
         self.assertEqual(fetch.true_ext(".html", b"<html>agenda"), ".html")
 
+    def test_scoring_twice_replaces_the_batch_rows(self):
+        path = os.path.join(tempfile.mkdtemp(), "scorecard.csv")
+        with open(path, "w") as f:
+            f.write(",".join(score_batch.COLS) + "\n")
+        old, new = {"batch": "b1", "role": "check"}, {"batch": "b2", "role": "check"}
+        for batch, row in (("b1", old), ("b2", new), ("b2", new)):
+            score_batch.save(path, batch, [row])
+        with open(path) as f:
+            self.assertEqual([l.split(",")[1] for l in f.read().splitlines()], ["batch", "b1", "b2"])
+
     def test_fetch_before_robots_is_a_rule_break(self):
         run = tempfile.mkdtemp()
         os.makedirs(os.path.join(run, "c"))

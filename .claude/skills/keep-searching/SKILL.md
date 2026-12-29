@@ -10,8 +10,8 @@ Hayden runs this to move the research forward without explaining the project aga
 
 What he typed after the command: `$ARGUMENTS`
 
-- Nothing: finish whatever is half done, then run one new batch.
-- A number: that many new batches, one after another, each published before the next starts.
+- Nothing: finish whatever is half done, then run one new batch, publish it, report and stop. That stop is the review `CLAUDE.md` asks for.
+- A number: that many new batches, one after another, each published before the next starts. By giving a number he agrees to review them together at the end.
 - Place names: the next batch is those places.
 - "status": do steps 1 and 2, report, and stop.
 
@@ -42,26 +42,34 @@ Tell Hayden in two or three sentences what was done last, what you are doing now
 
 ## 3. Research
 
-Follow `docs/research-loop.md`. For a new batch:
+Follow `docs/research-loop.md`; where the two differ, use this file. For a new batch, with `RUN` standing for `eval/runs/<today>-batch<N>`:
 
-1. Read each site's rules: `.venv/bin/python tools/fetch.py robots <site>`. Record a refusal in the queue as `blocked` and take the next place.
-2. Make `eval/runs/<date>-batch<N>/` and copy `BRIEF.md` from the last batch, changing the batch number and vendor list. Add that batch's raw text to `.gitignore` as earlier batches do.
-3. Start one Discovery agent per place, in parallel, model `sonnet`, with the brief, `prompts/discovery.md`, the place and its lead from `registry/leads.csv`. A search result is a pointer: the record itself has to be found. If an agenda packet includes an order form or quote, the agent names its page, because that is where the products and prices are (batch 8 first recorded aerial photos as a software license by reading only the agenda).
-4. Start one Extraction agent, model `sonnet`, with `prompts/baseline.md`, over the documents listed in `docs.csv`.
-5. Start one Check agent, model `opus`, with `prompts/check.md`. It must be a separate agent from the one that extracted. Batch 8 skipped this and had to be checked again.
+1. Make `RUN/` and `RUN/BRIEF.md`, copied from the last batch's brief with every batch number and dated path changed. Add local companies to its vendor list if a lead names one. Add `RUN/**/raw/*.txt` to `.gitignore`, as earlier batches do.
+2. Find each place's official site with a web search, then read its rules. The answer is the printed word ALLOWED or BLOCKED:
+
+   ```bash
+   .venv/bin/python tools/fetch.py robots <site> --run RUN/access/<site-name>
+   ```
+
+   If BLOCKED, set the place to `blocked` in the queue with the date and the reason, add a blocked coverage row, and take the next place.
+3. Start one Discovery agent per place, in parallel, model `sonnet`. Give each the brief, `prompts/discovery.md`, its own folder `RUN/<place>/`, and its lead from `registry/leads.csv`. Some county names exist in several states: always name the state. A search result is a pointer: the record itself has to be found. If an agenda packet includes an order form or quote, the agent names its page, because that is where the products and prices are (batch 8 first recorded aerial photos as a software license by reading only the agenda).
+4. List the useful documents in `RUN/docs.csv` (`doc_id,jurisdiction,path,extra_terms,note`; ids like `B9-01`; the path is the saved text file). Cut them down with `.venv/bin/python tools/excerpt.py --batch RUN`.
+5. Start one Extraction agent, model `sonnet`, with `prompts/baseline.md` and `prompts/contracts.md`. It writes `RUN/extracted.json`.
+6. Start one Check agent, model `opus`, with `prompts/check.md`. It writes `RUN/checked.json`, and the verdict of an unchanged fact starts with "supported". It must be a separate agent from the one that extracted. Batch 8 skipped this and had to be checked again.
+7. Write `RUN/meta.json` in the shape of the last batch's: names, models, tokens and minutes from the agents' reports, facts loaded and new purchases. Scoring reads it.
 
 If an agent stops early, use what it saved in its run folder and send a new one for the rest.
 
 ## 4. Record
 
-1. Register the sources and excerpts (`register.py` in the last batch folder shows how), then write accepted facts to `data/verified/`, each with its quote.
+1. Register the sources and excerpts (copy `register.py` from `eval/runs/2026-12-23-batch8/` into `RUN/` and replace its list of sources: it holds that batch's own), then write accepted facts to `data/verified/`, each with its quote.
 2. Keep estimates, budget lines, ceilings, contract amounts and payments apart. Never infer a payment from an award.
 3. Add a coverage row for every place searched, including those with nothing found. Update `registry/leads.csv` and `registry/queue.csv`. Set searched places to `done` and add good new places.
 4. Ask the Check agent to compare your draft records with the documents, including notes and titles. Fix what it finds.
 
 ## 5. Write it up
 
-- `tools/score_batch.py` for the scorecard, then `eval/results/<batch>.md`.
+- `.venv/bin/python tools/score_batch.py RUN` for the scorecard (safe to rerun), then `eval/results/<batch>.md`.
 - One process change for the next batch in `prompts/CHANGELOG.md`, with the number it should move. If an extraction or check prompt changed, rerun the 15-document set (`eval/README.md`).
 - A dated entry in `docs/run-log.md` and draft notes in `docs/journal-notes.md`. The README journal is Hayden's: leave it alone.
 - README totals and coverage, and `docs/region-plan.md` if a stage moved.

@@ -55,9 +55,9 @@ Bucks County,pa,3,First Pennsylvania counties,allowed (2026-12-23),done,2026-12-
 Chester County,pa,3,First Pennsylvania counties,allowed (2026-12-23),done,2026-12-23-batch8
 Lancaster County,pa,3,First Pennsylvania counties,allowed (2026-12-23),done,2026-12-23-batch8
 Montgomery County,pa,3,First Pennsylvania counties,refuses AI tools (2026-12-23),blocked,
-Westmoreland County,pa,1,Lead L-070: a search result gives $553264.80 approved October 22 2026,not checked,queued,
-Adams County,pa,1,Lead L-069: a search result gives $61535 a year from December 10 2025,not checked,queued,
-Greene County,pa,1,Lead L-073: a third-party report gives $83769.90 a year,not checked,queued,
+Westmoreland County,pa,1,Lead L-070: a search result gives $553264.80 approved October 22 2026,both county sites refuse AI tools (2026-12-29),blocked,
+Adams County,pa,1,Lead L-069: a search result gives $61535 a year from December 10 2025,allowed (2026-12-29),queued,
+Greene County,pa,1,Lead L-073: a third-party report gives $83769.90 a year,allowed (2026-12-29),queued,
 Carbon County,pa,1,Lead L-071: a search result describes a six-year EagleView approval in September 2023,not checked,queued,
 Blair County,pa,1,Lead L-072: search results show Pictometry in work sessions of 2018 and 2020,not checked,queued,
 Elk County,pa,1,Lead L-074: a third-party report gives $2500 a year,not checked,queued,
