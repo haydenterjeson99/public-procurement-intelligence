@@ -1,0 +1,68 @@
+# Hudson County, New Jersey: Nearmap photos bought through resellers under state contracts.
+# Batch 10 of the research loop (eval/runs/2026-12-29-batch10).
+checked: 2026-12-29
+
+projects:
+  - id: hud-nearmap
+    title: "Hudson County Nearmap subscription, 2021 to 2026"
+    buyer: org-hudson-county-nj
+    product_category: orthoimagery
+    product_description: "Nearmap aerial photos, listed on agendas in 2021 to 2024 and 2026"
+    notes: "The county buys through resellers: SHI in 2021 and Dell in 2022, 2023, 2024 and 2026. A recorded vote was found for 2026 only. The 2025 renewal, payments and any purchase before 2021 were not found (lead L-080)."
+    events:
+      - id: hud-nearmap/planned-2021
+        stage: planned
+        date: 2021-03-25
+        amount: 22660
+        amount_type: estimate
+        parties: {buyer: org-hudson-county-nj, seller: org-shi, vendor: org-nearmap}
+        notes: "On the agenda for this meeting as part of a state contract purchase. The vote was not found."
+        evidence:
+          - {field: amount, source: S-HUD-001, passage: "Near Map Imagery Parks (Division of Digital Information) ($22,660.00)", original_value: "$22,660.00"}
+          - {field: event_date, source: S-HUD-001, passage: "THURSDAY, MARCH 25, 2021"}
+          - {field: product, source: S-HUD-001, passage: "SHI International"}
+      - id: hud-nearmap/planned-2022
+        stage: planned
+        date: 2022-04-13
+        amount: 23970
+        amount_type: estimate
+        parties: {buyer: org-hudson-county-nj, seller: org-dell-marketing, vendor: org-nearmap}
+        notes: "On the agenda for this meeting as part of a state contract purchase. The vote was not found."
+        evidence:
+          - {field: amount, source: S-HUD-002, passage: "Annual Maintenance (Office of Digital Information) ($23,970.00)", original_value: "$23,970.00"}
+          - {field: event_date, source: S-HUD-002, passage: "WEDNESDAY, APRIL 13, 2022"}
+          - {field: product, source: S-HUD-002, passage: "Dell Marketing Near Map Imagery"}
+      - id: hud-nearmap/planned-2023
+        stage: planned
+        date: 2023-04-13
+        amount: 25168
+        amount_type: estimate
+        parties: {buyer: org-hudson-county-nj, seller: org-dell-marketing, vendor: org-nearmap}
+        notes: "On the agenda for this meeting as part of a state contract purchase. The vote was not found."
+        evidence:
+          - {field: amount, source: S-HUD-003, passage: "Imagery ($25,168.00)", original_value: "$25,168.00"}
+          - {field: event_date, source: S-HUD-003, passage: "THURSDAY, APRIL 13, 2023"}
+          - {field: product, source: S-HUD-003, passage: "Contract for Nearmap Business"}
+      - id: hud-nearmap/planned-2024
+        stage: planned
+        date: 2024-04-11
+        amount: 27551.02
+        amount_type: estimate
+        parties: {buyer: org-hudson-county-nj, seller: org-dell-marketing, vendor: org-nearmap}
+        notes: "On the agenda for this meeting as part of a state contract purchase. The vote was not found."
+        evidence:
+          - {field: amount, source: S-HUD-004, passage: "Software Contract Business ($27,551.02)", original_value: "$27,551.02"}
+          - {field: event_date, source: S-HUD-004, passage: "THURSDAY, APRIL 11, 2024"}
+          - {field: product, source: S-HUD-004, passage: "Near Map Imagery Planning &"}
+      - id: hud-nearmap/approved-2026
+        stage: approved
+        date: 2026-04-09
+        amount: 31525.42
+        amount_type: contract_amount
+        parties: {buyer: org-hudson-county-nj, seller: org-dell-marketing, vendor: org-nearmap}
+        notes: "Item 9 on the agenda, marked as a consent item. The roll call approved the consent items together and does not name Nearmap."
+        evidence:
+          - {field: amount, source: S-HUD-005, passage: "Pittsburgh, PA Nearmap Subscription Business ($31,525.42)", original_value: "$31,525.42"}
+          - {field: event_date, source: S-HUD-005, passage: "THURSDAY, APRIL 9, 2026"}
+          - {field: product, source: S-HUD-005, passage: "DELL Marketing Annual Renewal"}
+          - {field: stage, source: S-HUD-006, passage: "May I have a motion to approve all the"}

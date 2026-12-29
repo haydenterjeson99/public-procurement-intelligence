@@ -1,0 +1,395 @@
+# B10-15: City of Philadelphia, Pennsylvania, eval/runs/2026-12-29-batch10/philadelphia/raw/c69f77f9ed1cee1e.pdf.txt
+# 382 of 7249 lines kept
+----- [excerpt from line 116] -----
+Total General Fund 868,456 9,922,939 8,888,993 (606,451) 19,073,937
+Water Fund
+Full Funding of Support Staff 1,055,060 1,055,060
+Adjustment to Professional Services / Equipment 1,127,441 (295,642) 831,799
+Total Water Fund 1,055,060       1,127,441       (295,642)         1,886,859
+Aviation Fund
+Full Funding of Support Staff 707,950 707,950
+Adjustment to Professional Services / Equipment 10,194 8,496 18,690
+Total Aviation Fund 707,950          10,194            8,496              726,640
+71-53C (Program Based Budgeting Version)
+CITY OF PHILADELPHIA DEPARTMENTAL SUMMARY
+BUDGET OFFICE INCREASES AND DECREASES
+FISCAL 2026 OPERATING BUDGET ALL FUNDS
+Department
+Office of Innovation and Technology
+SECTION 24
+3
+No.
+04
+Class Class Class Class Other
+Budget Comments 100 200 300/400 500 Classes Total
+(1) (2) (3) (4) (5) (6) (7)
+Grants Revenue Fund
+Change in Recurring/Anticipated Grants
+PGW and PPA Radio Services 414,343 829,368 1,243,711
+Digital Orthographic Aerial Imagery 73,368 73,368
+Public Educational and Government Access Grant 13,664 383,033 396,697
+State Interconnectivity Grant 105,400 105,400
+Innovation Funds 12,390 12,390
+Smart City Initative - Knight Foundation 138,409 138,409
+PHLConnected - Data Engagement Fellow 47,384 47,384
+US Ignite (aka Smart Gigabit Communities) 69,302 69,302
+Verizon Noise Detection System 87,860 87,860
+Serve Philadelphia 179,575 2,594,551 59,281 2,833,407
+Verizon Technology Grant 320,000 320,000
+Decreased Appropriations for Expiring Grants
+Verizon PEG Grant (1,100,000) (1,100,000)
+Adjusted Appropriations for Recurring Grants
+911 Appropriations Realign Funding 15,304,220 15,304,220
+Total Grants Revenue Fund 193,239          3,146,040       888,649          15,304,220     19,532,148
+71-53C (Program Based Budgeting Version)
+CITY OF PHILADELPHIA DEPARTMENTAL SUMMARY
+BUDGET OFFICE INCREASES AND DECREASES
+FISCAL 2026 OPERATING BUDGET ALL FUNDS
+Department
+Office of Innovation and Technology
+SECTION 24
+4
+Increase Increase
+Line Actual Actual Budgeted Estimated Increment Budgeted Proposed (Decrease) (Decrease)
+No. Category Positions Obligations Positions Obligations Run -PPE Positions Budget in Pos. in Requirements
+
+----- [excerpt from line 951] -----
+Object or Provider Actual Original Estimated Proposed
+Code Obligations Appropriation Obligations Budget
+250 ABSO/Sterling 10,000 17,462 10,000
+250 Kimley-Horn & Associates 53,946
+250 MFR 38,000 38,000
+250 Philadelphia City Fund 50,000
+250 Various Vendors 2,189
+Total 250 53,946 10,000 107,651 48,000
+251 11:11 Systems Inc./Sungard Availability Service 113,207 56,000 75,742 75,742
+251 Akkodis 139,992 92,000 92,000
+251 Akkodis/MODIS 86,000 92,000
+251 Cogent Infortech Corporation 135,000 175,000 175,500
+251 Cogent Infortech Corporation 80,000
+251 Deloitte 175,000
+251 Deloitte 135,000
+251 Fund Balance Adjustment (327,462)
+251 Gartner Group Incorporated 686,420 350,000 443,067
+250 Gartner Group Incorporated 40,000
+251 Infojini 82,500
+251 Koryak 96,000
+251 MFR 35,500
+251 Motorola Solutions (Delta Risk LLC) 537,906 590,638 372,731 384,705
+251 P&M Holding Group LLC 17,000
+251 Park Place Technologies 14,025
+251 Philadelphia Mental Health Care Corp 185,640 190,000 27,543
+251 Pictometry International Corp. 37,290 25,000 25,000 25,000
+251 Powerling 5,000 5,000
+251 Powersolv Inc. 116,400 80,000
+251 Powersolv Inc. 50,000
+251 RadGov 63,750
+251 Richard Hicks Consulting 7,800
+251 Rubicon Global, LLC 23,975
+251 SHI 85,000
+251 SmartIMS 50,000
+251 Solustaff 260,000 270,000 270,000 270,000
+251 Solustaff 190,000 190,000 190,000 190,000
+251 Solustaff 190,350 162,000 162,000 162,000
+251 Solustaff 171,000 162,000 162,000 162,000
+251 Solustaff 65,000 65,000 IT Staff Aug - SIEM Engineer
+251 Solustaff 324,000
+251 SS Holdings Group 2,103 20,000 17,182 20,000
+Sub-Total 251 2,732,646 2,422,638 2,359,948 2,185,014
+71-53N (Program Based Budgeting Version)
+Staff Aug -Security Engineer
+Solarwinds Software Specialist
+IT Staff Aug - InfoSec Project Mgr
+Cybersecurity Readiness
+IT Svc. Mngmt.Tool Implementation
+Smart Trash Collection
+Always On VPN - Implem./Consulting
+Comcast Cust Feedback Translations
+
+----- [excerpt from line 1163] -----
+216 Zones/CDW-G/Dell/Insight/EnPointe/SHI/AccelBI 20,000 10,000 10,000
+Total 216 7,317,051 8,383,660 8,615,222 9,546,624
+71-53O (Program Based Budgeting Version)
+SOC RADAR
+LogicGate Gov. Risk & Compl. Tool 
+Atlassian Confluence Licenses
+Lithnet Access Manager
+Data Center Infrastructure Mgmt
+Password Manager Solution
+PagerDuty Licenses
+Various Infrast., database, sec. SW
+Elastic Site Search Pro Lic. Renewal
+Various IT Software
+TeamDynamix Lic. (SysAid Replace.)
+Terraform Enterprise
+Globalscape FTP Licensing
+MuleSoft iPass Licensing
+Rapid7 AppSpider Nexpose/Metasploit
+SmartRecruiters Online Renewal
+Amazon Web Services
+Tridium Software
+Various IT Software
+E-Compose/XPAF Licensing
+Wrike Licensing
+Departmental Adobe Renewals
+Cyclomedia Street View Imagery
+Data Scanning & Governance Pltf.
+Data Loss Prevention Tool
+Web Application Sec. Testing SW
+Precisely USPS Address Verification
+Beyond Trust Remote Support Lic.
+Always On VPN Dyn Prof Configurator
+FormStack Enterprise Licensing
+SysAid Cloud Services
+service  provided. Include, if
+applicable, unit cost of service.
+MS O365, MFA & Related Licenses
+Various Database Software Requests
+Various IT Software
+Fund
+General
+Describe purpose or scope of
+Office of Innovation and Technology
+CITY OF PHILADELPHIA SUPPORTING DETAIL:
+BUDGET OFFICE CLASSES OTHER THAN
+FISCAL 2026 OPERATING BUDGET 250s AND 290, BY PROGRAM
+Enterprise Services and Digital Solutions
+Department Program
+Mainframe Web Based Courses
+Abnormal Security Software
+Mainframe TSO Editor
+
+----- [excerpt from line 1503] -----
+Other Governments
+Contributions, Indemnities and Taxes
+Payments to Other Funds
+Advances and Misc. Payments
+Total
+Summary by Funding Source
+Category
+(2)
+Federal
+State
+Equipment
+  Class 187 - Worker's Comp. - Disability
+  Class 188 - Worker's Comp. - Medical
+  Class 189 - Medicare Tax
+  Class 190 - Pension Obligation Bonds
+  Class 191 - Pension Contributions
+  Class 192 - FICA
+  Class 193 - Health / Medical
+  Class 194 - Group Life
+  Class 195 - Group Legal 
+Purchase of Services
+Materials and Supplies
+  Class 186 - Flex Cash Pmts.
+7/1/19 - 7/1/26 Advance
+Grant Objective  
+PGW in exchange for the license of the Digital Oblique Aerial Imagery and the sublicense of imaging software from the City, agrees to contribute to the funding of the City's contract 
+with Pictometry International Corp.
+Summary by Class
+Description
+(2)
+Personal Services
+Employee Benefits - Total
+Funding Sources Grant Title
+Digital Orthographic Aerial Imagery - PGW
+Award Period Type of Grant
+Fund
+Grants Revenue
+CITY OF PHILADELPHIA
+BUDGET OFFICE GRANT INFORMATION SUMMARY
+FISCAL 2026 OPERATING BUDGET WITHIN PROGRAM
+Department Program
+Office of Innovation and Technology Enterprise Services and Digital Solutions
+SECTION 24
+25
+No. No.
+04 11
+No.
+08
+Grant Number Index Code
+Federal G04383 040175
+State
+Other Govt.
+x Local (Non-Govt.)
+Fiscal 2024 Fiscal 2025 Fiscal 2025 Fiscal 2026 Increase
+Class Actual Original Estimated Proposed or
+Obligations Appropriations Obligations Budget (Decrease)
+(1) (3) (4) (5) (6) (7)
+100 a)
+100 b)
+
+----- [excerpt from line 5562] -----
+PWD
+251 22nd Century Technologies 225,000 60,000 225,000
+251 Accenture 48,039 583,373 583,373 97,359
+251 Artech (formerly CDI) 175,500 200,000
+251 Artel, Inc. 600 600 500
+251 Berry Dunn McNeil & Parker, LLC 2,785 6,301
+251 Ciber/Ciber Global 19,250
+251 CIPPlanner Corp 543,676 225,000 225,000 225,000
+251 Cues Granite Net - ELXSI 57,344 100,000 100,000 100,000
+251 Deloitte Consulting (formerly vendor tbd) 149,951 200,000 200,000 200,000
+251 Domino Technologies 200,000 200,000 200,000 200,000
+251 EBA Engineering 90,000 100,000 100,000 100,000
+251 EBA Engineering 135,000 100,000 100,000 100,000
+251 EBA Engineering 115,000 300,000 300,000 300,000
+251 Element 84 Inc. 675,000 900,000 900,000 1,200,000
+251 EMA, Inc. 150,000 400,000 400,000 100,000
+251 Fast Enterprises, LLC. 400,000 400,000
+251 Forerunner, EPSON 10,000 10,000
+251 Information Services Partner 3,459
+251 ISG 21,000 21,000 21,000
+251 Koryak 50,000 50,000
+251 Metasource 22,991 30,000 30,000 30,000
+251 Ohm Systems (formlery Mythics) 8,749 145,600 105,930 145,600
+251 Ohm Systems 122,000 122,000 122,000 151,000
+251 Periscope 74,320 72,000 72,000 72,000
+251 Pictometry 64,000 136,000 136,000 436,000
+251 Plante & Moran 8,636
+251 PowerSolv 200,000 425,000 425,000 225,000
+251 Precision Task Group 34,059 43,111 43,111
+251 Smart IMS 444,000 195,000
+251 SmartIMS 957,000 153,000 444,000 173,200
+251 SmartIMS 65,000
+251 SmartIMS 182,000 153,000 160,000
+251 SmartIMS 250,000
+Subtotal (continued on next page) 4,663,759 4,760,684 4,781,014 5,377,960
+71-53N (Program Based Budgeting Version)
+Department Program
+Office of Innovation and Technology Departmental Services and Solutions
+Water
+Fund
+Description
+(2)
+Plan IT Project Staff Augmentation
+Proj. Svcs. & tie into voiceoverIP (NE)
+CITY OF PHILADELPHIA SUPPORTING DETAIL:
+BUDGET OFFICE PROFESSIONAL SERVICES AND
+FISCAL 2026 OPERATING BUDGET CARE OF INDIVIDUALS, BY PROGRAM
+IT Staff Aug. - .Net Developer
+Professional Services (250-254, 257-259)
+BerryDunn OPAL
+Staff Aug - ERV Project
+MAXIMO/EMA Program Support
+Staff Aug-SQL Dev./Programmer
+Payments for Care of Individuals
+Describe purpose or scope of
+service  provided. Include, if
+applicable, unit cost of service.
+Staff Aug - Prog. Mgr. Compliance
+GIS System Staff Augmentation
+OnePhilly Oracle Licensing
+Digital Aerial Imagery
+Staff Aug - Net Developer
+Water Security Assessment
+Citywide Imaging System
+OnePhilly - ISG - Cloud Hosting
+OPAL Customer Success Package
+Software, Training and Consulting
+E-Procurement Support & Maint.
+Staff Aug - Web Content Editor
+Consulting Services for GIS
+Stormwater Billing Services
+ACIS e - OPAL Migration
+PRISM Support Costs
+Software Dev.-Sewer Assess. Pgrm
+City Scanning Services
+OnePhilly Managed Services
+Cap Prog Int Track Sys (OIT)
+BLS Software and Support
+OPAL Consulting Services
+Staff Aug - Content Manager
+Staff Aug - Microsoft Template Des.
+Staff Aug -  Sharepoint Consultant
+Staff Aug - Call Center Prof Expert
+Staff Aug - Digital Communications
+SECTION 24
+87
+
+----- [excerpt from line 6362] -----
+CITY OF PHILADELPHIA SCHEDULE 300 - 400
+BUDGET OFFICE MATERIALS, SUPPLIES & EQUIPMENT
+FISCAL 2026 OPERATING BUDGET BY PROGRAM
+Department Program
+Office of Innovation and Technology Departmental Services and Solutions
+SECTION 24
+97
+No. No.
+04 13
+No.
+09
+Fiscal 2024 Fiscal 2025 Fiscal 2025 Fiscal 2026 Increase
+Actual Original Estimated Proposed or
+Class Obligations Appropriation Obligations Budget (Decrease)
+(1) (3) (4) (5) (6) (7)
+250s 244,173 513,103 513,103 509,267 (3,836)
+290
+Minor Name of Contractor Fiscal 2024 Fiscal 2025 Fiscal 2025 Fiscal 2026
+Object or Provider Actual Original Estimated Proposed
+Code Obligations Appropriation Obligations Budget
+Aviation
+251 Accenture 13,328 161,861 161,861 27,013
+251 Berry Dunn McNeil & Parker 773
+251 Ciber/Ciber Global 8,250
+251 Periscope 34,700 35,000 35,000 35,000
+251 Pictometry 30,000 30,000 30,000 30,000
+251 Plante & Moran 2,396 40,000 40,000 40,000
+251 Precision Task Force Group 9,449 11,962 11,962
+251 Tata Consulting Services 51,026 70,000 70,000 70,000
+251 Tri-Force/Global Point/OHM/Modis/Xeenius/Allegis 61,439 95,000 95,000 95,000
+251 Tri-Force/OTS/Information Svcs. Partner 29,776 47,904 47,904 38,842
+251 Vendor To Be Determined 11,376 11,376 163,412
+Aviation Subtotal 241,137 503,103 503,103 499,267
+Fleet
+251 Metasource 3,036 10,000 10,000 10,000
+Fleet Subtotal 3,036 10,000 10,000 10,000
+Total Class 251 244,173 513,103 513,103 509,267
+71-53N (Program Based Budgeting Version)
+OPAL Team Resources
+City Scanning Services
+OPAL Other Staff Aug Vendors
+Department Program
+Office of Innovation and Technology Departmental Services and Solutions
+CITY OF PHILADELPHIA SUPPORTING DETAIL:
+BUDGET OFFICE PROFESSIONAL SERVICES AND
+FISCAL 2026 OPERATING BUDGET CARE OF INDIVIDUALS, BY PROGRAM
+applicable, unit cost of service.
+Fund
+Aviation
+Professional Services (250-254, 257-259)
+Payments for Care of Individuals
+Describe purpose or scope of
+service  provided. Include, if
+Description
+(2)
+OPAL Consulting Services
+OnePhilly-Managed Svcs/App Mgmt
+OnePhilly Team Resources
+Digital Aerial Imagery
+E-Procurement
+OnePhilly Managed Svcs/App Mngmt.
+OPAL Cust. Suc. & Workday Training
+OPAL - Plan & Solution Architect
+Staff Aug - Senior Systems Analyst
+SECTION 24
+98
+No. No.
+04 13
+No.
+09
+Minor Name of Contractor Fiscal 2024 Fiscal 2025 Fiscal 2025 Fiscal 2026
+Object or Provider Actual Original Estimated Proposed
+Code Obligations Appropriation Obligations Budget
+Aviation
+216 CDW-G/Dell/Insight/EnPointe/SHI 8,254 8,254
+216 Mythics 26,574 26,574 26,574
+216 Precision Task Group 41,983 45,051 45,051 72,867
+216 SHI/Vertex 8,295 20,000 20,000 20,000
+216 Vendor to be Determined 10,992 10,992 2,880
+Total - 216 50,278 110,871 110,871 122,321
+MAINTENANCE & SUPPORT
+Fleet
+266 Trapeze Software Group, Inc 14,095 14,000 14,000 14,000 Asset Management System
+Fleet Subtotal 14,095 14,000 14,000 14,000

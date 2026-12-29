@@ -1,0 +1,61 @@
+# B10-19: Hudson County, New Jersey, eval/runs/2026-12-29-batch10/hudson/raw/04fa17a2843981ba.pdf.txt
+# 55 of 300 lines kept
+----- [nearest meeting header above, line 49] -----
+REGULAR AGENDA: WEDNESDAY, APRIL 13, 2022 PAGE - 2
+
+----- [excerpt from line 51] -----
+to Program Years PY 2015, PY 2016 and PY 2021 Acton Plans to the U.S. Department of
+Housing and Urban Development.
+*9. Health and Human Services - Resolution for authorization to amend Resolution No. 285-5-
+2021 and to approve the award of additional funds via Addition No. 1 to the Non-Fair and
+Open Contract between Care Plus Medical Services and Meadowview Psychiatric Hospital
+for Non-Emergency Patient Medical Transportation - $5,000.00.
+*10. Prosecutor’s Office - Resolution approving payment to PowerDMS, Inc. for renewal of the
+PowerDMS software subscription on behalf of the Prosecutor’s Office - April 26, 2022
+through April 25, 2023 - $10,318.31. 
+*11. Law - Resolution approving payment to Keszl Technologies, LLC for server set-up and
+configuration of internal apps conversion from Microsoft Access Database to MySQL on
+behalf of the Hudson County Adjuster - $5,850.00.
+*12. County Administrator - Resolution awarding Extraordinary Unspecifiable Non-Fair and
+Open Services Contract to Mercury “Public Relations Services for the Frank J. Guarini
+Justice Complex” - April 1, 2022 to March 31, 2023 - $78,000.00.
+*13. Roads and Public Property - Resolution authorizing payment to Auto Clear Security
+Inspection Systems for the purchase of one (1) X-Ray Scanner and Metal Detector on behalf
+of the Department of Roads and Public Property for the Prosecutor’s Office newly renovated
+space at Meadowview - $21,575.00.
+*14. Corrections - Resolution approving a Non-Fair and Open Extraordinary Unspecifiable
+Services Contract with Fowler Equipment Company, Inc. for the maintenance and repair of
+washing machines and dryers at the Hudson County Correctional Center and Rehabilitation
+Center - March 25, 2022 to March 24, 2023 - $35,000.00.
+*15. Purchasing - Approve Purchasing Agent’s award, purchases made under State Contracts:
+VENDOR COMMODITY AMOUNT DEPT
+a) Dell Marketing Near Map Imagery $   53,970.00 Planning
+Pittsburg, PA Annual Maintenance
+(Office of Digital
+Information)
+($23,970.00)
+Computer Equipment Various
+and Supplies
+($30,000.00)
+b) National Fuel Oil Fuel Oil #2 $   20,000.00 Roads &
+Newark, NJ Public
+Property
+c) Pitney Bowes, Inc. Mailroom Equipment $   25,000.00 Various
+Chesapeake, VA and Supplies
+d) *W-Rachles Micheles Gasoline $ 100,000.00 Parks
+ Oil Co. ($60,000.00)
+Clifton, NJ (Parks)
+Gasoline Roads &
+($40,000.00) Public
+(Meadowview) Property
+e) ***SHI International VX Server Maintenance $   27,453.89 Finance
+Somerset, NJ (MIS) & Admin.
+(EMC Corp State Contract)
+REGULAR AGENDA: WEDNESDAY, APRIL 13, 2022 PAGE - 3
+f) Tilcon Asphalt $     5,000.00 Roads &
+Parsippany, NJ Public
+Property
+g) Verizon Wireless Cellular Service $   50,000.00 Various
+Wallingford, CT
+h) Xerox Corp. Copier Maintenance $ 100,000.00 Various
+St. Petersburg, FL Repairs Parts &

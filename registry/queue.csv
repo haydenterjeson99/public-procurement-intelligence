@@ -18,7 +18,7 @@ Oneida County,ny,2,No imagery agreement in Open Book; look for direct purchases,
 Broome County,ny,3,No imagery agreement in Open Book,allowed,done,2026-12-21-batch3
 Westchester County,ny,4,No imagery agreement in Open Book,robots.txt disallows ClaudeBot,blocked,
 Suffolk County,ny,4,No imagery agreement in Open Book,robots.txt disallows ClaudeBot and anthropic-ai,blocked,
-Onondaga County,ny,4,No imagery agreement in Open Book,unreachable from this Mac (old TLS in Python); retry with a newer Python,queued,
+Onondaga County,ny,4,No imagery agreement in Open Book,allowed (2026-12-29),queued,
 Orange County,ny,4,No imagery agreement in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
 Tompkins County,ny,4,No imagery agreement in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
 Steuben County,ny,3,No imagery agreement in Open Book; look for direct purchases and small ITS upgrades,allowed,done,2026-12-21-batch3
@@ -61,21 +61,21 @@ Greene County,pa,1,Lead L-073: a third-party report gives $83769.90 a year,allow
 Carbon County,pa,1,Lead L-071: a search result describes a six-year EagleView approval in September 2023,allowed (2026-12-29),done,2026-12-29-batch9
 Blair County,pa,1,Lead L-072: search results show Pictometry in work sessions of 2018 and 2020,allowed (2026-12-29),done,2026-12-29-batch9
 Elk County,pa,1,Lead L-074: a third-party report gives $2500 a year,allowed (2026-12-29),done,2026-12-29-batch9
-Perry County,pa,2,Ran an aerial photography RFP in 2024 (docs/region-plan.md),not checked,queued,
-Berks County,pa,2,Member of the 2017 shared Pictometry flight (lead L-066),not checked,queued,
-Delaware County,pa,2,Member of the 2017 shared Pictometry flight (lead L-066),not checked,queued,
-Philadelphia County,pa,2,Member of the 2017 shared Pictometry flight (lead L-066),not checked,queued,
-Mercer County,nj,4,New Jersey county not yet searched,not checked,queued,
-Middlesex County,nj,4,New Jersey county not yet searched,not checked,queued,
-Somerset County,nj,4,New Jersey county not yet searched,not checked,queued,
-Morris County,nj,4,New Jersey county not yet searched,not checked,queued,
-Union County,nj,4,New Jersey county not yet searched,not checked,queued,
-Hudson County,nj,4,New Jersey county not yet searched,not checked,queued,
-Passaic County,nj,4,New Jersey county not yet searched,not checked,queued,
-Atlantic County,nj,4,New Jersey county not yet searched,not checked,queued,
-Salem County,nj,4,New Jersey county not yet searched,not checked,queued,
-Warren County,nj,4,New Jersey county not yet searched,not checked,queued,
-Fulton County,ny,4,No imagery agreement in Open Book,unreachable from this Mac (old TLS in Python); retry with a newer Python,queued,
+Perry County,pa,2,Ran an aerial photography RFP in 2024 (docs/region-plan.md),allowed (2026-12-29),done,2026-12-29-batch10
+Berks County,pa,2,Member of the 2017 shared Pictometry flight (lead L-066),allowed (2026-12-29),done,2026-12-29-batch10
+Delaware County,pa,2,Member of the 2017 shared Pictometry flight (lead L-066),allowed (2026-12-29),done,2026-12-29-batch10
+Philadelphia County,pa,2,Member of the 2017 shared Pictometry flight (lead L-066),allowed (2026-12-29),done,2026-12-29-batch10
+Mercer County,nj,4,New Jersey county not yet searched,refuses the request (403; 2026-12-29),blocked,
+Middlesex County,nj,4,New Jersey county not yet searched,refuses the request (403; 2026-12-29),blocked,
+Somerset County,nj,4,New Jersey county not yet searched,refuses the request (403; 2026-12-29),blocked,
+Morris County,nj,4,New Jersey county not yet searched,refuses the request (403; 2026-12-29),blocked,
+Union County,nj,4,New Jersey county not yet searched,allowed (ucnj.org; 2026-12-29),queued,
+Hudson County,nj,4,New Jersey county not yet searched,allowed (2026-12-29),done,2026-12-29-batch10
+Passaic County,nj,4,New Jersey county not yet searched,refuses the request (403; 2026-12-29),blocked,
+Atlantic County,nj,4,New Jersey county not yet searched,www.atlanticcountynj.gov refuses the request (403); the older www.atlantic-county.org is allowed and not read (2026-12-29),blocked,
+Salem County,nj,4,New Jersey county not yet searched,refuses AI tools (2026-12-29),blocked,
+Warren County,nj,4,New Jersey county not yet searched,refuses the request (403; 2026-12-29),blocked,
+Fulton County,ny,4,No imagery agreement in Open Book,allowed (2026-12-29),queued,
 Cayuga County,ny,9,No imagery agreement over $25000 in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
 Chenango County,ny,9,No imagery agreement over $25000 in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,
 Columbia County,ny,9,No imagery agreement over $25000 in Open Book,refuses AI tools (registry/county-sites.csv; 2026-12-21),blocked,

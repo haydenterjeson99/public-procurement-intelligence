@@ -1,0 +1,138 @@
+# B10-05: Perry County, Pennsylvania, eval/runs/2026-12-29-batch10/perry/raw/c7f5657d0ca0b03d.pdf.txt
+# 135 of 4712 lines kept
+----- [excerpt from line 858] -----
+implementation during 2026. 
+ 
+Elected Auditors 
+The (three) Elected Auditors are elected every four years and play a valuable role in helping to 
+monitor and maintain the integrity of the ﬁnancial operations in the County. The three county 
+auditors examine the records and accounts of the county oﬃces (focusing on Rox Oﬃce 
+custodial accounts), Magisterial District Courts, and tax collectors to verify the receipt and 
+dispersal of monies.  The following is a summary of the Elected Auditors’ budget for 2026 and 
+comparative ﬁnancial information for several years: 
+ 
+ 2024 BUDGET 2024 ACTUAL 2025 BUDGET 2026 BUDGET 
+EXPENDITURES     
+Personnel $55,584 $53,508 $55,945 $53,901 
+Oﬃce & Administration 1,795 1,525 2,025 5,005 
+Professional Services 750 702 750 4,915 
+ 58,129 55,735 58,720 63,821 
+     
+NET SURPLUS (DEFICIT) $(58,129) $(55,735) $(58,720) $(63,821) 
+ 
+Tax Assessment 
+The Tax Assessment department is responsible for generating and maintaining real estate and 
+occupational assessments. They assess newly-built structures and additions, react to 
+catastrophic losses such as ﬁres, ﬂoods, and tornadoes for assessment adjustment, and 
+periodically reassesses the value of all taxable real property. They also work with local tax 
+collectors and school districts relative to property records management, and maintain property 
+record cards and aerial maps of the County. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+- This section intentionally left blank -  
+PERRY COUNTY 
+2026 BUDGET PACKAGE 
+ 
+ 
+ 18 
+The following is a summary of the Tax Assessment department’s budget for 2026 and 
+comparative ﬁnancial information for several years, as well as some context points for the 2026 
+budget proposed and/or relation to prior years’ information: 
+ 
+ 2024 BUDGET 2024 ACTUAL 2025 BUDGET 2026 BUDGET 
+REVENUES     
+Charges for Services $127,400 $146,482 $128,400 $157,733 
+ 127,400 146,482 128,400 157,733 
+EXPENDITURES     
+Personnel 639,344 595,318 763,890 659,587 
+Oﬃce & Administration 16,950 17,585 19,950 36,550 
+Professional Services 103,300 98,548 306,000 155,851 
+Capital 683,000 878,866 1,102,962 - 
+ 1,442,594 1,590,317 2,192,802 383,632 
+     
+NET SURPLUS (DEFICIT) $(1,315,194) $(1,443,835) $(2,064,402) $(694,255) 
+ 
+o Capital spending over the past several years was related to County-wide reassessment 
+(completed in 2025) for consultant services, aerial imaging, and all related software 
+licenses and related equipment. 
+ 
+Tax Collection 
+The County’s Treasurer’s Oﬃce is responsible for working closely with the Elected Township and 
+Borough Tax Collectors on current year municipal and County real estate and per capita taxes.  
+The Tax Collectors (currently 25 covering 30 municipalities) are “employees” of the County only 
+relative to compensation (per Resolution) for taxes collected, and therefore general personnel 
+costs within the County’s budgets.  The following is a summary of the Tax Collection budget for 
+2026 and comparative ﬁnancial information for several years: 
+ 
+ 2024 BUDGET 2024 ACTUAL 2025 BUDGET 2026 BUDGET 
+REVENUES     
+Charges for Services $- $- $9,500 $8,500 
+ - - 9,500 8,500 
+EXPENDITURES     
+Personnel 118,500 110,776 139,000 141,445 
+Oﬃce & Administration 9,800 10,290 16,050 22,350 
+ 128,300 121,066 155,050 163,795 
+     
+NET SURPLUS (DEFICIT) $(128,300) $(121,066) $(145,550) $(155,295) 
+ 
+  
+PERRY COUNTY 
+2026 BUDGET PACKAGE 
+ 
+
+----- [excerpt from line 2076] -----
+Budget Worksheet Report 
+General Fund – Individual Departmental Budgets 
+Tax Assessment 
+Budget Year 2026 
+ 
+ 44 
+(Continued) 
+ 
+ACCOUNT NUMBER DESCRIPTION 
+2023 
+BUDGET 
+2023 
+ACTUAL 
+2024 
+BUDGET 
+2024 
+ACTUAL 
+2025 
+BUDGET 
+2026 
+BUDGET 
+        
+01.4106.375.00.00.413600 SERV:MAINT&REP/VEH/ASSESS 1,000 425 1,000 117 1,000 1,000 
+01.4106.377.00.00.413600 SERV:CONTRACT/ASSESS 39,000 64,974 40,000 46,094 40,000 27,600 
+01.4106.377.01.00.413600 SERV:CONTRACT/EVALUATOR 24,000 24,696 27,200 27,166 66,000 50,450 
+01.4106.377.02.00.413600 SERV:CONTRACT/PICTOMETRY 75,404 1,100 1,100 - 11,700 1,100 
+01.4106.377.04.00.413600 SERV:CONTRACT/FLIGHT - - - - 53,300 52,446 
+01.4106.415.00.00.413600 SERV:OTHER/ASSESS 1,002,500 1,716 28,000 17,451 128,000 - 
+01.4106.750.00.00.413600 CAP PURCH:EQPT/ASSESS - 4,929 2,000 - 2,000 - 
+01.4106.750.01.00.413600 CAP PURCH: REASSESSMENT - - 681,000 878,866 1,100,962 - 
+        
+ TOTAL EXPENDITURES 1,790,564 692,904 1,442,594 1,590,317 2,192,802 851,988 
+        
+ NET SURPLUS (DEFICIT) $(1,646,664) $(561,174) $(1,315,194) $(1,443,835) $(2,064,402) $(694,255) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+- This section intentionally left blank - 
+ 
+Budget Worksheet Report 
+General Fund – Individual Departmental Budgets 
+Tax Collection 
+Budget Year 2026 
+ 
+ 45

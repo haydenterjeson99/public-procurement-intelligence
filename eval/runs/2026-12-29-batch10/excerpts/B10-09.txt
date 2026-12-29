@@ -1,0 +1,160 @@
+# B10-09: City of Philadelphia, Pennsylvania, eval/runs/2026-12-29-batch10/philadelphia/raw/298a4026dbced0cb.csv
+# 153 of 1672 lines kept
+----- [excerpt from line 269] -----
+1520557,152055703,DIVISION OF TECHNOLOGY,"Facsimile Commun. Ind. Inc, dba Atlantic, Tomorrow's Office",Computer and Information Svcs,Project Mgmt. Support,6/1/2017,5/31/2018,150,120200.00,0.00,"Decisive Business Systems Acquisition, LLC",01,ADVERTISED,For Profit
+1320598,132059803,DIVISION OF TECHNOLOGY,"Fairfax Imaging, Inc.",Computer and Information Svcs,New Cashiering System,1/1/2017,12/31/2017,0,150855.00,150855.00,"Fairfax Imaging, Inc.",01,ADVERTISED,For Profit
+1720800,1720800,DIVISION OF TECHNOLOGY,Gartner Inc.,Computer and Information Svcs,Research and Advisory Svc,6/1/2017,5/31/2018,150,169300.00,0.00,Gartner Inc.,01,ADVERTISED,For Profit
+1620162,162016201,DIVISION OF TECHNOLOGY,"Information Consulting Services of Delaware Valley, Inc",Computer and Information Svcs,Basis2 Water Billing Mgmt,10/25/2016,10/24/2017,0,584000.00,400000.00,"Information Consulting Services of Delaware Valley, Inc",01,ADVERTISED,For Profit
+1620162,162016202,DIVISION OF TECHNOLOGY,"Information Consulting Services of Delaware Valley, Inc",Computer and Information Svcs,Basis2 Water Billing Mgmt,10/25/2017,10/24/2018,296,584000.00,208778.00,"Information Consulting Services of Delaware Valley, Inc",01,ADVERTISED,For Profit
+1420291,142029104,DIVISION OF TECHNOLOGY,"Information Services Partner, Inc.",Computer and Information Svcs,Basis2 Prog & Consulting,7/1/2017,11/30/2017,0,120487.50,0.00,"Information Services Partner, Inc.",01,ADVERTISED,For Profit
+1420384,142038405,DIVISION OF TECHNOLOGY,"Information Services Partner, Inc.",Computer and Information Svcs,ACIS/eContract Maintenanc,1/1/2017,12/31/2017,0,250000.00,56650.00,"Information Services Partner, Inc.",01,ADVERTISED,For Profit
+1720621,1720621,DIVISION OF TECHNOLOGY,"Information Services Partner, Inc.",Computer and Information Svcs,TIPS Prog & Consulting,2/1/2017,1/31/2018,30,652320.00,326386.00,"Information Services Partner, Inc.",01,ADVERTISED,For Profit
+MPXX18000189,MPXX18000189,DIVISION OF TECHNOLOGY,John Corlies,Miscellaneous Order,OnePhilly Oracle Consultn,7/1/2017,6/30/2018,180,32000.00,1120.00,John Corlies,102,EXEMPT,For Profit
+1520427,152042704,DIVISION OF TECHNOLOGY,"Johnson, Mirmiran & Thompson",Computer and Information Svcs,Replace GPIS-ROWCoordinat,11/17/2016,11/16/2017,0,68083.00,23045.40,"Johnson, Mirmiran & Thompson",01,ADVERTISED,For Profit
+1520427,152042705,DIVISION OF TECHNOLOGY,"Johnson, Mirmiran & Thompson",Computer and Information Svcs,Replace GPIS-ROWCoordinat,11/17/2017,11/16/2018,319,18134.00,0.00,"Johnson, Mirmiran & Thompson",01,ADVERTISED,For Profit
+1620056,162005602,DIVISION OF TECHNOLOGY,LockWorks LLC,Computer and Information Svcs,Lock and Track Maintenanc,4/1/2017,6/30/2018,180,267750.00,100489.50,LockWorks LLC,01,ADVERTISED,For Profit
+1720439,1720439,DIVISION OF TECHNOLOGY,"MetaSource Holdings, LLC",Computer and Information Svcs,City Scanning Services,12/1/2016,11/30/2017,0,370000.00,255785.13,"MetaSource Holdings, LLC",01,ADVERTISED,For Profit
+1720439,172043901,DIVISION OF TECHNOLOGY,"MetaSource Holdings, LLC",Computer and Information Svcs,City Scanning Services,12/1/2017,11/30/2018,333,200000.00,0.00,"MetaSource Holdings, LLC",01,ADVERTISED,For Profit
+1420444,142044403,DIVISION OF TECHNOLOGY,"Michael Anthony Associates, Inc.",Computer and Information Svcs,Pension Staff Augmentatio,5/1/2017,4/30/2018,119,225000.00,84871.50,"Michael Anthony Associates, Inc.",01,ADVERTISED,For Profit
+1720645,1720645,DIVISION OF TECHNOLOGY,"Mission Critical Partners, Inc.",Computer and Information Svcs,911 Mgmt and Consulting,4/1/2017,3/31/2018,89,1250000.00,252253.71,"Mission Critical Partners, Inc.",01,ADVERTISED,For Profit
+1720009,172000901,DIVISION OF TECHNOLOGY,"NTT DATA Services, LLC",Computer and Information Svcs,IT Equip Support/Services,11/1/2016,10/31/2017,0,400000.00,1379.83,Dell Marketing L.P.,01,ADVERTISED,For Profit
+1520494,152049404,DIVISION OF TECHNOLOGY,"Novatti, Inc.",Computer and Information Svcs,basis2 Software Consultin,4/25/2017,4/24/2018,113,200000.00,425522.00,Prophecy Americas Inc,01,ADVERTISED,For Profit
+1520496,152049603,DIVISION OF TECHNOLOGY,"Novatti, Inc.",Computer and Information Svcs,Basis2 Maintenance,3/10/2017,3/9/2018,67,405000.00,405000.00,Prophecy Americas Inc,01,ADVERTISED,For Profit
+1420351,142035104,DIVISION OF TECHNOLOGY,Official Payments Corp.,Computer and Information Svcs,ePay Processing System,12/1/2016,11/30/2017,0,0.00,0.00,Official Payments Corp.,01,ADVERTISED,For Profit
+1420351,142035105,DIVISION OF TECHNOLOGY,Official Payments Corp.,Computer and Information Svcs,ePay Processing System,12/1/2017,5/31/2018,150,0.00,0.00,Official Payments Corp.,01,ADVERTISED,For Profit
+1620026,162002602,DIVISION OF TECHNOLOGY,OnLine Consulting,Computer and Information Svcs,Citywide IT Training,2/1/2017,6/30/2018,180,100000.00,11550.00,OnLine Consulting,01,ADVERTISED,For Profit
+1720267,1720267,DIVISION OF TECHNOLOGY,"POWER Engineers, Inc.",Computer and Information Svcs,Cityworks for Forestry,6/1/2017,5/31/2019,515,716332.00,0.00,"POWER Engineers, Inc.",01,ADVERTISED,For Profit
+1520495,152049502,DIVISION OF TECHNOLOGY,Peripheral Systems Inc.,Computer and Information Svcs,Basis2 Documentation,4/25/2017,4/24/2018,113,67000.00,23129.05,Peripheral Systems Inc.,01,ADVERTISED,For Profit
+1620343,162034301,DIVISION OF TECHNOLOGY,"Periscope Holdings, Inc",Computer and Information Svcs,Procurement System Mod,5/2/2017,5/1/2018,120,233171.00,203191.94,"Periscope Holdings, Inc",01,ADVERTISED,For Profit
+1620423,162042301,DIVISION OF TECHNOLOGY,Pictometry International Corp.,Computer and Information Svcs,Digital Aerial Imagery,3/1/2017,2/28/2018,58,124196.00,41522.00,Pictometry International Corp.,01,ADVERTISED,For Profit
+1820348,1820348,DIVISION OF TECHNOLOGY,PricewaterhouseCoopers Public Sector,General Consultant Services,Smart City Roadmap,10/1/2017,9/30/2018,272,200000.00,0.00,PricewaterhouseCoopers Public Sector,01,ADVERTISED,For Profit
+1420261,142026104,DIVISION OF TECHNOLOGY,Priority Dispatch Corp,Computer and Information Svcs,EMS/911 Call Priorities,8/12/2017,2/11/2018,41,64500.00,0.00,Priority Dispatch Corp,01,ADVERTISED,For Profit
+1520467,152046704,DIVISION OF TECHNOLOGY,"Revenue Solutions, Inc.",Computer and Information Svcs,Tax Delinquency Data,2/2/2017,2/1/2018,31,1533117.00,554916.00,"Revenue Solutions, Inc.",01,ADVERTISED,For Profit
+1620349,1620349,DIVISION OF TECHNOLOGY,Science Applications International Corporation,Computer and Information Svcs,Integrated Jail Mgmt Syst,3/1/2016,2/28/2018,58,6689343.92,2387525.16,Science Applications International Corporation,01,ADVERTISED,For Profit
+1820219,1820219,DIVISION OF TECHNOLOGY,Spider Networks Inc,Computer and Information Svcs,Basis2 SW Consulting,9/5/2017,9/4/2018,246,216000.00,97686.00,Spider Networks Inc,01,ADVERTISED,For Profit
+1520555,152055502,DIVISION OF TECHNOLOGY,Starpoint Solutions LLC,Computer and Information Svcs,basis2 Lead Programmer,6/1/2017,5/31/2018,150,400000.00,114028.00,Starpoint Solutions LLC,01,ADVERTISED,For Profit
+1620093,162009301,DIVISION OF TECHNOLOGY,SunGard Availability Services LP,Computer and Information Svcs,Disaster Recovery Service,1/1/2017,12/31/2017,0,45252.00,64107.00,SunGard Availability Services LP,01,ADVERTISED,For Profit
+MPXX18000115,MPXX18000115,DIVISION OF TECHNOLOGY,The Ken Blanchard Companies,Miscellaneous Order,On-site Training,7/27/2017,6/30/2018,180,28625.00,6040.75,The Ken Blanchard Companies,102,EXEMPT,For Profit
+1720727,1720727,DIVISION OF TECHNOLOGY,Tyler Technologies,Computer and Information Svcs,CAMA Solution,4/17/2017,4/16/2021,1201,7016767.00,0.00,Tyler Technologies,01,ADVERTISED,For Profit
+1420087,142008704,DIVISION OF TECHNOLOGY,UNITARY,Computer and Information Svcs,Plan & Solution Architect,11/1/2016,10/31/2017,0,900000.00,519448.75,UNITARY,01,ADVERTISED,unknown
+1420087,142008705,DIVISION OF TECHNOLOGY,UNITARY,Computer and Information Svcs,Plan & Solution Architect,11/1/2017,4/30/2018,119,0.00,117010.00,UNITARY,01,ADVERTISED,unknown
+1620155,162015502,DIVISION OF TECHNOLOGY,UNITARY,Computer and Information Svcs,IT Staff Augmentation,11/1/2016,10/31/2018,303,7000000.00,5057313.31,UNITARY,01,ADVERTISED,unknown
+1420393,142039303,DIVISION OF TECHNOLOGY,Unisys  Corporation,Computer and Information Svcs,Philly311 CRM Solution,12/27/2016,12/26/2017,0,162152.06,85666.03,Unisys  Corporation,01,ADVERTISED,For Profit
+1620161,162016101,DIVISION OF TECHNOLOGY,Unisys  Corporation,Computer and Information Svcs,PPD Message Switch Replac,6/30/2016,6/29/2018,179,2630257.00,394953.00,Unisys  Corporation,01,ADVERTISED,For Profit
+1320659,132065901,DIVISION OF TECHNOLOGY,West Publishing Corporation  d/b/a West Group,Computer and Information Svcs,Online Legal Services,2/1/2017,12/31/2017,0,0.00,252551.18,West Publishing Corporation  d/b/a West Group,01,ADVERTISED,For Profit
+1420141,142014104,FINANCE,"A V International, Inc.",General Consultant Services,Insurance Brokerage Srvs,7/1/2017,12/31/2017,0,50000.00,50000.00,"A V International, Inc.",01,ADVERTISED,For Profit
+1820103,1820103,FINANCE,"Adelson, Testan, Brundo, Novell, & Jimenez",Legal Services,Legal Services,7/1/2017,6/30/2018,180,750000.00,0.00,"Adelson, Testan, Brundo, Novell, & Jimenez",01,ADVERTISED,For Profit
+1820101,1820101,FINANCE,Ahmad Zaffarese LLC,Legal Services,Legal Services,7/1/2017,6/30/2018,180,750000.00,0.00,Ahmad Zaffarese LLC,01,ADVERTISED,For Profit
+1620193,162019302,FINANCE,"Bennett, Bricklin & Saltzburg LLC",Legal Services,Legal Services,10/1/2017,9/30/2018,272,500000.00,0.00,"Bennett, Bricklin & Saltzburg LLC",01,ADVERTISED,For Profit
+MPXX18000078,MPXX18000078,FINANCE,Bradley & Bradley Associates,Miscellaneous Order,Insurance Brokerage Srvs,7/5/2017,6/30/2018,180,4012.00,4012.00,Bradley & Bradley Associates,102,EXEMPT,For Profit
+MPXX18000087,MPXX18000087,FINANCE,Bradley & Bradley Associates,Miscellaneous Order,Insurance Brokerage Srvs,7/12/2017,6/30/2018,180,1545.00,1545.00,Bradley & Bradley Associates,102,EXEMPT,For Profit
+MPXX18000230,MPXX18000230,FINANCE,Bradley & Bradley Associates,Miscellaneous Order,Insurance Brokerage Srvs,10/5/2017,6/30/2018,180,10241.50,10241.50,Bradley & Bradley Associates,102,EXEMPT,For Profit
+MPXX18000250,MPXX18000250,FINANCE,"Campbell Durrant Beatty Palombo & Miller, PC",Miscellaneous Order,Legal Services,10/31/2017,6/30/2018,180,32000.00,21903.91,"Campbell Durrant Beatty Palombo & Miller, PC",102,EXEMPT,For Profit
+1520055,152005503,FINANCE,"Comp Services, Inc.",General Consultant Services,Employee Disability Prog,7/1/2017,6/30/2018,180,6474000.00,3066027.10,"Comp Services, Inc.",01,ADVERTISED,For Profit
+1420088,142008804,FINANCE,"Conduent State & Local Solutions, Inc.",Computer and Information Svcs,Code Unit Violations Syst,7/1/2017,12/31/2017,0,706250.00,517211.08,"Conduent State & Local Solutions, Inc.",01,ADVERTISED,For Profit
+
+----- [excerpt from line 1153] -----
+1720748,1720748,PARKS & RECREATION,"Platinum Productions, LLC",Performing Artists-Public Art,Performing Artists,6/1/2017,5/31/2018,150,140000.00,0.00,"Platinum Productions, LLC",01,ADVERTISED,For Profit
+1720750,1720750,PARKS & RECREATION,"Platinum Productions, LLC",Performing Artists-Public Art,Performing Artists,6/1/2017,5/31/2018,150,6000.00,0.00,"Platinum Productions, LLC",01,ADVERTISED,For Profit
+1720751,1720751,PARKS & RECREATION,"Platinum Productions, LLC",Performing Artists-Public Art,Performing Artists,6/1/2017,5/31/2018,150,22500.00,0.00,"Platinum Productions, LLC",01,ADVERTISED,For Profit
+1720752,1720752,PARKS & RECREATION,"Platinum Productions, LLC",Performing Artists-Public Art,Performing Artists,6/1/2017,5/31/2018,150,20000.00,0.00,"Platinum Productions, LLC",01,ADVERTISED,For Profit
+1720753,1720753,PARKS & RECREATION,"Platinum Productions, LLC",Performing Artists-Public Art,Performing Artists,6/1/2017,5/31/2018,150,60000.00,0.00,"Platinum Productions, LLC",01,ADVERTISED,For Profit
+1720846,1720846,PARKS & RECREATION,Pyramid Entertainment Group,Performing Artists-Public Art,Performing Artists,6/1/2017,5/31/2018,150,28000.00,0.00,Pyramid Entertainment Group,01,ADVERTISED,For Profit
+1520509,152050902,PARKS & RECREATION,"Quality Penn Products, Inc",General Consultant Services,Production Management,6/1/2017,5/31/2018,150,70000.00,0.00,"Quality Penn Products, Inc",01,ADVERTISED,For Profit
+1520518,152051802,PARKS & RECREATION,SCOTLANDYARD SECURITY SVC,General Consultant Services,Usher/Attendant Services,6/1/2017,5/31/2018,150,50000.00,0.00,SCOTLANDYARD SECURITY SVC,01,ADVERTISED,For Profit
+1820133,1820133,PARKS & RECREATION,SUSAN L SLAWSON & ASSOCIATES,General Consultant Services,Lead Consultant,7/1/2017,6/30/2018,180,100000.00,0.00,SUSAN L SLAWSON & ASSOCIATES,01,ADVERTISED,For Profit
+1720780,1720780,PARKS & RECREATION,Separate Touring Corporation,Performing Artists-Public Art,Performing Artists,6/1/2017,5/31/2018,150,78000.00,0.00,Separate Touring Corporation,01,ADVERTISED,For Profit
+1720724,1720724,PARKS & RECREATION,The Philadelphia Dance Company,General Consultant Services,Performing Artists,6/1/2017,5/31/2018,150,20000.00,0.00,The Philadelphia Dance Company,01,ADVERTISED,Non Profit
+1620446,162044601,PARKS & RECREATION,"Ticketmaster, LLC",General Consultant Services,Ticket Distribution,5/1/2017,4/30/2018,119,0.00,0.00,"Ticketmaster, LLC",01,ADVERTISED,For Profit
+1820338,1820338,PARKS & RECREATION,United States Department of Agriculture,General Consultant Services,Deer Cull,10/1/2017,9/30/2018,272,47999.98,0.00,United States Department of Agriculture,08,EXEMPT,Non Profit
+1720786,1720786,PARKS & RECREATION,Universal Attractions,Performing Artists-Public Art,Performing Artists,6/1/2017,5/31/2018,150,25000.00,0.00,Universal Attractions,01,ADVERTISED,For Profit
+1720830,1720830,PARKS & RECREATION,Universal Attractions,Performing Artists-Public Art,Performing Artists,6/1/2017,5/31/2018,150,45000.00,0.00,Universal Attractions,01,ADVERTISED,For Profit
+1620466,162046601,PARKS & RECREATION,"University of Pennsylvania, Trustees of the",General Consultant Services,Plant Broker Services,6/15/2017,6/14/2018,164,114310.00,0.00,"University of Pennsylvania, Trustees of the",01,ADVERTISED,Non Profit
+1420483,142048303,PARKS & RECREATION,"Whitman, Requardt and Associates, LLP",Architect and Engineer Svcs,Maplewood Mall Project,4/21/2017,4/20/2018,109,31370.00,0.00,"Whitman, Requardt and Associates, LLP",01,ADVERTISED,For Profit
+MPXX18000083,MPXX18000083,PARKS & RECREATION,"`ABF Mud Run, LLC",Miscellaneous Order,Philly Play Event,8/1/2017,6/30/2018,180,29761.00,29761.00,"`ABF Mud Run, LLC",102,EXEMPT,For Profit
+1620274,162027401,PENSION BOARD,Ariel Investments,Investment Advisor-Manager,Diverse Emerging Local Mg,11/3/2016,11/2/2017,0,0.00,0.00,Ariel Investments,01,ADVERTISED,For Profit
+0920940,092094008,PENSION BOARD,"Aronson+Johnson+Ortiz, LP",Investment Advisor-Manager,Large Cap Value,5/31/2017,5/30/2018,149,0.00,0.00,"Aronson+Johnson+Ortiz, LP",01,ADVERTISED,For Profit
+0920626,092062609,PENSION BOARD,"Brandywine Global Investment Management, LLC",Investment Advisor-Manager,Global Fixed Income,1/1/2017,12/31/2017,0,0.00,0.00,"Brandywine Global Investment Management, LLC",01,ADVERTISED,For Profit
+1120369,112036906,PENSION BOARD,Causeway Capital Management LLC,Investment Advisor-Manager,Dev Mkt Non US Equity,6/1/2017,5/31/2018,150,0.00,0.00,Causeway Capital Management LLC,01,ADVERTISED,For Profit
+1620145,162014502,PENSION BOARD,"Cheiron, Inc.",General Consultant Services,Actuarial Services,7/1/2017,6/30/2018,180,350000.00,277087.00,"Cheiron, Inc.",01,ADVERTISED,For Profit
+1720323,172032301,PENSION BOARD,CliftonLarsonAllen LLP,Accounting and Auditing Svcs,Annual Audit,8/9/2017,8/8/2018,219,87500.00,22000.00,CliftonLarsonAllen LLP,01,ADVERTISED,For Profit
+1620038,162003802,PENSION BOARD,"David Knox, M.D.",General Consultant Services,Pension IME Co-Chair,7/1/2017,6/30/2018,180,0.00,0.00,"David Knox, M.D.",01,ADVERTISED,For Profit
+MPXX18000055,MPXX18000055,PENSION BOARD,Eastern Pennsylvania Orthopedic Associates,Miscellaneous Order,Independent Medical Exams,7/1/2017,6/30/2018,180,32000.00,10350.00,Eastern Pennsylvania Orthopedic Associates,01,ADVERTISED,Non Profit
+1220625,122062505,PENSION BOARD,"Fisher Asset Management, LLC, dba Fisher Investments",Investment Advisor-Manager,Small Cap Value Equity Mg,3/1/2017,2/28/2018,58,0.00,0.00,"Fisher Asset Management, LLC, dba Fisher Investments",01,ADVERTISED,For Profit
+1520367,152036702,PENSION BOARD,"Garcia Hamilton & Associates, L.P.",Investment Advisor-Manager,Emerging Fixed Income Mgr,10/9/2016,10/8/2017,0,0.00,0.00,"Garcia Hamilton & Associates, L.P.",01,ADVERTISED,For Profit
+1520367,152036703,PENSION BOARD,"Garcia Hamilton & Associates, L.P.",Investment Advisor-Manager,Emerging Fixed Income Mgr,10/9/2017,10/8/2018,280,0.00,0.00,"Garcia Hamilton & Associates, L.P.",01,ADVERTISED,For Profit
+1120519,112051906,PENSION BOARD,Harvest Fund Advisors LLC,Investment Advisor-Manager,Master Ltd Partner Mgr,5/1/2017,4/30/2018,119,0.00,0.00,Harvest Fund Advisors LLC,01,ADVERTISED,For Profit
+1820334,1820334,PENSION BOARD,"I. G. Investment Management, Ltd.",Investment Advisor-Manager,Small Cap Dev Internat'l,10/1/2017,9/30/2018,272,0.00,0.00,"I. G. Investment Management, Ltd.",01,ADVERTISED,For Profit
+1520080,152008003,PENSION BOARD,"Logan Circle Partners, L.P.",Investment Advisor-Manager,Emerging Fixed Income,9/1/2017,8/31/2018,242,0.00,0.00,"Logan Circle Partners, L.P.",01,ADVERTISED,For Profit
+1520429,152042903,PENSION BOARD,"Logan Circle Partners, L.P.",Investment Advisor-Manager,Emerging Fixed Income Mgr,9/1/2017,8/31/2018,242,0.00,0.00,"Logan Circle Partners, L.P.",01,ADVERTISED,For Profit
+1620040,162004002,PENSION BOARD,Managed Medical Review Organization,General Consultant Services,Pension IME Co-Chair,7/1/2017,6/30/2018,180,40000.00,32835.00,Managed Medical Review Organization,01,ADVERTISED,For Profit
+1620474,162047401,PENSION BOARD,"Marquette Associates, Inc.",Investment Advisor-Manager,Gen'l Investment Consult,5/25/2017,5/24/2018,143,620000.00,0.00,"Marquette Associates, Inc.",01,ADVERTISED,For Profit
+1720551,1720551,PENSION BOARD,"Nationwide Retirement Solutions, Inc",General Consultant Services,Deferred Comp TPA,5/22/2017,5/21/2018,140,290656.00,0.00,"Nationwide Retirement Solutions, Inc",01,ADVERTISED,For Profit
+1620269,162026901,PENSION BOARD,PERCIVAL FINANCIAL PARTNERS LTD,Investment Advisor-Manager,Transition Manager,10/27/2016,10/26/2017,0,0.00,0.00,PERCIVAL FINANCIAL PARTNERS LTD,01,ADVERTISED,unknown
+1620121,162012102,PENSION BOARD,Pension Benefit Information,General Consultant Services,Death Audit Services,7/1/2017,6/30/2018,180,12500.00,4302.00,Pension Benefit Information,01,ADVERTISED,For Profit
+1720545,1720545,PENSION BOARD,RhumbLine Advisers,Investment Advisor-Manager,Passive Index Manager,12/1/2016,11/30/2017,0,0.00,0.00,RhumbLine Advisers,01,ADVERTISED,For Profit
+1720636,1720636,PENSION BOARD,RhumbLine Advisers,Investment Advisor-Manager,Passive Infrastructure Mg,3/1/2017,2/28/2018,58,0.00,0.00,RhumbLine Advisers,01,ADVERTISED,For Profit
+1720755,1720755,PENSION BOARD,"Strategic Global Advisors, LLC",Investment Advisor-Manager,Small Cap Dev Internat'l,5/1/2017,4/30/2018,119,0.00,0.00,"Strategic Global Advisors, LLC",01,ADVERTISED,For Profit
+1620250,162025002,PENSION BOARD,"Strategic Income Management, LLC",Investment Advisor-Manager,Hi Tield Fixed Income Mgr,10/23/2016,10/22/2017,0,0.00,0.00,"Strategic Income Management, LLC",01,ADVERTISED,For Profit
+1620249,162024901,PENSION BOARD,TorreyCove Capital Partners,Investment Advisor-Manager,Illiquid Alternative Inv,10/22/2016,10/21/2017,0,0.00,0.00,TorreyCove Capital Partners,01,ADVERTISED,For Profit
+1620059,162005903,PENSION BOARD,"Weinerman Pain & Wellness, LLC",General Consultant Services,Pension IME Co-Chair,7/1/2017,6/30/2018,180,0.00,1600.00,"Weinerman Pain & Wellness, LLC",01,ADVERTISED,For Profit
+1720669,1720669,PERSONNEL,ABSO,General Consultant Services,Background Checks,3/3/2017,3/2/2018,60,250000.00,110766.61,ABSO,01,ADVERTISED,For Profit
+1620196,162019601,PERSONNEL,"ActiveHealth Management, Inc.",General Consultant Services,Disease Mgmt & Wellness,11/1/2016,10/31/2017,0,450000.00,0.00,"ActiveHealth Management, Inc.",01,ADVERTISED,For Profit
+1620196,162019602,PERSONNEL,"ActiveHealth Management, Inc.",General Consultant Services,Disease Mgmt. & Wellness,11/1/2017,10/31/2018,303,450000.00,0.00,"ActiveHealth Management, Inc.",01,ADVERTISED,For Profit
+1520344,152034402,PERSONNEL,Combined Insurance Company of America,General Consultant Services,Voluntary Critical Insur.,1/1/2017,12/31/2017,0,0.00,0.00,Combined Insurance Company of America,01,ADVERTISED,For Profit
+MPXX18000217,MPXX18000217,PERSONNEL,Diaspora Educational Services,Miscellaneous Order,Substance abuse Prof.,9/25/2017,6/30/2018,180,30000.00,4700.00,Diaspora Educational Services,102,EXEMPT,Non Profit
+MPXX18000071,MPXX18000071,PERSONNEL,IMX Medical Management Services,Miscellaneous Order,Physical/Functional Fitne,7/1/2017,6/30/2018,180,20000.00,12300.00,IMX Medical Management Services,102,EXEMPT,For Profit
+1420335,142033503,PERSONNEL,Independence Blue Cross,General Consultant Services,Medical Insurance TPA Svc,1/1/2017,12/31/2017,0,70000000.00,0.00,Independence Blue Cross,01,ADVERTISED,For Profit
+
+----- [excerpt from line 1289] -----
+1820205,1820205,PLANNING & DEVELOPMENT,United Communities Southeast Philadelphia,Housing & Economic Development,Housing Counseling,8/1/2017,7/31/2018,211,143820.00,0.00,United Communities Southeast Philadelphia,09,EXEMPT,Non Profit
+1820206,1820206,PLANNING & DEVELOPMENT,Urban League of Philadelphia,Housing & Economic Development,Housing Counseling,8/1/2017,7/31/2018,211,186500.00,0.00,Urban League of Philadelphia,09,EXEMPT,Non Profit
+1620475,162047503,PLANNING & DEVELOPMENT,Urban Partners,Housing & Economic Development,Econ Developement Analysi,7/1/2017,6/30/2018,180,10000.00,0.00,Urban Partners,01,ADVERTISED,For Profit
+1720198,172019801,PLANNING & DEVELOPMENT,Utility Emergency Services Fund,Housing & Economic Development,Utility Assistance,7/1/2017,10/31/2017,0,0.00,0.00,Utility Emergency Services Fund,09,EXEMPT,Non Profit
+1820107,1820107,PLANNING & DEVELOPMENT,Utility Emergency Services Fund,Housing & Economic Development,Utility Assistance,7/1/2017,6/30/2018,180,1070000.00,100000.00,Utility Emergency Services Fund,08,EXEMPT,Non Profit
+1620159,162015901,PLANNING & DEVELOPMENT,"Whitman, Requardt and Associates, LLP",Architect and Engineer Svcs,Renewal,10/5/2016,10/4/2017,0,0.00,26923.53,"Whitman, Requardt and Associates, LLP",01,ADVERTISED,For Profit
+1620372,162037201,POLICE,ASPITE INC,General Consultant Services,SALVORS,12/1/2016,11/30/2017,0,0.00,0.00,ASPITE INC,01,ADVERTISED,For Profit
+1720835,1720835,POLICE,"Alutiiq Advanced Security Solutions, LLC",General Consultant Services,Police Supv. Training,6/1/2017,5/31/2018,150,70000.00,0.00,"Alutiiq Advanced Security Solutions, LLC",01,ADVERTISED,For Profit
+1420456,142045603,POLICE,"Bode Cellmark Forensics, Inc.",General Consultant Services,Biological Screening,2/1/2017,1/31/2018,30,650000.00,106761.00,"Bode Cellmark Forensics, Inc.",01,ADVERTISED,For Profit
+1720743,1720743,POLICE,"Brook Crichlow,  LLC",General Consultant Services,Psychological Evaluations,4/19/2017,4/18/2018,107,32001.00,0.00,"Brook Crichlow,  LLC",01,ADVERTISED,For Profit
+MPXX18000239,MPXX18000239,POLICE,Collaborative Testing Services Inc.,Miscellaneous Order,proficiency testing,10/13/2017,6/30/2018,180,18280.00,18280.00,Collaborative Testing Services Inc.,102,EXEMPT,For Profit
+1620367,162036701,POLICE,"Daves Delaware Valley Towing, Inc",General Consultant Services,SALVORS,12/1/2016,11/30/2017,0,0.00,0.00,"Daves Delaware Valley Towing, Inc",01,ADVERTISED,For Profit
+1520111,152011104,POLICE,"Drugscan, Inc.",General Consultant Services,Drug and Alcohol Testing,7/1/2017,6/30/2018,180,600000.00,200070.00,"Drugscan, Inc.",01,ADVERTISED,For Profit
+MPXX18000241,MPXX18000241,POLICE,Forensic Assurance Inc,Miscellaneous Order,proficency testing,10/16/2017,6/30/2018,180,22770.00,22770.00,Forensic Assurance Inc,102,EXEMPT,For Profit
+1620386,162038601,POLICE,Freddie's Auto Parts Inc,General Consultant Services,SALVORS,12/1/2016,11/30/2017,0,0.00,0.00,Freddie's Auto Parts Inc,01,ADVERTISED,For Profit
+1720734,1720734,POLICE,"Harvey G Doppelt, PHD",General Consultant Services,Psychological Evaluations,4/19/2017,4/18/2018,107,32001.00,20375.00,"Harvey G Doppelt, PHD",01,ADVERTISED,For Profit
+1620406,162040601,POLICE,JAMISON'S PHILADELPHIA TOWING,General Consultant Services,SALVORS,12/1/2016,11/30/2017,0,0.00,0.00,JAMISON'S PHILADELPHIA TOWING,01,ADVERTISED,For Profit
+1520513,152051302,POLICE,James J Hall Horseshoeing,General Consultant Services,hosreshoeing services,3/9/2017,3/8/2018,66,33000.00,12745.00,James J Hall Horseshoeing,01,ADVERTISED,For Profit
+1620368,162036801,POLICE,"Jim's Auto Recycling, Inc",General Consultant Services,SALVORS,12/1/2016,11/30/2017,0,0.00,0.00,"Jim's Auto Recycling, Inc",01,ADVERTISED,For Profit
+1620366,162036601,POLICE,Joseph F Parente dba Morton Towing & Recovery,General Consultant Services,SALVORS,12/1/2016,11/30/2017,0,0.00,0.00,Joseph F Parente dba Morton Towing & Recovery,01,ADVERTISED,For Profit
+1620369,162036901,POLICE,K & A Auto Salvage,General Consultant Services,SALVORS,12/1/2016,11/30/2017,0,0.00,0.00,K & A Auto Salvage,01,ADVERTISED,For Profit
+1720733,1720733,POLICE,"Karyn Leslie Scher, Ph.D.",General Consultant Services,Psychological Evaluations,4/19/2017,4/18/2018,107,48000.00,31125.00,"Karyn Leslie Scher, Ph.D.",01,ADVERTISED,For Profit
+1520511,152051102,POLICE,"Keystone Intelligence Network, Inc.",General Consultant Services,Polygraph Testing,3/6/2017,3/5/2018,63,84000.00,84600.00,"Keystone Intelligence Network, Inc.",01,ADVERTISED,For Profit
+1420243,142024303,POLICE,NEC Corporation of America,Computer and Information Svcs,Integra-ID MBIS Renewal,3/31/2017,3/30/2018,88,289873.00,0.00,NEC Corporation of America,01,ADVERTISED,For Profit
+1620070,162007002,POLICE,Omega Laboratories,General Consultant Services,Hair Testing,7/1/2017,6/30/2018,180,35000.00,19362.00,Omega Laboratories,01,ADVERTISED,For Profit
+1620371,162037101,POLICE,"Orthodox Auto Co, Inc",General Consultant Services,SALVORS,12/1/2016,11/30/2017,0,0.00,0.00,"Orthodox Auto Co, Inc",01,ADVERTISED,For Profit
+1620365,162036501,POLICE,Philadelphia Towing & Transport,General Consultant Services,SALVORS,12/1/2016,11/30/2017,0,0.00,0.00,Philadelphia Towing & Transport,01,ADVERTISED,For Profit
+1720837,1720837,POLICE,"QuakertownCVP,LLC",General Consultant Services,Horse Veterinary Services,6/1/2017,5/31/2018,150,32001.00,0.00,"QuakertownCVP,LLC",01,ADVERTISED,For Profit
+1620348,162034801,POLICE,"Shaw Towing, Inc",General Consultant Services,SALVORS,12/1/2016,11/30/2017,0,0.00,0.00,"Shaw Towing, Inc",01,ADVERTISED,For Profit
+1620370,162037001,POLICE,"Steffa Metals Co, Inc",General Consultant Services,SALVORS,12/1/2016,11/30/2017,0,0.00,0.00,"Steffa Metals Co, Inc",01,ADVERTISED,For Profit
+1420457,142045703,POLICE,"Strand Diagnostics, LLC",General Consultant Services,Biological screening,2/1/2017,1/31/2018,30,115000.00,0.00,"Strand Diagnostics, LLC",01,ADVERTISED,Non Profit
+1620285,162028501,POLICE,Temple University,General Consultant Services,Smart Policing Initiative,11/2/2016,11/1/2017,0,0.00,11128.56,Temple University,03,EXEMPT,Non Profit
+1720279,172027901,POLICE,"University of Pennsylvania, Trustees of the",General Consultant Services,Employee Assist Program,7/1/2017,6/30/2018,180,0.00,0.00,"University of Pennsylvania, Trustees of the",01,ADVERTISED,Non Profit
+1720311,172031101,POLICE,"University of Pennsylvania, Trustees of the",General Consultant Services,Canine Veterinary Svcs.,7/14/2017,7/13/2018,193,70000.00,20370.50,"University of Pennsylvania, Trustees of the",01,ADVERTISED,Non Profit
+1720732,1720732,POLICE,Wolanin Consulting and Assessment Inc.,General Consultant Services,Psychological Evaluations,4/19/2017,4/18/2018,107,37000.00,32620.00,Wolanin Consulting and Assessment Inc.,01,ADVERTISED,For Profit
+MPXX18000093,MPXX18000093,POLICE,Wolanin Consulting and Assessment Inc.,Miscellaneous Order,Lead Psychologist,7/1/2017,6/30/2018,180,25000.00,7500.00,Wolanin Consulting and Assessment Inc.,102,EXEMPT,For Profit
+1720180,172018001,PRISONS,"AmeriHealth Administrators, Inc.",General Consultant Services,medical bill processing,7/1/2017,6/30/2018,180,0.00,42448.75,"AmeriHealth Administrators, Inc.",01,ADVERTISED,For Profit
+MPXX18000126,MPXX18000126,PRISONS,Anthony H. Scott,Miscellaneous Order,Chaplaincy Services,8/1/2017,6/30/2018,180,8632.50,4417.50,Anthony H. Scott,102,EXEMPT,For Profit
+MPXX18000139,MPXX18000139,PRISONS,Carmelo Urena,Miscellaneous Order,chaplaincy services,7/1/2017,6/30/2018,180,7200.00,0.00,Carmelo Urena,102,EXEMPT,For Profit
+MPXX18000128,MPXX18000128,PRISONS,Christopher Collick,Miscellaneous Order,chaplaincy services,7/1/2017,6/30/2018,180,10800.00,3090.00,Christopher Collick,102,EXEMPT,For Profit
+1620085,162008502,PRISONS,Citizens Crime Commission of Delaware Valley,General Consultant Services,investigative services,7/1/2017,6/30/2018,180,40500.00,0.00,Citizens Crime Commission of Delaware Valley,09,EXEMPT,Non Profit
+1520449,152044902,PRISONS,Community Education Centers,General Consultant Services,off-site housing,1/1/2017,12/31/2017,0,8466290.00,1816220.81,Community Education Centers,01,ADVERTISED,For Profit
+1820041,1820041,PRISONS,Corizon Health Inc,General Consultant Services,inmate physical healthcar,7/1/2017,6/30/2018,180,49503687.00,24018216.02,Corizon Health Inc,01,ADVERTISED,For Profit
+1620087,162008702,PRISONS,County Commissioners Assoc. of Pennsylvania d/b/a PIMCC,General Consultant Services,third party billing,7/1/2017,6/30/2018,180,1233438.00,0.00,County Commissioners Assoc. of Pennsylvania d/b/a PIMCC,09,EXEMPT,Non Profit
+MPXX18000246,MPXX18000246,PRISONS,Drexel University,Miscellaneous Order,staff training,10/27/2017,6/30/2018,180,28500.00,0.00,Drexel University,102,EXEMPT,Non Profit
+MPXX18000135,MPXX18000135,PRISONS,Edward J. Dymek,Miscellaneous Order,Chaplaincy Services,7/1/2017,6/30/2018,180,7200.00,2891.25,Edward J. Dymek,102,EXEMPT,For Profit
+MPXX18000125,MPXX18000125,PRISONS,Freda Grant,Miscellaneous Order,chaplaincy services,7/1/2017,6/30/2018,180,8081.25,3926.25,Freda Grant,102,EXEMPT,For Profit
+1620325,162032501,PRISONS,"Friends Rehabilitation Programs, Inc.",General Consultant Services,housing,12/1/2016,11/30/2017,0,0.00,0.00,"Friends Rehabilitation Programs, Inc.",09,EXEMPT,Non Profit
+1820057,1820057,PRISONS,"GD Correctional, LLC",General Consultant Services,inmate & staff food servi,7/1/2017,6/30/2018,180,13952653.00,6874508.47,"GD Correctional, LLC",01,ADVERTISED,For Profit
+MPXX18000136,MPXX18000136,PRISONS,IN HIS SERVICE INC.,Miscellaneous Order,chaplaincy services,7/1/2017,6/30/2018,180,7200.00,3592.50,IN HIS SERVICE INC.,102,EXEMPT,Non Profit
+1620086,162008602,PRISONS,Impact Services Corporation,General Consultant Services,ID SERVICES,7/1/2017,6/30/2018,180,75000.00,8095.40,Impact Services Corporation,09,EXEMPT,Non Profit

@@ -1,0 +1,93 @@
+# Perry County, Pennsylvania: Pictometry (EagleView) photo flights for 2025 to 2027.
+# Batch 10 of the research loop (eval/runs/2026-12-29-batch10).
+checked: 2026-12-29
+
+projects:
+  - id: pry-2022-pictometry
+    title: "Perry County aerial photos, 2022"
+    buyer: org-perry-county-pa
+    product_category: other
+    product_description: "Aerial photos taken in 2022 (image types not stated)"
+    notes: "The approval, the company and the price of the 2022 flight were not found. In January 2025 a county employee said Pictometry had given good service before (lead L-076)."
+    events:
+      - id: pry-2022-pictometry/delivered
+        stage: delivered
+        date: "2022"
+        parties: {buyer: org-perry-county-pa}
+        notes: "The county's 2024 minutes give the year of the flight and name no company."
+        evidence:
+          - {field: event_date, source: S-PRY-002, passage: "spring of 2025 as the previous flight was in 2022"}
+      - id: pry-2022-pictometry/paid-2023
+        stage: paid
+        date: "2023"
+        amount: 1100
+        amount_type: payment
+        link: inferred
+        parties: {buyer: org-perry-county-pa, vendor: org-eagleview}
+        notes: "The county's actual spending in 2023 on its Pictometry contract line. It had budgeted $75,404. What the money bought is not stated, and it may not be for the 2022 flight."
+        evidence:
+          - {field: amount, source: S-PRY-005, passage: "2023 Budget | 2023 Actual | 2024 Budget | 2024 Actual | 2025 Budget | 2026 Budget 01.4106.377.02.00.413600 SERV:CONTRACT/PICTOMETRY 75,404 | 1,100", original_value: "1,100"}
+  - id: pry-2025-pictometry
+    title: "Perry County aerial photos and software, 2025 to 2027"
+    buyer: org-perry-county-pa
+    product_category: orthoimagery_and_oblique
+    product_description: "Straight-down and angled aerial photos with software. The county asked for 6-inch photos of the whole county and 3-inch photos of its six largest boroughs in 2025, then 3-inch straight-down photos of the whole county in 2026 and 2027"
+    area_value: 550
+    area_unit: square miles
+    area_source: S-PRY-001
+    service_areas: {full: [pa-county-perry], source: S-PRY-001}
+    notes: "The products and the area come from the county's request for proposals. The signed agreement was not found, so what was bought in the end could differ (lead L-076)."
+    events:
+      - id: pry-2025-pictometry/solicited
+        stage: solicited
+        date: 2024-10-14
+        deadline: 2024-11-01
+        parties: {buyer: org-perry-county-pa}
+        notes: "Asks for flights in spring 2025, 2026 and 2027."
+        evidence:
+          - {field: event_date, source: S-PRY-001, passage: "Distribution of RFP 10/14/2024"}
+          - {field: deadline, source: S-PRY-001, passage: "Submission deadline 11/1/2024 by 4:00 p.m."}
+          - {field: product, source: S-PRY-001, passage: "6-inch countywide leaf off ortho and oblique imagery for 2025 only"}
+          - {field: area, source: S-PRY-001, passage: "County consists of 550 square miles"}
+      - id: pry-2025-pictometry/proposal-opened
+        stage: planned
+        date: 2024-11-18
+        amount: 158640
+        amount_type: estimate
+        parties: {buyer: org-perry-county-pa, vendor: org-eagleview}
+        notes: "The price in the only proposal received, opened at this meeting. It is an offer, not an award."
+        evidence:
+          - {field: amount, source: S-PRY-002, passage: "International Corporation dba Eagleview for the contract price of $158,640", original_value: "$158,640"}
+          - {field: event_date, source: S-PRY-002, passage: "November 18, 2024"}
+          - {field: vendor, source: S-PRY-002, passage: "Solicitor Bunt opened the one proposal that was received"}
+      - id: pry-2025-pictometry/approved
+        stage: approved
+        date: 2025-01-06
+        amount: 157337.01
+        amount_type: contract_amount
+        parties: {buyer: org-perry-county-pa, vendor: org-eagleview}
+        notes: "The vote was unanimous. The minutes do not explain why the price is $1,302.99 below the proposal."
+        evidence:
+          - {field: amount, source: S-PRY-003, passage: "for aerial photography update and software at a cost of $157,337.01", original_value: "$157,337.01"}
+          - {field: event_date, source: S-PRY-003, passage: "January 6, 2025"}
+          - {field: vendor, source: S-PRY-003, passage: "approve the agreement with Pictometry International Corporation dba Eagleview"}
+      - id: pry-2025-pictometry/paid-2025
+        stage: paid
+        date: "2025"
+        amount: 52446
+        amount_type: payment
+        link: inferred
+        parties: {buyer: org-perry-county-pa}
+        notes: "The county's actual spending in 2025 on its flight contract line. The line names no company; the amount is one third of the approved $157,337.01, to the dollar."
+        evidence:
+          - {field: amount, source: S-PRY-004, passage: "2024 Budget | 2024 Actual | 2025 Budget | 2025 Actual | 2026 Budget | 2027 Budget 01.4106.377.04.00.413600 SERV:CONTRACT/FLIGHT - | - | 53,300 | 52,446", original_value: "52,446"}
+      - id: pry-2025-pictometry/budgeted-2027
+        stage: budgeted
+        date: "2027"
+        amount: 52446
+        amount_type: appropriation
+        link: inferred
+        parties: {buyer: org-perry-county-pa}
+        notes: "The flight contract line in the approved 2027 budget. The 2026 budget has the same amount. The line names no company."
+        evidence:
+          - {field: amount, source: S-PRY-004, passage: "SERV:CONTRACT/FLIGHT - | - | 53,300 | 52,446 | 52,446 | 52,446", original_value: "52,446"}

@@ -1,0 +1,25 @@
+doc_id,jurisdiction,path,extra_terms,note
+B10-01,"Perry County, Pennsylvania",eval/runs/2026-12-29-batch10/perry/raw/f6242973063b7321.pdf.txt,550;30 square,"Aerial photography RFP, 2024-10-14"
+B10-02,"Perry County, Pennsylvania",eval/runs/2026-12-29-batch10/perry/raw/cbaab1d0159574d2.pdf.txt,"158,640","Commissioners minutes, 2024-11-18"
+B10-03,"Perry County, Pennsylvania",eval/runs/2026-12-29-batch10/perry/raw/7cd2dfdcc02dce07.pdf.txt,"157,337.01","Commissioners minutes, 2025-01-06"
+B10-04,"Perry County, Pennsylvania",eval/runs/2026-12-29-batch10/perry/raw/f2aeff3ea3d26096.pdf.txt,CONTRACT/FLIGHT;CONTRACT/PICTOMETRY,"2027 approved budget, p53"
+B10-05,"Perry County, Pennsylvania",eval/runs/2026-12-29-batch10/perry/raw/c7f5657d0ca0b03d.pdf.txt,CONTRACT/FLIGHT;CONTRACT/PICTOMETRY,"2026 final budget, p53"
+B10-06,"Delaware County, Pennsylvania",eval/runs/2026-12-29-batch10/delaware-pa/raw/983afe018289a01a.pdf.txt,"91,408","Council minutes, 2017-11-29"
+B10-07,"City of Philadelphia, Pennsylvania",eval/runs/2026-12-29-batch10/philadelphia/raw/aef26e4c6f5537da.csv,,"Professional services contracts, FY2016 Q4"
+B10-08,"City of Philadelphia, Pennsylvania",eval/runs/2026-12-29-batch10/philadelphia/raw/a31d98e255825248.csv,,"Professional services contracts, FY2017 Q4"
+B10-09,"City of Philadelphia, Pennsylvania",eval/runs/2026-12-29-batch10/philadelphia/raw/298a4026dbced0cb.csv,,"Professional services contracts, FY2018 Q2"
+B10-10,"City of Philadelphia, Pennsylvania",eval/runs/2026-12-29-batch10/philadelphia/raw/31ac31c1cfbbab05.csv,,"Professional services contracts, FY2018 Q4"
+B10-11,"City of Philadelphia, Pennsylvania",eval/runs/2026-12-29-batch10/philadelphia/raw/ed8bc9e9e529e1b0.csv,,"Professional services contracts, FY2020 Q3"
+B10-12,"City of Philadelphia, Pennsylvania",eval/runs/2026-12-29-batch10/philadelphia/raw/39c5b3e7e8a2e0bd.aspx.txt,,eContract renewal list
+B10-13,"City of Philadelphia, Pennsylvania",eval/runs/2026-12-29-batch10/philadelphia/raw/0e3e368de04ce1b6.aspx.txt,21230804131123,eContract award list
+B10-14,"City of Philadelphia, Pennsylvania",eval/runs/2026-12-29-batch10/philadelphia/raw/161cf5314bb8d42c.aspx.txt,,eContract executed contracts list
+B10-15,"City of Philadelphia, Pennsylvania",eval/runs/2026-12-29-batch10/philadelphia/raw/c69f77f9ed1cee1e.pdf.txt,Pictometry,"OIT budget detail FY2026, pp19 87 98"
+B10-16,"City of Philadelphia, Pennsylvania",eval/runs/2026-12-29-batch10/philadelphia/raw/df27e074c4c87b46.pdf.txt,Pictometry,"OIT budget detail FY2027, pp19 25 87 99"
+B10-17,"City of Philadelphia, Pennsylvania",eval/runs/2026-12-29-batch10/philadelphia/raw/4f648463d02ef6e7.pdf.txt,,"Planimetric RFI questions and answers, September 2023"
+B10-18,"Hudson County, New Jersey",eval/runs/2026-12-29-batch10/hudson/raw/cdd916d000dda55f.pdf.txt,"Near Map;22,660","Agenda, 2021-03-25"
+B10-19,"Hudson County, New Jersey",eval/runs/2026-12-29-batch10/hudson/raw/04fa17a2843981ba.pdf.txt,"Near Map;23,970","Agenda, 2022-04-13"
+B10-20,"Hudson County, New Jersey",eval/runs/2026-12-29-batch10/hudson/raw/7b4894b883e11475.pdf.txt,"Nearmap;25,168","Agenda, 2023-04-13"
+B10-21,"Hudson County, New Jersey",eval/runs/2026-12-29-batch10/hudson/raw/6487240710d62115.pdf.txt,"Near Map;27,551","Agenda, 2024-04-11"
+B10-22,"Hudson County, New Jersey",eval/runs/2026-12-29-batch10/hudson/raw/feac0bace4fdf0f4.pdf.txt,"Nearmap;31,525","Agenda, 2026-04-09"
+B10-23,"Hudson County, New Jersey",eval/runs/2026-12-29-batch10/hudson/raw/1015ccb7c3243662.pdf.txt,consent,"Meeting transcript, 2026-04-09, vote pp32-33 (OCR)"
+B10-24,"Berks County, Pennsylvania",eval/runs/2026-12-29-batch10/berks/raw/7b8f69f089e4032a.json,Nearmap,"County web map item, 2024"

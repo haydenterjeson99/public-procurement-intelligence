@@ -1,0 +1,4 @@
+# S-PHL-005: Professional services contracts, fiscal 2020, third quarter, eval/runs/2026-12-29-batch10/philadelphia/raw/ed8bc9e9e529e1b0.csv
+original_contract_id,current_item_id,department_name,vendor,contract_structure_type,short_desc,start_dt,end_dt,days_remaining,amt,tot_payments,orig_vendor,exempt_status,adv_or_exempt,profit_status
+1620423,162042303,OFFICE OF INNOVATION AND TECHNOLOGY,Pictometry International Corp.,Computer and Information Svcs,Digital Aerial Imagery,3/1/2019,2/29/2020,0,"124,196.00","124,196.00",Pictometry International Corp.,01,ADVERTISED,For Profit
+2020422,2020422,OFFICE OF INNOVATION AND TECHNOLOGY,Pictometry International Corp.,Computer and Information Svcs,Digital Aerial Imagery,12/31/2019,12/30/2020,273,"140,000.00",0.00,Pictometry International Corp.,01,ADVERTISED,For Profit

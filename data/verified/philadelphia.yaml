@@ -1,0 +1,242 @@
+# Philadelphia, Pennsylvania: Pictometry (EagleView) contracts from the city's published contract lists.
+# Batch 10 of the research loop (eval/runs/2026-12-29-batch10).
+checked: 2026-12-29
+
+projects:
+  - id: phl-2012-pictometry
+    title: "Philadelphia Pictometry contract 1220457, ended 2016"
+    buyer: org-city-of-philadelphia
+    product_category: other
+    product_description: "Aerial photos; the list calls them Digital Orthographic Imag"
+    notes: "Found in one list from the end of its life. The contract, its start and its full price were not found (lead L-079)."
+    events:
+      - id: phl-2012-pictometry/paid
+        stage: paid
+        date: 2016-06-30
+        amount: 480720.89
+        amount_type: payment
+        identifier: "1220457"
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "Total payments shown in the list for the quarter that ended June 30, 2016. The row is for the last extension, February 29 to August 28, 2016, which has a $0 price of its own, and the list does not say which years the total covers."
+        evidence:
+          - {field: amount, source: S-PHL-001, passage: 'Digital Orthographic Imag,2/29/2016,8/28/2016,58,0,480720.89', original_value: "480720.89"}
+          - {field: identifier, source: S-PHL-001, passage: '1220457,122045704,DIVISION OF TECHNOLOGY,Pictometry International Corp.'}
+  - id: phl-2016-pictometry
+    title: "Philadelphia Pictometry contract 1620423, 2016 to 2020"
+    buyer: org-city-of-philadelphia
+    product_category: other
+    product_description: "Digital aerial imagery (image types not stated in the lists)"
+    notes: "Four one-year terms with prices that add up to $830,035.52. The lists do not say what each year bought or why the third year cost more. The second term covers spring 2017, when the city shared a flight with five counties; nothing found ties the two (lead L-079)."
+    events:
+      - id: phl-2016-pictometry/contracted
+        stage: contracted
+        date: 2016-02-29
+        amount: 81715
+        amount_type: contract_amount
+        identifier: "1620423"
+        term_start: 2016-02-29
+        term_end: 2017-02-28
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "The date is the start of the term; the signing date is not given."
+        evidence:
+          - {field: amount, source: S-PHL-001, passage: 'Pictometry International Corp.,Computer and Information Svcs,Digital Aerial Imagery,2/29/2016,2/28/2017,242,81715', original_value: "81715"}
+          - {field: identifier, source: S-PHL-001, passage: '1620423,1620423,DIVISION OF TECHNOLOGY'}
+      - id: phl-2016-pictometry/renewed-2017
+        stage: contracted
+        date: 2017-03-01
+        amount: 124196
+        amount_type: contract_amount
+        identifier: "1620423-01"
+        term_start: 2017-03-01
+        term_end: 2018-02-28
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "Second term. The date is the start of the term; the signing date is not given."
+        evidence:
+          - {field: amount, source: S-PHL-002, passage: 'Pictometry International Corp.,Computer and Information Svcs,Digital Aerial Imagery,3/1/2017,2/28/2018,242,"124,196.00"', original_value: "124,196.00"}
+          - {field: identifier, source: S-PHL-002, passage: '1620423,162042301'}
+      - id: phl-2016-pictometry/paid-2017
+        stage: paid
+        date: 2017-12-31
+        amount: 41522
+        amount_type: payment
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "Total paid on the second term by the end of December 2017. Later payments on this term were not found."
+        evidence:
+          - {field: amount, source: S-PHL-003, passage: 'Digital Aerial Imagery,3/1/2017,2/28/2018,58,124196.00,41522.00', original_value: "41522.00"}
+      - id: phl-2016-pictometry/renewed-2018
+        stage: contracted
+        date: 2018-03-01
+        amount: 499928.52
+        amount_type: contract_amount
+        identifier: "1620423-02"
+        term_start: 2018-03-01
+        term_end: 2019-02-28
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "Third term. The date is the start of the term; the signing date is not given."
+        evidence:
+          - {field: amount, source: S-PHL-004, passage: 'Pictometry International Corp.,Computer and Information Svcs,Digital Aerial Imagery,3/1/2018,2/28/2019,242,499928.52', original_value: "499928.52"}
+          - {field: identifier, source: S-PHL-004, passage: '1620423,162042302'}
+      - id: phl-2016-pictometry/renewed-2019
+        stage: contracted
+        date: 2019-03-01
+        amount: 124196
+        amount_type: contract_amount
+        identifier: "1620423-03"
+        term_start: 2019-03-01
+        term_end: 2020-02-29
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "Fourth term. The date is the start of the term; the signing date is not given."
+        evidence:
+          - {field: amount, source: S-PHL-005, passage: 'Digital Aerial Imagery,3/1/2019,2/29/2020,0,"124,196.00"', original_value: "124,196.00"}
+          - {field: identifier, source: S-PHL-005, passage: '1620423,162042303'}
+      - id: phl-2016-pictometry/paid-2020
+        stage: paid
+        date: 2020-03-31
+        amount: 124196
+        amount_type: payment
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "Total paid on the fourth term by the end of March 2020: the full price of the term."
+        evidence:
+          - {field: amount, source: S-PHL-005, passage: 'Digital Aerial Imagery,3/1/2019,2/29/2020,0,"124,196.00","124,196.00"', original_value: "124,196.00"}
+  - id: phl-2020-pictometry
+    title: "Philadelphia Pictometry contract 2020422, 2019 to 2023"
+    buyer: org-city-of-philadelphia
+    product_category: other
+    product_description: "Digital aerial imagery (image types not stated in the lists)"
+    notes: "Prices were found for the first and last terms. The two terms between them were not found (lead L-079)."
+    events:
+      - id: phl-2020-pictometry/contracted
+        stage: contracted
+        date: 2019-12-31
+        amount: 140000
+        amount_type: contract_amount
+        identifier: "2020422"
+        term_start: 2019-12-31
+        term_end: 2020-12-30
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "The date is the start of the term; the signing date is not given."
+        evidence:
+          - {field: amount, source: S-PHL-005, passage: 'Pictometry International Corp.,Computer and Information Svcs,Digital Aerial Imagery,12/31/2019,12/30/2020,273,"140,000.00"', original_value: "140,000.00"}
+          - {field: identifier, source: S-PHL-005, passage: '2020422,2020422,OFFICE OF INNOVATION AND TECHNOLOGY'}
+      - id: phl-2020-pictometry/renewed-2022
+        stage: approved
+        date: 2022-12-31
+        amount: 158295
+        amount_type: contract_amount
+        identifier: "2020422-03"
+        term_start: 2022-12-31
+        term_end: 2023-12-30
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "Third renewal. From the city's Renewal Certification List, where a department head certifies each renewal; the signed renewal was not found. The date is the start of the term."
+        evidence:
+          - {field: amount, source: S-PHL-006, passage: '2020422-03 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2022 | 12/30/2023 | $158,295.00', original_value: "$158,295.00"}
+  - id: phl-2024-pictometry
+    title: "Philadelphia Pictometry contract, 2023 to 2027"
+    buyer: org-city-of-philadelphia
+    product_category: orthoimagery_and_oblique
+    product_description: "Straight-down and angled aerial photos of the whole city and its airport, with software to view and measure them, as described in the city's request for proposals; the contract was not read"
+    service_areas: {full: [pa-county-philadelphia], source: S-PHL-007}
+    notes: "The city asked for proposals in 2023 and Pictometry won. The first year price was not found. The renewal list numbers the contract 2420379; the company and department match and the first renewal starts the day after the first term ends, so it is treated as the same contract (lead L-079)."
+    events:
+      - id: phl-2024-pictometry/solicited
+        stage: solicited
+        date: "2023"
+        deadline: 2023-09-12
+        parties: {buyer: org-city-of-philadelphia}
+        notes: "Request for proposals 21230804131123. It closed September 12, 2023."
+        evidence:
+          - {field: deadline, source: S-PHL-009, passage: 'aerial imagery capture (RFP closed 9/12/23)'}
+          - {field: product, source: S-PHL-007, passage: 'high-resolution oblique (at an angle) and orthogonal (straight down) digital images for the entire city'}
+      - id: phl-2024-pictometry/contracted
+        stage: contracted
+        date: 2023-12-31
+        identifier: "21230804131123"
+        term_start: 2023-12-31
+        term_end: 2024-12-30
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "First year. The list gives no price. The city's notice of intent to contract is dated February 23, 2024, after this start date. The date is the start of the term; the signing date is not given."
+        evidence:
+          - {field: identifier, source: S-PHL-008, passage: '21230804131123 | Pictometry International Corp. | OFFICE OF INNOVATION AND TECHNOLOGY | 12/31/2023 | 12/30/2024'}
+          - {field: background, source: S-PHL-007, passage: 'OFFICE OF INNOVATION AND TECHNOLOGY | 02/23/2024'}
+      - id: phl-2024-pictometry/renewed-2024
+        stage: approved
+        date: 2024-12-31
+        amount: 693676
+        amount_type: contract_amount
+        identifier: "2420379-01"
+        term_start: 2024-12-31
+        term_end: 2025-12-30
+        link: inferred
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "First renewal. From the city's Renewal Certification List, where a department head certifies each renewal; the signed renewal was not found. The date is the start of the term."
+        evidence:
+          - {field: amount, source: S-PHL-006, passage: '2420379-01 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2024 | 12/30/2025 | $693,676.00', original_value: "$693,676.00"}
+      - id: phl-2024-pictometry/renewed-2025
+        stage: approved
+        date: 2025-12-31
+        amount: 133650
+        amount_type: contract_amount
+        identifier: "2420379-02"
+        term_start: 2025-12-31
+        term_end: 2026-12-30
+        link: inferred
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "Second renewal. From the city's Renewal Certification List, where a department head certifies each renewal; the signed renewal was not found. The date is the start of the term."
+        evidence:
+          - {field: amount, source: S-PHL-006, passage: '2420379-02 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2025 | 12/30/2026 | $133,650.00', original_value: "$133,650.00"}
+      - id: phl-2024-pictometry/renewed-2026
+        stage: approved
+        date: 2026-12-29
+        amount: 133650
+        amount_type: contract_amount
+        identifier: "2420379-03"
+        term_start: 2026-12-31
+        term_end: 2027-12-30
+        link: inferred
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "Third renewal, already on the city's Renewal Certification List when it was read on December 29, 2026. The date shown is the day the list was read; the certification date is not given. The term starts December 31, 2026."
+        evidence:
+          - {field: amount, source: S-PHL-006, passage: '2420379-03 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2026 | 12/30/2027 | $133,650.00', original_value: "$133,650.00"}
+      - id: phl-2024-pictometry/committed-2025-water
+        stage: budgeted
+        date: 2025-06-30
+        amount: 300000
+        amount_type: other
+        link: inferred
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "Money the city committed from its Water Fund in fiscal 2025, under the heading Actual Obligations. It is not a payment record. The date shown is the end of the fiscal year."
+        evidence:
+          - {field: amount, source: S-PHL-011, passage: '251 Pictometry 300,000 | 436,000 | 436,000 | 136,000', original_value: "300,000"}
+          - {field: background, source: S-PHL-011, passage: 'Fiscal 2025 Actual Obligations | Fiscal 2026 Original Appropriation'}
+      - id: phl-2024-pictometry/committed-2025-aviation
+        stage: budgeted
+        date: 2025-06-30
+        amount: 30000
+        amount_type: other
+        link: inferred
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "Money the city committed from its Aviation Fund in fiscal 2025, under the heading Actual Obligations. It is not a payment record. The date shown is the end of the fiscal year."
+        evidence:
+          - {field: amount, source: S-PHL-011, passage: '251 Pictometry 30,000 | 30,000 | 30,000 | 30,000 | Digital Aerial Imagery', original_value: "30,000"}
+          - {field: background, source: S-PHL-011, passage: 'Fiscal 2025 Actual Obligations | Fiscal 2026 Original Appropriation'}
+      - id: phl-2024-pictometry/budgeted-2026-water
+        stage: budgeted
+        date: 2025-07-01
+        amount: 436000
+        amount_type: appropriation
+        link: inferred
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "The Water Fund line for Pictometry in the original fiscal 2026 budget. The proposed fiscal 2027 figure is $136,000. The date shown is the start of the fiscal year."
+        evidence:
+          - {field: amount, source: S-PHL-011, passage: '251 Pictometry 300,000 | 436,000 | 436,000 | 136,000', original_value: "436,000"}
+      - id: phl-2024-pictometry/pgw-share
+        stage: budgeted
+        date: 2025-07-01
+        amount: 123368
+        amount_type: other
+        link: inferred
+        parties: {buyer: org-city-of-philadelphia, vendor: org-eagleview}
+        notes: "Expected revenue in the original fiscal 2026 budget: money from the city gas utility, PGW, toward the Pictometry contract. It is money coming in, so it is not a price. The proposed fiscal 2027 figure is $183,368. The date shown is the start of the fiscal year."
+        evidence:
+          - {field: amount, source: S-PHL-011, passage: '300 Other Governments (blank) | 123,368 | 123,368 | 183,368 | 60,000', original_value: "123,368"}
+          - {field: background, source: S-PHL-011, passage: 'PGW in exchange for the license of the Digital Oblique Aerial Imagery'}

@@ -88,7 +88,7 @@ region:
     top_plural: counties
     places_line: counties, cities, boroughs, townships and home rule municipalities
     flat: true   # no municipality lies inside another
-    how_it_buys: "How Pennsylvania buys imagery: the state emergency agency (PEMA) ran a statewide photo program for 911 mapping from 2018, with Quantum Spatial as its first company. Counties also buy in groups: Philadelphia and its neighbors bought Pictometry photos together in 2017. Other counties buy alone: Adams, Blair, Carbon, Elk and Greene each approved their own agreements with Pictometry (EagleView). The Delaware Valley Regional Planning Commission covers five Pennsylvania counties and four in New Jersey."
+    how_it_buys: "How Pennsylvania buys imagery: the state emergency agency (PEMA) ran a statewide photo program for 911 mapping from 2018, with Quantum Spatial as its first company. Counties also buy in groups: Philadelphia and its neighbors bought Pictometry photos together in 2017. Others buy alone: Philadelphia and Adams, Blair, Carbon, Delaware, Elk, Greene and Perry counties each have their own agreements with Pictometry (EagleView). The Delaware Valley Regional Planning Commission covers five Pennsylvania counties and four in New Jersey."
     no_bids: "Pennsylvania's bid site has not been checked, so an open bid would be missed."
     coverage_note: The rest have not been searched.
     unreviewed_top: Not reviewed

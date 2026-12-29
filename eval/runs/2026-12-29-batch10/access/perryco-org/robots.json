@@ -1,0 +1,7 @@
+{
+ "https://perryco.org": {
+  "status": 200,
+  "text": "# Default robots file version:2\nUser-agent: *\nDisallow: /calendar/action*\nDisallow: /events/action*\nAllow: /*.css\nAllow: /*.js\nDisallow: /*?\nCrawl-delay: 3\n",
+  "read": "2026-12-29"
+ }
+}

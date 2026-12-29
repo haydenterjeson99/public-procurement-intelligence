@@ -1,0 +1,27 @@
+# S-PHL-010: Office of Innovation and Technology budget detail, fiscal 2026, eval/runs/2026-12-29-batch10/philadelphia/raw/c69f77f9ed1cee1e.pdf
+71-53A (Program Based Budgeting Version)
+267188 232 64 84 200
+ENTERPRISE UNIFIED DEPARTMENTAL 911 ADMINISTRATIONSERVICES COMMUNICATIONS SERVICES
+OFFICER
+468 604
+CHIEF
+Department No.
+Office of Innovation and Technology 04
+INFORMATION
+CITY OF PHILADELPHIA
+BUDGET OFFICE ORGANIZATION CHART (ALL FUNDS) BY PROGRAM
+FISCAL 2026 OPERATING BUDGET
+16 21
+POS.
+[...]
+Pictometry International Corp. 37,290 25,000 25,000 25,000
+251 Powerling 5,000 5,000
+251 Powersolv I
+[...]
+[PDF page 19, General Fund, read from the page]
+Name of Contractor or Provider | Fiscal 2024 Actual Obligations | Fiscal 2025 Original Appropriation | Fiscal 2025 Estimated Obligations | Fiscal 2026 Proposed Budget | purpose
+251 Pictometry International Corp. 37,290 | 25,000 | 25,000 | 25,000 | GIS Software Development
+[PDF page 87, Water Fund]
+251 Pictometry 64,000 | 136,000 | 136,000 | 436,000 | Digital Aerial Imagery
+[PDF page 98, Aviation Fund]
+251 Pictometry 30,000 | 30,000 | 30,000 | 30,000 | Digital Aerial Imagery

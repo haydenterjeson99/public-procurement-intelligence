@@ -1,0 +1,22 @@
+{
+ "https://www.berkspa.gov": {
+  "status": 200,
+  "text": "\r\nsitemap: https://www.berkspa.gov/sitemap.xml\r\n",
+  "read": "2026-12-29"
+ },
+ "https://opendata.berkspa.gov": {
+  "status": 200,
+  "text": "User-agent: *\nCrawl-delay: 60\nDisallow: /sites/\nDisallow: /admin/\nDisallow: /sessions/\nDisallow: /groups/\nDisallow: /people/\nDisallow: /workspace/\nSitemap: https://opendata.berkspa.gov/sitemap.xml\n",
+  "read": "2026-12-29"
+ },
+ "https://www.arcgis.com": {
+  "status": 200,
+  "text": "User-agent: *\n\nSitemap: http://static.arcgis.com/sitemap.xml\n",
+  "read": "2026-12-29"
+ },
+ "https://www.countyofberks.com": {
+  "status": 200,
+  "text": "\r\nsitemap: https://www.berkspa.gov/sitemap.xml\r\n",
+  "read": "2026-12-29"
+ }
+}

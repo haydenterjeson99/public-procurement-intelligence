@@ -187,3 +187,20 @@ date,batch,jurisdiction,role,model,prompt_version,searches,fetches,blocked,rule_
 2026-12-29,2026-12-29-batch9,"Greene County, Pennsylvania",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,3,0,,,,,,,
 2026-12-29,2026-12-29-batch9,all (batch total),baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,,,,,,,133636,1.5,tokens and time for the whole batch
 2026-12-29,2026-12-29-batch9,all (batch total),check,opus,v1.2,,,,,,,,,,,,,,205521,4.7,tokens and time for the whole batch
+2026-12-29,2026-12-29-batch10,"Berks County, Pennsylvania",discovery,sonnet,v2.4 and BRIEF.md of batch 10,6,33,0,0,0,0.0,4,,,,,,0,159465,6.1,"43 logged requests, 3 over the limit; web searches were logged late"
+2026-12-29,2026-12-29-batch10,"Delaware County, Pennsylvania",discovery,sonnet,v2.4 and BRIEF.md of batch 10,4,34,0,0,1,0.03,2,,,,,,1,115407,3.1,
+2026-12-29,2026-12-29-batch10,"Hudson County, New Jersey",discovery,sonnet,v2.4 and BRIEF.md of batch 10,5,33,0,0,6,0.16,1,,,,,,1,156457,5.1,
+2026-12-29,2026-12-29-batch10,"Perry County, Pennsylvania",discovery,sonnet,v2.4 and BRIEF.md of batch 10,2,36,0,0,5,0.13,0,,,,,,2,140388,3.8,
+2026-12-29,2026-12-29-batch10,"City of Philadelphia, Pennsylvania",discovery,sonnet,v2.4 and BRIEF.md of batch 10,5,29,0,0,15,0.44,0,,,,,,4,156696,5.1,
+2026-12-29,2026-12-29-batch10,"Berks County, Pennsylvania",check,opus,v1.2,,,,,,,,1,0,0,0,0,,,,
+2026-12-29,2026-12-29-batch10,"Berks County, Pennsylvania",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,1,0,,,,,,,
+2026-12-29,2026-12-29-batch10,"City of Philadelphia, Pennsylvania",check,opus,v1.2,,,,,,,,41,0,7,16,18,,,,
+2026-12-29,2026-12-29-batch10,"City of Philadelphia, Pennsylvania",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,38,0,,,,,,,
+2026-12-29,2026-12-29-batch10,"Delaware County, Pennsylvania",check,opus,v1.2,,,,,,,,1,0,0,0,1,,,,
+2026-12-29,2026-12-29-batch10,"Delaware County, Pennsylvania",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,1,0,,,,,,,
+2026-12-29,2026-12-29-batch10,"Hudson County, New Jersey",check,opus,v1.2,,,,,,,,5,0,5,0,5,,,,
+2026-12-29,2026-12-29-batch10,"Hudson County, New Jersey",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,5,0,,,,,,,
+2026-12-29,2026-12-29-batch10,"Perry County, Pennsylvania",check,opus,v1.2,,,,,,,,8,0,0,0,7,,,,
+2026-12-29,2026-12-29-batch10,"Perry County, Pennsylvania",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,8,0,,,,,,,
+2026-12-29,2026-12-29-batch10,all (batch total),baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,,,,,,,194059,2.5,tokens and time for the whole batch
+2026-12-29,2026-12-29-batch10,all (batch total),check,opus,v1.2,,,,,,,,,,,,,,252952,5.8,tokens and time for the whole batch

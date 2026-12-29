@@ -1,0 +1,440 @@
+# B10-12: City of Philadelphia, Pennsylvania, eval/runs/2026-12-29-batch10/philadelphia/raw/39c5b3e7e8a2e0bd.aspx.txt
+# 425 of 5977 lines kept
+----- [excerpt from line 107] -----
+| 2520281-02 | AVIATION | MERP SYSTEMS, INC | 01/01/2027 | 12/31/2027 | $200,000.00 | Computer and Information Svcs |
+| 2520284-02 | PERSONNEL | Wagmo, Inc. | 01/01/2027 | 12/31/2027 | $1.00 | Employee Fringe Benefits |
+| 2520333-03 | PERSONNEL | SyncStream Solutions, LLC | 01/01/2027 | 12/31/2027 | $97,786.74 | General Consultant Services |
+| 2520364-03 | WATER | Brown and Caldwell | 01/01/2027 | 12/31/2027 | $485,000.00 | Architect and Engineer Svcs |
+| 2520378-02 | OFFICE OF HOMELESS SERVICES | Potter's House Mission | 01/01/2027 | 12/31/2027 | $500,471.00 | Homelessness-related services |
+| 2520397-03 | PRISONS | Philadelphia Mural Arts Advocates | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2520400-02 | MANAGING DIRECTOR | Christian Colon | 01/01/2027 | 12/31/2027 | $40,000.00 | Legal Services |
+| 2520405-02 | HEALTH | Maskar Design Inc | 01/01/2027 | 12/31/2027 | $60,000.00 | Health-related services |
+| 2520414-02 | MANAGING DIRECTOR | Philadelphia Industrial Development Corporation | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2620004-01 | WATER | Ground Penetrating Radar Systems, LLC | 01/01/2027 | 12/31/2027 | $1,300,000.00 | General Consultant Services |
+| 2620005-01 | WATER | On The Mark Locators LLC | 01/01/2027 | 12/31/2027 | $250,000.00 | General Consultant Services |
+| 2620071-01 | PLANNING & DEVELOPMENT | Community Legal Services | 01/01/2027 | 06/30/2027 | $291,638.00 | Housing and Economic Dev |
+| 2620080-01 | PLANNING & DEVELOPMENT | Pennsylvania Community Real Estate Corporation | 01/01/2027 | 12/31/2027 | $190,000.00 | Housing and Economic Dev |
+| 2620083-01 | PLANNING & DEVELOPMENT | Philadelphia Legal Assistance Center, Inc. | 01/01/2027 | 06/30/2027 | $450,000.00 | Housing and Economic Dev |
+| 2620476-01 | WATER | HDR Engineering Inc. | 01/01/2027 | 12/31/2027 | $600,000.00 | General Consultant Services |
+| 2620509-01 | PERSONNEL | ComPsych Corporation | 01/01/2027 | 12/31/2027 | $60,672.00 | PS Small Order Purchase |
+| 2620595-01 | PENSION BOARD | RhumbLine Advisers | 01/01/2027 | 12/31/2027 | $0.00 | Investment Advisor-Manager |
+| 2620603-01 | OFFICE OF HOMELESS SERVICES | SELF, INC. | 01/01/2027 | 06/30/2027 | $963,722.00 | Homelessness-related services |
+| 2620607-01 | LAW | Penn Center Advisors LLC | 01/01/2027 | 12/31/2027 | $250,000.00 | General Consultant Services |
+| 2620608-01 | LAW | Vista Real Estate Solutions LLC | 01/01/2027 | 12/31/2027 | $200,000.00 | General Consultant Services |
+| 2620609-01 | LAW | All Access Group | 01/01/2027 | 12/31/2027 | $150,000.00 | General Consultant Services |
+| 2620611-01 | PHI WATER,SEWER & STORMWTR RATE BOARD | Kathryn G. Sophy | 01/01/2027 | 12/31/2027 | $100,000.00 | General Consultant Services |
+| 2620634-01 | OFFICE OF PROPERTY ASSESSMENTS | Penn Center Advisors LLC | 01/01/2027 | 12/31/2027 | $100,000.00 | General Consultant Services |
+| 2620635-01 | OFFICE OF PROPERTY ASSESSMENTS | Vista Real Estate Solutions LLC | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2620641-01 | POLICE | Philadelphia Towing & Transport | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2620642-01 | POLICE | Orthodox Auto Co, Inc | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2620643-01 | POLICE | Freddie's Auto Parts Inc | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2620644-01 | POLICE | Jim's Auto Recycling, Inc | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2620645-01 | POLICE | ASPITE INC | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2620646-01 | POLICE | Above All Salvage Inc. | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2620647-01 | POLICE | Daves Delaware Valley Towing, Inc | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2620648-01 | POLICE | Joseph F Parente dba Morton Towing & Recovery | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2620649-01 | POLICE | Steffa Metals Co, Inc | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2620650-01 | POLICE | JAMISON'S PHILADELPHIA TOWING | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2620651-01 | POLICE | K & A Auto Salvage | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2620652-01 | OFFICE OF PROPERTY ASSESSMENTS | Rittenhouse Appraisals, LLC | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2620675-01 | POLICE | Serbin Towing LLC | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2620696-01 | OFFICE OF HOMELESS SERVICES | Lutheran Settlement House | 01/01/2027 | 12/31/2027 | $0.00 | Homelessness-related services |
+| 2620697-01 | OFFICE OF PUBLIC SAFETY | The Community Curator | 01/01/2027 | 12/31/2027 | $27,975.00 | General Consultant Services |
+| 2620705-01 | OFFICE OF PUBLIC SAFETY | Erin Hutt Consulting, LLC | 01/01/2027 | 12/31/2027 | $150,350.00 | General Consultant Services |
+| 2620706-01 | OFFICE OF PUBLIC SAFETY | Andrew Belfiglio | 01/01/2027 | 12/31/2027 | $149,800.00 | General Consultant Services |
+| 2620738-01 | OFFICE OF HOMELESS SERVICES | H.E.L.P. Social Service Corporation | 01/01/2027 | 06/30/2027 | $0.00 | Homelessness-related services |
+| 2620796-01 | PRISONS | Sean Snyder | 01/01/2027 | 12/31/2027 | $0.00 | General Consultant Services |
+| 2420379-03 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2026 | 12/30/2027 | $133,650.00 | Computer and Information Svcs |
+| 2520150-02 | OFFICE OF INNOVATION AND TECHNOLOGY | SinWaves, Inc. | 12/15/2026 | 12/14/2027 | $79,250.00 | Computer and Information Svcs |
+| 2520178-02 | OFFICE OF INNOVATION AND TECHNOLOGY | Arcadis, a California Partnership | 12/15/2026 | 12/14/2027 | $0.00 | Computer and Information Svcs |
+| 2620554-02 | STREETS | Envision Consultants, LTD. | 12/15/2026 | 12/14/2027 | $79,510.10 | General Consultant Services |
+| 2520499-04 | CITY CONTROLLERS OFFICE | Mary T. Marvel | 12/08/2026 | 12/07/2027 | $80,000.00 | Accounting and Auditing Svcs |
+| 2520670-02 | POLICE | Foremost Farrier | 12/08/2026 | 12/07/2027 | $0.00 | PS Small Order Purchase |
+| 2420462-03 | PHI WATER,SEWER & STORMWTR RATE BOARD | Amawalk Consulting Group, LLC | 12/02/2026 | 12/01/2027 | $20,000.00 | General Consultant Services |
+| 2420463-03 | PHI WATER,SEWER & STORMWTR RATE BOARD | Community Legal Services | 12/02/2026 | 12/01/2027 | $400,000.00 | General Consultant Services |
+| 2020388-07 | LICENSES AND INSPECTIONS | Qless, Inc. | 12/01/2026 | 11/30/2027 | $24,462.50 | Computer and Information Svcs |
+| 2120810-06 | POLICE | Permitium, LLC | 12/01/2026 | 11/30/2027 | $0.00 | Computer and Information Svcs |
+| 2320411-05 | WATER | Arcadis US, Inc. | 12/01/2026 | 11/30/2027 | $100,000.00 | General Consultant Services |
+| 2320412-04 | WATER | Raftelis Financial Consultants, Inc. | 12/01/2026 | 11/30/2027 | $500,000.00 | General Consultant Services |
+| 2320448-04 | COMMERCE | Urban Engineers, Inc. | 12/01/2026 | 11/30/2027 | $1,000,000.00 | Architect and Engineer Svcs |
+| 2320479-04 | WATER | CliftonLarsonAllen LLP | 12/01/2026 | 11/30/2027 | $78,750.00 | Accounting and Auditing Svcs |
+| 2420072-03 | WATER | Brown and Caldwell | 12/01/2026 | 11/30/2027 | $2,500,000.00 | Architect and Engineer Svcs |
+| 2420073-04 | WATER | Hazen and Sawyer | 12/01/2026 | 11/30/2027 | $1,000,000.00 | Architect and Engineer Svcs |
+| 2420465-03 | AVIATION | Community College of Philadelphia | 12/01/2026 | 11/30/2027 | $99,000.00 | PS Small Order Purchase |
+| 2420466-03 | AVIATION | JEVS Human Services | 12/01/2026 | 11/30/2027 | $32,700.00 | PS Small Order Purchase |
+| 2420508-03 | WATER | STV Architects, Inc. | 12/01/2026 | 11/30/2027 | $1,900,000.00 | Architect and Engineer Svcs |
+| 2420577-03 | WATER | Bergmann Architectural Associates, Inc. | 12/01/2026 | 11/30/2027 | $750,000.00 | Architect and Engineer Svcs |
+| 2520316-02 | RECORDS | TRC Environmental Corporation | 12/01/2026 | 11/30/2027 | $5,000.00 | PS Small Order Purchase |
+| 2520370-02 | MANAGING DIRECTOR | Merakey Parkside Recovery | 12/01/2026 | 11/30/2027 | $0.00 | General Consultant Services |
+| 2520382-02 | PERSONNEL | GovernmentJobs.com | 12/01/2026 | 11/30/2027 | $525,000.00 | Computer and Information Svcs |
+| 2620238-01 | WATER | Raftelis Financial Consultants, Inc. | 12/01/2026 | 11/30/2027 | $2,000,000.00 | Accounting and Auditing Svcs |
+| 2620239-01 | WATER | Black & Veatch Management Consulting,LLC. | 12/01/2026 | 11/30/2027 | $2,000,000.00 | Accounting and Auditing Svcs |
+| 2620549-01 | STREETS | McCormick Taylor, Inc. | 12/01/2026 | 11/30/2027 | $1,500,000.00 | Architect and Engineer Svcs |
+
+----- [excerpt from line 680] -----
+| 2520002-02 | HEALTH | * UNITARY * | ; | Jefferson Health Corporation; | Mercy Catholic Medical Center; | Pennsylvania Hospital; | Presbyterian Medical Center of the Univ of Penn Health Sys; | Temple Faculty Practice Plan, Inc; | Temple University Hospital, Inc.; | Temple University of the Common. System of Higher Education; | Thomas Jefferson University Hospitals, Inc.; | Trustees of the University of Pennsylvania | 07/01/2026 | 06/30/2027 | $2,100,000.00 | Health-related services |
+| 2520003-02 | WATER | GFT Infrastructure, Inc. | 07/01/2026 | 06/30/2027 | $448,062.00 | General Consultant Services |
+| 2520005-02 | WATER | EASTERN ENGINEERING | 07/01/2026 | 06/30/2027 | $305,694.00 | Architect and Engineer Svcs |
+| 2520007-02 | WATER | Verdantas LLC | 07/01/2026 | 06/30/2027 | $241,000.00 | General Consultant Services |
+| 2520008-02 | WATER | Keystone Engineering Group, Inc. | 07/01/2026 | 06/30/2027 | $625,000.00 | Architect and Engineer Svcs |
+| 2520009-02 | WATER | CMC Energy Services Inc. | 07/01/2026 | 06/30/2027 | $900,000.00 | General Consultant Services |
+| 2520010-02 | COMMERCE | Welcoming Center for New Pennsylvanians | 07/01/2026 | 06/30/2027 | $280,500.00 | Housing and Economic Dev |
+| 2520011-02 | COMMERCE | Philadelphia Area Cooperative Alliance | 07/01/2026 | 06/30/2027 | $250,500.00 | Housing and Economic Dev |
+| 2520012-03 | COMMERCE | Lancaster Avenue 21st Century Business Association CDC | 07/01/2026 | 06/30/2027 | $300,000.00 | Housing and Economic Dev |
+| 2520013-02 | COMMERCE | The Enterprise Center Community Development Corporation | 07/01/2026 | 06/30/2027 | $187,500.00 | Housing and Economic Dev |
+| 2520014-02 | COMMERCE | Urban League of Philadelphia | 07/01/2026 | 06/30/2027 | $187,500.00 | Housing and Economic Dev |
+| 2520015-02 | COMMERCE | Women's Opportunities Resource Center | 07/01/2026 | 06/30/2027 | $250,000.00 | Housing and Economic Dev |
+| 2520018-02 | COMMERCE | Greenline Access Capital | 07/01/2026 | 06/30/2027 | $250,500.00 | Housing and Economic Dev |
+| 2520019-02 | HUMAN SERVICES | Uplift Center for Grieving Children | 07/01/2026 | 06/30/2027 | $55,000.00 | Child welfare and juvenile justice services |
+| 2520020-02 | MANAGING DIRECTOR | DWHPP Creative LLC | 07/01/2026 | 06/30/2027 | $0.00 | Performing Artists-Public Art |
+| 2520021-02 | HUMAN SERVICES | The Salvation Army | 07/01/2026 | 06/30/2027 | $292,592.00 | Child welfare and juvenile justice services |
+| 2520025-03 | HUMAN SERVICES | Urban Affairs Coalition | 07/01/2026 | 06/30/2027 | $2,968,773.00 | Child welfare and juvenile justice services |
+| 2520027-02 | HUMAN SERVICES | Girls Inc. of Greater Philadelphia & Southern New Jersey | 07/01/2026 | 06/30/2027 | $60,000.00 | Child welfare and juvenile justice services |
+| 2520029-02 | COMMERCE | Greenline Access Capital | 07/01/2026 | 06/30/2027 | $225,000.00 | Housing and Economic Dev |
+| 2520032-03 | HUMAN SERVICES | PMHCC, INC | 07/01/2026 | 06/30/2027 | $579,000.00 | Child welfare and juvenile justice services |
+| 2520036-02 | HEALTH | * UNITARY * | ; | STC OpCO, LLC; | STC Pediatrics LLC | 07/01/2026 | 06/30/2027 | $70,000.00 | Health-related services |
+| 2520038-02 | AVIATION | Langan Engineering & Environmental Services, LLC | 07/01/2026 | 06/30/2027 | $0.00 | Architect and Engineer Svcs |
+| 2520039-02 | RECORDS | Connexus Technology, LLC | 07/01/2026 | 06/30/2027 | $65,000.00 | Computer and Information Svcs |
+| 2520053-03 | OFFICE OF INNOVATION AND TECHNOLOGY | * UNITARY * | ; | 22nd Century Technologies Inc; | 3Di, Inc.; | Accenture LLP; | Akkodis Inc.; | Avaap USA LLC; | Berry, Dunn, McNeil & Parker, LLC; | CEREBRA CONSULTING INC; | Crystal Data LLC; | InfoMatrix Corporation; | Infojini, Inc; | International Consulting Acquistion Corp dba ISG Public Sect; | M F R Consultants Inc.; | Meira Consulting Inc.; | Powersolv, Inc; | Q.E.D., Inc.; | SoftSages LLC; | Spruce Technology Inc; | Tata Consultancy Services Limited; | Timmons Group, Inc.; | Tri-Force Consulting, Inc.; | rockITdata, LLC | 07/01/2026 | 06/30/2027 | $0.00 | Computer and Information Svcs |
+| 2520056-02 | HUMAN SERVICES | David Cooper Moore | 07/01/2026 | 06/30/2027 | $8,000.00 | PS Small Order Purchase |
+| 2520062-03 | PENSION BOARD | Eastern Pennsylvania Orthopedic Associates | 07/01/2026 | 06/30/2027 | $75,000.00 | General Consultant Services |
+| 2520079-02 | HUMAN SERVICES | Literacy Assistance Center | 07/01/2026 | 06/30/2027 | $7,755.00 | PS Small Order Purchase |
+| 2520093-03 | PRISONS | AbdulHakim Muhammad | 07/01/2026 | 06/30/2027 | $23,920.00 | General Consultant Services |
+| 2520095-03 | PRISONS | Michael R. Howard | 07/01/2026 | 06/30/2027 | $23,920.00 | General Consultant Services |
+| 2520100-02 | HUMAN SERVICES | Bancroft, A New Jersey Non-Profit Corporation | 07/01/2026 | 06/30/2027 | $2,569,548.00 | Child welfare and juvenile justice services |
+| 2520107-03 | PENSION BOARD | Medical Evaluation Specialists, LLC | 07/01/2026 | 06/30/2027 | $255,000.00 | General Consultant Services |
+| 2520111-04 | PERSONNEL | Wellthy | 07/01/2026 | 06/30/2027 | $1,500,000.00 | Employee Fringe Benefits |
+| 2520115-02 | HEALTH | Bebashi - Transition to Hope | 07/01/2026 | 06/30/2027 | $900,000.00 | Health-related services |
+| 2520126-02 | FINANCE | Vanguard Occupational Medical Services, PC | 07/01/2026 | 06/30/2027 | $349,440.00 | General Consultant Services |
+| 2520128-04 | HUMAN SERVICES | Juvenile Justice Center of Philadelphia | 07/01/2026 | 06/30/2027 | $1,485,634.00 | Child welfare and juvenile justice services |
+| 2520131-02 | HUMAN SERVICES | Juvenile Justice Center of Philadelphia | 07/01/2026 | 06/30/2027 | $1,075,142.25 | Child welfare and juvenile justice services |
+| 2520132-03 | PRISONS | Wanda Morrissette | 07/01/2026 | 06/30/2027 | $29,900.00 | General Consultant Services |
+| 2520136-02 | COMMERCE | Impact Services Corporation | 07/01/2026 | 06/30/2027 | $0.00 | Housing and Economic Dev |
+| 2520148-02 | PARKS & RECREATION | Schuylkill River Development Corporation | 07/01/2026 | 06/30/2027 | $17,000.00 | General Consultant Services |
+| 2520156-02 | COMMERCE | NEXTFAB STUDIO LLC | 07/01/2026 | 06/30/2027 | $120,000.00 | Housing and Economic Dev |
+| 2520170-03 | COMMERCE | Phila. Authority for Industrial Development | 07/01/2026 | 06/30/2027 | $28,867,934.00 | General Consultant Services |
+| 2520181-02 | HUMAN SERVICES | Asociacion Puertorriquenos En Marcha, Inc. | 07/01/2026 | 06/30/2027 | $401,500.00 | Child welfare and juvenile justice services |
+| 2520183-03 | HUMAN SERVICES | Congreso De Latinos Unidos Inc | 07/01/2026 | 06/30/2027 | $803,000.00 | Child welfare and juvenile justice services |
+| 2520184-02 | HUMAN SERVICES | Cora Services Inc | 07/01/2026 | 06/30/2027 | $803,000.00 | Child welfare and juvenile justice services |
+| 2520185-02 | HUMAN SERVICES | Eddie's House | 07/01/2026 | 06/30/2027 | $401,500.00 | Child welfare and juvenile justice services |
+| 2520186-02 | HUMAN SERVICES | HopePHL | 07/01/2026 | 06/30/2027 | $401,500.00 | Child welfare and juvenile justice services |
+| 2520187-02 | HUMAN SERVICES | Methodist Services | 07/01/2026 | 06/30/2027 | $803,000.00 | Child welfare and juvenile justice services |
+| 2520197-02 | RECORDS | LRW Solutions Group, Inc. | 07/01/2026 | 06/30/2027 | $90,000.00 | General Consultant Services |
+| 2520198-02 | HEALTH | Trustees of the University of Pennsylvania | 07/01/2026 | 08/31/2026 | $20,427.60 | Health-related services |
+| 2520199-03 | HUMAN SERVICES | Progressive Life Center, Inc | 07/01/2026 | 06/30/2027 | $561,542.00 | Child welfare and juvenile justice services |
+| 2520200-02 | PENSION BOARD | Marquette Associates, Inc. | 07/01/2026 | 06/30/2027 | $717,000.00 | Investment Advisor-Manager |
+
+----- [excerpt from line 1481] -----
+| 2520371-01 | MANAGING DIRECTOR | It Takes Philly Encouraging and Empowering Our Children | 01/01/2026 | 12/31/2026 | $4,357,000.00 | General Consultant Services |
+| 2520378-01 | OFFICE OF HOMELESS SERVICES | Potter's House Mission | 01/01/2026 | 12/31/2026 | $489,992.00 | Homelessness-related services |
+| 2520385-02 | HEALTH | Health Network Laboratories LLC dba HNL Lab Medicine | 01/01/2026 | 12/31/2026 | $70,000.00 | Health-related services |
+| 2520393-01 | FREE LIBRARY | Unique Management Services, Inc | 01/01/2026 | 12/31/2026 | $25,000.00 | PS Small Order Purchase |
+| 2520400-01 | MANAGING DIRECTOR | Christian Colon | 01/01/2026 | 12/31/2026 | $40,000.00 | Legal Services |
+| 2520405-01 | HEALTH | Maskar Design Inc | 01/01/2026 | 12/31/2026 | $60,000.00 | Health-related services |
+| 2520414-01 | MANAGING DIRECTOR | Philadelphia Industrial Development Corporation | 01/01/2026 | 12/31/2026 | $0.00 | General Consultant Services |
+| 2520420-01 | HEALTH | Once Upon A Preemie, Inc | 01/01/2026 | 06/30/2026 | $0.00 | Health-related services |
+| 2520442-01 | MAYORS OFFICE COMMUNITY SRV. | Center for Employment Opportunities, Inc. | 01/01/2026 | 12/31/2026 | $50,000.00 | General Consultant Services |
+| 2520443-01 | MAYORS OFFICE COMMUNITY SRV. | Clarifi | 01/01/2026 | 12/31/2026 | $210,597.00 | General Consultant Services |
+| 2520444-01 | MAYORS OFFICE COMMUNITY SRV. | Clarifi | 01/01/2026 | 12/31/2026 | $400,000.00 | General Consultant Services |
+| 2520445-01 | MAYORS OFFICE COMMUNITY SRV. | Community Legal Services | 01/01/2026 | 12/31/2026 | $75,000.00 | Legal Services |
+| 2520446-01 | MAYORS OFFICE COMMUNITY SRV. | Catholic Social Services | 01/01/2026 | 12/31/2026 | $157,190.00 | General Consultant Services |
+| 2520447-02 | MAYORS OFFICE COMMUNITY SRV. | Impact Services Corporation | 01/01/2026 | 12/31/2026 | $200,285.00 | General Consultant Services |
+| 2520448-01 | MAYORS OFFICE COMMUNITY SRV. | Philadelphia FIGHT | 01/01/2026 | 12/31/2026 | $120,000.00 | General Consultant Services |
+| 2520450-01 | MAYORS OFFICE COMMUNITY SRV. | Nueva Esperanza, Inc. | 01/01/2026 | 12/31/2026 | $168,746.19 | General Consultant Services |
+| 2520451-03 | MAYORS OFFICE COMMUNITY SRV. | Clarifi | 01/01/2026 | 12/31/2026 | $701,000.00 | General Consultant Services |
+| 2520493-01 | OFFICE OF HOMELESS SERVICES | SELF, INC. | 01/01/2026 | 12/31/2026 | $1,010,953.00 | Homelessness-related services |
+| 2520531-02 | OFFICE OF HOMELESS SERVICES | Friends Rehabilitation Programs, Inc. | 01/01/2026 | 12/31/2026 | $198,050.00 | Homelessness-related services |
+| 2520539-01 | OFFICE OF HOMELESS SERVICES | HopePHL | 01/01/2026 | 12/31/2026 | $166,100.00 | Homelessness-related services |
+| 2520561-01 | OFFICE OF HOMELESS SERVICES | Episcopal Comm Services of the Diocese of Pa | 01/01/2026 | 12/31/2026 | $165,000.00 | Homelessness-related services |
+| 2520562-01 | OFFICE OF HOMELESS SERVICES | Pennsylvania Community Real Estate Corporation | 01/01/2026 | 12/31/2026 | $170,700.00 | Homelessness-related services |
+| 2520582-01 | OFFICE OF HOMELESS SERVICES | CH Pennsylvania Under 21 d/b/a Covenant House Pennsylvania | 01/01/2026 | 12/31/2026 | $649,440.00 | Homelessness-related services |
+| 2620547-01 | OFFICE OF PUBLIC SAFETY | Cyrus Grant | 01/01/2026 | 12/31/2026 | $0.00 | Legal Services |
+| 1420440-14 | CITY TREASURER | NORTH LANE TECHNOLOGIES, INC. | 12/31/2025 | 04/30/2026 | $0.00 | General Consultant Services |
+| 2420379-02 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2025 | 12/30/2026 | $133,650.00 | Computer and Information Svcs |
+| 2120229-06 | POLICE | Trustees of the University of Pennsylvania | 12/24/2025 | 12/23/2026 | $140,000.00 | General Consultant Services |
+| 2520150-01 | OFFICE OF INNOVATION AND TECHNOLOGY | SinWaves, Inc. | 12/15/2025 | 12/14/2026 | $51,219.00 | Computer and Information Svcs |
+| 2520178-01 | OFFICE OF INNOVATION AND TECHNOLOGY | Arcadis, a California Partnership | 12/15/2025 | 12/14/2026 | $0.00 | Computer and Information Svcs |
+| 2520216-01 | OFFICE OF INNOVATION AND TECHNOLOGY | INRIX, INC | 12/15/2025 | 12/14/2026 | $0.00 | Computer and Information Svcs |
+| 2620571-01 | PUBLIC PROPERTY | NV5, Inc. | 12/15/2025 | 12/14/2028 | $1,000,000.00 | Architect and Engineer Svcs |
+| 2520499-02 | CITY CONTROLLERS OFFICE | Mary T. Marvel | 12/10/2025 | 12/09/2026 | $0.00 | Accounting and Auditing Svcs |
+| 2520670-01 | POLICE | Foremost Farrier | 12/08/2025 | 12/07/2026 | $45,000.00 | PS Small Order Purchase |
+| 2220401-04 | OFFICE OF INNOVATION AND TECHNOLOGY | Spider Networks Inc | 12/05/2025 | 12/04/2026 | $480,000.00 | Computer and Information Svcs |
+| 2420462-02 | PHI WATER,SEWER & STORMWTR RATE BOARD | Amawalk Consulting Group, LLC | 12/02/2025 | 12/01/2026 | $17,088.00 | General Consultant Services |
+| 2420463-02 | PHI WATER,SEWER & STORMWTR RATE BOARD | Community Legal Services | 12/02/2025 | 12/01/2026 | $50,000.00 | General Consultant Services |
+| 2020388-06 | LICENSES AND INSPECTIONS | Qless, Inc. | 12/01/2025 | 11/30/2026 | $24,462.50 | Computer and Information Svcs |
+| 2120335-05 | POLICE | Freddie's Auto Parts Inc | 12/01/2025 | 02/28/2026 | $0.00 | General Consultant Services |
+| 2120336-05 | POLICE | Philadelphia Towing & Transport | 12/01/2025 | 02/28/2026 | $0.00 | General Consultant Services |
+| 2120337-05 | POLICE | ASPITE INC | 12/01/2025 | 02/28/2026 | $0.00 | General Consultant Services |
+| 2120338-05 | POLICE | Joseph F Parente dba Morton Towing & Recovery | 12/01/2025 | 02/28/2026 | $0.00 | General Consultant Services |
+| 2120339-05 | POLICE | Daves Delaware Valley Towing, Inc | 12/01/2025 | 02/28/2026 | $1.00 | General Consultant Services |
+| 2120340-05 | POLICE | Orthodox Auto Co, Inc | 12/01/2025 | 02/28/2026 | $0.00 | General Consultant Services |
+| 2120341-05 | POLICE | Jim's Auto Recycling, Inc | 12/01/2025 | 02/28/2026 | $0.00 | General Consultant Services |
+| 2120342-05 | POLICE | K & A Auto Salvage | 12/01/2025 | 02/28/2026 | $0.00 | General Consultant Services |
+| 2120343-05 | POLICE | S.P.P.T. Inc t/a Jamison's Philadelphia Towing | 12/01/2025 | 02/28/2026 | $0.00 | General Consultant Services |
+| 2120344-05 | POLICE | Steffa Metals Co, Inc | 12/01/2025 | 02/28/2026 | $0.00 | General Consultant Services |
+| 2120389-05 | POLICE | Above All Salvage Inc. | 12/01/2025 | 02/28/2026 | $1.00 | General Consultant Services |
+| 2120810-05 | POLICE | Permitium, LLC | 12/01/2025 | 11/30/2026 | $0.00 | Computer and Information Svcs |
+| 2220521-06 | COMMERCE | The JW Group, Inc. | 12/01/2025 | 11/30/2026 | $100,000.00 | Computer and Information Svcs |
+| 2320346-03 | MANAGING DIRECTOR | Karyn Olivier | 12/01/2025 | 11/30/2026 | $0.00 | Architect and Engineer Svcs |
+| 2320411-03 | WATER | Arcadis US, Inc. | 12/01/2025 | 11/30/2026 | $0.00 | General Consultant Services |
+| 2320412-03 | WATER | Raftelis Financial Consultants, Inc. | 12/01/2025 | 11/30/2026 | $500,000.00 | General Consultant Services |
+| 2320479-03 | WATER | CliftonLarsonAllen LLP | 12/01/2025 | 11/30/2026 | $78,750.00 | Accounting and Auditing Svcs |
+| 2320488-03 | HUMAN SERVICES | PRENTICE BOONE | 12/01/2025 | 11/30/2026 | $80,000.00 | PS Small Order Purchase |
+| 2320543-03 | HUMAN SERVICES | Duncan Managing and Consulting | 12/01/2025 | 11/30/2026 | $80,000.00 | PS Small Order Purchase |
+| 2420072-02 | WATER | Brown and Caldwell | 12/01/2025 | 11/30/2026 | $2,000,000.00 | Architect and Engineer Svcs |
+| 2420073-03 | WATER | Hazen and Sawyer | 12/01/2025 | 11/30/2026 | $1,000,000.00 | Architect and Engineer Svcs |
+| 2420465-02 | AVIATION | Community College of Philadelphia | 12/01/2025 | 11/30/2026 | $0.00 | PS Small Order Purchase |
+| 2420466-02 | AVIATION | JEVS Human Services | 12/01/2025 | 11/30/2026 | $32,700.00 | PS Small Order Purchase |
+| 2420508-02 | WATER | STV Architects, Inc. | 12/01/2025 | 11/30/2026 | $1,000,000.00 | Architect and Engineer Svcs |
+| 2420577-02 | WATER | Bergmann Architectural Associates, Inc. | 12/01/2025 | 11/30/2026 | $750,000.00 | Architect and Engineer Svcs |
+| 2420597-02 | LAW | Hangley Aronchick Segal Pudlin & Schiller | 12/01/2025 | 11/30/2026 | $100,000.00 | Legal Services |
+| 2520316-01 | RECORDS | TRC Environmental Corporation | 12/01/2025 | 11/30/2026 | $5,000.00 | PS Small Order Purchase |
+| 2520350-01 | PRISONS | Whalls Group | 12/01/2025 | 11/30/2026 | $0.00 | General Consultant Services |
+| 2520370-01 | MANAGING DIRECTOR | Merakey Parkside Recovery | 12/01/2025 | 11/30/2026 | $5,282,315.00 | General Consultant Services |
+| 2520376-01 | AVIATION | Seven Knots Productions, LLC | 12/01/2025 | 11/30/2026 | $94,000.00 | PS Small Order Purchase |
+| 2520382-01 | PERSONNEL | GovernmentJobs.com | 12/01/2025 | 11/30/2026 | $518,115.00 | Computer and Information Svcs |
+
+----- [excerpt from line 2121] -----
+| 2520003-01 | WATER | GFT Infrastructure, Inc. | 07/01/2025 | 06/30/2026 | $450,000.00 | General Consultant Services |
+| 2520005-01 | WATER | EASTERN ENGINEERING | 07/01/2025 | 06/30/2026 | $305,694.00 | Architect and Engineer Svcs |
+| 2520007-01 | WATER | Verdantas LLC | 07/01/2025 | 06/30/2026 | $263,000.00 | General Consultant Services |
+| 2520008-01 | WATER | Keystone Engineering Group, Inc. | 07/01/2025 | 06/30/2026 | $525,000.00 | Architect and Engineer Svcs |
+| 2520009-01 | WATER | CMC Energy Services Inc. | 07/01/2025 | 06/30/2026 | $900,000.00 | General Consultant Services |
+| 2520010-01 | COMMERCE | Welcoming Center for New Pennsylvanians | 07/01/2025 | 06/30/2026 | $280,500.00 | Housing and Economic Dev |
+| 2520011-01 | COMMERCE | Philadelphia Area Cooperative Alliance | 07/01/2025 | 06/30/2026 | $250,500.00 | Housing and Economic Dev |
+| 2520012-02 | COMMERCE | Lancaster Avenue 21st Century Business Association CDC | 07/01/2025 | 06/30/2026 | $300,000.00 | Housing and Economic Dev |
+| 2520013-01 | COMMERCE | The Enterprise Center Community Development Corporation | 07/01/2025 | 06/30/2026 | $187,500.00 | Housing and Economic Dev |
+| 2520014-01 | COMMERCE | Urban League of Philadelphia | 07/01/2025 | 06/30/2026 | $187,500.00 | Housing and Economic Dev |
+| 2520015-01 | COMMERCE | Women's Opportunities Resource Center | 07/01/2025 | 06/30/2026 | $250,000.00 | Housing and Economic Dev |
+| 2520018-01 | COMMERCE | Greenline Access Capital | 07/01/2025 | 06/30/2026 | $250,500.00 | Housing and Economic Dev |
+| 2520019-01 | HUMAN SERVICES | Uplift Center for Grieving Children | 07/01/2025 | 06/30/2026 | $55,000.00 | Child welfare and juvenile justice services |
+| 2520020-01 | MANAGING DIRECTOR | DWHPP Creative LLC | 07/01/2025 | 06/30/2026 | $0.00 | Performing Artists-Public Art |
+| 2520021-01 | HUMAN SERVICES | The Salvation Army | 07/01/2025 | 06/30/2026 | $292,592.00 | Child welfare and juvenile justice services |
+| 2520025-01 | HUMAN SERVICES | Urban Affairs Coalition | 07/01/2025 | 06/30/2026 | $2,873,773.00 | Child welfare and juvenile justice services |
+| 2520027-01 | HUMAN SERVICES | Girls Inc. of Greater Philadelphia & Southern New Jersey | 07/01/2025 | 06/30/2026 | $60,000.00 | Child welfare and juvenile justice services |
+| 2520028-01 | MANAGING DIRECTOR | Arcadis US, Inc. | 07/01/2025 | 06/30/2026 | $250,000.00 | General Consultant Services |
+| 2520029-01 | COMMERCE | Greenline Access Capital | 07/01/2025 | 06/30/2026 | $225,000.00 | Housing and Economic Dev |
+| 2520032-02 | HUMAN SERVICES | PMHCC, INC | 07/01/2025 | 06/30/2026 | $579,000.00 | Child welfare and juvenile justice services |
+| 2520036-01 | HEALTH | * UNITARY * | ; | STC OpCO, LLC; | STC Pediatrics LLC | 07/01/2025 | 06/30/2026 | $70,000.00 | Health-related services |
+| 2520038-01 | AVIATION | Langan Engineering & Environmental Services, LLC | 07/01/2025 | 06/30/2026 | $375,000.00 | Architect and Engineer Svcs |
+| 2520039-01 | RECORDS | Connexus Technology, LLC | 07/01/2025 | 06/30/2026 | $250,000.00 | Computer and Information Svcs |
+| 2520053-01 | OFFICE OF INNOVATION AND TECHNOLOGY | * UNITARY * | ; | 22nd Century Technologies Inc; | 3Di, Inc.; | Accenture LLP; | Akkodis Inc.; | Avaap USA LLC; | Berry, Dunn, McNeil & Parker, LLC; | CEREBRA CONSULTING INC; | Crystal Data LLC; | InfoMatrix Corporation; | Infojini, Inc; | International Consulting Acquistion Corp dba ISG Public Sect; | M F R Consultants Inc.; | Meira Consulting Inc.; | Powersolv, Inc; | Q.E.D., Inc.; | SoftSages LLC; | Spruce Technology Inc; | Tata Consultancy Services Limited; | Timmons Group, Inc.; | Tri-Force Consulting, Inc.; | rockITdata, LLC | 07/01/2025 | 06/30/2026 | $0.00 | Computer and Information Svcs |
+| 2520056-01 | HUMAN SERVICES | David Cooper Moore | 07/01/2025 | 06/30/2026 | $8,000.00 | PS Small Order Purchase |
+| 2520062-02 | PENSION BOARD | Eastern Pennsylvania Orthopedic Associates | 07/01/2025 | 06/30/2026 | $150,000.00 | General Consultant Services |
+| 2520079-01 | HUMAN SERVICES | Literacy Assistance Center | 07/01/2025 | 06/30/2026 | $4,653.00 | PS Small Order Purchase |
+| 2520099-01 | HUMAN SERVICES | Melanie Delores Menkevich | 07/01/2025 | 06/30/2026 | $18,000.00 | PS Small Order Purchase |
+| 2520100-01 | HUMAN SERVICES | Bancroft, A New Jersey Non-Profit Corporation | 07/01/2025 | 06/30/2026 | $2,569,548.00 | Child welfare and juvenile justice services |
+| 2520107-02 | PENSION BOARD | Medical Evaluation Specialists, LLC | 07/01/2025 | 06/30/2026 | $600,000.00 | General Consultant Services |
+| 2520115-01 | HEALTH | Bebashi - Transition to Hope | 07/01/2025 | 06/30/2026 | $900,000.00 | Health-related services |
+| 2520126-01 | FINANCE | Vanguard Occupational Medical Services, PC | 07/01/2025 | 06/30/2026 | $349,440.00 | General Consultant Services |
+| 2520128-02 | HUMAN SERVICES | Juvenile Justice Center of Philadelphia | 07/01/2025 | 06/30/2026 | $1,161,989.00 | Child welfare and juvenile justice services |
+| 2520131-01 | HUMAN SERVICES | Juvenile Justice Center of Philadelphia | 07/01/2025 | 06/30/2026 | $1,075,142.25 | Child welfare and juvenile justice services |
+| 2520133-01 | HUMAN SERVICES | Merakey Children's Services | 07/01/2025 | 06/30/2026 | $528,903.00 | Child welfare and juvenile justice services |
+| 2520143-02 | OFFICE OF HOMELESS SERVICES | Public Health Management Corporation | 07/01/2025 | 06/30/2026 | $243,708.00 | Homelessness-related services |
+| 2520148-01 | PARKS & RECREATION | Schuylkill River Development Corporation | 07/01/2025 | 06/30/2026 | $17,000.00 | General Consultant Services |
+| 2520156-01 | COMMERCE | NEXTFAB STUDIO LLC | 07/01/2025 | 06/30/2026 | $120,000.00 | Housing and Economic Dev |
+| 2520170-01 | COMMERCE | Phila. Authority for Industrial Development | 07/01/2025 | 06/30/2026 | $0.00 | General Consultant Services |
+| 2520181-01 | HUMAN SERVICES | Asociacion Puertorriquenos En Marcha, Inc. | 07/01/2025 | 06/30/2026 | $401,500.00 | Child welfare and juvenile justice services |
+| 2520182-01 | HUMAN SERVICES | Carson Valley Children's Aid | 07/01/2025 | 06/30/2026 | $401,500.00 | Child welfare and juvenile justice services |
+| 2520183-01 | HUMAN SERVICES | Congreso De Latinos Unidos Inc | 07/01/2025 | 06/30/2026 | $401,500.00 | Child welfare and juvenile justice services |
+| 2520184-01 | HUMAN SERVICES | Cora Services Inc | 07/01/2025 | 06/30/2026 | $803,000.00 | Child welfare and juvenile justice services |
+| 2520185-01 | HUMAN SERVICES | Eddie's House | 07/01/2025 | 06/30/2026 | $401,500.00 | Child welfare and juvenile justice services |
+| 2520186-01 | HUMAN SERVICES | HopePHL | 07/01/2025 | 06/30/2026 | $401,500.00 | Child welfare and juvenile justice services |
+| 2520187-01 | HUMAN SERVICES | Methodist Services | 07/01/2025 | 06/30/2026 | $803,000.00 | Child welfare and juvenile justice services |
+| 2520197-01 | RECORDS | LRW Solutions Group, Inc. | 07/01/2025 | 06/30/2026 | $90,000.00 | General Consultant Services |
+| 2520199-01 | HUMAN SERVICES | Progressive Life Center, Inc | 07/01/2025 | 06/30/2026 | $218,375.00 | Child welfare and juvenile justice services |
+| 2520200-01 | PENSION BOARD | Marquette Associates, Inc. | 07/01/2025 | 06/30/2026 | $717,000.00 | Investment Advisor-Manager |
+| 2520203-01 | MANAGING DIRECTOR | Community Capacity Builders | 07/01/2025 | 06/30/2026 | $0.00 | General Consultant Services |
+| 2520206-01 | MANAGING DIRECTOR | Community Legal Services | 07/01/2025 | 06/30/2026 | $1,060,000.00 | Legal Services |
+
+----- [excerpt from line 2594] -----
+| 2420383-02 | PERSONNEL | ActiveHealth Management, Inc. | 01/01/2025 | 12/31/2025 | $400,399.20 | General Consultant Services |
+| 2420392-01 | OFFICE OF INNOVATION AND TECHNOLOGY | * UNITARY * | ; | Accenture LLP; | Berry, Dunn, McNeil & Parker, LLC; | CDW Government LLC d/b/a CDW Government, CDW LLC; | Eisner Advisory Group LLC; | GFT Infrastructure, Inc.; | Gartner Inc.; | Guidehouse Inc.; | Incapsulate, LLC; | International Consulting Acquistion Corp dba ISG Public Sect; | Johnson, Mirmiran & Thompson; | Koryak Consulting, Inc.; | M F R Consultants Inc.; | Mathtech, Inc.; | Mission Critical Partners, LLC; | Nexlevel Consulting Services, LLC; | Plante & Moran, PLLC; | Powersolv, Inc; | Solustaff; | Spruce Technology Inc; | System Soft Technologies, Inc; | Tri-Force Consulting, Inc. | 01/01/2025 | 12/31/2025 | $3,000,000.00 | Computer and Information Svcs |
+| 2420403-01 | PERSONNEL | EyeMed Vision Care, LLC. | 01/01/2025 | 12/31/2025 | $410,267.00 | Employee Fringe Benefits |
+| 2420420-01 | OFFICE OF HOMELESS SERVICES | Congreso De Latinos Unidos Inc | 01/01/2025 | 12/31/2025 | $105,398.00 | Homelessness-related services |
+| 2420426-01 | WATER | Telemedia, LLC | 01/01/2025 | 12/31/2025 | $443,255.00 | General Consultant Services |
+| 2420480-01 | STREETS | Next Step Associates, LLC | 01/01/2025 | 12/31/2025 | $250,000.00 | General Consultant Services |
+| 2420490-02 | AVIATION | Burns Engineering, Inc. | 01/01/2025 | 12/31/2025 | $2,500,000.00 | Architect and Engineer Svcs |
+| 2420491-01 | AVIATION | Milhouse Engineering & Construction, Inc. | 01/01/2025 | 12/31/2025 | $0.00 | Architect and Engineer Svcs |
+| 2420492-01 | AVIATION | Johnson, Mirmiran & Thompson | 01/01/2025 | 12/31/2025 | $2,500,000.00 | Architect and Engineer Svcs |
+| 2420510-01 | AVIATION | Vanguard Direct Inc. | 01/01/2025 | 12/31/2025 | $91,000.00 | PS Small Order Purchase |
+| 2420518-01 | MANAGING DIRECTOR | Center for Employment Opportunities, Inc. | 01/01/2025 | 12/31/2025 | $850,533.48 | General Consultant Services |
+| 2420519-01 | LAW | West Publishing Corporation d/b/a West Group | 01/01/2025 | 12/31/2025 | $524,797.00 | Computer and Information Svcs |
+| 2420527-01 | FINANCE | Naples Law, LLP | 01/01/2025 | 12/31/2025 | $750,000.00 | Legal Services |
+| 2420529-01 | FINANCE | Merkin Shotland, PC | 01/01/2025 | 12/31/2025 | $750,000.00 | Legal Services |
+| 2420530-01 | FINANCE | Bennett, Bricklin & Saltzburg LLC | 01/01/2025 | 12/31/2025 | $750,000.00 | Legal Services |
+| 2420531-01 | FINANCE | Rulis & Bochicchio | 01/01/2025 | 12/31/2025 | $750,000.00 | Legal Services |
+| 2420532-01 | FINANCE | Schaff & Young, PC | 01/01/2025 | 12/31/2025 | $750,000.00 | Legal Services |
+| 2420533-01 | FINANCE | EM Legal Group LLC dba Elias Mickle Kennedy LLC | 01/01/2025 | 12/31/2025 | $750,000.00 | Legal Services |
+| 2420554-01 | FINANCE | The Law Offices of Kristopher A. Kachline | 01/01/2025 | 12/31/2025 | $750,000.00 | Legal Services |
+| 2420562-01 | FINANCE | Morgan, Akins & Jackson, PLLC | 01/01/2025 | 12/31/2025 | $750,000.00 | Legal Services |
+| 2420563-01 | LAW | Feldman, Shepherd, Wohlgelernter, Tanner, Weinstock & Dodig | 01/01/2025 | 12/31/2025 | $0.00 | Legal Services |
+| 2420578-01 | OFFICE OF HOMELESS SERVICES | Public Health Management Corporation | 01/01/2025 | 12/31/2025 | $215,319.85 | Homelessness-related services |
+| 2420584-01 | OFFICE OF HOMELESS SERVICES | Nationalities Service Center | 01/01/2025 | 12/31/2025 | $150,241.87 | Homelessness-related services |
+| 2420593-01 | CITY TREASURER | SS&C Technologies, Inc. | 01/01/2025 | 12/31/2025 | $60,000.00 | Computer and Information Svcs |
+| 2020452-03 | PUBLIC PROPERTY | Wright Commissioning, LLC | 12/31/2024 | 12/31/2025 | $0.00 | General Consultant Services |
+| 2420379-01 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2024 | 12/30/2025 | $693,676.00 | Computer and Information Svcs |
+| 2220401-03 | OFFICE OF INNOVATION AND TECHNOLOGY | Spider Networks Inc | 12/05/2024 | 12/04/2025 | $474,000.00 | Computer and Information Svcs |
+| 2220472-03 | OFFICE OF INNOVATION AND TECHNOLOGY | Motorola Solutions, Inc. | 12/03/2024 | 12/02/2025 | $414,535.80 | Computer and Information Svcs |
+| 2420461-01 | PHI WATER,SEWER & STORMWTR RATE BOARD | Marlane R. Chestnut | 12/02/2024 | 12/01/2025 | $15,000.00 | General Consultant Services |
+| 2420462-01 | PHI WATER,SEWER & STORMWTR RATE BOARD | Amawalk Consulting Group, LLC | 12/02/2024 | 12/01/2025 | $0.00 | General Consultant Services |
+| 2420463-01 | PHI WATER,SEWER & STORMWTR RATE BOARD | Community Legal Services | 12/02/2024 | 12/01/2025 | $0.00 | General Consultant Services |
+| 1920016-07 | OFFICE OF INNOVATION AND TECHNOLOGY | ACI Payments, Inc. | 12/01/2024 | 05/31/2025 | $46,000.00 | Computer and Information Svcs |
+| 2020388-05 | LICENSES AND INSPECTIONS | Qless, Inc. | 12/01/2024 | 11/30/2025 | $23,750.00 | Computer and Information Svcs |
+| 2120269-05 | WATER | Brown and Caldwell | 12/01/2024 | 11/30/2025 | $4,950,000.00 | Architect and Engineer Svcs |
+| 2120335-04 | POLICE | Freddie's Auto Parts Inc | 12/01/2024 | 11/30/2025 | $1.00 | General Consultant Services |
+| 2120336-04 | POLICE | Philadelphia Towing & Transport | 12/01/2024 | 11/30/2025 | $1.00 | General Consultant Services |
+| 2120337-04 | POLICE | ASPITE INC | 12/01/2024 | 11/30/2025 | $1.00 | General Consultant Services |
+| 2120338-04 | POLICE | Joseph F Parente dba Morton Towing & Recovery | 12/01/2024 | 11/30/2025 | $1.00 | General Consultant Services |
+| 2120339-04 | POLICE | Daves Delaware Valley Towing, Inc | 12/01/2024 | 11/30/2025 | $1.00 | General Consultant Services |
+| 2120340-04 | POLICE | Orthodox Auto Co, Inc | 12/01/2024 | 11/30/2025 | $1.00 | General Consultant Services |
+| 2120341-04 | POLICE | Jim's Auto Recycling, Inc | 12/01/2024 | 11/30/2025 | $1.00 | General Consultant Services |
+| 2120342-04 | POLICE | K & A Auto Salvage | 12/01/2024 | 11/30/2025 | $1.00 | General Consultant Services |
+| 2120343-04 | POLICE | S.P.P.T. Inc t/a Jamison's Philadelphia Towing | 12/01/2024 | 11/30/2025 | $1.00 | General Consultant Services |
+| 2120344-04 | POLICE | Steffa Metals Co, Inc | 12/01/2024 | 11/30/2025 | $1.00 | General Consultant Services |
+| 2120389-04 | POLICE | Above All Salvage Inc. | 12/01/2024 | 11/30/2025 | $1.00 | General Consultant Services |
+| 2120450-08 | WATER | Raftelis Financial Consultants, Inc. | 12/01/2024 | 11/30/2025 | $1,500,000.00 | Accounting and Auditing Svcs |
+| 2120451-05 | WATER | Black & Veatch Management Consulting,LLC. | 12/01/2024 | 11/30/2025 | $2,000,000.00 | Accounting and Auditing Svcs |
+| 2120810-04 | POLICE | Permitium, LLC | 12/01/2024 | 11/30/2025 | $1.00 | Computer and Information Svcs |
+| 2220485-03 | MANAGING DIRECTOR | Corona Partners LLC | 12/01/2024 | 11/30/2025 | $0.00 | PS Small Order Purchase |
+| 2220486-03 | MANAGING DIRECTOR | JPG Photography, LLC | 12/01/2024 | 11/30/2025 | $91,000.00 | PS Small Order Purchase |
+| 2220513-04 | LAW | B&R Services for Professionals, Inc. | 12/01/2024 | 11/30/2025 | $170,000.00 | General Consultant Services |
+| 2220521-05 | COMMERCE | The JW Group, Inc. | 12/01/2024 | 11/30/2025 | $200,000.00 | Computer and Information Svcs |
+| 2320346-02 | MANAGING DIRECTOR | Karyn Olivier | 12/01/2024 | 11/30/2025 | $11,646.00 | Architect and Engineer Svcs |
+| 2320411-02 | WATER | Arcadis US, Inc. | 12/01/2024 | 11/30/2025 | $400,000.00 | General Consultant Services |
+| 2320412-02 | WATER | Raftelis Financial Consultants, Inc. | 12/01/2024 | 11/30/2025 | $500,000.00 | General Consultant Services |
+| 2320448-02 | COMMERCE | Urban Engineers, Inc. | 12/01/2024 | 11/30/2025 | $500,000.00 | Architect and Engineer Svcs |
+| 2320479-02 | WATER | CliftonLarsonAllen LLP | 12/01/2024 | 11/30/2025 | $78,750.00 | Accounting and Auditing Svcs |
+| 2320488-02 | HUMAN SERVICES | PRENTICE BOONE | 12/01/2024 | 11/30/2025 | $82,456.70 | PS Small Order Purchase |
+| 2320543-02 | HUMAN SERVICES | Duncan Managing and Consulting | 12/01/2024 | 11/30/2025 | $80,000.00 | PS Small Order Purchase |
+| 2320820-02 | HEALTH | Family Connects International | 12/01/2024 | 11/30/2025 | $100,000.00 | Health-related services |
+| 2420072-01 | WATER | Brown and Caldwell | 12/01/2024 | 11/30/2025 | $3,000,000.00 | Architect and Engineer Svcs |
+| 2420073-02 | WATER | Hazen and Sawyer | 12/01/2024 | 11/30/2025 | $1,000,000.00 | Architect and Engineer Svcs |
+| 2420439-01 | MAYOR-OFFICE OF SUSTAINABILITY | Ecosave, LLC | 12/01/2024 | 11/30/2025 | $92,144.00 | Computer and Information Svcs |
+| 2420465-01 | AVIATION | Community College of Philadelphia | 12/01/2024 | 11/30/2025 | $91,000.00 | PS Small Order Purchase |
+| 2420466-01 | AVIATION | JEVS Human Services | 12/01/2024 | 11/30/2025 | $91,000.00 | PS Small Order Purchase |
+
+----- [excerpt from line 3933] -----
+| 2320735-01 | COMMERCE | Phila. Authority for Industrial Development | 01/01/2024 | 12/31/2024 | $0.00 | General Consultant Services |
+| 2320764-01 | COMMERCE | Phila. Authority for Industrial Development | 01/01/2024 | 12/31/2024 | $0.00 | General Consultant Services |
+| 2320766-01 | HEALTH | Public Health Management Corporation | 01/01/2024 | 07/31/2024 | $304,000.00 | Health-related services |
+| 2320781-01 | OFFICE OF HOMELESS SERVICES | Resources for Human Development Inc | 01/01/2024 | 06/30/2024 | $808,797.00 | Homelessness-related services |
+| 2320843-01 | OFFICE OF HOMELESS SERVICES | Gaudenzia Inc | 01/01/2024 | 06/30/2024 | $1,517,198.00 | Homelessness-related services |
+| 2320887-01 | MAYORS OFFICE COMMUNITY SRV. | Uplift Solutions, Inc. | 01/01/2024 | 06/30/2024 | $220,000.00 | General Consultant Services |
+| 2120583-03 | COMMERCE | Phila. Authority for Industrial Development | 12/16/2023 | 12/15/2024 | $0.00 | General Consultant Services |
+| 2320068-01 | CITY TREASURER | Econsult Solutions, Inc | 12/15/2023 | 12/14/2024 | $50,270.00 | General Consultant Services |
+| 2120500-03 | CITY COUNCIL | Reinvestment Fund, Inc. | 12/09/2023 | 12/08/2024 | $77,000.00 | PS Small Order Purchase |
+| 2220401-02 | OFFICE OF INNOVATION AND TECHNOLOGY | Spider Networks Inc | 12/05/2023 | 12/04/2024 | $260,000.00 | Computer and Information Svcs |
+| 2120584-06 | STREETS | LevLane Advertising, Inc. | 12/03/2023 | 06/30/2024 | $500,000.00 | General Consultant Services |
+| 2220472-02 | OFFICE OF INNOVATION AND TECHNOLOGY | Motorola Solutions, Inc. | 12/03/2023 | 12/02/2024 | $597,673.00 | Computer and Information Svcs |
+| 1920016-06 | OFFICE OF INNOVATION AND TECHNOLOGY | ACI Payments, Inc. | 12/01/2023 | 11/30/2024 | $92,000.00 | Computer and Information Svcs |
+| 1920581-05 | MANAGING DIRECTOR | PROMATECH INC | 12/01/2023 | 04/30/2024 | $0.00 | General Consultant Services |
+| 1920585-05 | MANAGING DIRECTOR | Global Synergies LLC | 12/01/2023 | 04/30/2024 | $0.00 | General Consultant Services |
+| 1920586-05 | MANAGING DIRECTOR | Armand Resource Group, Inc. | 12/01/2023 | 04/30/2024 | $0.00 | General Consultant Services |
+| 2020388-04 | LICENSES AND INSPECTIONS | Qless, Inc. | 12/01/2023 | 11/30/2024 | $21,534.00 | Computer and Information Svcs |
+| 2020408-06 | MANAGING DIRECTOR | Meliora Environmental Design, LLC | 12/01/2023 | 11/30/2024 | $0.00 | Architect and Engineer Svcs |
+| 2020411-05 | MANAGING DIRECTOR | Sabir, Richardson, & Weisberg Engineer. & Architecture, PLLC | 12/01/2023 | 11/30/2024 | $0.00 | Architect and Engineer Svcs |
+| 2120269-04 | WATER | Brown and Caldwell | 12/01/2023 | 11/30/2024 | $4,700,000.00 | Architect and Engineer Svcs |
+| 2120335-03 | POLICE | Freddie's Auto Parts Inc | 12/01/2023 | 11/30/2024 | $1.00 | General Consultant Services |
+| 2120336-03 | POLICE | Philadelphia Towing & Transport | 12/01/2023 | 11/30/2024 | $1.00 | General Consultant Services |
+| 2120337-03 | POLICE | ASPITE INC | 12/01/2023 | 11/30/2024 | $1.00 | General Consultant Services |
+| 2120338-03 | POLICE | Joseph F Parente dba Morton Towing & Recovery | 12/01/2023 | 11/30/2024 | $1.00 | General Consultant Services |
+| 2120339-03 | POLICE | Daves Delaware Valley Towing, Inc | 12/01/2023 | 11/30/2024 | $1.00 | General Consultant Services |
+| 2120340-03 | POLICE | Orthodox Auto Co, Inc | 12/01/2023 | 11/30/2024 | $1.00 | General Consultant Services |
+| 2120341-03 | POLICE | Jim's Auto Recycling, Inc | 12/01/2023 | 11/30/2024 | $1.00 | General Consultant Services |
+| 2120342-03 | POLICE | K & A Auto Salvage | 12/01/2023 | 11/30/2024 | $1.00 | General Consultant Services |
+| 2120343-03 | POLICE | S.P.P.T. Inc t/a Jamison's Philadelphia Towing | 12/01/2023 | 11/30/2024 | $1.00 | General Consultant Services |
+| 2120344-03 | POLICE | Steffa Metals Co, Inc | 12/01/2023 | 11/30/2024 | $1.00 | General Consultant Services |
+| 2120389-03 | POLICE | Above All Salvage Inc. | 12/01/2023 | 11/30/2024 | $1.00 | General Consultant Services |
+| 2120450-07 | WATER | Raftelis Financial Consultants, Inc. | 12/01/2023 | 11/30/2024 | $1,000,000.00 | Accounting and Auditing Svcs |
+| 2120451-04 | WATER | Black & Veatch Management Consulting,LLC. | 12/01/2023 | 11/30/2024 | $1,800,000.00 | Accounting and Auditing Svcs |
+| 2120810-03 | POLICE | ScribSoft Holdings, Inc. | 12/01/2023 | 11/30/2024 | $0.00 | Computer and Information Svcs |
+| 2220485-02 | MANAGING DIRECTOR | Corona Partners LLC | 12/01/2023 | 11/30/2024 | $67,000.00 | PS Small Order Purchase |
+| 2220486-02 | MANAGING DIRECTOR | JPG Photography, LLC | 12/01/2023 | 11/30/2024 | $84,000.00 | PS Small Order Purchase |
+| 2220513-02 | LAW | B&R Services for Professionals, Inc. | 12/01/2023 | 11/30/2024 | $70,000.00 | General Consultant Services |
+| 2220521-04 | COMMERCE | The JW Group, Inc. | 12/01/2023 | 11/30/2024 | $200,000.00 | Computer and Information Svcs |
+| 2320346-01 | MANAGING DIRECTOR | Karyn Olivier | 12/01/2023 | 11/30/2024 | $0.00 | Architect and Engineer Svcs |
+| 2320411-01 | WATER | Arcadis US, Inc. | 12/01/2023 | 11/30/2024 | $100,000.00 | General Consultant Services |
+| 2320412-01 | WATER | Raftelis Financial Consultants, Inc. | 12/01/2023 | 11/30/2024 | $400,000.00 | General Consultant Services |
+| 2320448-01 | COMMERCE | Urban Engineers, Inc. | 12/01/2023 | 11/30/2024 | $2,500,000.00 | Architect and Engineer Svcs |
+| 2320479-01 | WATER | CliftonLarsonAllen LLP | 12/01/2023 | 11/30/2024 | $75,000.00 | Accounting and Auditing Svcs |
+| 2320488-01 | HUMAN SERVICES | PRENTICE BOONE | 12/01/2023 | 11/30/2024 | $85,770.86 | PS Small Order Purchase |
+| 2320543-01 | HUMAN SERVICES | Duncan Managing and Consulting | 12/01/2023 | 11/30/2024 | $84,375.00 | PS Small Order Purchase |
+| 2120472-01 | PARKS & RECREATION | Kelly/Maiello, Inc. | 11/30/2023 | 11/29/2024 | $0.00 | Architect and Engineer Svcs |
+| 2120473-01 | PARKS & RECREATION | Pennsylvania Horticultural Society | 11/30/2023 | 11/29/2024 | $0.00 | Architect and Engineer Svcs |
+| 2220590-02 | LICENSES AND INSPECTIONS | Wiss, Janney, Eistner Associates, Inc. | 11/30/2023 | 11/29/2024 | $0.00 | PS Small Order Purchase |
+| 2120459-03 | MAYOR | Equity and Results Consulting LLC | 11/23/2023 | 11/22/2024 | $169,456.00 | General Consultant Services |
+| 2020309-04 | WATER | Karen Friedman Enterprises | 11/16/2023 | 11/15/2024 | $60,000.00 | General Consultant Services |
+| 2320507-01 | MANAGING DIRECTOR | CH Planning, Ltd | 11/16/2023 | 11/15/2024 | $68,025.00 | PS Small Order Purchase |
+
+----- [excerpt from line 4928] -----
+| 2120794-02 | PERSONNEL | Minnesota Life | 01/01/2023 | 12/31/2023 | $7,500,000.00 | Employee Fringe Benefits |
+| 2220010-01 | WATER | AECOM Technical Services, Inc. | 01/01/2023 | 12/31/2023 | $2,500,000.00 | Architect and Engineer Svcs |
+| 2220011-02 | WATER | Arcadis US, Inc. | 01/01/2023 | 12/31/2023 | $2,000,000.00 | Architect and Engineer Svcs |
+| 2220013-01 | WATER | Johnson, Mirmiran & Thompson | 01/01/2023 | 12/31/2023 | $2,000,000.00 | Architect and Engineer Svcs |
+| 2220014-01 | WATER | T&M Associates | 01/01/2023 | 12/31/2023 | $1,500,000.00 | Architect and Engineer Svcs |
+| 2220320-01 | PERSONNEL | ComPsych Corporation | 01/01/2023 | 12/31/2023 | $84,000.00 | PS Small Order Purchase |
+| 2220349-01 | PERSONNEL | Independence Blue Cross LLC | 01/01/2023 | 12/31/2023 | $77,941,365.00 | General Consultant Services |
+| 2220374-04 | PRISONS | CHS TX, Inc. | 01/01/2023 | 12/31/2023 | $66,329,666.00 | General Consultant Services |
+| 2220517-01 | CITY COUNCIL | Kimmel Group Inc. | 01/01/2023 | 12/31/2023 | $375,920.00 | Computer and Information Svcs |
+| 2220519-01 | COMMERCE | Munroe Design Group, Inc. T/A Munroe Creative Partners | 01/01/2023 | 12/31/2023 | $150,000.00 | General Consultant Services |
+| 2220528-01 | HEALTH | Presbyterian Medical Center of the Univ of Penn Health Sys | 01/01/2023 | 12/31/2023 | $85,000.00 | Health-related services |
+| 2220533-01 | HEALTH | Drexel University | 01/01/2023 | 12/31/2023 | $60,500.00 | Health-related services |
+| 2220536-01 | HEALTH | Children's Hospital of Philadelphia | 01/01/2023 | 12/31/2023 | $163,000.00 | Health-related services |
+| 2220537-01 | HEALTH | Urban Affairs Coalition | 01/01/2023 | 12/31/2023 | $968,000.00 | Health-related services |
+| 2220538-01 | HEALTH | Public Health Management Corporation | 01/01/2023 | 12/31/2023 | $1,558,000.00 | Health-related services |
+| 2220559-01 | HEALTH | * UNITARY * | ; | AIDS Healthcare Foundation; | ActionAIDS, Inc. DBA Action Wellness; | Bebashi - Transition to Hope; | Congreso De Latinos Unidos Inc; | Health Federation of Philadelphia, Inc; | Mazzoni Center; | Prevention Point Philadelphia, Incorporated; | To Be Determined | 01/01/2023 | 12/31/2023 | $1,300,000.00 | Health-related services |
+| 2220577-02 | COMMERCE | PHILADELPHIA PARKING AUTHORITY | 01/01/2023 | 10/31/2023 | $0.00 | General Consultant Services |
+| 2220586-01 | HEALTH | Public Health Management Corporation | 01/01/2023 | 12/31/2023 | $630,000.00 | Health-related services |
+| 2220606-02 | LAW | Pietragallo Gordon Alfano Bosick & Raspanti, LLP | 01/01/2023 | 12/31/2023 | $30,000.00 | Legal Services |
+| 2220635-01 | COMMERCE | Fuseideas, LLC | 01/01/2023 | 12/31/2023 | $50,000.00 | General Consultant Services |
+| 2220848-01 | MAYORS OFFICE COMMUNITY SRV. | Campaign for Working Families Inc | 01/01/2023 | 10/31/2023 | $75,000.00 | General Consultant Services |
+| 2220866-01 | HEALTH | Public Health Management Corporation | 01/01/2023 | 12/31/2023 | $45,000.00 | Health-related services |
+| 2220870-01 | HEALTH | Children's Hospital of Philadelphia | 01/01/2023 | 12/31/2023 | $42,000.00 | Health-related services |
+| 2320158-02 | OFFICE OF HOMELESS SERVICES | Potter's House Mission | 01/01/2023 | 12/31/2023 | $319,110.00 | Homelessness-related services |
+| 2320607-01 | HEALTH | AB&C Philadelphia LLC | 01/01/2023 | 07/31/2023 | $60,000.00 | Health-related services |
+| 2020422-03 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2022 | 12/30/2023 | $158,295.00 | Computer and Information Svcs |
+| 2220579-01 | LAW | Schnader, Harrison, Segal, Lewis, LLP | 12/17/2022 | 12/16/2023 | $0.00 | Legal Services |
+| 2120583-02 | COMMERCE | Phila. Authority for Industrial Development | 12/16/2022 | 12/15/2023 | $0.00 | General Consultant Services |
+| 2120500-02 | CITY COUNCIL | Reinvestment Fund, Inc. | 12/09/2022 | 12/08/2023 | $75,000.00 | PS Small Order Purchase |
+| 2220401-01 | OFFICE OF INNOVATION AND TECHNOLOGY | Spider Networks Inc | 12/05/2022 | 12/04/2023 | $250,000.00 | Computer and Information Svcs |
+| 2020407-03 | PHI WATER,SEWER & STORMWTR RATE BOARD | Amawalk Consulting Group, LLC | 12/02/2022 | 12/01/2023 | $65,000.00 | General Consultant Services |
+| 1920016-05 | OFFICE OF INNOVATION AND TECHNOLOGY | ACI Payments, Inc. | 12/01/2022 | 11/30/2023 | $0.00 | Computer and Information Svcs |
+| 2020334-05 | WATER | Brown and Caldwell | 12/01/2022 | 11/30/2023 | $2,000,000.00 | Architect and Engineer Svcs |
+| 2020388-03 | LICENSES AND INSPECTIONS | Qless, Inc. | 12/01/2022 | 11/30/2023 | $19,400.00 | Computer and Information Svcs |
+| 2020408-05 | MANAGING DIRECTOR | Meliora Environmental Design, LLC | 12/01/2022 | 11/30/2023 | $500,000.00 | Architect and Engineer Svcs |
+| 2020411-04 | MANAGING DIRECTOR | Sabir, Richardson, & Weisberg Engineer. & Architecture, PLLC | 12/01/2022 | 11/30/2023 | $0.00 | Architect and Engineer Svcs |
+| 2020420-03 | OFFICE OF INNOVATION AND TECHNOLOGY | Ecosave, LLC | 12/01/2022 | 11/30/2023 | $43,660.00 | Computer and Information Svcs |
+| 2020432-03 | MANAGING DIRECTOR | Meagan Corrado | 12/01/2022 | 11/30/2023 | $20,000.00 | General Consultant Services |
+| 2120269-03 | WATER | Brown and Caldwell | 12/01/2022 | 11/30/2023 | $3,500,000.00 | Architect and Engineer Svcs |
+| 2120335-02 | POLICE | Freddie's Auto Parts Inc | 12/01/2022 | 11/30/2023 | $1.00 | General Consultant Services |
+| 2120336-02 | POLICE | Philadelphia Towing & Transport | 12/01/2022 | 11/30/2023 | $1.00 | General Consultant Services |
+| 2120337-02 | POLICE | ASPITE INC | 12/01/2022 | 11/30/2023 | $1.00 | General Consultant Services |
+| 2120338-02 | POLICE | Joseph F Parente dba Morton Towing & Recovery | 12/01/2022 | 11/30/2023 | $1.00 | General Consultant Services |
+| 2120339-02 | POLICE | Daves Delaware Valley Towing, Inc | 12/01/2022 | 11/30/2023 | $1.00 | General Consultant Services |
+| 2120340-02 | POLICE | Orthodox Auto Co, Inc | 12/01/2022 | 11/30/2023 | $1.00 | General Consultant Services |
+| 2120341-02 | POLICE | Jim's Auto Recycling, Inc | 12/01/2022 | 11/30/2023 | $1.00 | General Consultant Services |
+| 2120342-02 | POLICE | K & A Auto Salvage | 12/01/2022 | 11/30/2023 | $1.00 | General Consultant Services |
+| 2120343-02 | POLICE | S.P.P.T. Inc t/a Jamison's Philadelphia Towing | 12/01/2022 | 11/30/2023 | $1.00 | General Consultant Services |
+| 2120344-02 | POLICE | Steffa Metals Co, Inc | 12/01/2022 | 11/30/2023 | $1.00 | General Consultant Services |
+| 2120389-02 | POLICE | Above All Salvage Inc. | 12/01/2022 | 11/30/2023 | $1.00 | General Consultant Services |
+| 2120451-03 | WATER | Black & Veatch Management Consulting,LLC. | 12/01/2022 | 11/30/2023 | $1,800,000.00 | Accounting and Auditing Svcs |
+| 2120452-02 | WATER | Arcadis US, Inc. | 12/01/2022 | 11/30/2023 | $100,000.00 | Accounting and Auditing Svcs |
+| 2120810-02 | POLICE | ScribSoft Holdings, Inc. | 12/01/2022 | 11/30/2023 | $1.00 | Computer and Information Svcs |
+| 2220472-01 | OFFICE OF INNOVATION AND TECHNOLOGY | Motorola Solutions, Inc. | 12/01/2022 | 12/02/2023 | $615,603.19 | Computer and Information Svcs |
+| 2220475-01 | MANAGING DIRECTOR | Schultz & Williams Inc | 12/01/2022 | 11/30/2023 | $76,999.00 | PS Small Order Purchase |
+| 2220485-01 | MANAGING DIRECTOR | Corona Partners LLC | 12/01/2022 | 11/30/2023 | $0.00 | PS Small Order Purchase |
+| 2220486-01 | MANAGING DIRECTOR | JPG Photography, LLC | 12/01/2022 | 11/30/2023 | $84,000.00 | PS Small Order Purchase |
+| 2220513-01 | LAW | B&R Services for Professionals, Inc. | 12/01/2022 | 11/30/2023 | $50,000.00 | General Consultant Services |
+| 2220520-01 | COMMERCE | Johnson, Mirmiran & Thompson | 12/01/2022 | 11/30/2023 | $200,000.00 | Computer and Information Svcs |
+| 2220521-02 | COMMERCE | The JW Group, Inc. | 12/01/2022 | 11/30/2023 | $200,000.00 | Computer and Information Svcs |
+| 2220715-01 | OFFICE OF HOMELESS SERVICES | Resources for Human Development Inc | 12/01/2022 | 12/31/2022 | $0.00 | Homelessness-related services |
+| 2220590-01 | LICENSES AND INSPECTIONS | Wiss, Janney, Eistner Associates, Inc. | 11/30/2022 | 11/29/2023 | $84,000.00 | PS Small Order Purchase |
+| 2120459-02 | MAYOR | Equity and Results Consulting LLC | 11/23/2022 | 11/22/2023 | $168,050.00 | General Consultant Services |
+| 2020311-03 | WATER | Sandy Sorlien | 11/18/2022 | 11/17/2023 | $34,000.00 | General Consultant Services |
+| 2020309-03 | WATER | Karen Friedman Enterprises | 11/16/2022 | 11/15/2023 | $60,000.00 | General Consultant Services |
+| 2220479-01 | FIRE | Occupational Health Centers of the Southwest, PA | 11/15/2022 | 11/14/2023 | $5,000.00 | PS Small Order Purchase |
+| 1920407-04 | LAW | Marshall Dennehey, P.C. | 11/12/2022 | 12/31/2022 | $50,000.00 | Legal Services |
+| 1920376-05 | STREETS | Johnson, Mirmiran & Thompson | 11/08/2022 | 11/07/2023 | $0.00 | Streets FHWA |
+| 1620274-07 | PENSION BOARD | Ariel Investments | 11/03/2022 | 11/02/2023 | $0.00 | Investment Advisor-Manager |
+| 1820437-05 | OFFICE OF INNOVATION AND TECHNOLOGY | Vesta Solutions, Inc. | 11/01/2022 | 10/31/2023 | $920,179.84 | Computer and Information Svcs |

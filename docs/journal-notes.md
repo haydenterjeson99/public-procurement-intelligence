@@ -214,3 +214,19 @@ What failed
 
 Open questions worth a sentence
 - How many counties used federal pandemic money for aerial photos?
+
+## For 2026-12-29 (batch 10)
+
+What the sources showed
+- Perry County asked for bids on three years of photos and got one, from Pictometry (EagleView). It approved $157,337.01 for 550 square miles.
+- Philadelphia has held four contracts with the same company. The prices swing from $81,715 to $693,676 a year, and the lists do not say why.
+- Philadelphia's gas utility agreed to put money toward the city's photo contract in exchange for using the photos.
+- Hudson County, New Jersey buys Nearmap through Dell. The price went from $22,660 in 2021 to $31,525.42 in 2026.
+
+What failed
+- Berks County clearly uses the photos, and no price turned up. Its minutes approve contracts from a list that names no company.
+- Nobody's share of the shared 2017 flight has been found, in three places searched so far.
+- The site said Pennsylvania had no payment records for a few hours after batch 9 had added some.
+
+Open questions worth a sentence
+- Why does a photo contract cost five times more in some years than in others?

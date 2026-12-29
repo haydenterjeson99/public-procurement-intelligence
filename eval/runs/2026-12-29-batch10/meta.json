@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-29",
+ "names": {
+  "perry": "Perry County, Pennsylvania",
+  "berks": "Berks County, Pennsylvania",
+  "delaware-pa": "Delaware County, Pennsylvania",
+  "philadelphia": "City of Philadelphia, Pennsylvania",
+  "hudson": "Hudson County, New Jersey"
+ },
+ "models": {
+  "discovery": "sonnet",
+  "baseline": "sonnet",
+  "check": "opus"
+ },
+ "prompt_versions": {
+  "discovery": "v2.4 and BRIEF.md of batch 10",
+  "baseline": "baseline.md 2026-12-23 (above-described terms)",
+  "check": "v1.2"
+ },
+ "tokens": {
+  "perry": 140388,
+  "berks": 159465,
+  "delaware-pa": 115407,
+  "philadelphia": 156696,
+  "hudson": 156457,
+  "baseline": 194059,
+  "check": 252952
+ },
+ "minutes": {
+  "perry": 3.8,
+  "berks": 6.1,
+  "delaware-pa": 3.1,
+  "philadelphia": 5.1,
+  "hudson": 5.1,
+  "baseline": 2.5,
+  "check": 5.8
+ },
+ "loaded": {
+  "Perry County, Pennsylvania": 7,
+  "Berks County, Pennsylvania": 0,
+  "Delaware County, Pennsylvania": 1,
+  "City of Philadelphia, Pennsylvania": 18,
+  "Hudson County, New Jersey": 5
+ },
+ "new_purchases": {
+  "Perry County, Pennsylvania": 2,
+  "Berks County, Pennsylvania": 0,
+  "Delaware County, Pennsylvania": 1,
+  "City of Philadelphia, Pennsylvania": 4,
+  "Hudson County, New Jersey": 1
+ },
+ "notes": {
+  "berks": "43 logged requests, 3 over the limit; web searches were logged late",
+  "all": "check tokens include comparing the draft records with the documents"
+ }
+}

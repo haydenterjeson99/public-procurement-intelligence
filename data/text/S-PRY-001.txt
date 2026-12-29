@@ -1,0 +1,42 @@
+# S-PRY-001: Aerial photography request for proposals, October 14, 2024, eval/runs/2026-12-29-batch10/perry/raw/f6242973063b7321.pdf
+ REQUEST FOR PROPOSAL 
+ 
+FOR 
+ 
+PERRY COUNTY GIS OFFICE AND PERRY COUNTY TAX ASSESSMENT OFFICE 
+ 
+FOR  
+ 
+AERIAL PHOTOGRAPHY 
+ 
+ 
+I. INTRODUCTION 
+Perry County, Pennsylvania is requesting proposals for their aerial photography project. 
+Your firm has been selected to receive this RFP and is invited to submit a proposal. Please 
+take the time to carefully read and become familiar with the proposal requi rements. All 
+proposals submitted for consideration must be received by the time specified below. 
+ 
+II. OBJECTIVES OF RFP 
+The objective and ultimate goal for this project is for countywide aerial photography to be 
+flown of Perry County in the spring of 2025. We require  both orthophotography and 
+oblique imagery as well as follow up flights in the spring of 2026  and spring of 2027.  The 
+flights must meet the requirements as follows: 
+A. 6-inch countywide leaf off  ortho and oblique imagery for 2025 only.  Perry 
+County consists of 550 square miles .  Deliverables to be provided to Perry 
+County in an acceptable format no later than by September 1, 2025 
+B. 3-inch leaf off ortho and oblique imagery of Perry County’s 6 largest boroughs  
+consisting of 30 square miles for 2025 only .  Deliverables to be provided to 
+Perry County in an acceptable format no later than by September 1, 2025. 
+C. 3-inch countywide leaf off ortho flights for 2026 and 2027 only.  Deliverables to 
+be provided to Perry County in an acceptable format no later than by 
+September 1 of the year flown. 
+D. All deliverables must be compatible with Perry County’s current ESRI software 
+and Perry County’s CAMA software which is both EST and Vision 8.   
+ 
+III. PROPOSAL PROCESS/TIMELINE  
+Distribution of RFP   10/14/2024  
+Submission deadline  11/1/2024 by 4:00 p.m. 
+Public Opening   11/4/2024 
+Notification of Award  11/18/2024 
+ 
+A completed o

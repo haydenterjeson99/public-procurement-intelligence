@@ -1,0 +1,4 @@
+# S-PHL-001: Professional services contracts, fiscal 2016, fourth quarter, eval/runs/2026-12-29-batch10/philadelphia/raw/aef26e4c6f5537da.csv
+original_contract_id,current_item_id,department_name,vendor,contract_structure_type,short_desc,start_dt,end_dt,days_remaining,amt,tot_payments,orig_vendor,exempt_status,adv_or_exempt,profit_status,
+1220457,122045704,DIVISION OF TECHNOLOGY,Pictometry International Corp.,Computer and Information Svcs,Digital Orthographic Imag,2/29/2016,8/28/2016,58,0,480720.89,Pictometry International Corp.,1,ADVERTISED,For Profit,
+1620423,1620423,DIVISION OF TECHNOLOGY,Pictometry International Corp.,Computer and Information Svcs,Digital Aerial Imagery,2/29/2016,2/28/2017,242,81715,0,Pictometry International Corp.,1,ADVERTISED,For Profit,

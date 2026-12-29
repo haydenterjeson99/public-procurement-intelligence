@@ -9,7 +9,7 @@ Columbia County,https://www.columbiacountyny.com,blocked: robots.txt returned 40
 Delaware County,https://www.co.delaware.ny.us,allowed: no robots.txt (404),200 https://www.co.delaware.ny.us | index of /,2026-12-21
 Essex County,https://essexcountyny.gov/,allowed: allowed,"200 https://essexcountyny.gov/ | welcome to the essex county home page - essex county, new york",2026-12-21
 Franklin County,https://www.franklincountyny.gov,allowed: no robots.txt (404),"200 https://www.franklincountyny.gov | welcome to franklin county, ny",2026-12-21
-Fulton County,https://www.fultoncountyny.gov,unreachable: robots.txt could not be read (<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>); not fetching,,2026-12-21
+Fulton County,https://www.fultoncountyny.gov,allowed: allowed,,2026-12-29
 Genesee County,https://www.co.genesee.ny.us,blocked: robots.txt returned 403; treated as a refusal,,2026-12-21
 Hamilton County,https://www.hamiltoncountyny.gov/,allowed: allowed,200 https://www.hamiltoncountyny.gov/ | welcome | hamilton county new york,2026-12-21
 Herkimer County,https://www.herkimercountyny.gov/,allowed: allowed,200 https://www.herkimercountyny.gov/ | welcome to herkimer county ny!,2026-12-21
@@ -20,7 +20,7 @@ Madison County,https://www.madisoncounty.ny.gov,allowed: allowed,"200 https://ww
 Montgomery County,https://www.montgomerycountyny.gov/,allowed: allowed,"200 https://www.montgomerycountyny.gov/ | montgomery county, ny",2026-12-21
 Nassau County,https://www.nassaucountyny.gov,"blocked: robots.txt disallows ClaudeBot, Claude-SearchBot, Claude-User, Claude-Web, anthropic-ai for this path",,2026-12-21
 Niagara County,https://www.niagaracounty.gov/,allowed: no robots.txt (404),"200 https://www.niagaracounty.gov/ | niagara county, ny",2026-12-21
-Onondaga County,https://onondaga.gov,unreachable: robots.txt could not be read (<urlopen error [SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1129)>); not fetching,,2026-12-21
+Onondaga County,https://onondaga.gov,allowed: allowed,,2026-12-29
 Ontario County,https://ontariocountyny.gov,blocked: robots.txt returned 403; treated as a refusal,,2026-12-21
 Orange County,https://www.orangecountygov.com,blocked: robots.txt returned 403; treated as a refusal,,2026-12-21
 Orleans County,https://www.orleanscountyny.gov,allowed: no robots.txt (404),"200 https://www.orleanscountyny.gov | orleans county, ny",2026-12-21

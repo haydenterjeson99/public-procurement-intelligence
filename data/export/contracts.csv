@@ -1,4 +1,10 @@
 contract_number,project_id,buyer_org_id,product_category,original_amount,amendment_amount,term_start,term_end,event_rows,state
+1620423,phl-2016-pictometry,org-city-of-philadelphia,other,81715.00,0.00,2016-02-29,2017-02-28,1,pa
+1620423-01,phl-2016-pictometry,org-city-of-philadelphia,other,124196.00,0.00,2017-03-01,2018-02-28,1,pa
+1620423-02,phl-2016-pictometry,org-city-of-philadelphia,other,499928.52,0.00,2018-03-01,2019-02-28,1,pa
+1620423-03,phl-2016-pictometry,org-city-of-philadelphia,other,124196.00,0.00,2019-03-01,2020-02-29,1,pa
+2020422,phl-2020-pictometry,org-city-of-philadelphia,other,140000.00,0.00,2019-12-31,2020-12-30,1,pa
+21230804131123,phl-2024-pictometry,org-city-of-philadelphia,orthoimagery_and_oblique,,0.00,2023-12-31,2024-12-30,1,pa
 23OPM0266AA,ct-2023-statewide-imagery,org-ct-opm,imagery_and_lidar,5224334.00,507789.00,2023-02-01,2027-06-30,2,ct
 C000567,ob-c000567,org-nys-its,imagery_and_lidar,7000000.00,580000.00,2020-01-10,2027-01-09,3,ny
 C000835,ob-c000835,org-nys-its,imagery_and_lidar,6500000.00,0.00,2026-03-16,2031-09-15,1,ny

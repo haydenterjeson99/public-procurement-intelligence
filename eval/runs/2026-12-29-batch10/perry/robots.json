@@ -1,0 +1,12 @@
+{
+ "https://perryco.org": {
+  "status": 200,
+  "text": "# Default robots file version:2\nUser-agent: *\nDisallow: /calendar/action*\nDisallow: /events/action*\nAllow: /*.css\nAllow: /*.js\nDisallow: /*?\nCrawl-delay: 3\n",
+  "read": "2026-12-29"
+ },
+ "https://www.eagleview.com": {
+  "status": 200,
+  "text": "Disallow: /advantagepoint/\n\n# START YOAST BLOCK\n# ---------------------------\nUser-agent: *\nDisallow:\n\nSitemap: https://www.eagleview.com/sitemap_index.xml\nSitemap: https://www.eagleview.co.uk/sitemap_index.xml\nSitemap: https://www.eagleview.co.in/sitemap_index.xml\nSitemap: https://www.eagleview.com/partnerinfo/sitemap_index.xml\nSitemap: https://eagleview.ca/sitemap_index.xml\nSitemap: https://pacificfleetaviation.com/sitemap_index.xml\n# ---------------------------\n# END YOAST BLOCK",
+  "read": "2026-12-29"
+ }
+}

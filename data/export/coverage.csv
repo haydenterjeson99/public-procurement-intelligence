@@ -22,6 +22,7 @@ ma-city-worcester,city operating and capital budgets,2020-07-01,2026-12-23,2026-
 ma-city-worcester,council records and checkbook data,,,2026-12-23,blocked,The meeting portal and the data host refuse AI tools
 ma-state,state imagery web pages (mass.gov),,,2026-12-23,blocked,mass.gov refuses AI tools
 ma-state,"state payment ledger, bid site and imagery descriptions",2023-06-01,2026-12-23,2026-12-23,partial,"Batch 5: the ledger was read for NV5 Geospatial, Sanborn and Nearmap only; signed contracts and flights before 2023 not found"
+nj-county-atlantic,county website,,,2026-12-29,blocked,"The county site refused the request, so it was not read"
 nj-county-bergen,board resolutions (Legistar titles),2016-01-01,2026-12-23,2026-12-23,partial,"Batch 6: found by title; bill lists, budgets and the capital ordinance behind the account not read"
 nj-county-burlington,"map guide, budgets and county pages",2023-01-01,2026-12-23,2026-12-23,partial,Batch 7: the county uses Nearmap through the Delaware Valley Regional Planning Commission; no price found
 nj-county-camden,commissioners' minutes,2024-01-01,2025-12-31,2026-12-23,partial,"Batch 8: 26 sets of minutes read, no imagery purchase; minutes of October to December 2024 were not found and the 2026 papers are scans that were not read"
@@ -29,11 +30,19 @@ nj-county-cape-may,commissioners' agendas and tax board minutes,2020-11-01,2026-
 nj-county-cumberland,contract list and notices,2023-01-01,2026-12-23,2026-12-23,partial,Batch 8: the October 2023 contract list has no imagery company; several notices would not open
 nj-county-essex,"budgets, bid list and tax board minutes",2016-01-01,2026-12-23,2026-12-23,partial,Batch 7: no purchase found; commissioners' resolutions not read
 nj-county-gloucester,commissioners' agendas and minutes,2018-01-01,2026-12-23,2026-12-23,partial,"Batch 8: approvals of 2018 and 2019 found. The archive search found none for 2020 to 2026, but it also missed the 2018 one, so later years are open; payments not read"
+nj-county-hudson,commissioners' agendas and one meeting transcript,2020-01-09,2026-12-29,2026-12-29,partial,"Batch 10: Nearmap on five agendas; votes for 2021 to 2024, the 2025 renewal and payments not found; only some agendas of 2020, 2021 and 2025, and one each for 2022, 2023, 2024 and 2026, were read; none before 2020"
 nj-county-hunterdon,"budgets, minutes search and map pages",2020-01-01,2026-12-23,2026-12-23,partial,Batch 7: no purchase found; most years not searched
+nj-county-mercer,county website,,,2026-12-29,blocked,"The county site refused the request, so it was not read"
+nj-county-middlesex,county website,,,2026-12-29,blocked,"The county site refused the request, so it was not read"
 nj-county-monmouth,county website (monmouthcountynj.gov),,,2026-12-23,blocked,The site refuses AI tools
 nj-county-monmouth,town resolutions and web search,2016-01-01,2026-12-23,2026-12-23,partial,"Batch 6: the county's records search needs a form, which was not submitted; county resolutions and prices not found"
+nj-county-morris,county website,,,2026-12-29,blocked,"The county site refused the request, so it was not read"
 nj-county-ocean,board agendas and 2026 budget,2016-01-01,2026-12-23,2026-12-23,partial,Batch 6: 15 sampled agendas and the 2026 budget read; minutes and most agendas not read
+nj-county-passaic,county website,,,2026-12-29,blocked,"The county site refused the request, so it was not read"
+nj-county-salem,county website,,,2026-12-29,blocked,"The county site asks AI tools to stay out, so it was not read"
+nj-county-somerset,county website,,,2026-12-29,blocked,"The county site refused the request, so it was not read"
 nj-county-sussex,commissioners' archive search,2020-01-01,2026-12-23,2026-12-23,partial,Batch 8: no purchase found by company name; only two 2026 agendas read in full
+nj-county-warren,county website,,,2026-12-29,blocked,"The county site refused the request, so it was not read"
 nj-state,"mapping forum minutes, news pages and payment totals",2015-01-01,2026-12-23,2026-12-23,partial,Batch 6: no price or award found; the yearly payment totals show no imagery company paid for a statewide flight
 ny-city-albany,council agendas (CivicPlus),2016-01-01,2026-12-06,2026-12-06,partial,Keyword search only; 'aerial' hits unread
 ny-city-new-york,Checkbook NYC payments,,,2026-12-21,blocked,"checkbooknyc.com answers 403 for robots.txt, treated as a refusal; city payments not read"
@@ -94,14 +103,18 @@ ny-state,NYS Contract Reporter,2026-10-01,2026-12-06,2026-12-06,partial,Title ke
 ny-state,Open Book contracts,2014-01-01,2026-12-06,2026-12-06,partial,ITS revenue contracts and named vendors only; agreements at or under $25000 are not in Open Book
 ny-town-bethlehem,town board agendas (CivicPlus),2016-01-01,2026-12-06,2026-12-06,partial,Keyword search returned nothing
 pa-county-adams,"commissioners' minutes, agendas and budgets",2016-07-20,2026-12-29,2026-12-29,partial,"Batch 9: three approvals found, 2019 and 2025; most minutes of 2016 to 2026 not read; no payment records found"
+pa-county-berks,"commissioners' minutes, budgets and map pages",2018-01-04,2026-12-29,2026-12-29,partial,"Batch 10: the county uses Pictometry and Nearmap photos, but no approval or price was found; 8 of about 400 sets of minutes and the budgets of 2019, 2022 and 2027 read"
 pa-county-blair,commissioners' minutes and agendas,2018-07-24,2026-12-29,2026-12-29,partial,"Batch 9: online access and photo flights found; the 2021 vote, the third flight and payments were not found; minutes of 2019, 2022, 2024 and 2025 and most of the other years not read"
 pa-county-bucks,planning commission packets and county archive,2017-01-01,2026-12-23,2026-12-23,partial,"Batch 8: shared 2017 flight found, no price; commissioners' agendas are in a portal the tools cannot read"
 pa-county-carbon,"commissioners' minutes, adopted budgets and map service",2017-11-30,2026-12-29,2026-12-29,partial,Batch 9: agreements of 2017 and 2023 and spending in five years found; spending in 2018 to 2020 and 2022 not found; other minutes not read
 pa-county-chester,county archive search and 2020 budget,2020-01-01,2026-12-23,2026-12-23,partial,Batch 8: no purchase in the county's own papers; contracts not read
+pa-county-delaware,County Council minutes and budgets,2016-09-28,2026-12-29,2026-12-29,partial,"Batch 10: one 2017 approval found; the share of the 2017 joint flight not found; minutes before September 28, 2016, some from then to March 2017, and all after March 15, 2017 except November 29 not read; budgets read for 2018, 2019, 2021 and 2027 only"
 pa-county-elk,commissioners' minutes and budgets,2016-01-01,2026-12-29,2026-12-29,partial,"Batch 9: one 2026 subscription found; most minutes and scanned pages not read, and budgets name no company"
 pa-county-greene,"commissioners' minutes, budget and news pages",2020-08-13,2026-12-29,2026-12-29,partial,"Batch 9: the 2020 flight was found; minutes of 2019, 2021 and 2024 to 2026, most of 2020 and 2022, and some of 2023 not read; the 2025 and 2026 budgets are unread scans"
 pa-county-lancaster,commissioners' agendas and archive search,2020-01-01,2026-12-23,2026-12-23,partial,"Batch 8: 2016 photos by Pictometry are mentioned, but no approval or price was found"
 pa-county-montgomery,county website,2026-12-23,2026-12-23,2026-12-23,blocked,"The site asks AI tools to stay out, so it was not read"
+pa-county-perry,"commissioners' minutes, bid request and budgets",2021-10-18,2026-12-29,2026-12-29,partial,"Batch 10: the 2025 to 2027 agreement was found; the 2022 flight has no price; minutes before October 2021, of February 2022 to October 2024 and after January 2025 not read"
+pa-county-philadelphia,city contract lists and budget detail,2016-01-01,2026-12-29,2026-12-29,partial,"Batch 10: contracts from 2016 to 2027 found; prices for 2021, 2022 and the first year of the newest contract not found; eight quarterly lists from 2016 to 2020 read, the other quarters not read; City Council records not searched"
 pa-county-westmoreland,county website,2026-12-29,2026-12-29,2026-12-29,blocked,"Both county sites ask AI tools to stay out, so they were not read"
 pa-state,Treasury contract library,2018-01-01,2026-12-23,2026-12-23,blocked,"Its search form is guarded by a robot check, so it was not used"
 pa-state,state photo library reports,2018-07-01,2023-06-30,2026-12-23,partial,"Batch 8: the emergency agency's program found, with no contract or price; its older pages are gone and the state bid site was not checked"

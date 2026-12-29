@@ -1,0 +1,26 @@
+# S-PHL-009: Planimetric data request: questions and answers, September 2023, eval/runs/2026-12-29-batch10/philadelphia/raw/4f648463d02ef6e7.pdf
+City of Philadelphia Question Responses  
+2024 Planimetrics RFI 
+Page 1 of 5 
+# Section 
+# Question Response 
+1.   Do you have the exact resolution we'll be working with 
+Accuplus Ortho?  
+3 inch or better 
+2.   Has your team decided on a timeline for this project? Timeline is yet to be determined. 
+3.  
+ 
+Would you be willing to share a sample of
+[...]
+se 
+12.   Who is the imagery provider? Our current contract is with EagleView (Pictometry).  However, we are in 
+the process of reviewing proposals to award a new contract for digital 
+aerial imagery capture (RFP closed 9/12/23).  The selected vendor has 
+not yet been determined. 
+13.   As a private corporation, we do not typically release this level 
+of detailed information without additional confidentiality 
+provisions. Can you the OIT please provide exact requirements 
+for the financials and details on how this information would be 
+kept confidential? To reduce the risk/concern of the private 
+company, would the OIT be amenable to a letter from 3rd party 
+financial institution supporting the financ

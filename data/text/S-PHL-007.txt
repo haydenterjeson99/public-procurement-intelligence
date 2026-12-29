@@ -1,0 +1,5 @@
+# S-PHL-007: eContract Philly Notice of Intent to Contract List, eval/runs/2026-12-29-batch10/philadelphia/raw/0e3e368de04ce1b6.aspx
+| 21230804131123 | The purpose of this Request for Proposal (RFP) is to solicit proposals from qualified Applicants for the refresh of geo-referenced, high-resolution oblique (at an angle) and orthogonal (straight down) digital images for the entire city including the entire Philadelphia International Airport (a portion of which is located in Delaware County, PA); the Wyndmoor portion of Montgomery County, PA; an 8 way, high definition shoot in the Center City area that helps prevent building lean when production orthographic imagery. The solution must enable users to access up to 12 different high-resolution views quickly and easily of any property, building, highway, landmark, or other features in a city. The software must also enable city employees to obtain measurements directly from the geo-referenced imagery as well as insert GIS content and other data. | OFFICE OF INNOVATION AND TECHNOLOGY | 02/23/2024 |
+[...]
+[heading of the list]
+Notice of Intent to Contract List

@@ -247,3 +247,18 @@ What was done:
 6. The test that guards payment records now lists Carbon's five figures and Blair's one, and checks that Carbon's name no company and are marked as tied by inference.
 7. Leads L-069 and L-071 are answered and marked resolved. L-072, L-073 and L-074 are narrower. New: L-075. Review: `eval/results/2026-12-29-batch9.md`.
 8. The site shows each purchase's and step's notes on its card. Before this they were only in the database, so a reader could not see that Carbon's $21,420 is a yearly price. Answered leads no longer appear as open questions.
+
+## 2026-12-29: batch 10, four Pennsylvania places and Hudson County, New Jersey
+
+Model: Claude Opus 5.6 (main session); discovery and extraction subagents on `sonnet`, the check on `opus`. Hayden asked for batch 10.
+
+What was done:
+1. Searched Perry, Berks and Delaware counties and Philadelphia, Pennsylvania, and Hudson County, New Jersey. Berks has no purchase to load: its map pages show Pictometry and Nearmap photos in use, with no approval or price.
+2. Loaded eight purchases, 31 steps and 23 sources. Perry: $157,337.01 for 2025 to 2027 (one proposal received, $158,640), and an earlier flight in 2022. Delaware: $91,408 for reassessment photos (2017). Philadelphia: four Pictometry contracts from before 2016 to 2027. Hudson: Nearmap through resellers, $22,660 (2021) to $31,525.42 (2026).
+3. Payment records: three payment totals from Philadelphia's contract lists ($480,720.89, $41,522 and $124,196) and two yearly spending figures from Perry's budgets ($52,446 and $1,100), marked as tied by inference.
+4. Philadelphia's budget pages print "Actual Obligations". That is money committed, so it is recorded as a budget figure and never as a payment. A test checks this.
+5. `tools/fetch.py` now hands a request to the system's `curl` when a site needs a newer secure connection than this Mac's Python can make. Perry and Delaware in Pennsylvania and Onondaga and Fulton in New York had looked unreachable for this reason only.
+6. Eight New Jersey counties refuse AI tools or automated requests and are marked blocked: Atlantic, Mercer, Middlesex, Morris, Passaic, Salem, Somerset and Warren. Atlantic's older site is open and was not read.
+7. The site told Pennsylvania visitors that no payment record had been found. That was wrong from batch 9 on. The note now names the places with spending records, and a test checks it.
+8. Two builds of the same data could list contract terms and summary rows in a different order. They are now sorted; ten builds in a row matched.
+9. New leads L-076 to L-080. L-066 is narrower. Review: `eval/results/2026-12-29-batch10.md`.

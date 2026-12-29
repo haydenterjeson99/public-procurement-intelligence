@@ -1,0 +1,23 @@
+# Delaware County, Pennsylvania: Pictometry (EagleView) photos for the countywide reassessment.
+# Batch 10 of the research loop (eval/runs/2026-12-29-batch10).
+checked: 2026-12-29
+
+projects:
+  - id: del-2017-reassessment
+    title: "Delaware County aerial photos for reassessment, 2017"
+    buyer: org-delaware-county-pa
+    product_category: other
+    product_description: "Aerial photos of property for the countywide reassessment (image types not stated)"
+    notes: "The minutes do not say how this relates to the spring 2017 flight the county shared with its neighbors. The contract and any payments were not found (lead L-078)."
+    events:
+      - id: del-2017-reassessment/approved
+        stage: approved
+        date: 2017-11-29
+        amount: 91408
+        amount_type: contract_amount
+        parties: {buyer: org-delaware-county-pa, vendor: org-eagleview}
+        notes: "County Council voted unanimously, subject to the Solicitor's approval."
+        evidence:
+          - {field: amount, source: S-DEL-001, passage: "for the Countywide Reassessment in the amount of $ 91,408.00", original_value: "$ 91,408.00"}
+          - {field: event_date, source: S-DEL-001, passage: "NOVEMBER 29, 2017"}
+          - {field: product, source: S-DEL-001, passage: "to conduct the aerial property photographs"}

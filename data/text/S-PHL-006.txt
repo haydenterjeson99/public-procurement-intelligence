@@ -1,0 +1,8 @@
+# S-PHL-006: eContract Philly Renewal Certification List, eval/runs/2026-12-29-batch10/philadelphia/raw/39c5b3e7e8a2e0bd.aspx
+| 2420379-03 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2026 | 12/30/2027 | $133,650.00 | Computer and Information Svcs |
+| 2420379-02 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2025 | 12/30/2026 | $133,650.00 | Computer and Information Svcs |
+| 2420379-01 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2024 | 12/30/2025 | $693,676.00 | Computer and Information Svcs |
+| 2020422-03 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2022 | 12/30/2023 | $158,295.00 | Computer and Information Svcs |
+[...]
+[heading of the list]
+Renewal Certification List. The inclusion of each contract or lease on the renewal list below indicates that its renewal or extension has been certified by the department commissioner or agency head as being "in the best interest of the City."

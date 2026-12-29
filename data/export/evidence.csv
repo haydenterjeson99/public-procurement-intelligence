@@ -148,6 +148,9 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "ct-2023-statewide-imagery/payment-0020382424#1",ct-2023-statewide-imagery/payment-0020382424,amount,S-CTS-001,DEWBERRY ENGINEERS INC | ARPA-Statewide GIS Capacity | Surveying & Mapping | 23OPM0266AA | 0020382424 | 2026-11-04T00:00:00.000 | 373569.75 | Paid,ledger row (ct-ledger-23OPM0266AA-2026-12-22.json),373569.75
 "ct-2023-statewide-imagery/vendor-announced#1",ct-2023-statewide-imagery/vendor-announced,stage,S-CTS-002,"The CT GIS Office has selected Dewberry Engineers, Inc. as the vendor that will be acquiring aerial imagery and LiDAR for the entire state",,
 "ct-2023-statewide-imagery/vendor-announced#2",ct-2023-statewide-imagery/vendor-announced,event_date,S-CTS-002,"May 15, 2023",,
+"del-2017-reassessment/approved#1",del-2017-reassessment/approved,amount,S-DEL-001,"for the Countywide Reassessment in the amount of $ 91,408.00",,"$ 91,408.00"
+"del-2017-reassessment/approved#2",del-2017-reassessment/approved,event_date,S-DEL-001,"NOVEMBER 29, 2017",,
+"del-2017-reassessment/approved#3",del-2017-reassessment/approved,product,S-DEL-001,to conduct the aerial property photographs,,
 "dut-2020-orthophotography/capital-plan#1",dut-2020-orthophotography/capital-plan,amount,S-DUT-002,"Central & Information Services Orthophotography $150,000",,
 "dut-2020-orthophotography/request#1",dut-2020-orthophotography/request,amount,S-DUT-001,"OCIS is requesting $100,000to have the County's orthophotqs updated in the spring of 2020.",,
 "dut-2020-orthophotography/request#2",dut-2020-orthophotography/request,event_date,S-DUT-001,"DATE: January 6, 2020",,
@@ -210,6 +213,22 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "gwt-2026-aerial-photos/planned-mapping#2",gwt-2026-aerial-photos/planned-mapping,event_date,S-GWT-006,1-23-24,,
 "gwt-2026-aerial-photos/planned-photos#1",gwt-2026-aerial-photos/planned-photos,amount,S-GWT-006,"ArcGIS Flyover Photos                                         $110,000",,"$110,000"
 "gwt-2026-aerial-photos/planned-photos#2",gwt-2026-aerial-photos/planned-photos,event_date,S-GWT-006,1-23-24,,
+"hud-nearmap/approved-2026#1",hud-nearmap/approved-2026,amount,S-HUD-005,"Pittsburgh, PA Nearmap Subscription Business ($31,525.42)",,"$31,525.42"
+"hud-nearmap/approved-2026#2",hud-nearmap/approved-2026,event_date,S-HUD-005,"THURSDAY, APRIL 9, 2026",,
+"hud-nearmap/approved-2026#3",hud-nearmap/approved-2026,product,S-HUD-005,DELL Marketing Annual Renewal,,
+"hud-nearmap/approved-2026#4",hud-nearmap/approved-2026,stage,S-HUD-006,May I have a motion to approve all the,,
+"hud-nearmap/planned-2021#1",hud-nearmap/planned-2021,amount,S-HUD-001,"Near Map Imagery Parks (Division of Digital Information) ($22,660.00)",,"$22,660.00"
+"hud-nearmap/planned-2021#2",hud-nearmap/planned-2021,event_date,S-HUD-001,"THURSDAY, MARCH 25, 2021",,
+"hud-nearmap/planned-2021#3",hud-nearmap/planned-2021,product,S-HUD-001,SHI International,,
+"hud-nearmap/planned-2022#1",hud-nearmap/planned-2022,amount,S-HUD-002,"Annual Maintenance (Office of Digital Information) ($23,970.00)",,"$23,970.00"
+"hud-nearmap/planned-2022#2",hud-nearmap/planned-2022,event_date,S-HUD-002,"WEDNESDAY, APRIL 13, 2022",,
+"hud-nearmap/planned-2022#3",hud-nearmap/planned-2022,product,S-HUD-002,Dell Marketing Near Map Imagery,,
+"hud-nearmap/planned-2023#1",hud-nearmap/planned-2023,amount,S-HUD-003,"Imagery ($25,168.00)",,"$25,168.00"
+"hud-nearmap/planned-2023#2",hud-nearmap/planned-2023,event_date,S-HUD-003,"THURSDAY, APRIL 13, 2023",,
+"hud-nearmap/planned-2023#3",hud-nearmap/planned-2023,product,S-HUD-003,Contract for Nearmap Business,,
+"hud-nearmap/planned-2024#1",hud-nearmap/planned-2024,amount,S-HUD-004,"Software Contract Business ($27,551.02)",,"$27,551.02"
+"hud-nearmap/planned-2024#2",hud-nearmap/planned-2024,event_date,S-HUD-004,"THURSDAY, APRIL 11, 2024",,
+"hud-nearmap/planned-2024#3",hud-nearmap/planned-2024,product,S-HUD-004,Near Map Imagery Planning &,,
 "lew-2023-pictometry/approved#1",lew-2023-pictometry/approved,amount,S-LEW-001,"at a cost of $306,545.00, payable in annual installments of $51,090.83 commencing",,"$306,545.00"
 "lew-2023-pictometry/approved#2",lew-2023-pictometry/approved,event_date,S-LEW-001,"day of March, 2023",,
 "lew-2023-pictometry/approved#3",lew-2023-pictometry/approved,vendor,S-LEW-001,AND PICTOMETRY INTERNATIONAL CORP D/B/A EAGLEVIEW,,
@@ -362,6 +381,49 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "pa-pema-imagery/delivered-2023#1",pa-pema-imagery/delivered-2023,stage,S-PAS-003,"Data received: Cumberland, Perry, Y ork, Wayne, Pike, Dauphin, Lebanon, Montour",,
 "pa-pema-imagery/delivered-2023#2",pa-pema-imagery/delivered-2023,event_date,S-PAS-003,throughout 2022/2023,,
 "pa-pema-imagery/delivered-2023#3",pa-pema-imagery/delivered-2023,background,S-PAS-003,All three issues were communicated to NV5 and addressed within 24 hours,,
+"phl-2012-pictometry/paid#1",phl-2012-pictometry/paid,amount,S-PHL-001,"Digital Orthographic Imag,2/29/2016,8/28/2016,58,0,480720.89",,480720.89
+"phl-2012-pictometry/paid#2",phl-2012-pictometry/paid,identifier,S-PHL-001,"1220457,122045704,DIVISION OF TECHNOLOGY,Pictometry International Corp.",,
+"phl-2016-pictometry/contracted#1",phl-2016-pictometry/contracted,amount,S-PHL-001,"Pictometry International Corp.,Computer and Information Svcs,Digital Aerial Imagery,2/29/2016,2/28/2017,242,81715",,81715
+"phl-2016-pictometry/contracted#2",phl-2016-pictometry/contracted,identifier,S-PHL-001,"1620423,1620423,DIVISION OF TECHNOLOGY",,
+"phl-2016-pictometry/paid-2017#1",phl-2016-pictometry/paid-2017,amount,S-PHL-003,"Digital Aerial Imagery,3/1/2017,2/28/2018,58,124196.00,41522.00",,41522.00
+"phl-2016-pictometry/paid-2020#1",phl-2016-pictometry/paid-2020,amount,S-PHL-005,"Digital Aerial Imagery,3/1/2019,2/29/2020,0,""124,196.00"",""124,196.00""",,"124,196.00"
+"phl-2016-pictometry/renewed-2017#1",phl-2016-pictometry/renewed-2017,amount,S-PHL-002,"Pictometry International Corp.,Computer and Information Svcs,Digital Aerial Imagery,3/1/2017,2/28/2018,242,""124,196.00""",,"124,196.00"
+"phl-2016-pictometry/renewed-2017#2",phl-2016-pictometry/renewed-2017,identifier,S-PHL-002,"1620423,162042301",,
+"phl-2016-pictometry/renewed-2018#1",phl-2016-pictometry/renewed-2018,amount,S-PHL-004,"Pictometry International Corp.,Computer and Information Svcs,Digital Aerial Imagery,3/1/2018,2/28/2019,242,499928.52",,499928.52
+"phl-2016-pictometry/renewed-2018#2",phl-2016-pictometry/renewed-2018,identifier,S-PHL-004,"1620423,162042302",,
+"phl-2016-pictometry/renewed-2019#1",phl-2016-pictometry/renewed-2019,amount,S-PHL-005,"Digital Aerial Imagery,3/1/2019,2/29/2020,0,""124,196.00""",,"124,196.00"
+"phl-2016-pictometry/renewed-2019#2",phl-2016-pictometry/renewed-2019,identifier,S-PHL-005,"1620423,162042303",,
+"phl-2020-pictometry/contracted#1",phl-2020-pictometry/contracted,amount,S-PHL-005,"Pictometry International Corp.,Computer and Information Svcs,Digital Aerial Imagery,12/31/2019,12/30/2020,273,""140,000.00""",,"140,000.00"
+"phl-2020-pictometry/contracted#2",phl-2020-pictometry/contracted,identifier,S-PHL-005,"2020422,2020422,OFFICE OF INNOVATION AND TECHNOLOGY",,
+"phl-2020-pictometry/renewed-2022#1",phl-2020-pictometry/renewed-2022,amount,S-PHL-006,"2020422-03 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2022 | 12/30/2023 | $158,295.00",,"$158,295.00"
+"phl-2024-pictometry/budgeted-2026-water#1",phl-2024-pictometry/budgeted-2026-water,amount,S-PHL-011,"251 Pictometry 300,000 | 436,000 | 436,000 | 136,000",,"436,000"
+"phl-2024-pictometry/committed-2025-aviation#1",phl-2024-pictometry/committed-2025-aviation,amount,S-PHL-011,"251 Pictometry 30,000 | 30,000 | 30,000 | 30,000 | Digital Aerial Imagery",,"30,000"
+"phl-2024-pictometry/committed-2025-aviation#2",phl-2024-pictometry/committed-2025-aviation,background,S-PHL-011,Fiscal 2025 Actual Obligations | Fiscal 2026 Original Appropriation,,
+"phl-2024-pictometry/committed-2025-water#1",phl-2024-pictometry/committed-2025-water,amount,S-PHL-011,"251 Pictometry 300,000 | 436,000 | 436,000 | 136,000",,"300,000"
+"phl-2024-pictometry/committed-2025-water#2",phl-2024-pictometry/committed-2025-water,background,S-PHL-011,Fiscal 2025 Actual Obligations | Fiscal 2026 Original Appropriation,,
+"phl-2024-pictometry/contracted#1",phl-2024-pictometry/contracted,identifier,S-PHL-008,21230804131123 | Pictometry International Corp. | OFFICE OF INNOVATION AND TECHNOLOGY | 12/31/2023 | 12/30/2024,,
+"phl-2024-pictometry/contracted#2",phl-2024-pictometry/contracted,background,S-PHL-007,OFFICE OF INNOVATION AND TECHNOLOGY | 02/23/2024,,
+"phl-2024-pictometry/pgw-share#1",phl-2024-pictometry/pgw-share,amount,S-PHL-011,"300 Other Governments (blank) | 123,368 | 123,368 | 183,368 | 60,000",,"123,368"
+"phl-2024-pictometry/pgw-share#2",phl-2024-pictometry/pgw-share,background,S-PHL-011,PGW in exchange for the license of the Digital Oblique Aerial Imagery,,
+"phl-2024-pictometry/renewed-2024#1",phl-2024-pictometry/renewed-2024,amount,S-PHL-006,"2420379-01 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2024 | 12/30/2025 | $693,676.00",,"$693,676.00"
+"phl-2024-pictometry/renewed-2025#1",phl-2024-pictometry/renewed-2025,amount,S-PHL-006,"2420379-02 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2025 | 12/30/2026 | $133,650.00",,"$133,650.00"
+"phl-2024-pictometry/renewed-2026#1",phl-2024-pictometry/renewed-2026,amount,S-PHL-006,"2420379-03 | OFFICE OF INNOVATION AND TECHNOLOGY | Pictometry International Corp. | 12/31/2026 | 12/30/2027 | $133,650.00",,"$133,650.00"
+"phl-2024-pictometry/solicited#1",phl-2024-pictometry/solicited,deadline,S-PHL-009,aerial imagery capture (RFP closed 9/12/23),,
+"phl-2024-pictometry/solicited#2",phl-2024-pictometry/solicited,product,S-PHL-007,high-resolution oblique (at an angle) and orthogonal (straight down) digital images for the entire city,,
+"pry-2022-pictometry/delivered#1",pry-2022-pictometry/delivered,event_date,S-PRY-002,spring of 2025 as the previous flight was in 2022,,
+"pry-2022-pictometry/paid-2023#1",pry-2022-pictometry/paid-2023,amount,S-PRY-005,"2023 Budget | 2023 Actual | 2024 Budget | 2024 Actual | 2025 Budget | 2026 Budget 01.4106.377.02.00.413600 SERV:CONTRACT/PICTOMETRY 75,404 | 1,100",,"1,100"
+"pry-2025-pictometry/approved#1",pry-2025-pictometry/approved,amount,S-PRY-003,"for aerial photography update and software at a cost of $157,337.01",,"$157,337.01"
+"pry-2025-pictometry/approved#2",pry-2025-pictometry/approved,event_date,S-PRY-003,"January 6, 2025",,
+"pry-2025-pictometry/approved#3",pry-2025-pictometry/approved,vendor,S-PRY-003,approve the agreement with Pictometry International Corporation dba Eagleview,,
+"pry-2025-pictometry/budgeted-2027#1",pry-2025-pictometry/budgeted-2027,amount,S-PRY-004,"SERV:CONTRACT/FLIGHT - | - | 53,300 | 52,446 | 52,446 | 52,446",,"52,446"
+"pry-2025-pictometry/paid-2025#1",pry-2025-pictometry/paid-2025,amount,S-PRY-004,"2024 Budget | 2024 Actual | 2025 Budget | 2025 Actual | 2026 Budget | 2027 Budget 01.4106.377.04.00.413600 SERV:CONTRACT/FLIGHT - | - | 53,300 | 52,446",,"52,446"
+"pry-2025-pictometry/proposal-opened#1",pry-2025-pictometry/proposal-opened,amount,S-PRY-002,"International Corporation dba Eagleview for the contract price of $158,640",,"$158,640"
+"pry-2025-pictometry/proposal-opened#2",pry-2025-pictometry/proposal-opened,event_date,S-PRY-002,"November 18, 2024",,
+"pry-2025-pictometry/proposal-opened#3",pry-2025-pictometry/proposal-opened,vendor,S-PRY-002,Solicitor Bunt opened the one proposal that was received,,
+"pry-2025-pictometry/solicited#1",pry-2025-pictometry/solicited,event_date,S-PRY-001,Distribution of RFP 10/14/2024,,
+"pry-2025-pictometry/solicited#2",pry-2025-pictometry/solicited,deadline,S-PRY-001,Submission deadline 11/1/2024 by 4:00 p.m.,,
+"pry-2025-pictometry/solicited#3",pry-2025-pictometry/solicited,product,S-PRY-001,6-inch countywide leaf off ortho and oblique imagery for 2025 only,,
+"pry-2025-pictometry/solicited#4",pry-2025-pictometry/solicited,area,S-PRY-001,County consists of 550 square miles,,
 "rck-2026-aerial-imagery/solicited#1",rck-2026-aerial-imagery/solicited,identifier,S-NYS-009,High Resolution Aerial Imagery & Geospatial Data Products,closed opportunities list,
 "rck-2026-aerial-imagery/solicited#2",rck-2026-aerial-imagery/solicited,deadline,S-NYS-009,"CR#: 2140294 Agency: Rockland County Division: General Services Issue date: 10/27/2026 Due date: 11/23/2026",closed opportunities list,
 "rck-2026-street-level/solicited#1",rck-2026-street-level/solicited,identifier,S-NYS-009,"Street Level Panoramic Imagery, LiDAR and GIS Asset Inventory Services",closed opportunities list,

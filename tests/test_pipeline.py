@@ -3,7 +3,7 @@
 Synthetic fixtures live only in these tests. They are written to temporary directories and
 built into temporary databases with export off, so they never reach build/ or published files.
 """
-import os, shutil, sys, tempfile, textwrap, unittest
+import json, os, shutil, sys, tempfile, textwrap, unittest
 from unittest import mock
 
 import duckdb
@@ -81,7 +81,8 @@ class TestRealData(Base):
         # account named Pictometry, and batch 6 three Nearmap rows from Springfield's payment files. Batch 9 adds five yearly
         # "Actual Amount" figures for Carbon County, Pennsylvania's aerial photography budget line, tied to its agreements by inference,
         # and one payment that a Blair County resolution says was already made. No award, approval or contract has been turned into a
-        # payment. A new kind of payment record must be added here on purpose.
+        # payment. Batch 10 adds three payment totals from Philadelphia's contract lists and two "Actual" figures from Perry County,
+        # Pennsylvania's budgets. Philadelphia's "Actual Obligations" are money committed, so they are not payments. A new kind of payment record must be added here on purpose.
         db = shared_db()
         con = duckdb.connect(db, read_only=True)
         paid = con.execute("""SELECT e.event_id, e.amount_type, s.title, s.source_id FROM events e
@@ -90,13 +91,25 @@ class TestRealData(Base):
         single = [r for r in paid if "/payment-" in r[0]]  # ledger payments have their own test below
         paid = [r for r in paid if r not in single]
         self.assertEqual({r[3] for r in single}, {"S-CTS-001", "S-MAS-001", "S-VTS-001"})
-        self.assertEqual(len(paid), 16)
+        self.assertEqual(len(paid), 21)
         for event_id, amount_type, title, source_id in paid:
             self.assertEqual(amount_type, "payment")
-            self.assertTrue("Spending to Date" in title or source_id in ("S-DUT-003", "S-MAD-001", "S-MAD-004", "S-MAD-005", "S-MAD-006", "S-SPR-001", "S-SPR-002", "S-SPR-003", "S-CRB-003", "S-CRB-004", "S-CRB-005", "S-CRB-006", "S-BLA-001"), event_id)
+            self.assertTrue("Spending to Date" in title or source_id in ("S-DUT-003", "S-MAD-001", "S-MAD-004", "S-MAD-005", "S-MAD-006", "S-SPR-001", "S-SPR-002", "S-SPR-003", "S-CRB-003", "S-CRB-004", "S-CRB-005", "S-CRB-006", "S-BLA-001", "S-PHL-001", "S-PHL-003", "S-PHL-005", "S-PRY-004", "S-PRY-005"), event_id)
         county_paid = con.execute("""SELECT e.event_id FROM events e JOIN projects p USING (project_id)
                                      WHERE e.stage = 'paid' AND e.event_id NOT LIKE 'mad-%/spent-20__' AND e.event_id NOT LIKE 'spr-nearmap/spent-20__' AND e.event_id NOT LIKE 'crb-%/spent-20__' AND p.buyer_org_id NOT IN ('org-nys-its', 'org-ct-opm', 'org-ma-eotss', 'org-ma-ago', 'org-vt-ads') ORDER BY 1""").fetchall()
-        self.assertEqual(county_paid, [("bla-pictometry-connect/paid-by-2018-07-24",), ("dut-2020-orthophotography/spent-to-date-2020-08-31",)])
+        self.assertEqual(county_paid, [("bla-pictometry-connect/paid-by-2018-07-24",), ("dut-2020-orthophotography/spent-to-date-2020-08-31",),
+                                       ("phl-2012-pictometry/paid",), ("phl-2016-pictometry/paid-2017",), ("phl-2016-pictometry/paid-2020",),
+                                       ("pry-2022-pictometry/paid-2023",), ("pry-2025-pictometry/paid-2025",)])
+        # a state with local spending records must not say that none was found
+        pa_note = json.load(open(os.path.join(ROOT, "site", "data", "records.json")))["meta"]["states"]["pa"]["payment_note"]
+        self.assertIn("Perry County (Pennsylvania)", pa_note)
+        self.assertNotIn("No payment record has been found", pa_note)
+        shown = {e["event_id"]: e for p in json.load(open(os.path.join(ROOT, "site", "data", "records.json")))["projects"].values() for e in p["events"] if e["event_id"].startswith("phl-2024")}
+        self.assertTrue(shown["phl-2024-pictometry/committed-2025-water"]["committed"])
+        self.assertTrue(shown["phl-2024-pictometry/pgw-share"]["revenue"])
+        # money Philadelphia committed is never shown as paid
+        self.assertEqual(con.execute("SELECT DISTINCT stage FROM events WHERE event_id LIKE 'phl-%/committed-%'").fetchall(), [("budgeted",)])
+        self.assertEqual(con.execute("SELECT link FROM events WHERE event_id LIKE 'pry-%/paid-%'").fetchall(), [("inferred",)] * 2)
         # Carbon's budget names no company, so those five must say the tie is inferred and name no vendor
         carbon = con.execute("""SELECT link, (SELECT count(*) FROM event_parties y WHERE y.event_id = e.event_id AND y.role = 'vendor')
                                 FROM events e WHERE e.stage = 'paid' AND e.event_id LIKE 'crb-%'""").fetchall()

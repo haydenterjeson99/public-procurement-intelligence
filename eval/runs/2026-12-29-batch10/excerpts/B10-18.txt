@@ -1,0 +1,60 @@
+# B10-18: Hudson County, New Jersey, eval/runs/2026-12-29-batch10/hudson/raw/cdd916d000dda55f.pdf.txt
+# 54 of 206 lines kept
+----- [nearest meeting header above, line 44] -----
+REGULAR AGENDA: THURSDAY, MARCH 25, 2021 PAGE - 2
+
+----- [excerpt from line 73] -----
+e. East Coast Emergency Repair of Vehicle $7,494.12 Correctional 
+Millstone TWP, NJ Emergency Lighting Center
+f. General Sales Admin Running Board Lights $2,620.80 Sheriff’s 
+Kenvil, NJ for Sheriff’s Van Office 
+g. Kyocera/Duplitron Inc. Copier Maintenance $30,000.00 Various
+Roselle, NJ Repairs, Parts & Supplies
+h. Morpho USA, Inc. Purchase Live Scan  $25,453.00 Sheriff’s 
+Billrica, MA System and Printer Office
+i. Municipal Emergency Simunition Cartridges/ $11,799.48 Prosecutor’s 
+Services Ammunition & Weapons Office
+Pennsauken, NJ Conversion Kit
+j. National Fuel Fuel Oil #2 $10,000.00 Roads & 
+Newark, NJ Public 
+Property 
+k. Rachles/Micheles Gasoline 87 Octane $40,000.00 Roads & 
+Clifton, NJ (Motor Pool) Public 
+Property 
+ 
+REGULAR AGENDA: THURSDAY, MARCH 25, 2021 PAGE - 3
+VENDOR COMMODITY AMOUNT DEPT.
+l. **SHI International Software for the $253,326.01 Prosecutor’s 
+Somerset, NJ Office of Victim Office
+Advocacy ($5,621.00)
+Software Related Various
+Services ($100,000.00)
+Near Map Imagery Parks
+(Division of Digital
+Information)
+($22,660.00)
+Citrix Virtual Prosecutor’s 
+Apps & Desktops Office 
+Licenses ($34,573.01)
+Dell Storage for Exchange Data
+(E-Mail) $90,472.00 Processing
+m. *W.B. Mason Office Supplies $50,000.00 Various
+Secaucus, NJ
+---------------
+TOTAL $556,525.17
+*Denotes: Hudson County Vendor
+**Denotes: WBE 
+*13. Purchasing - Purchases made under the Bergen County Cooperative Pricing System:
+VENDOR COMMODITY AMOUNT DEPT.
+a. **SHI International Video and Audio $38,392.00 Correctional 
+Somerset, NJ Equipment for Video Center
+Court Booths. 
+--------------
+TOTAL $38,392.00
+*14. Purchasing - Purchases made under the Educational Services Commission of New Jersey
+Pricing System, formally known as “The Middlesex Regional Educational Services
+Commission”:
+VENDOR COMMODITY AMOUNT DEPT.
+*Murray Paving Balance of the Quote $4,000.00 Roads & 
+Hackensack, NJ for 830 Bergen Avenue Public 
+Renovation Phase II Property
