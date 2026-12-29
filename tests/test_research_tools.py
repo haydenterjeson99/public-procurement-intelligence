@@ -55,6 +55,13 @@ class TestFetchRules(unittest.TestCase):
         self.assertTrue(named.can_fetch("SomethingElse", "https://a.gov/x"))
         self.assertEqual(named.crawl_delay("SomethingElse"), 10)
 
+    def test_refused_front_page_still_reports_allowed_pdfs(self):
+        cached(self.run, "https://a.gov", "User-agent: *\nAllow: /*.pdf$\nDisallow: /")
+        self.assertFalse(fetch.robots("https://a.gov/", self.run)[0])
+        self.assertIn("PDF files on this site are ALLOWED", fetch.pdf_note("https://a.gov/", self.run))
+        cached(self.run, "https://b.gov", "User-agent: ClaudeBot\nDisallow: /")
+        self.assertEqual(fetch.pdf_note("https://b.gov/", self.run), "")
+
     def test_403_on_robots_is_a_refusal(self):
         cached(self.run, "https://a.gov", "", status=403)
         self.assertFalse(fetch.robots("https://a.gov/x", self.run)[0])

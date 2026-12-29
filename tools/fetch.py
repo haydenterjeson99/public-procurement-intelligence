@@ -135,6 +135,15 @@ def robots(url, run):
     return True, note, float(delay)
 
 
+def pdf_note(url, run):
+    """For a refused page, say whether the same site allows PDF files. File hosts often refuse everything else."""
+    parts = urllib.parse.urlsplit(url)
+    if parts.path.lower().endswith(".pdf"):
+        return ""
+    ok, _, _ = robots(f"{parts.scheme}://{parts.netloc}/files/minutes.pdf", run)
+    return " PDF files on this site are ALLOWED, so do not mark the place blocked: read its PDFs." if ok else ""
+
+
 def true_ext(ext, body):
     """The file type its first bytes show, where a site's address or label says otherwise."""
     if body[:5] == b"%PDF-":
@@ -260,7 +269,7 @@ if __name__ == "__main__":
         sys.exit(0 if get(a.url, a.run, a.note) else 2)
     elif a.cmd == "robots":
         ok, reason, delay = robots(a.url, a.run)
-        print(("ALLOWED" if ok else "BLOCKED") + f": {reason}" + (f" (crawl delay {delay:g} s)" if delay else ""))
+        print(("ALLOWED" if ok else "BLOCKED") + f": {reason}" + (f" (crawl delay {delay:g} s)" if delay else "") + ("" if ok else "." + pdf_note(a.url, a.run)))
     else:
         log(a.run, {"tool": a.tool, "query": a.query, "results": a.results, "useful": a.useful, "note": a.note})
         print("logged")

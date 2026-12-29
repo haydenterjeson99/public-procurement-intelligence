@@ -51,7 +51,9 @@ Follow `docs/research-loop.md`; where the two differ, use this file. For a new b
    .venv/bin/python tools/fetch.py robots <site> --run RUN/access/<site-name>
    ```
 
-   If BLOCKED, set the place to `blocked` in the queue with the date and the reason, add a blocked coverage row, and take the next place.
+   If it says BLOCKED but PDF files are allowed, search the place and read only its PDFs. Check a second address the same way when the county's files redirect to another host.
+
+   If BLOCKED with no such note, set the place to `blocked` in the queue with the date and the reason, add a blocked coverage row, and take the next place.
 3. Start one Discovery agent per place, in parallel, model `sonnet`. Give each the brief, `prompts/discovery.md`, its own folder `RUN/<place>/`, and its lead from `registry/leads.csv`. Some county names exist in several states: always name the state. A search result is a pointer: the record itself has to be found. If an agenda packet includes an order form or quote, the agent names its page, because that is where the products and prices are (batch 8 first recorded aerial photos as a software license by reading only the agenda).
 4. List the useful documents in `RUN/docs.csv` (`doc_id,jurisdiction,path,extra_terms,note`; ids like `B9-01`; the path is the saved text file). Cut them down with `.venv/bin/python tools/excerpt.py --batch RUN`.
 5. Start one Extraction agent, model `sonnet`, with `prompts/baseline.md` and `prompts/contracts.md`. It writes `RUN/extracted.json`.
