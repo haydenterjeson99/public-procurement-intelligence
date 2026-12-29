@@ -1,0 +1,23 @@
+# Elk County, Pennsylvania: a one-year EagleView photo access subscription approved in 2026.
+# Batch 9 of the research loop (eval/runs/2026-12-29-batch9).
+checked: 2026-12-29
+
+projects:
+  - id: elk-2026-connect
+    title: "Elk County EagleView photo access, 2026"
+    buyer: org-elk-county-pa
+    product_category: other
+    product_description: "Online access to a library of aerial photos for up to 125 registered users, 25 at a time"
+    notes: "A subscription to existing photos. The minutes do not say whether it renews an earlier one or when the year starts (lead L-074)."
+    events:
+      - id: elk-2026-connect/approved
+        stage: approved
+        date: 2026-06-18
+        amount: 2500
+        amount_type: contract_amount
+        parties: {buyer: org-elk-county-pa, vendor: org-eagleview}
+        notes: "One year. The vote was unanimous."
+        evidence:
+          - {field: amount, source: S-ELK-001, passage: "at a rate of $2,500.00 per year", original_value: "$2,500.00"}
+          - {field: event_date, source: S-ELK-001, passage: "Thursday, June 18, 2026"}
+          - {field: product, source: S-ELK-001, passage: "25 concurrent users (\"Connect 25 subscription\")"}

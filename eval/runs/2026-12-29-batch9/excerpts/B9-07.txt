@@ -1,0 +1,192 @@
+# B9-07: Greene County, Pennsylvania, eval/runs/2026-12-29-batch9/greene-pa/raw/826b4701fe02b563.html
+# 187 of 938 lines kept
+----- [excerpt from line 1] -----
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2" />
+<meta name="format-detection" content="telephone=no" />
+
+
+	<link rel="icon" type="image/ico" href="/Files/SiteGeneralSettings/favicon.png">
+
+	<link rel="canonical" href="https://greenecountypa.gov/news-county-to-update-aerial-imagery" />
+	
+
+    <title>County to Update Aerial Imagery</title>
+    <meta name="keywords" content="The County of Greene has contracted with Eagleview Technologies, dba Pictometry International, to provide updated LiDAR data and high resolution imagery." />
+    <meta name="description" content="The County of Greene has contracted with Eagleview Technologies, dba Pictometry International, to provide updated LiDAR data and high resolution imagery of the entire county.  The LiDAR data will be collected, by airplane, during the last half of October, 2020." />
+
+	
+
+    <link href="/files/admin/css/bootstrap.min.css" rel="stylesheet" />
+	<link href="/files/admin/css/font-awesome.min.css" rel="stylesheet" />
+	<link href="/files/admin/css/fonts.css" rel="stylesheet" />
+
+	
+		<link href="/files/admin/js/sumoselect/sumoselect.css?v=1.035" rel="stylesheet">
+	
+
+	<link href="/files/admin/js/fancybox3/jquery.fancybox.min.css" rel="stylesheet" />
+
+	<link href="/files/admin/css/theme.css?v=1.035" rel="stylesheet" />
+	<link href="/files/admin/css/responsive.css?v=1.035" rel="stylesheet" />
+
+	<script src="/files/admin/js/jquery.min.js?v=1.035"></script>
+
+	<script src="/files/admin/js/custom.js?v=1.035"></script>
+
+	
+		<script src="//code.jquery.com/ui/1.11.4/jquery-ui.js"></script>
+		<link rel="stylesheet" href="//code.jquery.com/ui/1.11.4/themes/smoothness/jquery-ui.css"/>
+	
+
+
+----- [excerpt from line 698] -----
+		if ($(window).width()>991)	 {
+			$searchControl.addClass("expanded");
+			$searchControlInput.focus();
+		} else {
+			$searchControl.first().submit();
+		}
+	});
+
+	$searchControl.find(".btn-close").click(function(){
+		$searchControl.removeClass("expanded");
+	});
+</script>
+
+                            <div id="login-wrap">
+                                <A   title="Employee Login" class="btn btn-stroke btn-rounded btn-block intranet-login-btn"  HREF="https://greenecountypa.gov/intranet">Employee Login</A>
+                            </div>
+                        </div>
+					</div>
+
+				</div>
+            </nav>
+
+        </header>
+        <!-- /header -->
+
+	<section class="internal-page-header bg-image-cover color-white overlay-color-header" style="background-image:url(/Files/News/County%2Dto%2DUpdate%2DArial%2DImagery%2Epng);">
+		<div class="container">
+			<div class="news-date x-small mb-half">19 October 2020</div>
+
+			
+		<div class="news-tags small mb-half">
+			
+				<span><a href="Department-911-Center">911 Center</a></span>
+				
+				<span><a href="Department-Assessment-Office">Assessment Office</a></span>
+				
+				<span><a href="Department-Conservation-District">Conservation District</a></span>
+				
+				<span><a href="Department-Emergency-Management-Agency">Emergency Management Agency</a></span>
+				
+				<span><a href="GCDPCD">GCDPCD</a></span>
+				
+				<span><a href="Department-of-Information-Technology">Information Technology</a></span>
+				
+				<span><a href="Department-Planning-Commission">Planning Commission</a></span>
+				
+				<span><a href="Department-Tax-Claim-Bureau">Tax Claim Bureau</a></span>
+				
+				<span><a href="Department-Tourism-Office">Tourist Promotion Agency</a></span>
+				
+				<span><a href="Department-Transportation-Services">Transportation Services</a></span>
+				
+		</div>
+	
+
+			<h1 class="mb0 mb-sm">County to Update Aerial Imagery</h1>
+
+			
+	<div class="bg-color-green color-white social-icons">
+		<script src='//platform-api.sharethis.com/js/sharethis.js#property=5c095c6aa71f090011aea148&product=inline-share-buttons' async='async'></script>
+
+		<a href="javascript:void(0)" data-network="facebook" class="st-custom-button"><span class="fa fa-facebook-f"></span></a>
+		<a href="javascript:void(0)" data-network="googleplus" class="st-custom-button"><span class="fa fa-google"></span></a>
+		<a href="javascript:void(0)" data-network="twitter" class="st-custom-button"><span class="fa fa-twitter"></span></a>
+		<a href="javascript:void(0)" data-network="email" class="st-custom-button"><span class="fa fa-envelope-o"></span></a>
+	</div>
+	
+		</div>
+	</section>
+
+	
+<section class="breadcrumbs-section bg-color-white">
+<div class="container">
+	<ol class="breadcrumbs">
+		<li><a href="/">Home</a></li>
+
+		<li><a href="news">News/Notices</a></li>
+				<li class="active">County to Update Aerial Imagery</li>
+			
+	</ol>
+</div>
+</section>
+
+		
+	<section class="content-section">
+		<div class="container">
+			<h2>County to Update Arial Imagery</h2>
+
+			<div class="row">
+				<div class="col-md-8">
+					<div class="textbox">
+						
+							<figure>
+								<img src="/Files/News/thumb/thumb_main_County%2Dto%2DUpdate%2DArial%2DImagery%2D2%2Epng" alt="" />
+								
+							</figure>
+						News Release<br />
+Contact Greene County Commissioners<br />
+724-852-5210<br />
+spenich@co.greene.pa.us<br />
+<br />
+County to Update Arial Imagery&nbsp;<br />
+<br />
+FOR IMMEDIATE RELEASE<br />
+<br />
+WAYNESBURG - The County of Greene has contracted with Eagleview Technologies, dba Pictometry International, to provide updated LiDAR data and high resolution imagery of the entire county.&nbsp; The LiDAR data will be collected, by airplane, during the last half of October, 2020. The aerial images will be collected during the last half of November 2020, again, by plane, and with the intention of capturing &ldquo;leaf-off&rdquo; images. Residents may very well see these flights as the planes will collect elevation data and pictures from the Monongahela river to our western border with West Virginia and from Washington County to our southern border with West Virginia, going back and forth across the county dozens of times.&nbsp;&nbsp;<br />
+<br />
+Pictometry images assign every pixel in an image an elevation, a latitude and a longitude. This allows county and municipal users to analyze any object in the image and obtain exact measurements with respect to position, length, width, area, slope, height and elevation. It allows users to annotate and compare year-over-year images and is used in county offices for many purposes to include: Assessment for appraisal information, the entire judicial system for crime scene analysis and distance to schools in drug-related cases, Information Technology for the County wireless network and physical security applications, Emergency Management and the 911 Center for emergency service response, and the Department of Planning and Community Development for residential, commercial and industrial site information for development purposes and blighted property identification. The County is also planning new uses for the data, to include the upcoming Tax Claim Office judicial and repository sale, to help potential buyers identify properties of interest.&nbsp;&nbsp;<br />
+<br />
+LiDAR data collection has not been performed since 2006. This service captures elevations with vertical accuracy sufficient to produce 1-foot contours, with a .7-meter post spacing across all 617 Square miles of the county, and will be used to process the aerial imagery that will follow.&nbsp;<br />
+<br />
+The Imagery flight will provide high resolution (3 inches per pixel) oblique color imagery in all 4 cardinal directions and &ldquo;straight down&rdquo; orthogonal images of the entire county. Post-processing will provide building outlines created from the orthogonal images in the 2020 imagery and our 2017 imagery, allowing the County Assessment Office to identify changes in building outlines and new structures across the entire county. Finally, the new imagery and elevation data will be added to the County Pictometry Connect web application, in conjunction with County GIS layers such as parcels, streets, municipal boundaries, structures, streams, watershed, waterline and sewage line layers that can be used remotely by the county, townships, boroughs, water and sewer authorities, school districts, sewage enforcement officers, tax collectors and the engineers of those organizations. The County&rsquo;s agreement with Pictometry prohibits the use of the county data by individuals or businesses that are not employed by, or part of, a subdivision of the County.&nbsp;&nbsp;<br />
+<br />
+While the county has been using Pictometry since 2006, this unscheduled flight, elevation data collection, and post-processing ChangeFinder analysis will provide the county with the capability to work remotely and comply with social distancing restrictions, in accordance with CDC guidelines, with better outcomes than previously obtainable. The entire project is funded by Federal CARES Act funds provided to the County of Greene via the State of Pennsylvania and follows the strict restrictions that go along with that funding: The project must be Covid-response related, the use was not budgeted in the current year budget, and the funding must be spent by December 30th of 2020.&nbsp;<br />
+<br />
+Additional information can be obtained on the Greene County Commissioner&rsquo;s Facebook page or by calling (724) 852-5210.
+							<p>
+								<a target="_blank" href="/Files/News/County%2Dto%2DUpdate%2DArial%2DImagery%2Epdf" class="btn btn-default btn-lg btn-decor">Download the Press Release Here<span class="fa fa-download fa-lg"></span></a>
+							</p>
+						
+					</div>
+				</div>
+				<div class="col-md-4 indent-left hidden-sm hidden-xs">
+
+					
+				</div>
+			</div>
+		</div>
+	</section>
+		
+
+	
+        <section class="content-section bg-color-green color-white text-right bg-building-green" id="section-cta">
+        	<div class="container">
+            	<div class="row">
+                	<div class="col-lg-8 col-lg-offset-3 col-md-9 col-md-offset-2 col-sm-10 col-sm-offset-1">
+                    	<h2>For More Information</h2>
+                        <div class="textbox">
+							<p><a class="btn btn-white btn-lg btn-decor" href="tel:7248525210" >Call (724) 852-5210<span class="fa fa-angle-right fa-lg"></span></a></p>
+						
+                        </div>
+                    </div>
+                </div>

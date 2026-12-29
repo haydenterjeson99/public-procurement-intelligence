@@ -1,0 +1,54 @@
+# B9-10: Carbon County, Pennsylvania, eval/runs/2026-12-29-batch9/carbon/raw/a45efe06594006a4.pdf.txt
+# 51 of 33238 lines kept
+----- [excerpt from line 5583] -----
+6000.6202
+Other Travel Cost/Expense
+770.00
+770.00
+.00
+850.00
+770.00
+770.00
+6000.6301
+Staff Training/Seminars
+3,750.00
+3,750.00
+1,500.00
+4,125.00
+3,750.00
+3,750.00
+6000.6303
+Dues & Memberships
+330.00
+330.00
+200.00
+350.00
+330.00
+330.00
+6000.6731
+Aerial Photography
+12,129.00
+12,134.00
+12,129.84
+26,130.00
+14,134.00
+14,134.00
+Other Operating Expenses Totals
+$19,739.00
+$19,739.00
+$15,330.90
+$34,290.00
+$21,804.00
+$21,804.00
+Carbon County 
+2022
+ Final Budget No Tax 
+Increase
+Budget Year 
+2022
+Carbon County
+
+Account
+Account Description
+2021 Adopted 
+Budget

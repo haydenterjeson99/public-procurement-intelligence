@@ -324,6 +324,7 @@ function eventItem(e) {
     <div class="ev-sub">${esc(fmtDate(e))}${kind && e.amount != null ? ` · ${esc(kind)}` : ""}${num ? ` · ${num}` : ""}</div>
     ${contributors.length ? `<div class="ev-sub">Share from ${esc(contributors.join(", "))}</div>` : ""}
     <div class="ev-sub">Source: ${srcs || "none"} · checked ${esc(e.last_checked)}</div>
+    ${e.notes && !e.single_payment ? `<div class="ev-sub">${esc(e.notes)}</div>` : ""}
     ${e.link === "inferred" ? '<div class="ev-sub gap">Tied to this purchase by dates or context only</div>' : ""}
     ${ev ? `<details><summary>Show the quoted text</summary>${ev}</details>` : ""}
   </li>`;
@@ -334,7 +335,7 @@ function projectCard(pid, role) {
   const areas = p.service_areas.length
     ? p.service_areas.map((a) => `${placeLink(a.jurisdiction)}${a.coverage === "partial" ? " (part)" : ""}`).join(", ")
     : "not named in the records found";
-  const contracts = p.contracts.map((c) => `${esc(c.number)}: ${money(c.original)}${c.amendments ? ` plus ${money(c.amendments)} in amendments` : ""}, ${esc(c.term_start || "?")} to ${esc(c.term_end || "?")}`).join("<br>");
+  const contracts = p.contracts.map((c) => `${esc(c.number)}: ${money(c.original)}${c.amendments ? ` plus ${money(c.amendments)} in amendments` : ""}${c.term_start || c.term_end ? `, ${esc(c.term_start || "?")} to ${esc(c.term_end || "?")}` : ""}`).join("<br>");
   const pays = p.events.filter((e) => e.single_payment);
   const paidLine = pays.length ? `<p class="meta">Paid so far: ${money(Math.round(pays.reduce((n, e) => n + e.amount * 100, 0)) / 100)} in ${pays.length} payments, ${esc(pays[0].event_date)} to ${esc(pays[pays.length - 1].event_date)}</p>` : "";
   const gaps = [];
@@ -347,6 +348,7 @@ function projectCard(pid, role) {
     <p class="meta">${partyLine(p)}</p>
     ${showDesc ? `<p class="meta">${esc(p.product_description)}</p>` : ""}
     <p class="meta">${p.service_areas.some((a) => a.coverage === "unknown") ? "Places the buyer serves (area photographed not confirmed)" : "Area covered"}: ${areas}</p>
+    ${p.notes && !/^from openbook-/.test(p.notes) ? `<p class="meta">${esc(p.notes)}</p>` : ""}
     ${contracts ? `<p class="meta">Contract ${contracts}</p>` : ""}
     ${paidLine}
     ${p.area ? `<p class="meta">Area documented: <span class="num">${esc(p.area.value.toLocaleString())}</span> ${esc(p.area.unit)}</p>` : ""}

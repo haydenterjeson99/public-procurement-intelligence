@@ -1,0 +1,62 @@
+# B9-01: Adams County, Pennsylvania, eval/runs/2026-12-29-batch9/adams/raw/05bb6c2e02529a89.pdf.txt
+# 56 of 729 lines kept
+----- [nearest meeting header above, line 61] -----
+WEDNESDAY, DECEMBER 10, 2025: 
+
+----- [excerpt from line 259] -----
+   
+       
+ 
+   
+   
+   
+    
+  
+ 
+ 
+Planning & Development: 
+With recommendation from Sherri Clayton-Williams, Director, and after review by Solicitor 
+Molly R. Mudd, Mr. Qually moved, seconded by Mr. Martin, that the Board of Commissioners 
+approve the following Parks Recreation and Green Space Program Grant Agreements made 
+pursuant to the prior approval of the projects by the Board on November 12, 2025: 
+• Oxford Township - This Agreement allocates $25,000 for picnic tables, ADA picnic tables, 
+players’ benches, and refuse containers at the Oxford Township Rec Park; 
+• Hamiltonban Township and Fairfield Borough - This Agreement allocates $11,190 for 
+purchase and installation of fencing, stone, and signage for the Hamiltonban Community 
+Dog Park. 
+Motion carried. 
+These Agreements are effective December 10, 2025 for a term of three (3) years. 
+• In coordination with Tax Services Director Daryl Crum, and after review by Solicitor Molly R. 
+Mudd, Mr. Qually moved, seconded by Mr. Martin, that the Board of Commissioners 
+designate Chairman Randy L. Phiel to approve the Master Services Agreement with 
+Pictometry International Corporation, dba EagleView, a Delaware Corporation. EagleView 
+provides the aerial photography utilized by the County GIS program. It is further 
+recommended that Chairman Phiel sign the Order Form from EagleView. The term of the 
+Agreement is six (6) years, commencing on December 10, 2025 and terminating December 
+9, 2031. The yearly cost to the County, which shall be shared between Planning and Tax 
+Services, is $61,535.00, for a total cost to the County over the six (6) year term of 
+$369,210.00. 
+Motion carried. 
+Information Technology: 
+With recommendation by CIO Phil Walter, and after review by Solicitor Molly R. Mudd, Mr. 
+Martin moved, seconded by Mr. Qually, that the Board of Commissioners approve to designate 
+Chairman Randy L. Phiel to sign the following: 
+• Quote from iXsystems, Inc., a California company, for renewal of the Extended Support for 
+the County’s TrueNAS storage device. This is a large enterprise storage device that contains 
+video files saved by various departments. The Extended Support includes software, 
+configuration, and hardware support for the device. The term of the Agreement is two (2) 
+years, commencing on November 11, 2025 and terminating November 10, 2027. Total cost 
+to the County is $1,542.00. 
+• Quote from ePlus Technology, Inc., a Virginia Company, for an Enterprise Agreement (EA) 
+for Cisco Security Products. This EA will cover: 
+ Email Security, which provides email filtering and protection before an email reaches an 
+end user’s inbox; 
+ ISE, which provides visibility for the IT department into devices on the network, 
+analyzing the behavior of the devices to target malicious activity and, if any is 
+suspected, responding automatically to limit the impact; 
+ NGFW, which provides firewall management and software updates to core and 
+supplemental firewalls; 
+ DUO, which provides multi-factor authentication; 
+ Secure Endpoint, which provides endpoint device protection; 
+ Security Support for Meraki Cameras; and 
+ Data Network Architecture licensing, which provides software for management,

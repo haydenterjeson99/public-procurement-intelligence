@@ -78,7 +78,9 @@ class TestRealData(Base):
         # Paid events come only from spending records: Open Book "Spending to Date" pages (the state
         # paying its vendor) and, since batch 2, the Dutchess County capital expenditure report
         # (S-DUT-003, "Expenditures to Date"). Batch 5 adds four "Actual" figures for Madison County's budget
-        # account named Pictometry, and batch 6 three Nearmap rows from Springfield's payment files. No award, approval or contract has been turned into a
+        # account named Pictometry, and batch 6 three Nearmap rows from Springfield's payment files. Batch 9 adds five yearly
+        # "Actual Amount" figures for Carbon County, Pennsylvania's aerial photography budget line, tied to its agreements by inference,
+        # and one payment that a Blair County resolution says was already made. No award, approval or contract has been turned into a
         # payment. A new kind of payment record must be added here on purpose.
         db = shared_db()
         con = duckdb.connect(db, read_only=True)
@@ -88,13 +90,17 @@ class TestRealData(Base):
         single = [r for r in paid if "/payment-" in r[0]]  # ledger payments have their own test below
         paid = [r for r in paid if r not in single]
         self.assertEqual({r[3] for r in single}, {"S-CTS-001", "S-MAS-001", "S-VTS-001"})
-        self.assertEqual(len(paid), 10)
+        self.assertEqual(len(paid), 16)
         for event_id, amount_type, title, source_id in paid:
             self.assertEqual(amount_type, "payment")
-            self.assertTrue("Spending to Date" in title or source_id in ("S-DUT-003", "S-MAD-001", "S-MAD-004", "S-MAD-005", "S-MAD-006", "S-SPR-001", "S-SPR-002", "S-SPR-003"), event_id)
+            self.assertTrue("Spending to Date" in title or source_id in ("S-DUT-003", "S-MAD-001", "S-MAD-004", "S-MAD-005", "S-MAD-006", "S-SPR-001", "S-SPR-002", "S-SPR-003", "S-CRB-003", "S-CRB-004", "S-CRB-005", "S-CRB-006", "S-BLA-001"), event_id)
         county_paid = con.execute("""SELECT e.event_id FROM events e JOIN projects p USING (project_id)
-                                     WHERE e.stage = 'paid' AND e.event_id NOT LIKE 'mad-%/spent-20__' AND e.event_id NOT LIKE 'spr-nearmap/spent-20__' AND p.buyer_org_id NOT IN ('org-nys-its', 'org-ct-opm', 'org-ma-eotss', 'org-ma-ago', 'org-vt-ads')""").fetchall()
-        self.assertEqual(county_paid, [("dut-2020-orthophotography/spent-to-date-2020-08-31",)])
+                                     WHERE e.stage = 'paid' AND e.event_id NOT LIKE 'mad-%/spent-20__' AND e.event_id NOT LIKE 'spr-nearmap/spent-20__' AND e.event_id NOT LIKE 'crb-%/spent-20__' AND p.buyer_org_id NOT IN ('org-nys-its', 'org-ct-opm', 'org-ma-eotss', 'org-ma-ago', 'org-vt-ads') ORDER BY 1""").fetchall()
+        self.assertEqual(county_paid, [("bla-pictometry-connect/paid-by-2018-07-24",), ("dut-2020-orthophotography/spent-to-date-2020-08-31",)])
+        # Carbon's budget names no company, so those five must say the tie is inferred and name no vendor
+        carbon = con.execute("""SELECT link, (SELECT count(*) FROM event_parties y WHERE y.event_id = e.event_id AND y.role = 'vendor')
+                                FROM events e WHERE e.stage = 'paid' AND e.event_id LIKE 'crb-%'""").fetchall()
+        self.assertEqual(carbon, [("inferred", 0)] * 5)
         # spending does not change contract amounts
         self.assertEqual(float(con.execute("SELECT original_amount + amendment_amount FROM contracts WHERE contract_number='C000567'").fetchone()[0]), 7580000.0)
 
@@ -154,7 +160,7 @@ class TestRealData(Base):
     def test_states_are_never_mixed(self):
         con = duckdb.connect(shared_db(), read_only=True)
         self.assertEqual(con.execute("SELECT count(*) FROM project_states WHERE state IS NULL").fetchone()[0], 0)
-        self.assertEqual({r[0] for r in con.execute("SELECT DISTINCT state FROM contracts").fetchall()}, {"ny", "ct", "ma", "vt"})
+        self.assertEqual({r[0] for r in con.execute("SELECT DISTINCT state FROM contracts").fetchall()}, {"ny", "ct", "ma", "vt", "pa"})
         crossed = con.execute("""SELECT count(*) FROM jurisdictions a JOIN jurisdiction_within w USING (jurisdiction_id)
                                  JOIN jurisdictions b ON b.jurisdiction_id = w.within_id WHERE a.state <> b.state""").fetchone()[0]
         self.assertEqual(crossed, 0)
@@ -499,6 +505,10 @@ class TestSiteData(unittest.TestCase):
         # Greenwich is a town in both states; an open question about one must not show on the other.
         places = self.records["places"]
         self.assertEqual(places["ny-town-greenwich"]["name"], places["ct-town-greenwich"]["name"])
+        # an answered question stays in the database and leaves the page
+        adams = {l["lead_id"] for l in places["pa-county-adams"]["leads"]}
+        self.assertNotIn("L-069", adams)
+        self.assertIn("L-075", adams)
         self.assertEqual(places["ny-town-greenwich"]["leads"], [])
 
     def test_each_state_counts_only_its_own(self):

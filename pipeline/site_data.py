@@ -188,7 +188,7 @@ def export(db_path, out_dir=None, site_yaml=None):
     cov = {}
     for c in rows(con, "SELECT * FROM coverage ORDER BY ALL"):
         cov.setdefault(c["jurisdiction_id"], []).append(c)
-    leads = rows(con, "SELECT * FROM leads ORDER BY lead_id")
+    leads = rows(con, "SELECT * FROM leads WHERE status = 'open' ORDER BY lead_id")
 
     def leads_for(jid):
         name, st = jur[jid]["name"], jur[jid]["state"]

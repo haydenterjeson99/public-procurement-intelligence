@@ -1,4 +1,18 @@
 evidence_id,event_id,field,source_id,passage,locator,original_value
+"ada-2019-license/approved#1",ada-2019-license/approved,amount,S-ADA-001,"at a cost to the County not to exceed $4,050.00",,"$4,050.00"
+"ada-2019-license/approved#2",ada-2019-license/approved,event_date,S-ADA-001,"WEDNESDAY, JANUARY 23, 2019",,
+"ada-2019-license/approved#3",ada-2019-license/approved,product,S-ADA-001,Software License Agreement for the digital imaging and capture of geo- referenced images,,
+"ada-2019-pictometry/approved#1",ada-2019-pictometry/approved,amount,S-ADA-002,"at a cost to the County of $432,245.25 payable in (3) annual payments",,"$432,245.25"
+"ada-2019-pictometry/approved#2",ada-2019-pictometry/approved,event_date,S-ADA-002,"WEDNESDAY, JUNE 26, 2019",,
+"ada-2019-pictometry/approved#3",ada-2019-pictometry/approved,product,S-ADA-002,Seamless Ortho-Mosaic Aerial Photographic Oblique Frame Imaging,,
+"ada-2019-pictometry/contracted#1",ada-2019-pictometry/contracted,stage,S-ADA-003,"identified in the Agreement previously executed with Pictometry on June 25, 2019",,
+"ada-2019-pictometry/contracted#2",ada-2019-pictometry/contracted,event_date,S-ADA-003,"executed with Pictometry on June 25, 2019",,
+"ada-2019-pictometry/second-project-planned#1",ada-2019-pictometry/second-project-planned,amount,S-ADA-003,"Total cost of the Second Project is $213,868.00",,"$213,868.00"
+"ada-2019-pictometry/second-project-planned#2",ada-2019-pictometry/second-project-planned,event_date,S-ADA-003,"AGENDA, WEDNESDAY, SEPTEMBER 22, 2021",,
+"ada-2019-pictometry/second-project-planned#3",ada-2019-pictometry/second-project-planned,background,S-ADA-003,would like to proceed with the “Second Project” beginning in the winter of 2023,,
+"ada-2025-eagleview/approved#1",ada-2025-eagleview/approved,amount,S-ADA-004,"for a total cost to the County over the six (6) year term of $369,210.00",,"$369,210.00"
+"ada-2025-eagleview/approved#2",ada-2025-eagleview/approved,event_date,S-ADA-004,"WEDNESDAY, DECEMBER 10, 2025",,
+"ada-2025-eagleview/approved#3",ada-2025-eagleview/approved,product,S-ADA-004,provides the aerial photography utilized by the County GIS program,,
 "alb-2021-ortho-upgrade/bethlehem-share#1",alb-2021-ortho-upgrade/bethlehem-share,amount,S-ALB-007,"intermunicipal agreements up to the amount of $9,700 with the Town of Bethlehem",matter text,
 "alb-2021-ortho-upgrade/bethlehem-share#2",alb-2021-ortho-upgrade/bethlehem-share,event_date,S-ALB-007,2021-03-08 County Legislature | adopted,histories[],
 "alb-2021-ortho-upgrade/budget-amendment#1",alb-2021-ortho-upgrade/budget-amendment,amount,S-ALB-007,"Increase Revenue Account A1624 Orthoimagery Update by $15,650",matter text,
@@ -14,6 +28,29 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "alb-2024-ortho-upgrade/contracted#2",alb-2024-ortho-upgrade/contracted,identifier,S-ALB-006,"Contract # X000827",title block (unsigned draft),
 "alb-2024-ortho-upgrade/planned#1",alb-2024-ortho-upgrade/planned,amount,S-ALB-003,"Total estimated cost of requested option $41,000",page 1,
 "alb-2024-ortho-upgrade/planned#2",alb-2024-ortho-upgrade/planned,event_date,S-ALB-003,"February, 29th 2024",page 1,
+"bla-2021-pictometry/agreement-planned#1",bla-2021-pictometry/agreement-planned,amount,S-BLA-004,"with a per project fee in the amount of $127,099.00",,"$127,099.00"
+"bla-2021-pictometry/agreement-planned#2",bla-2021-pictometry/agreement-planned,event_date,S-BLA-004,"THURSDAY, SEPTEMBER 9, 2021",,
+"bla-2021-pictometry/agreement-planned#3",bla-2021-pictometry/agreement-planned,identifier,S-BLA-004,Resolution 375-2021: A resolution approving an agreement between the County of Blair and Pictometry International Corp.,,
+"bla-2021-pictometry/agreement-planned#4",bla-2021-pictometry/agreement-planned,product,S-BLA-004,aerial imagery that constitutes orthographic and oblique imagery,,
+"bla-2021-pictometry/contracted#1",bla-2021-pictometry/contracted,stage,S-BLA-006,"Pictometry International Corp., #C2490948, dated August 13, 2021",,
+"bla-2021-pictometry/contracted#2",bla-2021-pictometry/contracted,event_date,S-BLA-006,"#C2490948, dated August 13, 2021",,
+"bla-2021-pictometry/contracted#3",bla-2021-pictometry/contracted,identifier,S-BLA-006,"Pictometry International Corp., #C2490948",,
+"bla-2021-pictometry/second-flight-approved#1",bla-2021-pictometry/second-flight-approved,amount,S-BLA-006,"imagery collection projects with a project fee, in the amount of $127,099.00",,"$127,099.00"
+"bla-2021-pictometry/second-flight-approved#2",bla-2021-pictometry/second-flight-approved,event_date,S-BLA-006,"THURSDAY, OCTOBER 19, 2023",,
+"bla-2021-pictometry/second-flight-approved#3",bla-2021-pictometry/second-flight-approved,identifier,S-BLA-006,Resolution 499-2023: Approving a 2024 Lift Letter for the second part of a contract,,
+"bla-2021-pictometry/second-flight-approved#4",bla-2021-pictometry/second-flight-approved,background,S-BLA-005,the second of three “flyover” aerial imagery collection projects,,
+"bla-pictometry-connect/amended-2018#1",bla-pictometry-connect/amended-2018,stage,S-BLA-001,"Resolution 272-2018: A resolution approving an amendment to an agreement dated April 22, 2013",,
+"bla-pictometry-connect/amended-2018#2",bla-pictometry-connect/amended-2018,event_date,S-BLA-001,"TUESDAY, JULY 24, 2018",,
+"bla-pictometry-connect/amended-2018#3",bla-pictometry-connect/amended-2018,background,S-BLA-001,"payment previously made by the County of Blair in the amount of $2,200.00 will be applied to the extension",,
+"bla-pictometry-connect/approved-2018#1",bla-pictometry-connect/approved-2018,amount,S-BLA-002,"in the total amount of $2,200.00",,"$2,200.00"
+"bla-pictometry-connect/approved-2018#2",bla-pictometry-connect/approved-2018,event_date,S-BLA-002,"TUESDAY, SEPTEMBER 11, 2018",,
+"bla-pictometry-connect/approved-2018#3",bla-pictometry-connect/approved-2018,identifier,S-BLA-002,Resolution 331-2018: A resolution approving an agreement for the extension of Pictometry Connect,,
+"bla-pictometry-connect/approved-2018#4",bla-pictometry-connect/approved-2018,background,S-BLA-002,reimbursable expense through the Pennsylvania Emergency Management Agency (PEMA) grant funds,,
+"bla-pictometry-connect/approved-2020#1",bla-pictometry-connect/approved-2020,amount,S-BLA-003,"from September 19, 2020 through September 19, 2021, in the total amount of $2,200.00",,"$2,200.00"
+"bla-pictometry-connect/approved-2020#2",bla-pictometry-connect/approved-2020,event_date,S-BLA-003,"MEETING RECONVENED: FRIDAY, AUGUST 14, 2020",,
+"bla-pictometry-connect/approved-2020#3",bla-pictometry-connect/approved-2020,identifier,S-BLA-003,"Resolution 324-2020: A resolution approving an Amendment to the Agreement dated April 22, 2013",,
+"bla-pictometry-connect/paid-by-2018-07-24#1",bla-pictometry-connect/paid-by-2018-07-24,amount,S-BLA-001,"payment previously made by the County of Blair in the amount of $2,200.00 will be applied to the extension",,"$2,200.00"
+"bla-pictometry-connect/paid-by-2018-07-24#2",bla-pictometry-connect/paid-by-2018-07-24,event_date,S-BLA-001,"TUESDAY, JULY 24, 2018",,
 "brg-nearmap/approved-2020#1",brg-nearmap/approved-2020,amount,S-BRG-001,"$20,000 per year for two years (total of $40,000)",,"$40,000"
 "brg-nearmap/approved-2020#2",brg-nearmap/approved-2020,event_date,S-BRG-001,Meeting Date: 10/7/2020,,
 "brg-nearmap/approved-2020#3",brg-nearmap/approved-2020,background,S-BRG-001,the current imagery used by the County is dated 2013,,
@@ -70,6 +107,29 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "cpm-2027-pictometry/awarded#5",cpm-2027-pictometry/awarded,background,S-CPM-002,provided to both by contract with,,
 "cpm-2027-pictometry/solicited#1",cpm-2027-pictometry/solicited,event_date,S-CPM-001,"WHEREAS, on October 13, 2026, the County of Cape May advertised",,
 "cpm-2027-pictometry/solicited#2",cpm-2027-pictometry/solicited,deadline,S-CPM-001,"WHEREAS, on November 18, 2026, the County received and opened one",,
+"crb-2017-pictometry/approved#1",crb-2017-pictometry/approved,amount,S-CRB-001,"TOTAL COST: $109,488.89",,"$109,488.89"
+"crb-2017-pictometry/approved#2",crb-2017-pictometry/approved,event_date,S-CRB-001,"NOVEMBER 30, 2017",,
+"crb-2017-pictometry/approved#3",crb-2017-pictometry/approved,identifier,S-CRB-001,"#17-493 PICTOMETRY/AGREEMENT",,
+"crb-2017-pictometry/approved#4",crb-2017-pictometry/approved,product,S-CRB-001,2 FLIGHT 9” AERIAL ORTHO IMAGERY & 9” OBLIQUE IMAGERY CAPTURE,,
+"crb-2017-pictometry/budgeted-2022#1",crb-2017-pictometry/budgeted-2022,amount,S-CRB-003,"12,129.84 | 26,130.00 | 14,134.00 | 14,134.00",,"14,134.00"
+"crb-2017-pictometry/budgeted-2022#2",crb-2017-pictometry/budgeted-2022,event_date,S-CRB-003,2022 Proposed Final,,
+"crb-2017-pictometry/spent-2021#1",crb-2017-pictometry/spent-2021,amount,S-CRB-003,6000.6731 Aerial Photography,,"12,129.84"
+"crb-2017-pictometry/spent-2021#2",crb-2017-pictometry/spent-2021,event_date,S-CRB-003,2021 Actual Amount,,
+"crb-2017-pictometry/spent-2021#3",crb-2017-pictometry/spent-2021,background,S-CRB-007,2021 Carbon County Aerial Imagery - c/o Eagleview (pre-Spring),,
+"crb-2017-pictometry/spent-2023#1",crb-2017-pictometry/spent-2023,amount,S-CRB-004,6000.6731 Aerial Photography,,"12,129.83"
+"crb-2017-pictometry/spent-2023#2",crb-2017-pictometry/spent-2023,event_date,S-CRB-004,2023 Actual Amount,,
+"crb-2023-eagleview/approved#1",crb-2023-eagleview/approved,amount,S-CRB-002,"FOR A SIX (6) YEAR TERM AT A TOTAL COST OF $21,420.00 PER YEAR",,"$21,420.00"
+"crb-2023-eagleview/approved#2",crb-2023-eagleview/approved,event_date,S-CRB-002,"SEPTEMBER 14, 2023",,
+"crb-2023-eagleview/approved#3",crb-2023-eagleview/approved,identifier,S-CRB-002,"#23-449 PICTOMETRY INTERNATIONAL CORP. D/B/A EAGLEVIEW",,
+"crb-2023-eagleview/approved#4",crb-2023-eagleview/approved,product,S-CRB-002,2 FLIGHT 6” AERIAL ORTHO IMAGERY AND 6” OBLIQUE IMAGERY CAPTURE,,
+"crb-2023-eagleview/budgeted-2027#1",crb-2023-eagleview/budgeted-2027,amount,S-CRB-006,"21,420.00 | 21,420.00 | 22,395.00 | 22,395.00",,"22,395.00"
+"crb-2023-eagleview/budgeted-2027#2",crb-2023-eagleview/budgeted-2027,event_date,S-CRB-006,2027 Proposed Final,,
+"crb-2023-eagleview/spent-2024#1",crb-2023-eagleview/spent-2024,amount,S-CRB-005,6000.6731 Aerial Photography,,"21,420.00"
+"crb-2023-eagleview/spent-2024#2",crb-2023-eagleview/spent-2024,event_date,S-CRB-005,2024 Actual Amount,,
+"crb-2023-eagleview/spent-2025#1",crb-2023-eagleview/spent-2025,amount,S-CRB-005,6000.6731 Aerial Photography,,"21,420.00"
+"crb-2023-eagleview/spent-2025#2",crb-2023-eagleview/spent-2025,event_date,S-CRB-005,2025 Actual Amount,,
+"crb-2023-eagleview/spent-2026#1",crb-2023-eagleview/spent-2026,amount,S-CRB-006,6000.6731 Aerial Photography,,"21,420.00"
+"crb-2023-eagleview/spent-2026#2",crb-2023-eagleview/spent-2026,event_date,S-CRB-006,2026 Actual Amount,,
 "ct-2023-statewide-imagery/amended-fy2025#1",ct-2023-statewide-imagery/amended-fy2025,amount,S-CTS-005,"Y $0 $261,217 $0 $261,217 2/1/2023 6/30/2027 $5,732,123 $2,592,995 $3,139,129",,"$5,732,123"
 "ct-2023-statewide-imagery/amended-fy2025#2",ct-2023-statewide-imagery/amended-fy2025,amount,S-CTS-004,"2/1/2023     6/30/2027        $5,224,334        $2,331,778",,"$5,224,334"
 "ct-2023-statewide-imagery/amended-fy2025#3",ct-2023-statewide-imagery/amended-fy2025,amount,S-CTS-006,"2/1/2023 6/30/2027 $5,732,123 $4,611,414 $1,120,709",,"$5,732,123"
@@ -101,6 +161,9 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "dvrpc-2025-imagery/budgeted#2",dvrpc-2025-imagery/budgeted,event_date,S-DVR-001,FY2025 TIP for PA Program Years (in Thousands) Phase Fund FY 25,,
 "dvrpc-2025-imagery/budgeted#3",dvrpc-2025-imagery/budgeted,background,S-DVR-001,Any work done in or for New Jersey is funded via the New Jersey TIP,,
 "dvrpc-2025-imagery/delivered#1",dvrpc-2025-imagery/delivered,stage,S-DVR-002,derived from downsampled Nearmap imagery acquired in the late winter/early spring of 2025,,
+"elk-2026-connect/approved#1",elk-2026-connect/approved,amount,S-ELK-001,"at a rate of $2,500.00 per year",,"$2,500.00"
+"elk-2026-connect/approved#2",elk-2026-connect/approved,event_date,S-ELK-001,"Thursday, June 18, 2026",,
+"elk-2026-connect/approved#3",elk-2026-connect/approved,product,S-ELK-001,"25 concurrent users (""Connect 25 subscription"")",,
 "erie-2026-ortho-oblique/approved#1",erie-2026-ortho-oblique/approved,amount,S-ERI-003,"enter into contract with Eagleview for a five-year, three flight orthoimagery and oblique imagery acquisition project in an amount not to exceed $811,668",minutes p. 110,
 "erie-2026-ortho-oblique/approved#2",erie-2026-ortho-oblique/approved,identifier,S-ERI-003,RESOLUTION NO. 26,minutes p. 109,
 "erie-2026-ortho-oblique/approved#3",erie-2026-ortho-oblique/approved,event_date,S-ERI-003,"FEBRUARY 26, 2026",minutes page header,
@@ -119,6 +182,18 @@ evidence_id,event_id,field,source_id,passage,locator,original_value
 "glo-2018-pictometry/approved-2019#3",glo-2018-pictometry/approved-2019,identifier,S-GLO-004,51737 RESOLUTION TO CONTRACT WITH PICTOMETRY INTERNATIONAL CORPORATION,,
 "glo-2018-pictometry/approved-2019#4",glo-2018-pictometry/approved-2019,product,S-GLO-003,"Product includes 9-inch GSD oblique frame images (4-way), 9-inch GSD orthogonal frame images",,
 "glo-2018-pictometry/approved-2019#5",glo-2018-pictometry/approved-2019,background,S-GLO-003,services known as ChangeFindr,,
+"gpa-2020-pictometry/amended#1",gpa-2020-pictometry/amended,amount,S-GPA-002,"Amendment request from Pictometry in the amount of $112,269.32 for additional elevation data",,"$112,269.32"
+"gpa-2020-pictometry/amended#2",gpa-2020-pictometry/amended,event_date,S-GPA-002,"October 8, 2020",,
+"gpa-2020-pictometry/amended#3",gpa-2020-pictometry/amended,background,S-GPA-002,"The total cost will be $359,852.46",,
+"gpa-2020-pictometry/approved#1",gpa-2020-pictometry/approved,amount,S-GPA-001,"Price for flight #1 and to have product delivered and useable by 12/30/2020 is $247,583.14 using CARES funding",,"$247,583.14"
+"gpa-2020-pictometry/approved#2",gpa-2020-pictometry/approved,event_date,S-GPA-001,"September 3, 2020",,
+"gpa-2020-pictometry/contracted#1",gpa-2020-pictometry/contracted,stage,S-GPA-003,"The County of Greene has contracted with Eagleview Technologies, dba Pictometry International",,
+"gpa-2020-pictometry/contracted#2",gpa-2020-pictometry/contracted,event_date,S-GPA-003,19 October 2020,,
+"gpa-2020-pictometry/contracted#3",gpa-2020-pictometry/contracted,product,S-GPA-003,high resolution (3 inches per pixel) oblique color imagery in all 4 cardinal directions,,
+"gpa-2020-pictometry/delivered#1",gpa-2020-pictometry/delivered,stage,S-GPA-004,That updated digital imagery and data was obtained by specially equipped aircraft,,
+"gpa-2020-pictometry/delivered#2",gpa-2020-pictometry/delivered,event_date,S-GPA-004,9 February 2021,,
+"gpa-2020-pictometry/delivered#3",gpa-2020-pictometry/delivered,background,S-GPA-004,Funded through the Federal CARES Act,,
+"gpa-2020-pictometry/delivered#4",gpa-2020-pictometry/delivered,background,S-GPA-005,"Datasets every 2 years, starting with 2006, are available",,
 "gwt-2017-planimetrics/budgeted#1",gwt-2017-planimetrics/budgeted,amount,S-GWT-001,904 GIS Map Update                                   68,,68 (thousands)
 "gwt-2017-planimetrics/budgeted#2",gwt-2017-planimetrics/budgeted,amount,S-GWT-001,"asking for an additional $68,000 to complete this 2016 layer",,"$68,000"
 "gwt-2017-planimetrics/budgeted#3",gwt-2017-planimetrics/budgeted,event_date,S-GWT-001,"May 9, 2017",,

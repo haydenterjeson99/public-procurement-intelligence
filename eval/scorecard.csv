@@ -170,3 +170,20 @@ date,batch,jurisdiction,role,model,prompt_version,searches,fetches,blocked,rule_
 2026-12-23,2026-12-23-batch8,"MetroCOG (Greater Bridgeport Planning Region), Connecticut",check,opus,v1.2,,,,,,,,2,0,0,0,2,,,,
 2026-12-23,2026-12-23-batch8,"MetroCOG (Greater Bridgeport Planning Region), Connecticut",baseline,opus (main session),none,,,,,,,,2,0,,,,,,,
 2026-12-23,2026-12-23-batch8,all (batch total),check,opus,v1.2,,,,,,,,,,,,,,279855,5.3,tokens and time for the whole batch
+2026-12-29,2026-12-29-batch9,"Adams County, Pennsylvania",discovery,sonnet,v2.4 and BRIEF.md of batch 9,7,27,0,0,6,0.18,0,,,,,,3,139711,3.4,
+2026-12-29,2026-12-29-batch9,"Blair County, Pennsylvania",discovery,sonnet,v2.4 and BRIEF.md of batch 9,9,30,0,0,9,0.23,5,,,,,,2,153495,4.5,
+2026-12-29,2026-12-29-batch9,"Carbon County, Pennsylvania",discovery,sonnet,v2.4 and BRIEF.md of batch 9,4,35,1,0,9,0.23,0,,,,,,2,150159,4.9,sent out twice: the brief wrongly closed the county's file host; 46 log lines over both passes
+2026-12-29,2026-12-29-batch9,"Elk County, Pennsylvania",discovery,sonnet,v2.4 and BRIEF.md of batch 9,2,27,0,0,1,0.03,13,,,,,,1,129694,4.4,
+2026-12-29,2026-12-29-batch9,"Greene County, Pennsylvania",discovery,sonnet,v2.4 and BRIEF.md of batch 9,4,34,0,0,3,0.08,4,,,,,,1,122357,3.8,
+2026-12-29,2026-12-29-batch9,"Adams County, Pennsylvania",check,opus,v1.2,,,,,,,,5,0,1,0,5,,,,
+2026-12-29,2026-12-29-batch9,"Adams County, Pennsylvania",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,4,0,,,,,,,
+2026-12-29,2026-12-29-batch9,"Blair County, Pennsylvania",check,opus,v1.2,,,,,,,,7,0,3,0,7,,,,
+2026-12-29,2026-12-29-batch9,"Blair County, Pennsylvania",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,5,0,,,,,,,
+2026-12-29,2026-12-29-batch9,"Carbon County, Pennsylvania",check,opus,v1.2,,,,,,,,14,0,0,0,9,,,,
+2026-12-29,2026-12-29-batch9,"Carbon County, Pennsylvania",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,14,0,,,,,,,
+2026-12-29,2026-12-29-batch9,"Elk County, Pennsylvania",check,opus,v1.2,,,,,,,,1,0,0,0,1,,,,
+2026-12-29,2026-12-29-batch9,"Elk County, Pennsylvania",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,1,0,,,,,,,
+2026-12-29,2026-12-29-batch9,"Greene County, Pennsylvania",check,opus,v1.2,,,,,,,,4,0,1,1,4,,,,
+2026-12-29,2026-12-29-batch9,"Greene County, Pennsylvania",baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,3,0,,,,,,,
+2026-12-29,2026-12-29-batch9,all (batch total),baseline,sonnet,baseline.md 2026-12-23 (above-described terms),,,,,,,,,,,,,,133636,1.5,tokens and time for the whole batch
+2026-12-29,2026-12-29-batch9,all (batch total),check,opus,v1.2,,,,,,,,,,,,,,205521,4.7,tokens and time for the whole batch

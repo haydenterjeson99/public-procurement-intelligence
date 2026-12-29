@@ -1,0 +1,62 @@
+# S-CRB-004: 2024 reopened budget (2023 spending), eval/runs/2026-12-29-batch9/carbon/raw/74633f1d159a72bb.pdf
+Account
+Account Description
+2023 Actual 
+Amount
+2023 Adopted 
+Budget
+2023 Amended 
+Budget
+2024 2023 Dept 
+Head Projected
+2024 2024 Dept 
+Head Requested
+2024 2024 
+Proposed Final
+2024 2024 Final 
+Adoption
+Fund
+   
+1101 - General Fund
+REVENUE
+Department
+   
+0000 - Revenue
+Sub-Department
+   
+3100 - Taxes
+Real Estate Taxes
+Taxes
+3110.2022
+Real Estate T
+[...]
+
+200.00
+345.00
+345.00
+345.00
+350.00
+350.00
+350.00
+6000.6731
+Aerial Photography
+12,129.83
+14,134.00
+12,606.00
+12,129.00
+22,395.00
+22,395.00
+22,395.00
+6000.6799
+Other Operating Expenses
+59.88
+225.00
+225.00
+225.00
+225.00
+22
+[...]
+[PDF page 22, Department 4170 - Geographic Info Systems, read from the page image]
+2023 Actual Amount | 2023 Adopted Budget | 2023 Amended Budget | 2023 Dept Head Projected | 2024 Dept Head Requested | 2024 Proposed Final | 2024 Final Adoption
+6000.6731 Aerial Photography 12,129.83 | 14,134.00 | 12,606.00 | 12,129.00 | 22,395.00 | 22,395.00 | 22,395.00
+Run by the county on 02/15/2024

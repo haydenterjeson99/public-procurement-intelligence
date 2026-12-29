@@ -1,0 +1,69 @@
+# B9-04: Adams County, Pennsylvania, eval/runs/2026-12-29-batch9/adams/raw/dd25a908d45ed4d6.pdf.txt
+# 63 of 376 lines kept
+----- [nearest meeting header above, line 104] -----
+AGENDA, Wednesday, September 22, 2021 
+
+----- [excerpt from line 123] -----
+Statement is subject to the terms and conditions of the Child Accounting and 
+Profile System Application Service Provider Agreement, effective July 1, 2021.  The 
+allocated development costs to Adams County is $1,635.61, which has been 
+budgeted by the County since 2018 and carried forward each year in anticipation 
+of final development.  The cost to process, maintain, and support the AFCARS 
+interface will be 7% of the annual CAPS Provider Agreement cost.  In 2022, the 
+total Provider Agreement cost is anticipated to be $32,843.04, and so $2,299.01 
+(7%) will be charged to the County for the extra maintenance cost.  This 
+maintenance cost will likely take effect as part of the CAPS Provider Agreement 
+beginning fiscal year 2022-2023.  Therefore, total cost to the County next year is 
+anticipated to be $3,934.62 for the AFCARS interfacing upgrade and maintenance, 
+and 7% of the total Provider Agreement cost for the ongoing maintenance fee 
+thereafter.  The Work Statement is effective August 1, 2021. 
+ 
+Emergency Solutions Grant-CV Extension Request: 
+ 
+Recommendation by Harlan Lawson, Economic Development Specialist and after 
+review by Solicitor Molly Mudd, that the Board of Commissioners approve and designate 
+Chairman Randy L. Phiel to sign the extension request for submission to the Department 
+of Community & Economic Development for ESG-CV Contract #C000074136. 
+ 
+Planning Department: 
+ 
+Recommendation from Sherri Clayton-Williams, Director and after review by 
+Solicitor Molly Mudd, that the Board of Commissioners designate Chairman Randy L. 
+Phiel to sign the Notice to Proceed dated September 16, 2021 with Pictometry 
+International Corp., a New York-based corporation.  This Notice affirms that the County 
+would like to proceed with the “Second Project” beginning in the winter of 2023, the 
+scope of which is identified in the Agreement previously executed with Pictometry on 
+June 25, 2019.  The Second Project will continue the work of Pictometry to collect high 
+quality satellite imagery of the County for use by the Planning and Tax Services  
+   
+AGENDA, Wednesday, September 22, 2021 
+Page 4 
+ 
+Planning Department cont’d: 
+ 
+departments.  Total cost of the Second Project is $213,868.00 to be paid in three 
+installments over the course of the project.  The Notice is effective September 22, 2021. 
+ 
+Elections & Voter Registration: 
+ 
+Recommendation from Angela Crouse, Director and after review by Solicitor Molly 
+Mudd, that the Adams County Board of Commissioners, sitting and voting in their 
+capacity as the Board of Elections, to approve the following changes to polling sites 
+effective with the November General Election: 
+ 
+• Oxford #1 Polling Site to the Irishtown Fire Hall 
+• Straban #1 Polling Site to the Adams County Department of Emergency Services 
+Building 
+• Straban #2 Polling Site to the Adams County Department of Emergency Services 
+Building 
+ 
+IT Department: 
+ 
+Recommendation from Phil Walter, CIO and after review by Solicitor Molly Mudd, 
+that the Board of Commissioners approve the following: 
+ 
+• Designate Chairman Randy L. Phiel to approve the One-Time Equipment Offer with 
+Cellco Partnership d/b/a Verizon Wireless.  This Offer allows the County to  
+upgrade existing county cell phones to iPhone 11 on eligible lines at no additional 
+cost, so long as a minimum of 200 lines have been upgraded to the $39.99/month 
+Public Safety Plan.  Each upgraded iPhone will require a 2-year Public Safety Plan.

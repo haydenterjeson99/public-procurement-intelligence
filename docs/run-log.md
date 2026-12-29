@@ -233,3 +233,17 @@ What was done:
 8. The weekly bid check ran on 2026-12-28: no new imagery bid.
 9. New: `tools/where_we_are.py`, `docs/next.md` and the `keep-searching` skill (`.claude/skills/keep-searching/`). `registry/queue.csv` has a state column, ten Pennsylvania counties and the ten New Jersey counties not yet searched.
 10. A fresh agent followed the skill's first steps as a test. It found a command that failed as written and missing file details, now fixed. It also found that both Westmoreland County sites refuse AI tools, so that county is marked blocked. `tools/score_batch.py` now replaces a batch's rows when run again.
+
+## 2026-12-29: batch 9, five Pennsylvania counties
+
+Model: Claude Opus 5.6 (main session); discovery and extraction subagents on `sonnet`, the check on `opus`. Hayden ran `/keep-searching`.
+
+What was done:
+1. Searched Adams, Blair, Carbon, Elk and Greene. Each had a lead from a search result; four of the five were confirmed in county records. Greene's $83,769.90 a year (L-073) was not found.
+2. Loaded nine purchases, 26 steps and 23 sources. Agreements: Adams $432,245.25 (2019), $4,050 ceiling (2019) and $369,210 (2025); Greene $359,852.46 (2020, with the added elevation survey); Carbon $109,488.89 (2017) and $21,420 a year for six years (2023); Blair $127,099 a flight for up to three flights, plus online access at $2,200 a year; Elk $2,500 for one year (2026).
+3. Payment records: five yearly spending figures from Carbon's budget line for aerial photography ($88,519.67 in all), which names no company, and $2,200 that a Blair resolution says was already paid.
+4. Carbon's file host was wrongly listed as closed in the brief, after a check of its front page only. Its rules allow PDF files. The county was searched a second time the same day.
+5. `tools/fetch.py robots` now says when a site that refuses its front page allows PDFs. The saved rules of every earlier host were checked for the same mistake: the other five hosts of this kind were already reopened in batch 6 or read under the corrected rules in batch 7.
+6. The test that guards payment records now lists Carbon's five figures and Blair's one, and checks that Carbon's name no company and are marked as tied by inference.
+7. Leads L-069 and L-071 are answered and marked resolved. L-072, L-073 and L-074 are narrower. New: L-075. Review: `eval/results/2026-12-29-batch9.md`.
+8. The site shows each purchase's and step's notes on its card. Before this they were only in the database, so a reader could not see that Carbon's $21,420 is a yearly price. Answered leads no longer appear as open questions.

@@ -2,6 +2,7 @@ contract_number,project_id,buyer_org_id,product_category,original_amount,amendme
 23OPM0266AA,ct-2023-statewide-imagery,org-ct-opm,imagery_and_lidar,5224334.00,507789.00,2023-02-01,2027-06-30,2,ct
 C000567,ob-c000567,org-nys-its,imagery_and_lidar,7000000.00,580000.00,2020-01-10,2027-01-09,3,ny
 C000835,ob-c000835,org-nys-its,imagery_and_lidar,6500000.00,0.00,2026-03-16,2031-09-15,1,ny
+C2490948,bla-2021-pictometry,org-blair-county-pa,orthoimagery_and_oblique,,0.00,,,1,pa
 COC-CO-FY27-31156,cam-2026-nearmap,org-city-of-cambridge-ma,other,,0.00,2026-08-29,2027-08-29,1,ma
 COC-RFP-FY26-30780,cam-2026-basemap,org-city-of-cambridge-ma,orthoimagery,,0.00,2026-03-18,2027-03-17,1,ma
 Contract 40938,vt-2021-orthophotos,org-vt-ads,orthoimagery,950000.00,0.00,,,1,vt

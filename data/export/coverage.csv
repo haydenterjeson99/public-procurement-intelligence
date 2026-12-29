@@ -93,8 +93,13 @@ ny-county-wyoming,board journals and Finance Committee minutes,2016-01-01,2026-1
 ny-state,NYS Contract Reporter,2026-10-01,2026-12-06,2026-12-06,partial,Title keyword search of open ads and of closed ads still listed (about two months); ad details need a free login
 ny-state,Open Book contracts,2014-01-01,2026-12-06,2026-12-06,partial,ITS revenue contracts and named vendors only; agreements at or under $25000 are not in Open Book
 ny-town-bethlehem,town board agendas (CivicPlus),2016-01-01,2026-12-06,2026-12-06,partial,Keyword search returned nothing
+pa-county-adams,"commissioners' minutes, agendas and budgets",2016-07-20,2026-12-29,2026-12-29,partial,"Batch 9: three approvals found, 2019 and 2025; most minutes of 2016 to 2026 not read; no payment records found"
+pa-county-blair,commissioners' minutes and agendas,2018-07-24,2026-12-29,2026-12-29,partial,"Batch 9: online access and photo flights found; the 2021 vote, the third flight and payments were not found; minutes of 2019, 2022, 2024 and 2025 and most of the other years not read"
 pa-county-bucks,planning commission packets and county archive,2017-01-01,2026-12-23,2026-12-23,partial,"Batch 8: shared 2017 flight found, no price; commissioners' agendas are in a portal the tools cannot read"
+pa-county-carbon,"commissioners' minutes, adopted budgets and map service",2017-11-30,2026-12-29,2026-12-29,partial,Batch 9: agreements of 2017 and 2023 and spending in five years found; spending in 2018 to 2020 and 2022 not found; other minutes not read
 pa-county-chester,county archive search and 2020 budget,2020-01-01,2026-12-23,2026-12-23,partial,Batch 8: no purchase in the county's own papers; contracts not read
+pa-county-elk,commissioners' minutes and budgets,2016-01-01,2026-12-29,2026-12-29,partial,"Batch 9: one 2026 subscription found; most minutes and scanned pages not read, and budgets name no company"
+pa-county-greene,"commissioners' minutes, budget and news pages",2020-08-13,2026-12-29,2026-12-29,partial,"Batch 9: the 2020 flight was found; minutes of 2019, 2021 and 2024 to 2026, most of 2020 and 2022, and some of 2023 not read; the 2025 and 2026 budgets are unread scans"
 pa-county-lancaster,commissioners' agendas and archive search,2020-01-01,2026-12-23,2026-12-23,partial,"Batch 8: 2016 photos by Pictometry are mentioned, but no approval or price was found"
 pa-county-montgomery,county website,2026-12-23,2026-12-23,2026-12-23,blocked,"The site asks AI tools to stay out, so it was not read"
 pa-county-westmoreland,county website,2026-12-29,2026-12-29,2026-12-29,blocked,"Both county sites ask AI tools to stay out, so they were not read"

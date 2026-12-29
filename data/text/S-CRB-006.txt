@@ -1,0 +1,61 @@
+# S-CRB-006: 2027 budget (2026 spending), eval/runs/2026-12-29-batch9/carbon/raw/a5344fda5bc2f9fd.pdf
+2027
+ Carbon County Budget - Final Adoption 
+12/17/2026
+Budget Year 
+2027
+Carbon County
+Account
+Account Description
+2026 Adopted 
+Budget
+2026 Amended 
+Budget
+2026 Actual 
+Amount
+2027 2026 Dept 
+Head Projected
+2027 Dept Head 
+Requested
+2027 Proposed 
+Final
+Fund
+   
+1101 - General Fund
+REVENUE
+Department
+   
+0000 - Revenue
+Sub-Department
+   
+3100 - T
+[...]
+erships
+375.00
+375.00
+200.00
+270.00
+375.00
+375.00
+6000.6731
+Aerial Photography
+22,395.00
+21,445.00
+21,420.00
+21,420.00
+22,395.00
+22,395.00
+6000.6799
+Other Operating Expenses
+250.00
+250.00
+.00
+.00
+.00
+.00
+Other Operating
+[...]
+[PDF page 23, Department 4170 - Geographic Info Systems, read from the page image]
+2026 Adopted Budget | 2026 Amended Budget | 2026 Actual Amount | 2026 Dept Head Projected | 2027 Dept Head Requested | 2027 Proposed Final
+6000.6731 Aerial Photography 22,395.00 | 21,445.00 | 21,420.00 | 21,420.00 | 22,395.00 | 22,395.00
+Run by the county on 12/17/2026

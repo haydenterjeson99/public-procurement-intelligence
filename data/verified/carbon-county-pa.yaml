@@ -1,0 +1,130 @@
+# Carbon County, Pennsylvania: Pictometry (EagleView) agreements of 2017 and 2023, and yearly spending from adopted budgets.
+# Batch 9 of the research loop (eval/runs/2026-12-29-batch9).
+checked: 2026-12-29
+
+projects:
+  - id: crb-2017-pictometry
+    title: "Carbon County Pictometry aerial photos, 2017 agreement"
+    buyer: org-carbon-county-pa
+    product_category: orthoimagery_and_oblique
+    product_description: "Two flights of straight-down and angled photos at nine inches per pixel, with change detection, building outlines and online access"
+    notes: "The spending figures come from a budget line that names no company, so their tie to this agreement is inferred: the 2021 and 2023 amounts are nearly equal, and the county map service credits EagleView for its 2021 photos. The payment schedule and the spending of 2018 to 2020 and 2022 were not found."
+    events:
+      - id: crb-2017-pictometry/approved
+        stage: approved
+        date: 2017-11-30
+        amount: 109488.89
+        amount_type: contract_amount
+        identifier: Item 17-493
+        parties: {buyer: org-carbon-county-pa, vendor: org-eagleview}
+        notes: "All three commissioners voted yes."
+        evidence:
+          - {field: amount, source: S-CRB-001, passage: "TOTAL COST: $109,488.89", original_value: "$109,488.89"}
+          - {field: event_date, source: S-CRB-001, passage: "NOVEMBER 30, 2017"}
+          - {field: identifier, source: S-CRB-001, passage: "#17-493 PICTOMETRY/AGREEMENT"}
+          - {field: product, source: S-CRB-001, passage: "2 FLIGHT 9” AERIAL ORTHO IMAGERY & 9” OBLIQUE IMAGERY CAPTURE"}
+      - id: crb-2017-pictometry/spent-2021
+        stage: paid
+        date: "2021"
+        amount: 12129.84
+        amount_type: payment
+        identifier: Account 6000.6731
+        link: inferred
+        parties: {buyer: org-carbon-county-pa}
+        notes: "The county's spending on its aerial photography budget line for the year. The budget does not print who was paid. The budget file was made December 20, 2021, so the year had 11 days left."
+        evidence:
+          - {field: amount, source: S-CRB-003, passage: "6000.6731 Aerial Photography", original_value: "12,129.84"}
+          - {field: event_date, source: S-CRB-003, passage: "2021 Actual Amount"}
+          - {field: background, source: S-CRB-007, passage: "2021 Carbon County Aerial Imagery - c/o Eagleview (pre-Spring)"}
+      - id: crb-2017-pictometry/budgeted-2022
+        stage: budgeted
+        date: "2022"
+        amount: 14134
+        amount_type: appropriation
+        identifier: Account 6000.6731
+        link: inferred
+        parties: {buyer: org-carbon-county-pa}
+        notes: "The aerial photography budget line for 2022. It names no company."
+        evidence:
+          - {field: amount, source: S-CRB-003, passage: "12,129.84 | 26,130.00 | 14,134.00 | 14,134.00", original_value: "14,134.00"}
+          - {field: event_date, source: S-CRB-003, passage: "2022 Proposed Final"}
+      - id: crb-2017-pictometry/spent-2023
+        stage: paid
+        date: "2023"
+        amount: 12129.83
+        amount_type: payment
+        identifier: Account 6000.6731
+        link: inferred
+        parties: {buyer: org-carbon-county-pa}
+        notes: "The county's spending on its aerial photography budget line for the year. The budget does not print who was paid. The figure was printed February 15, 2024."
+        evidence:
+          - {field: amount, source: S-CRB-004, passage: "6000.6731 Aerial Photography", original_value: "12,129.83"}
+          - {field: event_date, source: S-CRB-004, passage: "2023 Actual Amount"}
+  - id: crb-2023-eagleview
+    title: "Carbon County EagleView aerial photos, 2023 agreement"
+    buyer: org-carbon-county-pa
+    product_category: orthoimagery_and_oblique
+    product_description: "Two flights of straight-down and angled photos at six inches per pixel, with online access"
+    notes: "Six years at $21,420 a year. The minutes print no six-year total. The agreement renews by itself unless one side gives 120 days of notice. The budget line for aerial photography shows the same $21,420 spent in 2024, 2025 and 2026; the last two were printed in mid-December, before the year ended."
+    events:
+      - id: crb-2023-eagleview/approved
+        stage: approved
+        date: 2023-09-14
+        amount: 21420
+        amount_type: contract_amount
+        identifier: Item 23-449
+        parties: {buyer: org-carbon-county-pa, vendor: org-eagleview}
+        notes: "The amount is per year, for six years. All three commissioners voted yes."
+        evidence:
+          - {field: amount, source: S-CRB-002, passage: "FOR A SIX (6) YEAR TERM AT A TOTAL COST OF $21,420.00 PER YEAR", original_value: "$21,420.00"}
+          - {field: event_date, source: S-CRB-002, passage: "SEPTEMBER 14, 2023"}
+          - {field: identifier, source: S-CRB-002, passage: "#23-449 PICTOMETRY INTERNATIONAL CORP. D/B/A EAGLEVIEW"}
+          - {field: product, source: S-CRB-002, passage: "2 FLIGHT 6” AERIAL ORTHO IMAGERY AND 6” OBLIQUE IMAGERY CAPTURE"}
+      - id: crb-2023-eagleview/spent-2024
+        stage: paid
+        date: "2024"
+        amount: 21420.00
+        amount_type: payment
+        identifier: Account 6000.6731
+        link: inferred
+        parties: {buyer: org-carbon-county-pa}
+        notes: "The county's spending on its aerial photography budget line for the year. The budget does not print who was paid. It equals the yearly price of this agreement."
+        evidence:
+          - {field: amount, source: S-CRB-005, passage: "6000.6731 Aerial Photography", original_value: "21,420.00"}
+          - {field: event_date, source: S-CRB-005, passage: "2024 Actual Amount"}
+      - id: crb-2023-eagleview/spent-2025
+        stage: paid
+        date: "2025"
+        amount: 21420.00
+        amount_type: payment
+        identifier: Account 6000.6731
+        link: inferred
+        parties: {buyer: org-carbon-county-pa}
+        notes: "The county's spending on its aerial photography budget line for the year. The budget does not print who was paid. It equals the yearly price of this agreement. The figure was printed December 16, 2025, before the year ended."
+        evidence:
+          - {field: amount, source: S-CRB-005, passage: "6000.6731 Aerial Photography", original_value: "21,420.00"}
+          - {field: event_date, source: S-CRB-005, passage: "2025 Actual Amount"}
+      - id: crb-2023-eagleview/spent-2026
+        stage: paid
+        date: "2026"
+        amount: 21420.00
+        amount_type: payment
+        identifier: Account 6000.6731
+        link: inferred
+        parties: {buyer: org-carbon-county-pa}
+        notes: "The county's spending on its aerial photography budget line for the year. The budget does not print who was paid. It equals the yearly price of this agreement. The figure was printed December 17, 2026, before the year ended."
+        evidence:
+          - {field: amount, source: S-CRB-006, passage: "6000.6731 Aerial Photography", original_value: "21,420.00"}
+          - {field: event_date, source: S-CRB-006, passage: "2026 Actual Amount"}
+      - id: crb-2023-eagleview/budgeted-2027
+        stage: budgeted
+        date: "2027"
+        amount: 22395
+        amount_type: appropriation
+        identifier: Account 6000.6731
+        link: inferred
+        parties: {buyer: org-carbon-county-pa}
+        notes: "The aerial photography budget line for 2027, in the budget adopted December 17, 2026. It names no company."
+        evidence:
+          - {field: amount, source: S-CRB-006, passage: "21,420.00 | 21,420.00 | 22,395.00 | 22,395.00", original_value: "22,395.00"}
+          - {field: event_date, source: S-CRB-006, passage: "2027 Proposed Final"}

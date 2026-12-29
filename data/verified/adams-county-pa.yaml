@@ -1,0 +1,78 @@
+# Adams County, Pennsylvania: Pictometry (EagleView) aerial photo agreements approved in 2019 and 2025.
+# Batch 9 of the research loop (eval/runs/2026-12-29-batch9).
+checked: 2026-12-29
+
+projects:
+  - id: ada-2019-license
+    title: "Adams County Pictometry software license, 2019"
+    buyer: org-adams-county-pa
+    product_category: other
+    product_description: "Software license for taking and using map-referenced images (image types not stated)"
+    notes: "A separate, smaller approval five months before the main 2019 agreement. The license itself was not found."
+    events:
+      - id: ada-2019-license/approved
+        stage: approved
+        date: 2019-01-23
+        amount: 4050
+        amount_type: authorization_ceiling
+        parties: {buyer: org-adams-county-pa, vendor: org-eagleview}
+        notes: "The most the county can pay."
+        evidence:
+          - {field: amount, source: S-ADA-001, passage: "at a cost to the County not to exceed $4,050.00", original_value: "$4,050.00"}
+          - {field: event_date, source: S-ADA-001, passage: "WEDNESDAY, JANUARY 23, 2019"}
+          - {field: product, source: S-ADA-001, passage: "Software License Agreement for the digital imaging and capture of geo- referenced images"}
+  - id: ada-2019-pictometry
+    title: "Adams County Pictometry aerial photos and software, 2019 to 2024"
+    buyer: org-adams-county-pa
+    product_category: orthoimagery_and_oblique
+    product_description: "Straight-down and angled aerial photos with online access, software, training and building change detection"
+    notes: "The agreement covers at least two photo projects. The signed agreement and payment records were not found (lead L-075)."
+    events:
+      - id: ada-2019-pictometry/contracted
+        stage: contracted
+        date: 2019-06-25
+        parties: {buyer: org-adams-county-pa, vendor: org-eagleview}
+        notes: "The signing date given in a 2021 agenda. It is one day before the vote recorded in the 2019 minutes. The signed agreement was not found."
+        evidence:
+          - {field: stage, source: S-ADA-003, passage: "identified in the Agreement previously executed with Pictometry on June 25, 2019"}
+          - {field: event_date, source: S-ADA-003, passage: "executed with Pictometry on June 25, 2019"}
+      - id: ada-2019-pictometry/approved
+        stage: approved
+        date: 2019-06-26
+        amount: 432245.25
+        amount_type: contract_amount
+        parties: {buyer: org-adams-county-pa, vendor: org-eagleview}
+        notes: "Three yearly payments of $72,792.41 and three of $71,289.34 over 60 months. A 2021 agenda says the agreement was signed June 25, 2019, the day before this vote."
+        evidence:
+          - {field: amount, source: S-ADA-002, passage: "at a cost to the County of $432,245.25 payable in (3) annual payments", original_value: "$432,245.25"}
+          - {field: event_date, source: S-ADA-002, passage: "WEDNESDAY, JUNE 26, 2019"}
+          - {field: product, source: S-ADA-002, passage: "Seamless Ortho-Mosaic Aerial Photographic Oblique Frame Imaging"}
+      - id: ada-2019-pictometry/second-project-planned
+        stage: planned
+        date: 2021-09-22
+        amount: 213868
+        amount_type: estimate
+        parties: {buyer: org-adams-county-pa, vendor: org-eagleview}
+        notes: "Permission to start the second photo project in winter 2023, on the agenda for this meeting; the vote was not found. The $213,868.00 matches the three later payments of the 2019 agreement to within two cents, so it looks like part of the $432,245.25 already recorded."
+        evidence:
+          - {field: amount, source: S-ADA-003, passage: "Total cost of the Second Project is $213,868.00", original_value: "$213,868.00"}
+          - {field: event_date, source: S-ADA-003, passage: "AGENDA, WEDNESDAY, SEPTEMBER 22, 2021"}
+          - {field: background, source: S-ADA-003, passage: "would like to proceed with the “Second Project” beginning in the winter of 2023"}
+  - id: ada-2025-eagleview
+    title: "Adams County EagleView agreement, 2025 to 2031"
+    buyer: org-adams-county-pa
+    product_category: other
+    product_description: "Aerial photography for the county mapping program (image types not stated)"
+    notes: "The minutes mention an order form from EagleView, which was not found, so the products and flight years are not known (lead L-075)."
+    events:
+      - id: ada-2025-eagleview/approved
+        stage: approved
+        date: 2025-12-10
+        amount: 369210
+        amount_type: contract_amount
+        parties: {buyer: org-adams-county-pa, vendor: org-eagleview}
+        notes: "$61,535 a year for six years, shared by the Planning and Tax Services departments. The term runs to December 9, 2031."
+        evidence:
+          - {field: amount, source: S-ADA-004, passage: "for a total cost to the County over the six (6) year term of $369,210.00", original_value: "$369,210.00"}
+          - {field: event_date, source: S-ADA-004, passage: "WEDNESDAY, DECEMBER 10, 2025"}
+          - {field: product, source: S-ADA-004, passage: "provides the aerial photography utilized by the County GIS program"}

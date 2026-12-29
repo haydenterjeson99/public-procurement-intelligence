@@ -1,0 +1,12 @@
+{
+ "https://www.adamscountypa.gov": {
+  "status": 200,
+  "text": "\r\nsitemap: https://www.adamscountypa.gov/sitemap.xml\r\n",
+  "read": "2026-12-29"
+ },
+ "https://adamscountypa.gov": {
+  "status": 200,
+  "text": "\r\nsitemap: https://adamscountypa.gov/sitemap.xml\r\n",
+  "read": "2026-12-29"
+ }
+}

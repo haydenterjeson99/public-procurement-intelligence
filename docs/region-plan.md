@@ -56,7 +56,7 @@ Each stage ends with a working site and a stop for review.
 | 3. Massachusetts (built 2026-12-23) | Same importer, NV5 contracts, the 2027 flight request, Boston and Cambridge | Same |
 | 4. New Jersey (map, state and 11 of 21 counties built 2026-12-23) | Yearly totals as leads, the statewide program award, first batch of counties | Same |
 | 5. Vermont (map, payments and testimony built 2026-12-23; towns not searched) | Payments already found, boundaries, legislature testimony | Same |
-| 6. Pennsylvania (map, state program and first counties built 2026-12-29) | County batches. The Treasury contract library has a robot check, so it is not used | Same |
+| 6. Pennsylvania (map, state program and first counties built 2026-12-29) | County batches: five counties with their own purchases loaded in batch 9 (Adams, Blair, Carbon, Elk, Greene). The Treasury contract library has a robot check, so it is not used | Same |
 | 7. The rest | Maine's checkbook; what little Rhode Island and New Hampshire allow | Gaps labeled on the map |
 
 New York keeps going alongside: one county batch between stages, from `registry/queue.csv`.

@@ -1,0 +1,12 @@
+{
+ "https://greenecountypa.gov": {
+  "status": 200,
+  "text": "# robots.txt for https://greenecountypa.gov\r\n \r\nUser-agent: *\r\nDisallow: /manager/\r\nDisallow: /files/\r\nAllow: /files/admin/fonts/\r\nAllow: /files/*.css\r\nAllow: /files/*.js\r\nAllow: /files/*.jpg\r\nAllow: /files/*.jpeg\r\nAllow: /files/*.png\r\nAllow: /files/*.gif\r\nAllow: /files/*.ico\r\nAllow: /files/*.svg\r\n \r\nSitemap: https://greenecountypa.gov/sitemap.xml\r\n",
+  "read": "2026-12-29"
+ },
+ "https://www.greenecountypa.gov": {
+  "status": 200,
+  "text": "# robots.txt for https://greenecountypa.gov\r\n \r\nUser-agent: *\r\nDisallow: /manager/\r\nDisallow: /files/\r\nAllow: /files/admin/fonts/\r\nAllow: /files/*.css\r\nAllow: /files/*.js\r\nAllow: /files/*.jpg\r\nAllow: /files/*.jpeg\r\nAllow: /files/*.png\r\nAllow: /files/*.gif\r\nAllow: /files/*.ico\r\nAllow: /files/*.svg\r\n \r\nSitemap: https://greenecountypa.gov/sitemap.xml\r\n",
+  "read": "2026-12-29"
+ }
+}

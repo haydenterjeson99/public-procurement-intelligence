@@ -1,0 +1,63 @@
+# B9-19: Blair County, Pennsylvania, eval/runs/2026-12-29-batch9/blair/raw/a91735b1ae4db72f.pdf.txt
+# 57 of 322 lines kept
+----- [nearest meeting header above, line 43] -----
+Tuesday, October 24, 2023  10:00 a.m. *Commissioners Work Session 
+
+----- [excerpt from line 247] -----
+ 
+v. Trina Illig requested approval of the FY 2023 Fair Housing Resolution. 
+ 
+Mrs. Illig stated that this is an annual resolution request. 
+ 
+Discussion followed. 
+ 
+Department of Emergency Services:    
+Requesting approval for the submission of an Amended DGM-16F Final Financial Statement Report to the 
+Pennsylvania Emergency Management Agency (PEMA) noting total funds received as reimbursement for the FFY 
+2022 Emergency Management Performance Grant (EMPG) as $94,159.47 of the $95,977.00 available, and updating 
+dates of the performance period of the eligible grant period as October 1, 2021 through September 30, 2022.  
+ 
+ Chief Clerk Hemminger requested that this item be held for a future meeting.  No discussion followed.  
+ 
+Fort Roberdeau:   
+Glenn Nelson requested approval of a proposal received from BluAcres LLC for technical services for the removal 
+of invasive privet vegetation at Fort Roberdeau, in the total amount of $3,200.00.  
+ 
+ Mr. Nelson stated that services for the removal of invasive privet vegetation would begin this fall, winter, 
+and continue into the spring of 2024. 
+ 
+ Discussion followed. 
+ 
+GIS:   
+Grant Wills requested approval of a 2024 Lift Letter for the second part of a contract between the County of Blair, 
+and Pictometry International Corp., #C2490948, dated August 13, 2021, to conduct the second of three (3) separate 
+imagery collection projects with a project fee, in the amount of $127,099.00, for the collection of aerial imagery that 
+constitutes orthographic and oblique imagery, online services during the life of each project, and software. 
+ 
+ Mr. Wills stated that the 2024 Lift Letter provides for Pictometry International Corp. to conduct per a 
+contract dated August 13, 2021, the second of three “flyover” aerial imagery collection projects, online services 
+during the life of each project and software. 
+ 
+ Mr. Wills stated that several county offices use the system daily in order to obtain property information.  
+He stated the Assessment Office is the primary user, but the Department of Emergency Services utilize s the system 
+in emergencies to provide images and locations of buildings, roads, driveways, etc.  
+ 
+ Chief Clerk Hemminger stated that the cost of the second collection project iseligible to be paid with 
+American Rescue Plan Act (ARPA) Funds. 
+ 
+ Discussion followed. 
+ 
+Blair County Bridge 69 Replacement/East Freedom Township:   
+Paul Shaffer requested approval of a Supplemental Proposal of Service Contract between the County of Blair and 
+Keller Engineers, Inc., for supplemental geotechnical sampling and testing and project management, in the total 
+lump sum of $6,555.00. 
+ 
+ Discussion followed. 
+ 
+Blair County Parking Garage Stair Tower Project:   
+Chief Clerk Hemminger requested approval of a Supplemental Proposal of Service Contract between the County  of 
+Blair and Keller Engineers, Inc., for additional shop drawing review (assume 45 hours), and additional construction 
+consultation (assume 45 hours), in the estimated costs total of $27,311.19. 
+ 
+ Chief Clerk Hemminger stated that the request for additional compensation of time is for project oversize, 
+shop-drawing review and field inspection work over and above what was originally contemplated for the project.

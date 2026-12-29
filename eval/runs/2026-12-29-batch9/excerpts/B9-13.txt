@@ -1,0 +1,54 @@
+# B9-13: Carbon County, Pennsylvania, eval/runs/2026-12-29-batch9/carbon/raw/a5344fda5bc2f9fd.pdf.txt
+# 51 of 34300 lines kept
+----- [excerpt from line 5839] -----
+6000.6103
+Telephone & Related Costs
+1,500.00
+1,500.00
+1,293.55
+1,500.00
+1,575.00
+1,575.00
+6000.6301
+Staff Training/Seminars
+2,070.00
+2,070.00
+.00
+2,070.00
+2,200.00
+2,200.00
+6000.6303
+Dues & Memberships
+375.00
+375.00
+200.00
+270.00
+375.00
+375.00
+6000.6731
+Aerial Photography
+22,395.00
+21,445.00
+21,420.00
+21,420.00
+22,395.00
+22,395.00
+6000.6799
+Other Operating Expenses
+250.00
+250.00
+.00
+.00
+.00
+.00
+Other Operating Expenses Totals
+$26,740.00
+$25,790.00
+$22,943.17
+$25,300.00
+$26,665.00
+$26,665.00
+Materials And Supplies
+7000.7101
+Office Supplies & Forms
+2,850.00

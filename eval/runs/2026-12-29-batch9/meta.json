@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-29",
+ "names": {
+  "adams": "Adams County, Pennsylvania",
+  "greene-pa": "Greene County, Pennsylvania",
+  "carbon": "Carbon County, Pennsylvania",
+  "blair": "Blair County, Pennsylvania",
+  "elk": "Elk County, Pennsylvania"
+ },
+ "models": {
+  "discovery": "sonnet",
+  "baseline": "sonnet",
+  "check": "opus"
+ },
+ "prompt_versions": {
+  "discovery": "v2.4 and BRIEF.md of batch 9",
+  "baseline": "baseline.md 2026-12-23 (above-described terms)",
+  "check": "v1.2"
+ },
+ "tokens": {
+  "adams": 139711,
+  "greene-pa": 122357,
+  "carbon": 150159,
+  "blair": 153495,
+  "elk": 129694,
+  "baseline": 133636,
+  "check": 205521
+ },
+ "minutes": {
+  "adams": 3.4,
+  "greene-pa": 3.8,
+  "carbon": 4.9,
+  "blair": 4.5,
+  "elk": 4.4,
+  "baseline": 1.5,
+  "check": 4.7
+ },
+ "loaded": {
+  "Adams County, Pennsylvania": 5,
+  "Greene County, Pennsylvania": 4,
+  "Carbon County, Pennsylvania": 9,
+  "Blair County, Pennsylvania": 7,
+  "Elk County, Pennsylvania": 1
+ },
+ "new_purchases": {
+  "Adams County, Pennsylvania": 3,
+  "Greene County, Pennsylvania": 1,
+  "Carbon County, Pennsylvania": 2,
+  "Blair County, Pennsylvania": 2,
+  "Elk County, Pennsylvania": 1
+ },
+ "notes": {
+  "all": "check tokens include comparing the draft records with the documents",
+  "carbon": "sent out twice: the brief wrongly closed the county's file host; 46 log lines over both passes"
+ }
+}

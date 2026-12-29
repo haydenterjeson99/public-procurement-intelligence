@@ -1,0 +1,57 @@
+# S-CRB-003: 2022 final budget (2021 spending), eval/runs/2026-12-29-batch9/carbon/raw/a45efe06594006a4.pdf
+Account
+Account Description
+2021 Adopted 
+Budget
+2021 Amended 
+Budget
+2021 Actual 
+Amount
+2022 2022 Dept 
+Head Requested
+2022 2022 County 
+Admin
+2022 2022 
+Proposed Final
+Fund
+   
+1101 - General Fund
+REVENUE
+Department
+   
+0000 - Revenue
+Sub-Department
+   
+3100 - Taxes
+Real Estate Taxes
+3110.2020
+Real Estate Taxes 2020
+415,000.00
+415,000.00
+317,663
+[...]
+erships
+330.00
+330.00
+200.00
+350.00
+330.00
+330.00
+6000.6731
+Aerial Photography
+12,129.00
+12,134.00
+12,129.84
+26,130.00
+14,134.00
+14,134.00
+Other Operating Expenses Totals
+$19,739.00
+$19,739.00
+$15,330.90
+$34,290.00
+$21,8
+[...]
+[PDF page 23, Department 4170 - Geographic Info Systems, read from the page image]
+2021 Adopted Budget | 2021 Amended Budget | 2021 Actual Amount | 2022 Dept Head Requested | 2022 County Admin | 2022 Proposed Final
+6000.6731 Aerial Photography 12,129.00 | 12,134.00 | 12,129.84 | 26,130.00 | 14,134.00 | 14,134.00

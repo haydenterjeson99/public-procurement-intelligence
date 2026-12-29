@@ -1,0 +1,2 @@
+# S-CRB-007: County map service: 2021 aerial photos, eval/runs/2026-12-29-batch9/carbon/raw/d10ba503f9dee9b1.json
+":10.81,"serviceDescription":"2021 Carbon County Aerial Imagery - c/o Eagleview (pre-Spring)","mapName":"Layers","description":"","copyrightText":"","supportsDynamicLayers":true,"layers":[{"id":0,"name":"PACARB21-SID-9INCH.sid","parentLayerId":-1,"defaultVisibility":true,"subLayerIds":null,"minScale":0,"maxScale":0,"type":"Raster Layer"}],"tables":[],"spatialReference":{"wkid":

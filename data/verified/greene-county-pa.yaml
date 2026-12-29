@@ -1,0 +1,56 @@
+# Greene County, Pennsylvania: the 2020 Pictometry (EagleView) flight and elevation survey.
+# Batch 9 of the research loop (eval/runs/2026-12-29-batch9).
+checked: 2026-12-29
+
+projects:
+  - id: gpa-2020-pictometry
+    title: "Greene County (Pennsylvania) Pictometry photos and elevation survey, 2020"
+    buyer: org-greene-county-pa
+    product_category: imagery_and_lidar
+    product_description: "Angled and straight-down color photos at three inches per pixel, building outlines, and a laser elevation survey (LiDAR) of the whole county"
+    service_areas: {full: [pa-county-greene], source: S-GPA-003}
+    area_value: 617
+    area_unit: square miles
+    area_source: S-GPA-003
+    notes: "The county approved $247,583.14 and then added $112,269.32, for a total of $359,852.46, and planned to pay with federal CARES Act money. The minutes call this flight 1; no later flight or payment record was found. The county says it has used Pictometry since 2006, with new photos every two years, so earlier purchases are missing here (lead L-073)."
+    events:
+      - id: gpa-2020-pictometry/approved
+        stage: approved
+        date: 2020-09-03
+        amount: 247583.14
+        amount_type: contract_amount
+        parties: {buyer: org-greene-county-pa, vendor: org-eagleview}
+        notes: "The price of flight 1, with delivery due by December 30, 2020. The vote was unanimous."
+        evidence:
+          - {field: amount, source: S-GPA-001, passage: "Price for flight #1 and to have product delivered and useable by 12/30/2020 is $247,583.14 using CARES funding", original_value: "$247,583.14"}
+          - {field: event_date, source: S-GPA-001, passage: "September 3, 2020"}
+      - id: gpa-2020-pictometry/amended
+        stage: amended
+        date: 2020-10-08
+        amount: 112269.32
+        amount_type: amendment
+        parties: {buyer: org-greene-county-pa, vendor: org-eagleview}
+        notes: "The added cost of the elevation data. The minutes give a new total of $359,852.46. The vote was unanimous."
+        evidence:
+          - {field: amount, source: S-GPA-002, passage: "Amendment request from Pictometry in the amount of $112,269.32 for additional elevation data", original_value: "$112,269.32"}
+          - {field: event_date, source: S-GPA-002, passage: "October 8, 2020"}
+          - {field: background, source: S-GPA-002, passage: "The total cost will be $359,852.46"}
+      - id: gpa-2020-pictometry/contracted
+        stage: contracted
+        date: 2020-10-19
+        parties: {buyer: org-greene-county-pa, vendor: org-eagleview}
+        notes: "The date of the county news release, which says the elevation survey would be flown in late October 2020 and the photos in late November."
+        evidence:
+          - {field: stage, source: S-GPA-003, passage: "The County of Greene has contracted with Eagleview Technologies, dba Pictometry International"}
+          - {field: event_date, source: S-GPA-003, passage: "19 October 2020"}
+          - {field: product, source: S-GPA-003, passage: "high resolution (3 inches per pixel) oblique color imagery in all 4 cardinal directions"}
+      - id: gpa-2020-pictometry/delivered
+        stage: delivered
+        date: 2021-02-09
+        parties: {buyer: org-greene-county-pa, vendor: org-eagleview}
+        notes: "In use by this date, the day of a county news page. The page does not give the delivery date."
+        evidence:
+          - {field: stage, source: S-GPA-004, passage: "That updated digital imagery and data was obtained by specially equipped aircraft"}
+          - {field: event_date, source: S-GPA-004, passage: "9 February 2021"}
+          - {field: background, source: S-GPA-004, passage: "Funded through the Federal CARES Act"}
+          - {field: background, source: S-GPA-005, passage: "Datasets every 2 years, starting with 2006, are available"}

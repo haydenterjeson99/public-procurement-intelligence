@@ -1,0 +1,99 @@
+# Blair County, Pennsylvania: Pictometry (EagleView) online access from 2017 and photo flights from 2021.
+# Batch 9 of the research loop (eval/runs/2026-12-29-batch9).
+checked: 2026-12-29
+
+projects:
+  - id: bla-pictometry-connect
+    title: "Blair County Pictometry Connect online access, 2017 to 2021"
+    buyer: org-blair-county-pa
+    product_category: other
+    product_description: "Online access to Pictometry aerial photos for up to 50 users at a time"
+    notes: "Yearly extensions of an agreement dated April 22, 2013. No approval was found for the year from September 2019, but the 2020 minutes call $2,200 the same as last year, which suggests there was one (lead L-072)."
+    events:
+      - id: bla-pictometry-connect/paid-by-2018-07-24
+        stage: paid
+        date: 2018-07-24
+        amount: 2200
+        amount_type: payment
+        parties: {buyer: org-blair-county-pa, vendor: org-eagleview}
+        notes: "Paid on or before this date, which is the date of the resolution that mentions it. The resolution calls it a payment already made and counts it toward September 19, 2017 to September 19, 2018."
+        evidence:
+          - {field: amount, source: S-BLA-001, passage: "payment previously made by the County of Blair in the amount of $2,200.00 will be applied to the extension", original_value: "$2,200.00"}
+          - {field: event_date, source: S-BLA-001, passage: "TUESDAY, JULY 24, 2018"}
+      - id: bla-pictometry-connect/amended-2018
+        stage: amended
+        date: 2018-07-24
+        parties: {buyer: org-blair-county-pa, vendor: org-eagleview}
+        notes: "Resolution 272-2018 corrects the extension for September 19, 2017 to September 19, 2018 at no new cost, using the $2,200 already paid."
+        evidence:
+          - {field: stage, source: S-BLA-001, passage: "Resolution 272-2018: A resolution approving an amendment to an agreement dated April 22, 2013"}
+          - {field: event_date, source: S-BLA-001, passage: "TUESDAY, JULY 24, 2018"}
+          - {field: background, source: S-BLA-001, passage: "payment previously made by the County of Blair in the amount of $2,200.00 will be applied to the extension"}
+      - id: bla-pictometry-connect/approved-2018
+        stage: approved
+        date: 2018-09-11
+        amount: 2200
+        amount_type: contract_amount
+        identifier: Resolution 331-2018
+        parties: {buyer: org-blair-county-pa, vendor: org-eagleview}
+        notes: "Covers September 19, 2018 to September 19, 2019. The county said the cost could be repaid from state emergency management grant funds."
+        evidence:
+          - {field: amount, source: S-BLA-002, passage: "in the total amount of $2,200.00", original_value: "$2,200.00"}
+          - {field: event_date, source: S-BLA-002, passage: "TUESDAY, SEPTEMBER 11, 2018"}
+          - {field: identifier, source: S-BLA-002, passage: "Resolution 331-2018: A resolution approving an agreement for the extension of Pictometry Connect"}
+          - {field: background, source: S-BLA-002, passage: "reimbursable expense through the Pennsylvania Emergency Management Agency (PEMA) grant funds"}
+      - id: bla-pictometry-connect/approved-2020
+        stage: approved
+        date: 2020-08-14
+        amount: 2200
+        amount_type: contract_amount
+        identifier: Resolution 324-2020
+        parties: {buyer: org-blair-county-pa, vendor: org-eagleview}
+        notes: "Covers September 19, 2020 to September 19, 2021. The meeting began August 11 and voted when it resumed on August 14."
+        evidence:
+          - {field: amount, source: S-BLA-003, passage: "from September 19, 2020 through September 19, 2021, in the total amount of $2,200.00", original_value: "$2,200.00"}
+          - {field: event_date, source: S-BLA-003, passage: "MEETING RECONVENED: FRIDAY, AUGUST 14, 2020"}
+          - {field: identifier, source: S-BLA-003, passage: "Resolution 324-2020: A resolution approving an Amendment to the Agreement dated April 22, 2013"}
+  - id: bla-2021-pictometry
+    title: "Blair County Pictometry aerial photos, up to three flights from 2021"
+    buyer: org-blair-county-pa
+    product_category: orthoimagery_and_oblique
+    product_description: "Straight-down and angled aerial photos, up to three flights, with online access and software"
+    notes: "$127,099 a flight. The 2023 minutes date the contract August 13, 2021. The first flight and its approval vote, the third flight and payment records were not found (lead L-072)."
+    events:
+      - id: bla-2021-pictometry/contracted
+        stage: contracted
+        date: 2021-08-13
+        identifier: C2490948
+        parties: {buyer: org-blair-county-pa, vendor: org-eagleview}
+        notes: "The date the 2023 minutes give for the contract. It is earlier than the September 2021 agenda that asked for approval; the signed contract was not found."
+        evidence:
+          - {field: stage, source: S-BLA-006, passage: "Pictometry International Corp., #C2490948, dated August 13, 2021"}
+          - {field: event_date, source: S-BLA-006, passage: "#C2490948, dated August 13, 2021"}
+          - {field: identifier, source: S-BLA-006, passage: "Pictometry International Corp., #C2490948"}
+      - id: bla-2021-pictometry/agreement-planned
+        stage: planned
+        date: 2021-09-09
+        amount: 127099
+        amount_type: estimate
+        identifier: Resolution 375-2021
+        parties: {buyer: org-blair-county-pa, vendor: org-eagleview}
+        notes: "The price is per flight, for up to three. This is the meeting agenda; the vote was not found."
+        evidence:
+          - {field: amount, source: S-BLA-004, passage: "with a per project fee in the amount of $127,099.00", original_value: "$127,099.00"}
+          - {field: event_date, source: S-BLA-004, passage: "THURSDAY, SEPTEMBER 9, 2021"}
+          - {field: identifier, source: S-BLA-004, passage: "Resolution 375-2021: A resolution approving an agreement between the County of Blair and Pictometry International Corp."}
+          - {field: product, source: S-BLA-004, passage: "aerial imagery that constitutes orthographic and oblique imagery"}
+      - id: bla-2021-pictometry/second-flight-approved
+        stage: approved
+        date: 2023-10-19
+        amount: 127099
+        amount_type: contract_amount
+        identifier: Resolution 499-2023
+        parties: {buyer: org-blair-county-pa, vendor: org-eagleview}
+        notes: "The second of three flights, for 2024. The county said an accounting firm had confirmed that federal American Rescue Plan money could pay for it. The vote was unanimous."
+        evidence:
+          - {field: amount, source: S-BLA-006, passage: "imagery collection projects with a project fee, in the amount of $127,099.00", original_value: "$127,099.00"}
+          - {field: event_date, source: S-BLA-006, passage: "THURSDAY, OCTOBER 19, 2023"}
+          - {field: identifier, source: S-BLA-006, passage: "Resolution 499-2023: Approving a 2024 Lift Letter for the second part of a contract"}
+          - {field: background, source: S-BLA-005, passage: "the second of three “flyover” aerial imagery collection projects"}

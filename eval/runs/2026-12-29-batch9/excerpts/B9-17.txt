@@ -1,0 +1,60 @@
+# B9-17: Blair County, Pennsylvania, eval/runs/2026-12-29-batch9/blair/raw/72ba68d5ef129b16.pdf.txt
+# 54 of 167 lines kept
+----- [nearest meeting header above, line 20] -----
+Tuesday, September 14, 2021 10:00 a.m. *Commissioners Work Session 
+
+----- [excerpt from line 87] -----
+ 
+iv. Requesting approval of a FY 2020/2021 contract amendment between the County 
+of Blair and Health, Opportunity, Purpose, Empowerment (HOPE), increase the 
+maximum contract amount from $50,000.00 to $51,000.00, for the period of July 
+1, 2020 through June 30, 2021. 
+ 
+B. Children, Youth and Families (CYF):   
+a. Requesting approval for the acceptance of an allocation of funding received from 
+the Pennsylvania Department of Human Services, in the total amount of 
+$150,000.00, for CYF to build/enhance infrastructure support and meet other 
+implementation needs to transition to Family First, effective July 1, 2021.  Funds 
+will be used for costs incurred for the period of July 1, 2020 through June 30, 
+2023. 
+ 
+b. Requesting approval for the acceptance of an increase in the allocation of funding 
+received from the Pennsylvania Department of Human Services, in the total 
+amount of $84,700.00, for CYF to support Foster Youth and Families through the 
+pandemic. Most funds must be expended by September 30, 2021. 
+ 
+C. Elections/Voter Registration:  
+Requesting approval of a quote received from Election Systems & Software LLC (ES&S) 
+for a system upgrade to Windows 10 for the ES&S Election Management System, in the 
+total amount of $3,663.00. 
+ 
+D. GIS:   
+Requesting approval of an agreement between the County of Blair and Pictometry 
+International Corp. (Pictometry) for up to three (3) separate imagery collection projects, 
+with a per project fee in the amount of $127,099.00 for the collection of aerial imagery 
+that constitutes orthographic and oblique imagery, online services during the life of each 
+project and software.  Said projects will be spread of over the period of three (3) fiscal 
+years beginning in FY 2021. 
+ 
+ 
+E. Park and Recreation:   
+Requesting approval of an allocation of Park and Recreation Reserve Account Funds 
+#035, for the repair of the parks power washer, and the purchase of a second power 
+washer for use at Valley View Park, in an amount not to exceed $600.00. 
+ 
+F. Fort Roberdeau: 
+Requesting approval for the acceptance of the following bids for the Fort Roberdeau Site 
+Improvements: 
+ 
+Contractor Bid Bond  Base Bid Amount Alt Bid 1 DEDUCT Alt Bid 2  DEDUCT Alt Bid 3  DEDUCT 
+Stickler 
+Construction Y $276,340.00 $268,440.00 $263,340.00 $244,340.00 
+John Claar 
+Excavating, 
+Inc. 
+Y $278,495.00 $4,500.00 $6,000.00 $35,000.00 
+Mid State 
+Construction Y $279,156.00 $8,164.00 $13,408.00 $27,904.00 
+JC Orr & 
+Son, Inc. Y $283,900.00 $6,300.00 $11,400.00 $22,300.00 
+BCS

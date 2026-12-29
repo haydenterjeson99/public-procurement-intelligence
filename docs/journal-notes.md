@@ -198,3 +198,19 @@ What failed
 
 Open questions worth a sentence
 - How many other purchases labeled as software are mostly photos?
+
+## For 2026-12-29 (Pennsylvania counties, batch 9)
+
+What the sources showed
+- All five counties bought from the same company, Pictometry (EagleView).
+- Adams County approved $432,245.25 in 2019 and $369,210 in 2025.
+- Greene County planned to pay for its 2020 photos and elevation survey, $359,852.46, with federal CARES Act money. Blair County confirmed that federal rescue money could pay for its 2024 flight.
+- Carbon County's budget shows $21,420 spent on aerial photography in each of 2024, 2025 and 2026, the yearly price in its 2023 agreement.
+- Elk County approved $2,500 for a year of access to photos.
+
+What failed
+- The Carbon search was told to stay off a file host whose rules allow PDFs. It came back with nothing and had to go out again.
+- Greene County's $83,769.90 a year, from a third-party report, is still not in any county record read.
+
+Open questions worth a sentence
+- How many counties used federal pandemic money for aerial photos?
