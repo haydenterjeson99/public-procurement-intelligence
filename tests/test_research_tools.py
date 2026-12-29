@@ -62,6 +62,17 @@ class TestFetchRules(unittest.TestCase):
         cached(self.run, "https://b.gov", "User-agent: ClaudeBot\nDisallow: /")
         self.assertEqual(fetch.pdf_note("https://b.gov/", self.run), "")
 
+    def test_old_tls_falls_back_to_curl_and_other_errors_do_not(self):
+        import unittest.mock as mock, urllib.error, urllib.request
+        req = urllib.request.Request("https://a.gov/x"); req.timeout = 5
+        base = "urllib.request.HTTPSHandler.https_open"
+        with mock.patch.object(fetch, "curl_response", return_value="via curl") as c:
+            with mock.patch(base, side_effect=urllib.error.URLError("[SSL: TLSV1_ALERT_PROTOCOL_VERSION]")):
+                self.assertEqual(fetch.NewerTLS().https_open(req), "via curl")
+            with mock.patch(base, side_effect=urllib.error.URLError("CERTIFICATE_VERIFY_FAILED")):
+                self.assertRaises(urllib.error.URLError, fetch.NewerTLS().https_open, req)
+            self.assertEqual(c.call_count, 1)
+
     def test_403_on_robots_is_a_refusal(self):
         cached(self.run, "https://a.gov", "", status=403)
         self.assertFalse(fetch.robots("https://a.gov/x", self.run)[0])

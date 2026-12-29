@@ -15,7 +15,8 @@ Usage:
   .venv/bin/python tools/fetch.py robots <url> --run <run_dir>
   .venv/bin/python tools/fetch.py log --run <run_dir> --tool "web search" --query "..." --results N --useful yes|no [--note "..."]
 """
-import argparse, datetime as dt, hashlib, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, datetime as dt, email, hashlib, io, json, os, re, subprocess, sys, tempfile, time
+import urllib.error, urllib.parse, urllib.request, urllib.response
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "ppi-research/0.1 (Claude Code)"
@@ -91,6 +92,37 @@ class Rules:
         return max((d for g in self._mine(agent) for d in g[2]), default=None)
 
 
+def curl_response(req, timeout):
+    """One request through the system's curl, for sites that need TLS 1.3, which this Python lacks.
+
+    Same User-Agent, certificates checked, redirects not followed: urllib handles them, so each one is still
+    checked against robots.txt."""
+    with tempfile.TemporaryDirectory() as d:
+        head, body = os.path.join(d, "head"), os.path.join(d, "body")
+        r = subprocess.run(["curl", "-sS", "--proto", "=https", "--compressed", "-m", str(int(timeout or 60)), "-A", UA,
+                            "-D", head, "-o", body, "--", req.full_url], capture_output=True, text=True)
+        if r.returncode:
+            raise urllib.error.URLError(r.stderr.strip() or f"curl exit {r.returncode}")
+        block = open(head, encoding="latin-1").read().replace("\r\n", "\n").strip().split("\n\n")[-1]
+        first, _, rest = block.partition("\n")
+        data = open(body, "rb").read() if os.path.exists(body) else b""
+    resp = urllib.response.addinfourl(io.BytesIO(data), email.message_from_string(rest), req.full_url, int(first.split()[1]))
+    resp.msg = "OK"
+    return resp
+
+
+class NewerTLS(urllib.request.HTTPSHandler):
+    """Python's own connection first; curl only when the site says the TLS version is too old."""
+
+    def https_open(self, req):
+        try:
+            return super().https_open(req)
+        except urllib.error.URLError as e:
+            if "ALERT_PROTOCOL_VERSION" not in str(e):
+                raise
+            return curl_response(req, req.timeout)
+
+
 def robots(url, run):
     """Return (allowed, reason, crawl_delay) for this URL under the project's rules."""
     parts = urllib.parse.urlsplit(url)
@@ -100,7 +132,7 @@ def robots(url, run):
         rurl = origin + "/robots.txt"
         try:
             req = urllib.request.Request(rurl, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.build_opener(NewerTLS()).open(req, timeout=30) as r:
                 text = r.read().decode("utf-8", errors="ignore")
                 status = r.status
         except urllib.error.HTTPError as e:
@@ -180,7 +212,7 @@ class CheckedRedirect(urllib.request.HTTPRedirectHandler):
 def open_checked(url, run, timeout=90):
     """Open a URL whose robots.txt was already checked, checking every redirect on the way."""
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    return urllib.request.build_opener(CheckedRedirect(run)).open(req, timeout=timeout)
+    return urllib.request.build_opener(NewerTLS(), CheckedRedirect(run)).open(req, timeout=timeout)
 
 
 def get(url, run, note=None):
